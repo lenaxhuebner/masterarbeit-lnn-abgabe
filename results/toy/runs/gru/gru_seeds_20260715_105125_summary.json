@@ -1,0 +1,86 @@
+{
+  "group_id": "gru_seeds_20260715_105125",
+  "model_name": "gru",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "epochs": 20,
+  "learning_rate": 0.0001,
+  "batch_size": 32,
+  "test_accuracy_mean": 0.5592592592592592,
+  "test_accuracy_std": 0.012830005981991702,
+  "test_loss_mean": 1.5673380604496712,
+  "test_loss_std": 0.045162090150335156,
+  "best_val_accuracy_mean": 0.5148148148148147,
+  "best_val_accuracy_std": 0.07143445008142928,
+  "runs": [
+    {
+      "run_id": "gru_seed1_20260715_105125",
+      "model_name": "gru",
+      "dataset_path": "data/generated/toy_dataset.npz",
+      "device": "cpu",
+      "seed": 1,
+      "batch_size": 32,
+      "epochs": 20,
+      "learning_rate": 0.0001,
+      "n_samples": 600,
+      "split_sizes": {
+        "train": 420,
+        "val": 90,
+        "test": 90
+      },
+      "best_epoch": 14,
+      "best_val_loss": 1.5810121483272976,
+      "best_val_accuracy": 0.5444444444444444,
+      "test_loss": 1.5293112383948433,
+      "test_accuracy": 0.5444444444444444,
+      "checkpoint_path": "results\\gru_seed1_20260715_105125_best_model.pt"
+    },
+    {
+      "run_id": "gru_seed2_20260715_105139",
+      "model_name": "gru",
+      "dataset_path": "data/generated/toy_dataset.npz",
+      "device": "cpu",
+      "seed": 2,
+      "batch_size": 32,
+      "epochs": 20,
+      "learning_rate": 0.0001,
+      "n_samples": 600,
+      "split_sizes": {
+        "train": 420,
+        "val": 90,
+        "test": 90
+      },
+      "best_epoch": 10,
+      "best_val_loss": 1.6499438948101468,
+      "best_val_accuracy": 0.43333333333333335,
+      "test_loss": 1.6172559208340116,
+      "test_accuracy": 0.5666666666666667,
+      "checkpoint_path": "results\\gru_seed2_20260715_105139_best_model.pt"
+    },
+    {
+      "run_id": "gru_seed3_20260715_105153",
+      "model_name": "gru",
+      "dataset_path": "data/generated/toy_dataset.npz",
+      "device": "cpu",
+      "seed": 3,
+      "batch_size": 32,
+      "epochs": 20,
+      "learning_rate": 0.0001,
+      "n_samples": 600,
+      "split_sizes": {
+        "train": 420,
+        "val": 90,
+        "test": 90
+      },
+      "best_epoch": 13,
+      "best_val_loss": 1.5577562146716648,
+      "best_val_accuracy": 0.5666666666666667,
+      "test_loss": 1.555447022120158,
+      "test_accuracy": 0.5666666666666667,
+      "checkpoint_path": "results\\gru_seed3_20260715_105153_best_model.pt"
+    }
+  ]
+}

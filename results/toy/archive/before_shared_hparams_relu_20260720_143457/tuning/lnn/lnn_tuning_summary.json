@@ -1,0 +1,841 @@
+{
+  "runs": [
+    {
+      "group_id": "lnn_seeds_20260716_112946",
+      "model_name": "lnn",
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "epochs": 20,
+      "learning_rate": 0.0005,
+      "hidden_size": 128,
+      "batch_size": 32,
+      "test_accuracy_mean": 1.0,
+      "test_accuracy_std": 0.0,
+      "test_loss_mean": 0.11508789343966379,
+      "test_loss_std": 0.06555945101008116,
+      "best_val_accuracy_mean": 1.0,
+      "best_val_accuracy_std": 0.0,
+      "runs": [
+        {
+          "run_id": "lnn_seed1_20260716_112946",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 1,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0005,
+          "hidden_size": 128,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 15,
+          "best_val_loss": 0.11053201903899511,
+          "best_val_accuracy": 1.0,
+          "test_loss": 0.07713709341155159,
+          "test_accuracy": 1.0,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden128_lr0p0005\\lnn_seed1_20260716_112946_best_model.pt"
+        },
+        {
+          "run_id": "lnn_seed2_20260716_113019",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 2,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0005,
+          "hidden_size": 128,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 13,
+          "best_val_loss": 0.06322585062848197,
+          "best_val_accuracy": 1.0,
+          "test_loss": 0.0773372482922342,
+          "test_accuracy": 1.0,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden128_lr0p0005\\lnn_seed2_20260716_113019_best_model.pt"
+        },
+        {
+          "run_id": "lnn_seed3_20260716_113049",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 3,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0005,
+          "hidden_size": 128,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 12,
+          "best_val_loss": 0.1799179216225942,
+          "best_val_accuracy": 1.0,
+          "test_loss": 0.19078933861520556,
+          "test_accuracy": 1.0,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden128_lr0p0005\\lnn_seed3_20260716_113049_best_model.pt"
+        }
+      ]
+    },
+    {
+      "group_id": "lnn_seeds_20260716_112524",
+      "model_name": "lnn",
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "epochs": 20,
+      "learning_rate": 0.0005,
+      "hidden_size": 64,
+      "batch_size": 32,
+      "test_accuracy_mean": 0.9888888888888889,
+      "test_accuracy_std": 0.01924500897298752,
+      "test_loss_mean": 0.20175647415496686,
+      "test_loss_std": 0.07916229234223736,
+      "best_val_accuracy_mean": 0.9962962962962963,
+      "best_val_accuracy_std": 0.006415002990995819,
+      "runs": [
+        {
+          "run_id": "lnn_seed1_20260716_112524",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 1,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0005,
+          "hidden_size": 64,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 18,
+          "best_val_loss": 0.20301568143897586,
+          "best_val_accuracy": 1.0,
+          "test_loss": 0.1567647033267551,
+          "test_accuracy": 1.0,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden64_lr0p0005\\lnn_seed1_20260716_112524_best_model.pt"
+        },
+        {
+          "run_id": "lnn_seed2_20260716_112548",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 2,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0005,
+          "hidden_size": 64,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 16,
+          "best_val_loss": 0.22771061956882477,
+          "best_val_accuracy": 0.9888888888888889,
+          "test_loss": 0.2931615312894185,
+          "test_accuracy": 0.9666666666666667,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden64_lr0p0005\\lnn_seed2_20260716_112548_best_model.pt"
+        },
+        {
+          "run_id": "lnn_seed3_20260716_112615",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 3,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0005,
+          "hidden_size": 64,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 17,
+          "best_val_loss": 0.15351089934508005,
+          "best_val_accuracy": 1.0,
+          "test_loss": 0.15534318784872692,
+          "test_accuracy": 1.0,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden64_lr0p0005\\lnn_seed3_20260716_112615_best_model.pt"
+        }
+      ]
+    },
+    {
+      "group_id": "lnn_seeds_20260716_112647",
+      "model_name": "lnn",
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "epochs": 20,
+      "learning_rate": 0.0002,
+      "hidden_size": 128,
+      "batch_size": 32,
+      "test_accuracy_mean": 0.974074074074074,
+      "test_accuracy_std": 0.006415002990995819,
+      "test_loss_mean": 0.2330776157202544,
+      "test_loss_std": 0.028966662117594907,
+      "best_val_accuracy_mean": 0.9703703703703703,
+      "best_val_accuracy_std": 0.023129622216290387,
+      "runs": [
+        {
+          "run_id": "lnn_seed1_20260716_112647",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 1,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0002,
+          "hidden_size": 128,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 20,
+          "best_val_loss": 0.28914007279607984,
+          "best_val_accuracy": 0.9444444444444444,
+          "test_loss": 0.22551171647177803,
+          "test_accuracy": 0.9666666666666667,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden128_lr0p0002\\lnn_seed1_20260716_112647_best_model.pt"
+        },
+        {
+          "run_id": "lnn_seed2_20260716_112715",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 2,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0002,
+          "hidden_size": 128,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 20,
+          "best_val_loss": 0.1539656470219294,
+          "best_val_accuracy": 0.9888888888888889,
+          "test_loss": 0.20864469408988953,
+          "test_accuracy": 0.9777777777777777,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden128_lr0p0002\\lnn_seed2_20260716_112715_best_model.pt"
+        },
+        {
+          "run_id": "lnn_seed3_20260716_112745",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 3,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0002,
+          "hidden_size": 128,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 20,
+          "best_val_loss": 0.21353408694267273,
+          "best_val_accuracy": 0.9777777777777777,
+          "test_loss": 0.2650764365990957,
+          "test_accuracy": 0.9777777777777777,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden128_lr0p0002\\lnn_seed3_20260716_112745_best_model.pt"
+        }
+      ]
+    },
+    {
+      "group_id": "lnn_seeds_20260716_112815",
+      "model_name": "lnn",
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "epochs": 20,
+      "learning_rate": 0.0003,
+      "hidden_size": 128,
+      "batch_size": 32,
+      "test_accuracy_mean": 0.9703703703703703,
+      "test_accuracy_std": 0.03394500514782103,
+      "test_loss_mean": 0.14947171685872254,
+      "test_loss_std": 0.05493355281176624,
+      "best_val_accuracy_mean": 0.9962962962962963,
+      "best_val_accuracy_std": 0.006415002990995819,
+      "runs": [
+        {
+          "run_id": "lnn_seed1_20260716_112815",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 1,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0003,
+          "hidden_size": 128,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 16,
+          "best_val_loss": 0.25771497223112316,
+          "best_val_accuracy": 0.9888888888888889,
+          "test_loss": 0.20933332476350996,
+          "test_accuracy": 0.9333333333333333,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden128_lr0p0003\\lnn_seed1_20260716_112815_best_model.pt"
+        },
+        {
+          "run_id": "lnn_seed2_20260716_112843",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 2,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0003,
+          "hidden_size": 128,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 18,
+          "best_val_loss": 0.09758269190788268,
+          "best_val_accuracy": 1.0,
+          "test_loss": 0.13771056201722887,
+          "test_accuracy": 0.9777777777777777,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden128_lr0p0003\\lnn_seed2_20260716_112843_best_model.pt"
+        },
+        {
+          "run_id": "lnn_seed3_20260716_112915",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 3,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0003,
+          "hidden_size": 128,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 18,
+          "best_val_loss": 0.09197678864002228,
+          "best_val_accuracy": 1.0,
+          "test_loss": 0.10137126379542881,
+          "test_accuracy": 1.0,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden128_lr0p0003\\lnn_seed3_20260716_112915_best_model.pt"
+        }
+      ]
+    },
+    {
+      "group_id": "lnn_seeds_20260716_112201",
+      "model_name": "lnn",
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "epochs": 20,
+      "learning_rate": 0.0005,
+      "hidden_size": 32,
+      "batch_size": 32,
+      "test_accuracy_mean": 0.9333333333333335,
+      "test_accuracy_std": 0.022222222222222254,
+      "test_loss_mean": 0.6612056586477492,
+      "test_loss_std": 0.16854683606587625,
+      "best_val_accuracy_mean": 0.9518518518518517,
+      "best_val_accuracy_std": 0.012830005981991702,
+      "runs": [
+        {
+          "run_id": "lnn_seed1_20260716_112201",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 1,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0005,
+          "hidden_size": 32,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 13,
+          "best_val_loss": 0.8022688892152574,
+          "best_val_accuracy": 0.9444444444444444,
+          "test_loss": 0.7435169140497844,
+          "test_accuracy": 0.9333333333333333,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden32_lr0p0005\\lnn_seed1_20260716_112201_best_model.pt"
+        },
+        {
+          "run_id": "lnn_seed2_20260716_112222",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 2,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0005,
+          "hidden_size": 32,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 16,
+          "best_val_loss": 0.7907043695449829,
+          "best_val_accuracy": 0.9666666666666667,
+          "test_loss": 0.7727807707256741,
+          "test_accuracy": 0.9111111111111111,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden32_lr0p0005\\lnn_seed2_20260716_112222_best_model.pt"
+        },
+        {
+          "run_id": "lnn_seed3_20260716_112243",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 3,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0005,
+          "hidden_size": 32,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 20,
+          "best_val_loss": 0.4321376409795549,
+          "best_val_accuracy": 0.9444444444444444,
+          "test_loss": 0.46731929116778903,
+          "test_accuracy": 0.9555555555555556,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden32_lr0p0005\\lnn_seed3_20260716_112243_best_model.pt"
+        }
+      ]
+    },
+    {
+      "group_id": "lnn_seeds_20260716_112409",
+      "model_name": "lnn",
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "epochs": 20,
+      "learning_rate": 0.0003,
+      "hidden_size": 64,
+      "batch_size": 32,
+      "test_accuracy_mean": 0.9296296296296297,
+      "test_accuracy_std": 0.03394500514782103,
+      "test_loss_mean": 0.34049446958082696,
+      "test_loss_std": 0.09560529027683425,
+      "best_val_accuracy_mean": 0.9481481481481482,
+      "best_val_accuracy_std": 0.061195228303178924,
+      "runs": [
+        {
+          "run_id": "lnn_seed1_20260716_112409",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 1,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0003,
+          "hidden_size": 64,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 20,
+          "best_val_loss": 0.34228877358966403,
+          "best_val_accuracy": 0.8777777777777778,
+          "test_loss": 0.2732199529806773,
+          "test_accuracy": 0.9,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden64_lr0p0003\\lnn_seed1_20260716_112409_best_model.pt"
+        },
+        {
+          "run_id": "lnn_seed2_20260716_112431",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 2,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0003,
+          "hidden_size": 64,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 19,
+          "best_val_loss": 0.37194935149616665,
+          "best_val_accuracy": 0.9888888888888889,
+          "test_loss": 0.4499339448081123,
+          "test_accuracy": 0.9222222222222223,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden64_lr0p0003\\lnn_seed2_20260716_112431_best_model.pt"
+        },
+        {
+          "run_id": "lnn_seed3_20260716_112459",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 3,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0003,
+          "hidden_size": 64,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 20,
+          "best_val_loss": 0.298824280500412,
+          "best_val_accuracy": 0.9777777777777777,
+          "test_loss": 0.29832951095369126,
+          "test_accuracy": 0.9666666666666667,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden64_lr0p0003\\lnn_seed3_20260716_112459_best_model.pt"
+        }
+      ]
+    },
+    {
+      "group_id": "lnn_seeds_20260716_112304",
+      "model_name": "lnn",
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "epochs": 20,
+      "learning_rate": 0.0002,
+      "hidden_size": 64,
+      "batch_size": 32,
+      "test_accuracy_mean": 0.9111111111111111,
+      "test_accuracy_std": 0.01924500897298752,
+      "test_loss_mean": 0.5536777438940825,
+      "test_loss_std": 0.14600250902190706,
+      "best_val_accuracy_mean": 0.9222222222222222,
+      "best_val_accuracy_std": 0.06186404847588914,
+      "runs": [
+        {
+          "run_id": "lnn_seed1_20260716_112304",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 1,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0002,
+          "hidden_size": 64,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 20,
+          "best_val_loss": 0.509442498948839,
+          "best_val_accuracy": 0.8555555555555555,
+          "test_loss": 0.4128968384530809,
+          "test_accuracy": 0.9,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden64_lr0p0002\\lnn_seed1_20260716_112304_best_model.pt"
+        },
+        {
+          "run_id": "lnn_seed2_20260716_112326",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 2,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0002,
+          "hidden_size": 64,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 19,
+          "best_val_loss": 0.6448263102107578,
+          "best_val_accuracy": 0.9777777777777777,
+          "test_loss": 0.7043943140241835,
+          "test_accuracy": 0.9,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden64_lr0p0002\\lnn_seed2_20260716_112326_best_model.pt"
+        },
+        {
+          "run_id": "lnn_seed3_20260716_112347",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 3,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0002,
+          "hidden_size": 64,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 20,
+          "best_val_loss": 0.5402052270041572,
+          "best_val_accuracy": 0.9333333333333333,
+          "test_loss": 0.5437420792049832,
+          "test_accuracy": 0.9333333333333333,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden64_lr0p0002\\lnn_seed3_20260716_112347_best_model.pt"
+        }
+      ]
+    },
+    {
+      "group_id": "lnn_seeds_20260716_112059",
+      "model_name": "lnn",
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "epochs": 20,
+      "learning_rate": 0.0003,
+      "hidden_size": 32,
+      "batch_size": 32,
+      "test_accuracy_mean": 0.8185185185185185,
+      "test_accuracy_std": 0.10676692818814501,
+      "test_loss_mean": 0.9174394536901403,
+      "test_loss_std": 0.14005733822446365,
+      "best_val_accuracy_mean": 0.825925925925926,
+      "best_val_accuracy_std": 0.12781802908694373,
+      "runs": [
+        {
+          "run_id": "lnn_seed1_20260716_112059",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 1,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0003,
+          "hidden_size": 32,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 20,
+          "best_val_loss": 0.8119376301765442,
+          "best_val_accuracy": 0.9555555555555556,
+          "test_loss": 0.7559412611855401,
+          "test_accuracy": 0.9333333333333333,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden32_lr0p0003\\lnn_seed1_20260716_112059_best_model.pt"
+        },
+        {
+          "run_id": "lnn_seed2_20260716_112120",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 2,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0003,
+          "hidden_size": 32,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 20,
+          "best_val_loss": 1.0275603135426838,
+          "best_val_accuracy": 0.7,
+          "test_loss": 0.9907852835125394,
+          "test_accuracy": 0.7222222222222222,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden32_lr0p0003\\lnn_seed2_20260716_112120_best_model.pt"
+        },
+        {
+          "run_id": "lnn_seed3_20260716_112141",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 3,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0003,
+          "hidden_size": 32,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 16,
+          "best_val_loss": 0.8922228230370416,
+          "best_val_accuracy": 0.8222222222222222,
+          "test_loss": 1.0055918163723416,
+          "test_accuracy": 0.8,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden32_lr0p0003\\lnn_seed3_20260716_112141_best_model.pt"
+        }
+      ]
+    },
+    {
+      "group_id": "lnn_seeds_20260716_111955",
+      "model_name": "lnn",
+      "seeds": [
+        1,
+        2,
+        3
+      ],
+      "epochs": 20,
+      "learning_rate": 0.0002,
+      "hidden_size": 32,
+      "batch_size": 32,
+      "test_accuracy_mean": 0.688888888888889,
+      "test_accuracy_std": 0.20397288611873135,
+      "test_loss_mean": 1.4582742788173533,
+      "test_loss_std": 0.1941230427824474,
+      "best_val_accuracy_mean": 0.7333333333333334,
+      "best_val_accuracy_std": 0.15555555555555556,
+      "runs": [
+        {
+          "run_id": "lnn_seed1_20260716_111955",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 1,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0002,
+          "hidden_size": 32,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 15,
+          "best_val_loss": 1.3278948492474025,
+          "best_val_accuracy": 0.8444444444444444,
+          "test_loss": 1.238872430059645,
+          "test_accuracy": 0.8333333333333334,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden32_lr0p0002\\lnn_seed1_20260716_111955_best_model.pt"
+        },
+        {
+          "run_id": "lnn_seed2_20260716_112018",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 2,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0002,
+          "hidden_size": 32,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 8,
+          "best_val_loss": 1.6320505221684773,
+          "best_val_accuracy": 0.5555555555555556,
+          "test_loss": 1.6077354510625204,
+          "test_accuracy": 0.45555555555555555,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden32_lr0p0002\\lnn_seed2_20260716_112018_best_model.pt"
+        },
+        {
+          "run_id": "lnn_seed3_20260716_112039",
+          "model_name": "lnn",
+          "dataset_path": "data/generated/toy_dataset.npz",
+          "dataset_variant": "irregular",
+          "device": "cpu",
+          "seed": 3,
+          "batch_size": 32,
+          "epochs": 20,
+          "learning_rate": 0.0002,
+          "hidden_size": 32,
+          "n_samples": 600,
+          "split_sizes": {
+            "train": 420,
+            "val": 90,
+            "test": 90
+          },
+          "best_epoch": 10,
+          "best_val_loss": 1.5014201958974203,
+          "best_val_accuracy": 0.8,
+          "test_loss": 1.528214955329895,
+          "test_accuracy": 0.7777777777777778,
+          "checkpoint_path": "results\\tuning\\lnn\\hidden32_lr0p0002\\lnn_seed3_20260716_112039_best_model.pt"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+--- original/baseline_fine_grained.py
++++ baseline_fine_grained_compat.py
+@@ -23,7 +23,6 @@
+ from tensorflow.keras.models import load_model
+ from tensorflow.keras.callbacks import ReduceLROnPlateau, EarlyStopping, ModelCheckpoint
+ from dataGenerator import DataGenerator_Coarse, DataGenerator
+-from sklearn.metrics import plot_confusion_matrix
+ from sklearn.metrics import confusion_matrix
+ from matplotlib import pyplot as plt
+ 

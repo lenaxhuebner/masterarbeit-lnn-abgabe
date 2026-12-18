@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "checks": {
+    "lstm": {
+      "seed": true,
+      "batch_size": true,
+      "max_epochs": true,
+      "parameters": true,
+      "input_shape": true,
+      "prepared_manifest_sha256": true,
+      "variant": true,
+      "hidden_sizes": true,
+      "only_optimizer_learning_rate_changed": true,
+      "same_mean_readout": true,
+      "same_initial_weights_with_roundoff_tolerance": true
+    },
+    "cfc": {
+      "seed": true,
+      "batch_size": true,
+      "max_epochs": true,
+      "parameters": true,
+      "input_shape": true,
+      "prepared_manifest_sha256": true,
+      "variant": true,
+      "hidden_sizes": true,
+      "only_optimizer_learning_rate_changed": true,
+      "same_mean_readout": true,
+      "same_reference_weights": true
+    }
+  },
+  "test_windows": 1517
+}

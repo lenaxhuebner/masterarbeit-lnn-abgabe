@@ -1,0 +1,16 @@
+{
+  "model_name": "cfc",
+  "dataset_path": "data/generated/toy_dataset.npz",
+  "dataset_variant": "irregular",
+  "hidden_size": 256,
+  "learning_rate": 0.0005,
+  "batch_size": 32,
+  "epochs": 20,
+  "seeds": [1, 2, 3],
+  "selection_source": "results/toy/tuning/cfc_hidden256_lr5e4/cfc_hidden256_lr5e4_tuning_summary.csv",
+  "test_accuracy_mean": 0.9222222222222222,
+  "test_accuracy_std": 0.011111111111111127,
+  "test_loss_mean": 0.3856579968222866,
+  "test_loss_std": 0.11562367190839806,
+  "note": "Final CfC setting selected from the hidden_size=256 control test. This setting improved the mean test accuracy and reduced seed variance compared with the previous hidden_size=64, learning_rate=3e-4 setting."
+}

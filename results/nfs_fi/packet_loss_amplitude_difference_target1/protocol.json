@@ -1,0 +1,165 @@
+{
+  "target": 1,
+  "training_seeds": [
+    10,
+    11,
+    12
+  ],
+  "mask_seeds": [
+    101,
+    102,
+    103
+  ],
+  "features": [
+    "amplitude",
+    "amplitude_difference"
+  ],
+  "variants": [
+    "gru_no_time",
+    "cfc_real",
+    "cfc_constant"
+  ],
+  "rates": [
+    0,
+    0.3,
+    0.5,
+    0.7
+  ],
+  "pattern": "Single contiguous block; round(rate*N) removed, first and last retained; nested masks",
+  "mask_pairing": "Identical sample-specific masks for both feature representations, all models and all training seeds",
+  "differences": "Recomputed AFTER deletion between retained original amplitude packets; never gather already differenced packets",
+  "timing": "Real elapsed gaps accumulated across deletion; constant model uses source-training mean for every retained step",
+  "additional_training": false,
+  "selection": "Existing minimum target-validation-loss fine-tuning checkpoints, no reselection",
+  "normalization": "Published amplitude scaling retained; no extra sequence zscore; no RSSI/phase/time embedding",
+  "planned_metrics": 180,
+  "sources": [
+    {
+      "feature": "amplitude",
+      "seed": 10,
+      "case": "gru_no_time",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_10/gru_no_time",
+      "checkpoint_sha256": "6ee1dd8f35c9598cc861ddf114c6c46931b36f45fda75d626c04dfaf2da3a236"
+    },
+    {
+      "feature": "amplitude",
+      "seed": 10,
+      "case": "cfc_real",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_10/cfc_real",
+      "checkpoint_sha256": "c2013da41b53aff19251f44a4df05182c5a50f85e1d6706bd141ed0af4234786"
+    },
+    {
+      "feature": "amplitude",
+      "seed": 10,
+      "case": "cfc_constant",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_10/cfc_constant",
+      "checkpoint_sha256": "7a793d074f90bfba1727659ca683fd3ef904b0ccc6452ce917af286c37a4d062"
+    },
+    {
+      "feature": "amplitude",
+      "seed": 11,
+      "case": "gru_no_time",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_11/gru_no_time",
+      "checkpoint_sha256": "db746b987d1c1f5a3b3c82a3b8cf04e4f181a3724d28abc7301b8e5bda35915c"
+    },
+    {
+      "feature": "amplitude",
+      "seed": 11,
+      "case": "cfc_real",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_11/cfc_real",
+      "checkpoint_sha256": "44cba8d958deb2e07b5ae18823b0c385732fb1e75d678602a166912d9c8e44cc"
+    },
+    {
+      "feature": "amplitude",
+      "seed": 11,
+      "case": "cfc_constant",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_11/cfc_constant",
+      "checkpoint_sha256": "7341f67af8e8d3ab6ec8aa9c40d219846a53bfdd71ff45bababc58ecb0d6cb15"
+    },
+    {
+      "feature": "amplitude",
+      "seed": 12,
+      "case": "gru_no_time",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_12/gru_no_time",
+      "checkpoint_sha256": "013c2f414040a4359aa6f28e6f950cfd8ddc142d830c99ab3f1708c7b5929b30"
+    },
+    {
+      "feature": "amplitude",
+      "seed": 12,
+      "case": "cfc_real",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_12/cfc_real",
+      "checkpoint_sha256": "14ca894adce1b7ea447346d96e8307ae07bb8a5d5ec235da2b755786925501a2"
+    },
+    {
+      "feature": "amplitude",
+      "seed": 12,
+      "case": "cfc_constant",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_12/cfc_constant",
+      "checkpoint_sha256": "e248b5713646d923459b7a2d01523df0928484c2cc51cec64e8bc838829b6745"
+    },
+    {
+      "feature": "amplitude_difference",
+      "seed": 10,
+      "case": "gru_no_time",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_differences_target1_seed10/gru_no_time",
+      "checkpoint_sha256": "5e5904b51cce99c0c145ebe41622b00497152c9a8d12f3ef299216080473c6f7"
+    },
+    {
+      "feature": "amplitude_difference",
+      "seed": 10,
+      "case": "cfc_real",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_differences_target1_seed10/cfc_real",
+      "checkpoint_sha256": "7a860f74547bb1255e9c96b8feabfbdfc4481305320951e7fcae651d2c048d19"
+    },
+    {
+      "feature": "amplitude_difference",
+      "seed": 10,
+      "case": "cfc_constant",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_differences_target1_seed10/cfc_constant",
+      "checkpoint_sha256": "fe663f1af50757869350a9b3ecc112f0cfaa661d462a7d7e4b7fd054cb3d4030"
+    },
+    {
+      "feature": "amplitude_difference",
+      "seed": 11,
+      "case": "gru_no_time",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_difference_confirmation_target1/seed_11/gru_no_time",
+      "checkpoint_sha256": "6ba8d498ebb0118beebeb937d00de8c2937bd25d4f9d4d2e96411e57f1710085"
+    },
+    {
+      "feature": "amplitude_difference",
+      "seed": 11,
+      "case": "cfc_real",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_difference_confirmation_target1/seed_11/cfc_real",
+      "checkpoint_sha256": "95a3ab92d26562dcfaddb0fec1f5047f1ad982996c73d7958f5cfcac48b8acd0"
+    },
+    {
+      "feature": "amplitude_difference",
+      "seed": 11,
+      "case": "cfc_constant",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_difference_confirmation_target1/seed_11/cfc_constant",
+      "checkpoint_sha256": "45ee4457b087cef989b2ec46f203072c840971cca59917a5ae3e55d5dcca9e0c"
+    },
+    {
+      "feature": "amplitude_difference",
+      "seed": 12,
+      "case": "gru_no_time",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_difference_confirmation_target1/seed_12/gru_no_time",
+      "checkpoint_sha256": "41826349dd993c1a8f1fe16dc75d7dfe8e77831031806a82f84c8343aae2b3a1"
+    },
+    {
+      "feature": "amplitude_difference",
+      "seed": 12,
+      "case": "cfc_real",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_difference_confirmation_target1/seed_12/cfc_real",
+      "checkpoint_sha256": "9712e8675078fbbb477be970ef43fdd98800a168d4d27451cab0c0237bfabe47"
+    },
+    {
+      "feature": "amplitude_difference",
+      "seed": 12,
+      "case": "cfc_constant",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_difference_confirmation_target1/seed_12/cfc_constant",
+      "checkpoint_sha256": "0aa2b129a328ee2d1b2b773f55e5af66b0657584a5821235125b8d8a2a51f059"
+    }
+  ],
+  "limitations": "Exploratory known test, target1 only; synthetic loss, not a measured native loss rate. Both endpoints retained."
+}

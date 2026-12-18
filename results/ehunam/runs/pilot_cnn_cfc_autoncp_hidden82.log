@@ -1,0 +1,41 @@
+
+Running cfc_autoncp with seed 1
+Epoch 01 | train loss 1.7576, train acc 0.208, train f1 0.185 | val loss 1.7923, val acc 0.181, val f1 0.153
+Epoch 02 | train loss 1.6880, train acc 0.260, train f1 0.243 | val loss 1.6874, val acc 0.260, val f1 0.227
+Epoch 03 | train loss 1.6466, train acc 0.284, train f1 0.261 | val loss 1.6650, val acc 0.254, val f1 0.247
+Epoch 04 | train loss 1.6098, train acc 0.313, train f1 0.297 | val loss 1.6830, val acc 0.262, val f1 0.229
+Epoch 05 | train loss 1.5815, train acc 0.330, train f1 0.308 | val loss 1.6649, val acc 0.276, val f1 0.252
+Epoch 06 | train loss 1.5443, train acc 0.356, train f1 0.338 | val loss 1.6604, val acc 0.291, val f1 0.276
+Epoch 07 | train loss 1.5337, train acc 0.365, train f1 0.348 | val loss 1.6041, val acc 0.317, val f1 0.314
+Epoch 08 | train loss 1.5133, train acc 0.373, train f1 0.360 | val loss 1.6372, val acc 0.300, val f1 0.293
+Epoch 09 | train loss 1.4953, train acc 0.392, train f1 0.373 | val loss 1.6067, val acc 0.308, val f1 0.303
+Epoch 10 | train loss 1.4884, train acc 0.395, train f1 0.378 | val loss 1.6259, val acc 0.308, val f1 0.287
+Epoch 11 | train loss 1.4736, train acc 0.401, train f1 0.382 | val loss 1.6564, val acc 0.295, val f1 0.286
+Epoch 12 | train loss 1.4963, train acc 0.389, train f1 0.370 | val loss 1.6370, val acc 0.300, val f1 0.284
+Epoch 13 | train loss 1.5334, train acc 0.363, train f1 0.343 | val loss 1.6267, val acc 0.320, val f1 0.302
+Epoch 14 | train loss 1.4489, train acc 0.411, train f1 0.383 | val loss 1.5788, val acc 0.339, val f1 0.314
+Epoch 15 | train loss 1.5291, train acc 0.378, train f1 0.362 | val loss 1.6336, val acc 0.305, val f1 0.288
+Epoch 16 | train loss 1.4925, train acc 0.387, train f1 0.368 | val loss 1.5634, val acc 0.355, val f1 0.338
+Epoch 17 | train loss 1.4613, train acc 0.412, train f1 0.389 | val loss 1.6284, val acc 0.330, val f1 0.317
+Epoch 18 | train loss 1.5001, train acc 0.393, train f1 0.373 | val loss 1.5888, val acc 0.331, val f1 0.321
+Epoch 19 | train loss 1.4790, train acc 0.398, train f1 0.380 | val loss 1.6144, val acc 0.320, val f1 0.312
+Epoch 20 | train loss 1.4234, train acc 0.425, train f1 0.408 | val loss 1.5592, val acc 0.346, val f1 0.333
+Epoch 21 | train loss 1.4228, train acc 0.428, train f1 0.407 | val loss 1.6664, val acc 0.307, val f1 0.298
+Epoch 22 | train loss 1.4364, train acc 0.428, train f1 0.409 | val loss 1.5438, val acc 0.363, val f1 0.353
+Epoch 23 | train loss 1.4202, train acc 0.432, train f1 0.412 | val loss 1.5709, val acc 0.345, val f1 0.331
+Epoch 24 | train loss 1.3956, train acc 0.453, train f1 0.432 | val loss 1.5830, val acc 0.343, val f1 0.329
+Epoch 25 | train loss 1.3784, train acc 0.454, train f1 0.432 | val loss 1.6139, val acc 0.342, val f1 0.336
+Epoch 26 | train loss 1.3714, train acc 0.460, train f1 0.440 | val loss 1.5790, val acc 0.333, val f1 0.322
+Epoch 27 | train loss 1.3711, train acc 0.453, train f1 0.434 | val loss 1.5228, val acc 0.374, val f1 0.365
+Epoch 28 | train loss 1.3493, train acc 0.472, train f1 0.449 | val loss 1.5232, val acc 0.378, val f1 0.370
+Epoch 29 | train loss 1.3646, train acc 0.466, train f1 0.443 | val loss 1.5130, val acc 0.386, val f1 0.366
+Epoch 30 | train loss 1.3321, train acc 0.477, train f1 0.454 | val loss 1.5768, val acc 0.362, val f1 0.346
+Best epoch 29 | val loss 1.5130, val acc 0.386, val f1 0.366
+Test evaluation skipped for this model-selection run.
+History saved to: results/ehunam/runs/pilot_cnn_cfc_autoncp_hidden82/cfc_autoncp_seed1_20260909_161550_history.csv
+Summary saved to: results/ehunam/runs/pilot_cnn_cfc_autoncp_hidden82/cfc_autoncp_seed1_20260909_161550_summary.json
+Best model saved to: results/ehunam/runs/pilot_cnn_cfc_autoncp_hidden82/cfc_autoncp_seed1_20260909_161550_best_model.pt
+
+cfc_autoncp over seeds [1] | test evaluation skipped
+Seed summary saved to: results/ehunam/runs/pilot_cnn_cfc_autoncp_hidden82/cfc_autoncp_seeds_20260909_161550_summary.json
+Seed runs saved to: results/ehunam/runs/pilot_cnn_cfc_autoncp_hidden82/cfc_autoncp_seeds_20260909_161550_runs.csv

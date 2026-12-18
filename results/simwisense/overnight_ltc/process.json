@@ -1,0 +1,14 @@
+{
+  "queue_pid": 2300842,
+  "command": [
+    "/home/lena/Projects/lnn_har/.venv/bin/python",
+    "-u",
+    "/home/lena/Projects/lnn_har/scripts/queue_simwisense_lstm_seeds.py",
+    "--model",
+    "ltc",
+    "--queue-dir",
+    "/home/lena/Projects/lnn_har/results/simwisense/overnight_ltc",
+    "--wait-for-queue",
+    "/home/lena/Projects/lnn_har/results/simwisense/overnight_three_models"
+  ]
+}

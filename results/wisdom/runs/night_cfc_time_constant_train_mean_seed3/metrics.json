@@ -1,0 +1,117 @@
+{
+  "stage": "completed",
+  "epochs": 67,
+  "seconds": 944.5996574710589,
+  "evaluation_split": "validation",
+  "validation": {
+    "loss": 0.17749151587486267,
+    "accuracy": 0.9391941428184509
+  },
+  "validation_accuracy_sample_weighted": 0.9391941391941392,
+  "validation_macro_f1": 0.9393816156515863,
+  "confusion_matrix": [
+    [
+      202,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      206,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      252,
+      0,
+      0,
+      2
+    ],
+    [
+      5,
+      4,
+      20,
+      181,
+      7,
+      15
+    ],
+    [
+      0,
+      0,
+      3,
+      1,
+      211,
+      8
+    ],
+    [
+      7,
+      0,
+      1,
+      2,
+      6,
+      230
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.9439252336448598,
+      "recall": 0.9950738916256158,
+      "f1-score": 0.9688249400479616,
+      "support": 203.0
+    },
+    "1": {
+      "precision": 0.9809523809523809,
+      "recall": 0.9951690821256038,
+      "f1-score": 0.988009592326139,
+      "support": 207.0
+    },
+    "2": {
+      "precision": 0.9130434782608695,
+      "recall": 0.9921259842519685,
+      "f1-score": 0.9509433962264151,
+      "support": 254.0
+    },
+    "3": {
+      "precision": 0.9783783783783784,
+      "recall": 0.7801724137931034,
+      "f1-score": 0.86810551558753,
+      "support": 232.0
+    },
+    "4": {
+      "precision": 0.9419642857142857,
+      "recall": 0.9461883408071748,
+      "f1-score": 0.9440715883668904,
+      "support": 223.0
+    },
+    "5": {
+      "precision": 0.8984375,
+      "recall": 0.9349593495934959,
+      "f1-score": 0.9163346613545816,
+      "support": 246.0
+    },
+    "accuracy": 0.9391941391941392,
+    "macro avg": {
+      "precision": 0.9427835428251291,
+      "recall": 0.9406148436994936,
+      "f1-score": 0.9393816156515863,
+      "support": 1365.0
+    },
+    "weighted avg": {
+      "precision": 0.9411314675922197,
+      "recall": 0.9391941391941392,
+      "f1-score": 0.9377844993392725,
+      "support": 1365.0
+    }
+  },
+  "minimum_val_loss_epoch_after_warmup": 57,
+  "early_stopping_best_epoch": 57,
+  "weights_match_early_stopping_best": true,
+  "note": "Original EarlyStopping rules; weights_match_early_stopping_best records whether evaluated weights match its best checkpoint; no test-based model selection"
+}

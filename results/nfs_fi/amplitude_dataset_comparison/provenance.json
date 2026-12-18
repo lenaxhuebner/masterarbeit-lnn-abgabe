@@ -1,0 +1,16 @@
+{
+  "source_sha256": {
+    "scripts/compare_nfsfi_amplitude_datasets.py": "f01a64e0b3386b4b18a02842167c086b9ea7a1d9fa3ae790ef204734d9890dbe",
+    "data/manifests/ehunam/loso/fold_test_f.csv": "6f2f4024f5dddd9df27cbbdd74372fa40b3f1204424331dc3654336c2e6fe78a",
+    "data/processed/ehunam/recordings_manifest.csv": "e923bda9f2d259d31b01ff140f3ec4351043ed1d3231b7685510989259bd3488",
+    "results/nfs_fi/overnight_mean_time/target_01/splits.json": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+    "scripts/compare_wisdom_gjwifi_time_amplitude.py": "0f9bece9683fa41f1ff9fd7f5d4ce5a018ec22f56a34e7deaad769b6107ce842",
+    "data/processed/wisdom/original_code_50x50/manifest.json": "5af6eff0487dadf0357834b4b7840dbbd1371844e97b614b6fa33ada8a19a1cf",
+    "data/manifests/gjwifi/paper_6class/losocv/environment_1/fold_test_subject_01.csv": "44b5156dd0664aa032b9658302c6d4ca44588d9728fbc97495c9cb3f817fe52f"
+  },
+  "scale": "Analysis only: per-channel pooled training packet mean/std. Does not change model preprocessing. Per-window zscore only in walking plot right column.",
+  "evaluation": "Only existing train/validation windows enter diagnostics/probes. NFS loader verifies complete MAT arrays, but test windows excluded from calculations.",
+  "native_times": "Gap statistics/correlation use measured positive intervals only. GJWiFi reconstructed-time windows excluded there, included in other window statistics.",
+  "warning": "Different CSI representations, filtering, label sets, split protocols and window lengths. Not a controlled cross-dataset accuracy benchmark or causal explanation of CfC advantage.",
+  "probes": "Fixed ExtraTrees128, min_leaf2, sqrt features, balanced, seed42,2CPU threads; no hyperparameter search or neural training. Classifier sees aggregates, not full sequences. Difference construction uses local packet order; delta mean/std exclude the artificial initial zero."
+}

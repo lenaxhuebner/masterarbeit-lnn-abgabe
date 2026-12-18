@@ -1,0 +1,27 @@
+{
+  "file": "55_iw_1.dat.prefix",
+  "partial_prefix": true,
+  "download_cap_bytes": 25000000,
+  "sha256": "5dcd688ca7bab8d9ee8de3325b1dc3f3a28e1e149b3616fe4b477fafc4712f7a",
+  "parsed_bytes": 24999905,
+  "remaining_incomplete_bytes": 95,
+  "CSI_packets": 63295,
+  "other_record_codes": {
+    "187": 63295
+  },
+  "antenna_stream_counts": {
+    "(3, 2)": 63286,
+    "(3, 1)": 9
+  },
+  "negative_dt_after_uint32_unwrap": 0,
+  "duplicate_times": 0,
+  "duration_s": 67.780578,
+  "dt_us": {
+    "0": 150.0,
+    "50": 1000.0,
+    "95": 1236.0,
+    "99": 1882.0699999999997,
+    "100": 106263.0
+  },
+  "note": "Binary record-header timestamp audit only; no full CSI decoder or label alignment in this new probe."
+}

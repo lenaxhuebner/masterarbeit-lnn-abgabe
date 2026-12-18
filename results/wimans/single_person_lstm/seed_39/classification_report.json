@@ -1,0 +1,69 @@
+{
+  "nothing": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 13
+  },
+  "walk": {
+    "precision": 0.4,
+    "recall": 0.3333333333333333,
+    "f1-score": 0.3636363636363636,
+    "support": 12
+  },
+  "rotation": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1-score": 0.0,
+    "support": 14
+  },
+  "jump": {
+    "precision": 0.07692307692307693,
+    "recall": 0.06666666666666667,
+    "f1-score": 0.07142857142857144,
+    "support": 15
+  },
+  "wave": {
+    "precision": 0.07142857142857142,
+    "recall": 0.06666666666666667,
+    "f1-score": 0.0689655172413793,
+    "support": 15
+  },
+  "lie_down": {
+    "precision": 0.46153846153846156,
+    "recall": 0.75,
+    "f1-score": 0.5714285714285714,
+    "support": 16
+  },
+  "pick_up": {
+    "precision": 0.2727272727272727,
+    "recall": 0.23076923076923078,
+    "f1-score": 0.24999999999999994,
+    "support": 13
+  },
+  "sit_down": {
+    "precision": 0.23529411764705882,
+    "recall": 0.5714285714285714,
+    "f1-score": 0.3333333333333333,
+    "support": 7
+  },
+  "stand_up": {
+    "precision": 0.45454545454545453,
+    "recall": 0.35714285714285715,
+    "f1-score": 0.4,
+    "support": 14
+  },
+  "accuracy": 0.25210084033613445,
+  "macro avg": {
+    "precision": 0.21916188386776625,
+    "recall": 0.264000814000814,
+    "f1-score": 0.22875470634091322,
+    "support": 119
+  },
+  "weighted avg": {
+    "precision": 0.21820201548328091,
+    "recall": 0.25210084033613445,
+    "f1-score": 0.2251742703350933,
+    "support": 119
+  }
+}

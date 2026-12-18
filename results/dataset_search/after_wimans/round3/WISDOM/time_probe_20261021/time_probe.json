@@ -1,0 +1,60 @@
+[
+  {
+    "file": "jumping_prefix.txt",
+    "scope": "First at most 2000000 bytes only; excludes incomplete first/last lines; not a full recording audit",
+    "sha256": "6bbc741ccc77959b76a5977ead68de61897227a98898ad72a754520814b123b1",
+    "valid_packets": 4707,
+    "malformed_or_incomplete_lines": 2,
+    "local_timestamp_unit": "microsecond per official metadata",
+    "duration_s": 32.45197,
+    "dt_us": {
+      "min": 166.0,
+      "median": 2273.5,
+      "p95": 19481.0,
+      "p99": 28030.999999999953,
+      "max": 225087.0,
+      "mean": 6895.871228219295,
+      "cv": 1.5132927599326471,
+      "nonpositive": 0,
+      "above_50ms": 36,
+      "above_100ms": 11
+    },
+    "declared_csi_len_counts": {
+      "384": 4431,
+      "256": 276
+    },
+    "rx_state_counts": {
+      "0": 4707
+    },
+    "iq_values_per_accepted_packet": 128
+  },
+  {
+    "file": "walking_prefix.txt",
+    "scope": "First at most 2000000 bytes only; excludes incomplete first/last lines; not a full recording audit",
+    "sha256": "89bbb78728c3b776b8f5b0b26395c949b957d41996b11c065489e4f4e8e75d8c",
+    "valid_packets": 4760,
+    "malformed_or_incomplete_lines": 2,
+    "local_timestamp_unit": "microsecond per official metadata",
+    "duration_s": 33.261809,
+    "dt_us": {
+      "min": 166.0,
+      "median": 2281.0,
+      "p95": 19666.99999999999,
+      "p99": 34461.72000000008,
+      "max": 140822.0,
+      "mean": 6989.243328430342,
+      "cv": 1.4686319781169033,
+      "nonpositive": 0,
+      "above_50ms": 44,
+      "above_100ms": 12
+    },
+    "declared_csi_len_counts": {
+      "384": 4601,
+      "256": 159
+    },
+    "rx_state_counts": {
+      "0": 4760
+    },
+    "iq_values_per_accepted_packet": 128
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "file": "data3/empty_1.csv",
+  "header_rejected_rows": 1,
+  "header_examples": [
+    {
+      "physical_line": 174353,
+      "problems": [
+        "timestamp outside uint32"
+      ],
+      "header": [
+        "CSI_DATA",
+        "912820559",
+        "1a:00:00:00:00:00",
+        "-55",
+        "11",
+        "-95",
+        "4",
+        "43",
+        "6",
+        "912820559912880560",
+        "47",
+        "0",
+        "128",
+        "0"
+      ]
+    }
+  ],
+  "remaining_rows": 190713,
+  "remaining_negative_dt": 0,
+  "remaining_zero_dt": 0,
+  "remaining_dt_us": {
+    "0": 140.0,
+    "50": 5999.0,
+    "95": 7722.0,
+    "99": 11794.77999999997,
+    "100": 140000.0
+  }
+}

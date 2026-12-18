@@ -1,0 +1,991 @@
+This article has been accepted for publication in a future issue of this journal, but has not been fully edited. Content may change prior to final publication. Citation information: DOI 10.1109/JIOT.2020.3033173, IEEE Internet of
+                                                                                                               Things Journal
+               JOURNAL OF LATEX CLASS FILES, VOL. 14, NO. 8, AUGUST 2015                                                                                                                                            1
+
+
+
+
+                       DeepSeg: Deep Learning-based Activity
+                   Segmentation Framework for Activity Recognition
+                                    using WiFi
+                                                       Chunjing Xiao, Yue Lei, Yongsen Ma, Fan Zhou, and Zhiguang Qin
+
+
+
+                  Abstract—Due to its non-intrusive character, WiFi Channel                                         tremendous attention due to its ubiquitous availability and non-
+               State Information (CSI)-based activity recognition has attracted                                     intrusive character. By collecting CSI, many works have ex-
+               tremendous attention in recent years. Since activity recognition                                     plored recognition of different kinds of behaviors, such as fine-
+               performance heavily relies on activity segmentation results, a
+               number of activity segmentation methods have been designed,                                          grained activities (e.g. gestures [8] and sign language [9] ) and
+               and most of them focus on seeking optimal thresholds to segment                                      coarse-grained activities (e.g. walking [10] and falling [11]).
+               activities. However, these threshold-based methods are strongly                                         For CSI-based activity recognition, after data collection
+               dependent on designers’ experience and might suffer from                                             and pre-processing, the remaining procedure can mainly be
+               performance decline when applying to the scenario including                                          divided into two stages: activity segmentation and activity
+               both fine-grained and coarse-grained activities. To address these
+               challenges, we present DeepSeg, a deep learning-based activity                                       classification [12], [13]. The former aims at detecting the
+               segmentation framework for activity recognition using WiFi                                           start and end points of activities on continuously received
+               signals. In this framework, we transform segmentation tasks                                          CSI streams. Activity classification concentrates on classifying
+               into classification problems and propose a CNN-based activity                                        activity segmentation results into corresponding categories.
+               segmentation algorithm, which can reduce the dependence on                                           As inputs of activity classification, the quality of activity
+               experience and address the performance degradation problem.
+               To further enhance overall performance, we design a feedback                                         segmentation has a significant impact on the performance of
+               mechanism, where the segmentation algorithm is refined based                                         activity classification. Therefore, a large number of studies
+               on the feedback computed using activity recognition results.                                         have been initiated on activity segmentation. For CSI data,
+               The experiments demonstrate that DeepSeg acquires remarkable                                         because fluctuation ranges of CSI amplitudes when activities
+               gains compared with state-of-the-art approaches.                                                     occur are much larger than that when no activity presents,
+                  Index Terms—Channel state information, activity recognition,                                      most existing works focus on designing threshold-based seg-
+               segmentation, time-series, change point detection.                                                   mentation methods, which attempt to seek an optimal threshold
+                                                                                                                    to detect the start and end of an activity, such as Tw-See [14]
+                                                                                                                    and Wi-Multi [15]. If the fluctuation degree of CSI waveforms
+                                                I. I NTRODUCTION                                                    exceeds this threshold, an activity is considered to happen.
+                  Human activity recognition is considered a key aspect for                                            In spite of the success of these threshold-based segmentation
+               many emerging Internet of Things applications, such as smart                                         methods, there still exist some weaknesses. First, policies of
+               homes and health care. For these applications, various kinds                                         noise removal and threshold calculation are usually determined
+               of activities need to be accurately recognized to contribute                                         based on subjective observations and experience, and some
+               to the quality of life [1]. And a number of human activity                                           recommended policies might even be conflicted. For example,
+               recognition methods have been designed with various tech-                                            both CARM [16] and WiAG [17] suggest Principal Compo-
+               niques, such as wearable sensors [2], [3], smart phones [4],                                         nent Analysis (PCA) can be used to effectively remove the
+               [5], and cameras [6], [7]. Recently, activity recognition based                                      noise of CSI streams, but different principal components are s-
+               on WiFi Channel State Information (CSI) has been attracting                                          elected for further processing. CARM [16] recommends to use
+                                                                                                                    the second and third principal components and discard the first
+                  Manuscript received August 14, 2020; revised September 16, 2020; accept-                          one. However, WiAG [17] only adopts the third component
+               ed October 08, 2020. This work is supported by the National Natural Science                          because the authors observe that the second component also
+               Foundation of China (No.61402151 and 61806074), Science and Technology
+               Foundation of Henan Province of China (No.162102410010). (Corresponding                              captures some noise. Instead, Tw-See [14] shows that PCA is
+               author: Fan Zhou.)                                                                                   not appropriate for the scenario of WiFi signals through walls
+                  Chunjing Xiao is with the Henan Key Laboratory of Big Data Analysis                               and the opposite robust PCA can be used to remove noise.
+               and Processing, Henan University, Kaifeng 475004, China, and also with
+               the School of Information and Software Engineering, University of Elec-                              Meanwhile, the first principal component is recommended for
+               tronic Science and Technology of China, Chengdu 610054, China (e-mail:                               activity segmentation.
+               chunjingxiao@gmail.com).                                                                                Second, threshold-based segmentation methods may suffer
+                  Yue Lei is with the School of Computer and Information Engineering,
+               Henan University, Kaifeng 475004, China.                                                             from significant performance degradation when applying to
+                  Yongsen Ma is with the Computer Science Department, College of William                            practical scenarios. Existing works mainly focus on either
+               & Mary, Williamsburg, VA 23187, USA.                                                                 fine-grained or coarse-grained activities and achieve expected
+                  Fan Zhou, and Zhiguang Qin are with the School of Information and
+               Software Engineering, University of Electronic Science and Technology of                             performance. However, under practical scenarios, fine-grained
+               China, Chengdu 610054, China (e-mail: fan.zhou@uestc.edu.cn)                                         and coarse-grained activities can alternately and randomly
+This article has been accepted for publication in a future issue of this journal, but has not been fully edited. Content may change prior to final publication. Citation information: DOI 10.1109/JIOT.2020.3033173, IEEE Internet of
+                                                                                                               Things Journal
+               JOURNAL OF LATEX CLASS FILES, VOL. 14, NO. 8, AUGUST 2015                                                                                                                                            2
+
+
+
+                                                                                                                    mentation framework, DeepSeg, to address these problems. In
+                                  Real coarse-grained activity            Real fine-grained activity
+                   2                                                                                                this framework, to avoid experience-dependent noise removal
+                                                                                                                    and threshold calculation and address performance decline
+                   1
+                                                                                                                    for mixed activities, we transform activity segmentation tasks
+                   0                                                                                                into classification problems and propose a CNN-based activity
+                                                                                                                    segmentation algorithm to identify the start and end points
+                   -1                                                                                               of activities. This algorithm first discretizes continuous CSI
+                   -2
+                                                                                                                    streams into equally sized bins, and then our designed state
+                                    Extracted activity                          Extracted activity
+                                   using a small threshold                     using a big threshold                inference model (a CNN architecture) is adopted to classify
+                        0   100       200     300      400       500     600       700     800         900          these bins into four states: static-state, start-state, motion-state
+                                                                                                                    and end-state. Third, the start and end points of activities are
+               Fig. 1: Performance of threshold-based activity segmentation                                         identified based on these state labels and the activity data is
+               methods for mixed activities. A small threshold is appropriate                                       extracted. Last, the segmented activity data is fed into the
+               for the fine-grained activity but not for the coarse-grained one.                                    activity classification model for activity recognition.
+               And the reverse is true for a big threshold.                                                            To enhance overall performance, we propose a feedback
+                                                                                                                    mechanism between the activity segmentation algorithm and
+               occur. We call the mixture of both kinds of activities as                                            the activity classification model. Inspired by the idea of
+               mixed activities. And, the optimal threshold for fine-grained                                        reinforcement learning [20], we use the probability distribution
+               (coarse-grained) activities might not be proper for coarse-                                          generated by the activity classification model to compute the
+               grained (fine-grained) ones because of the enormous difference                                       concentration degree as the feedback for refining the activity
+               between their CSI amplitudes. An example from our collected                                          segmentation algorithm. For a given sample, its concentration
+               data is shown in Figure 1. This figure presents the first-order                                      degree, the combination of its probability entropy and maxi-
+               differences of CSI amplitudes of one subcarrier for one coarse-                                      mum probability, can reflect the confidence of it belonging to
+               grained activity (left) and one fine-grained activity (right).                                       the corresponding category. Hence, high confidence indicates
+               Here the solid red lines are the real start and end points                                           that it is an expected sample for activity recognition. Because
+               of activities, and dotted pink lines are the ones detected by                                        high-quality samples will be helpful to enhance the classifica-
+               a given threshold. Under this case, if a small threshold is                                          tion performance [21], we tune the state inference model by
+               selected to identify the start and end of activities, the fine-                                      increasing the weights of samples with higher confidence. As
+               grained activity can be accurately extracted, but it is not                                          a result, the adjusted segmentation algorithm can output more
+               appropriate for the coarse-grained activity because a little                                         expected samples for activity classification, and the overall
+               noise data near this activity will mistakenly be regarded as                                         performance can be enhanced.
+               activity data. On the contrary, a big threshold is appropriate                                          We summarize the main contributions of this paper as
+               for the coarse-grained activity but not for the fine-grained one.                                    follows:
+               Therefore, it is difficult to set a threshold to accurately segment                                     • We propose a deep learning-based activity segmentation
+               all kinds of activities. Also, our experiments indicate that                                               framework, DeeSeg, which can reduce the dependence
+               threshold-based methods always obtain lower segmentation                                                   on experience and address performance degradation for
+               accuracy on mixed activities than either of them. Hence, the                                               mixed activities.
+               performance of the threshold-based methods may severely                                                 • We design a feedback mechanism between the segmen-
+               decline when applying to mixed activities.                                                                 tation algorithm and the classification model, which can
+                  Third, activity segmentation and activity classification,                                               enhance overall performance by jointly training them.
+               which are closely interrelated, are usually treated as two                                              • Experiment results illustrate that our framework outper-
+               separate states. Existing studies generally first conduct activity                                         forms the state-of-the-art approaches in scenarios with a
+               segmentation and then classify segmented activity data into                                                single kind of activities or mixed activities. The data and
+               corresponding categories, and fail to consider their connection.                                           code are available online1 .
+               While, to a large extent, classification accuracy can reflect
+               the quality of segmentation results. Hence, the results of                                                                II. R ELATED W ORK
+               activity classification can be used as the feedback to refine                                           For activity recognition, some researches propose activity
+               activity segmentation algorithms for enhancing the overall                                           segmentation algorithms. And others assume the activities
+               performance.                                                                                         have been segmented and only focus on activity recognition.
+                  Apart from threshold-based segmentation methods, change                                           Here, we illustrate an overview about the most closely relat-
+               point detection techniques [18] can be used to conduct activity                                      ed researches in these two aspects and highlight the major
+               segmentation. However, these techniques generally adopt a                                            differences between our work and these studies.
+               threshold value to determine activity boundaries and selecting
+               the optimal threshold value is very difficult [19]. They are                                         A. Activity Segmentation
+               still confronted with these problems, such as suffering from
+                                                                                                                       For WiFi CSI-based activity recognition we focused on, to
+               performance decline for mixed activities and treating activity
+                                                                                                                    efficiently and accurately classify activities, existing works
+               segmentation and activity classification as two separate states.
+                  In this paper, we present a deep learning-based activity seg-                                        1 https://github.com/ChunjingXiao/DeepSeg
+This article has been accepted for publication in a future issue of this journal, but has not been fully edited. Content may change prior to final publication. Citation information: DOI 10.1109/JIOT.2020.3033173, IEEE Internet of
+                                                                                                               Things Journal
+               JOURNAL OF LATEX CLASS FILES, VOL. 14, NO. 8, AUGUST 2015                                                                                                                                            3
+
+
+
+               usually first identify activity boundaries and extract activity                                      streams, and an activity duration threshold to eliminate a
+               data, and then conduct activity classification [12], [22]. There                                     short wave burst in CSI streams which can be viewed as
+               are mainly two ways for implementing this kind of segmen-                                            noise. The activity amplitude threshold is computed based
+               tation: threshold-based methods and Change Point Detection                                           on CSI streams when persons performing activities and ones
+               (CPD)-based methods. Here, we present a brief overview about                                         when persons keeping stationary. And this threshold can be
+               these two ways.                                                                                      iteratively updated using the new collected CSI data to better
+                  Threshold-based activity segmentation. For CSI data,                                              fit the environment change. Yan et al. [27] proposed an
+               there is a distinct character that the variance of CSI amplitudes                                    adaptive activity cutting algorithm based on the difference
+               in the presence of activities is much bigger than the one in the                                     in signal variance between the action and non-action parts.
+               absence of activities. Hence, studies about CSI-based activity                                       This algorithm updates the threshold based on the changes
+               recognition generally adopt thresholds to detect the start and                                       of CSI waveforms in the current sliding window to achieve
+               end points of activities and extract activity data [13], [12].                                       the trade-off between performance and robustness. Wang et
+                  Some researchers utilize a fixed threshold to segment activ-                                      al. [28] presented a dynamic thresholding algorithm for ac-
+               ities. They attempt to seek optimal policies of noise removal                                        tivity segmentation. They set the detection threshold as three
+               and threshold selection based on their observations for activity                                     times the noise level and updated the noise level estimation
+               segmentation. For example, Virmani and Shahzad [17] found                                            using an Exponential Moving Average algorithm during the
+               that PCA can be adopted to effectively remove the noise of                                           silent period.
+               CSI streams, and a fixed threshold can be used to efficiently                                           The above researches focus on either fine-grained activi-
+               distinguish gesture data from CSI streams. And they adopted                                          ties or coarse-grained activities and achieve expected perfor-
+               the second principal component for gesture segmentation. Wu                                          mance. However it is difficult to seek optimal thresholds for
+               et al. [14] designed a normalized variance sliding window                                            mixed activities because of the great difference between CSI
+               algorithm for activity segmentation to meet scenarios of the                                         amplitudes. And it is laborious and subjective to manually
+               WiFi signals through a wall. They demonstrated that PCA is                                           seek appropriate policies for noise removal and threshold
+               not appropriate for their experimental data. Therefore, they                                         calculation. Note that the dynamic threshold in these studies
+               introduced the opposite robust PCA to reduce the interference                                        cannot address the performance degradation problem of mixed
+               and noise of CSI streams and adopted the first principal com-                                        activities because it means that the threshold can change
+               ponent for activity segmentation. Sheng et al. [23] presented                                        according to the experimental environment and noise level.
+               a segmentation algorithm based on the difference of time                                             And the threshold will be a relatively fixed value under the
+               series. This algorithm adopts their designed mean absolute                                           same environment. For example, the dynamic threshold in
+               differences and the pre-set start threshold and end threshold                                        [15] is completely dependent on the sampling rate (which is
+               to detect the activity part. Bu et al. [24] adopted an optimal                                       the ratio of the CSI series length to the slot length). For a given
+               threshold computed based on the training set to identify the                                         CSI series consisting of mixed activities, the same threshold
+               start and end of activities, and proposed a motion pause buffer                                      is used to segment fine-grained activities and coarse-grained
+               algorithm to address incorrect gesture segmentation caused by                                        activities. Here, we adopt a deep learning model to segment
+               some short pauses during a gesture. Wang et al. [25] proposed                                        activities, which does not require noise removal and threshold
+               a two-phase segmentation algorithm to distinguish the fall                                           calculation, and can address the performance decline problem
+               activity. In this algorithm, a threshold-based sliding window                                        for mixed activities.
+               approach is adopted to identify whether CSI waveforms are in                                            CPD-based activity segmentation. Change point detection
+               the fluctuation state or stable state. And then an appropriate                                       (CPD) is the problem of finding abrupt changes in data when
+               trace back window size from the end point is utilized to detect                                      a property of the time series changes, and widely used for a
+               the starting point of the fall or fall-like activity.                                                broad range of real-world problems such as medical condition
+                  Other works adopt a dynamic threshold to segment activi-                                          monitoring, climate change detection, speech recognition and
+               ties, which means that the threshold can be adjusted according                                       image analysis [18], [29]. In terms of CPD-based activity
+               to the noise level and experimental environment. For instance,                                       segmentation, activity breakpoints or transitions in observed
+               Feng et al. [15] designed a two-step algorithm to detect                                             sensor data can be formulated as change points, and activities
+               the start and end points of activities for the scenario with                                         can be segmented according to these change points [19].
+               multiple subjects. In the first step, a given CSI stream is                                             While CPD is a thoroughly-investigated topic, only a few
+               split into even slots where the slot length should be changed                                        unsupervised methods are suitable for activity segmentation to
+               according to specific scenarios. And the variances of CSI                                            meet the real-time requirement [30]. Specifically, Ni et al. [31]
+               amplitudes in each slot are stacked as an array in ascending                                         introduced the multivariate online change detection algorithm
+               order. The average difference between the sum of the largest                                         to detect transitions by comparing statistical values such as
+               half values and the sum of the smallest half values in this                                          mean and variance-covariance matrices for two consecutive
+               array are regarded as the threshold. In the second step, the                                         sensor data windows. Alam et al. [32] applied the Relative
+               largest eigenvalues from both amplitude and calibrated phase                                         unconstrained Least-Squares Importance Fitting (RuLSIF) al-
+               correlation matrices are calculated to eliminate potential false                                     gorithm to accelerometer data collected from a wearable smart
+               detection. Wang et al. [26] adopted two thresholds to detect the                                     earring to detect gesture changes. Chakar et al. [33] proposed
+               start and end of an activity. They utilized an activity amplitude                                    a AR1seg approach for estimating change-points in the AR(1)
+               threshold to find potential activities from the denoised CSI                                         model based on the assumption of a common autocorrelation
+This article has been accepted for publication in a future issue of this journal, but has not been fully edited. Content may change prior to final publication. Citation information: DOI 10.1109/JIOT.2020.3033173, IEEE Internet of
+                                                                                                               Things Journal
+               JOURNAL OF LATEX CLASS FILES, VOL. 14, NO. 8, AUGUST 2015                                                                                                                                            4
+
+
+
+               coefficient for all segments, and presented an exact maximum                                                                   III. D EEP S EG F RAMEWORK
+               likelihood solution for parameter computation. Also maximum                                             In this section, we present the DeepSeg framework con-
+               likelihood estimation algorithm is used to segment gestures                                          sisting of activity segmentation and activity classification.
+               and head-movement events [34], [35]. Recently, density ratio-                                        First, we present an overview with the correlation of its
+               based techniques are enhanced to conduct change point detec-                                         components. Next, we illustrate the detailed design of the
+               tion by employing new probability metrics and more sensitive                                         activity segmentation algorithm and the activity classification
+               change scores, and change points are determined by comparing                                         model. Finally, we provide the joint training algorithm of
+               the score with a threshold value [36]. And these techniques                                          DeepSeg.
+               are further extended for activity segmentation and achieve
+               expected segmentation performance [37].
+                  Although CPD techniques have achieved great success in                                            A. DeepSeg Overview
+               many applications, there exist limitations when applying to                                             We present the DeepSeg framework to conduct activity
+               our scenarios. The CPD techniques generally compare change                                           recognition using WiFi CSI. In this framework, to avoid
+               scores with a threshold value to determine whether change                                            experience-dependent noise removal and threshold calculation
+               occurs or not, and selecting the optimal threshold value is                                          and address the problem of performance decline for mixed
+               difficult because these values may be application dependent                                          activities, we propose a CNN-based activity segmentation
+               and change over time [19]. Hence, these techniques still adopt                                       algorithm to segment activities. To enhance overall perfor-
+               threshold values to segment activities and suffer from the                                           mance, we introduce a feedback mechanism which can refine
+               same problems to threshold-based methods, such as distinct                                           the activity segmentation algorithm based on the feedback
+               performance decline for mixed activities and negligence of the                                       computed using activity classification results.
+               connection between segmentation and recognition. In contrast,                                           Figure 2 presents an illustration of how the proposed
+               our proposed DeepSeg can enhance their connection and the                                            framework works. The DeepSeg framework mainly consists
+               recognition performance.                                                                             of the two parts: the activity segmentation algorithm and the
+                                                                                                                    activity classification model. For activity segmentation, the
+                                                                                                                    continuously received CSI streams are first discretized into
+               B. Activity Recognition                                                                              equally sized bins. And then the state inference model is
+                                                                                                                    used to infer states of these bins. Here we define four states:
+                  According to activity levels, studies on WiFi CSI-based                                           static-state, start-state, motion-state and end-state. Finally, the
+               activity recognition mainly fall into two genres: fine-grained                                       start and end points of activities are detected based on the
+               and coarse-grained activity recognition. The former denotes                                          inferred state labels, and activity data is extracted. For activity
+               behaviors performed at micro levels, such as keystrokes, sign                                        classification, the classification model takes segmented activity
+               language and gestures. For example, WiFi signals are used                                            data as input and outputs the probabilities of it belonging to
+               to identify the typed keys on a keyboard of the laptop [38]                                          activity classes. And these probabilities are further used to
+               and infer sensitive keystrokes on mobile devices [39]. And                                           compute the concentration degree as the feedback for the state
+               SignFi [9] and WiHear [40] are designed to recognize sign                                            inference model. Meanwhile, based on the feedback, the state
+               language gestures and detect people speech based on the fluc-                                        inference model is tuned by increasing the weights of samples
+               tuation of CSI caused by mouth movements, individually. In                                           with higher confidence.
+               addition, there are many WiFi CSI-based gesture recognition
+               systems to facilitate human-computer interaction in numerous
+               smart home applications [8], [41], [42]                                                              B. Activity Segmentation
+                  Coarse-grained activities denote behaviors performed at                                              Since fluctuation ranges of different kinds of activities are
+               macro levels, such as walking, running, sitting down. For                                            quite different, it is difficult to obtain an optimal threshold
+               instance, a lot of researches aim to recognize daily activities                                      for segmenting mixed activities. Therefore, threshold-based
+               to detect behavioral changes relative to health and provide an                                       segmentation methods may suffer from distinct performance
+               active input for the smart systems [43], [44]. The works [45],                                       decline for mixed activities. At the same time, the results of
+               [46] try to employ CSI to recognize exercise activities to help                                      threshold-based methods might be subjective and environment
+               people promote physical fitness. Further, WiFi signals are also                                      dependant by manually seeking policies of noise removal and
+               used to monitor health related activities, such as falling, to                                       threshold calculation. To address these challenges, instead of
+               prevent potential hazard [47], [11].                                                                 using thresholds to segment activities, we transform segmen-
+                  These activity recognition methods generally treat activity                                       tation tasks into classification problems. Since deep learning
+               segmentation and activity recognition as two independent                                             algorithms are very powerful for data classification, such as
+               stages, i.e., they just feed segmentation results into the recog-                                    text classification [48], [21] and activity recognition [49], [50],
+               nition model for activity classification. Instead, we attempt                                        we introduce deep learning techniques and propose a CNN-
+               to design a feedback mechanism between them to improve                                               based activity segmentation algorithm. The main idea is that
+               overall performance. To the best of our knowledge, we are                                            the CSI streams are divided into equally sized bins, and a CNN
+               the first to transform segmentation tasks into classification                                        model is used to predict their state labels which can indicate
+               problems and introduce the feedback mechanism for WiFi                                               whether the bins contain start or end points of activities.
+               CSI-based activity recognition.                                                                      Further, activity data is extracted according to the predicted
+This article has been accepted for publication in a future issue of this journal, but has not been fully edited. Content may change prior to final publication. Citation information: DOI 10.1109/JIOT.2020.3033173, IEEE Internet of
+                                                                                                               Things Journal
+               JOURNAL OF LATEX CLASS FILES, VOL. 14, NO. 8, AUGUST 2015                                                                                                                                            5
+
+
+
+
+                                                                                           Fig. 2: DeepSeg Framework.
+
+               state labels. Our proposed segmentation algorithm needs a                                            use the first-order differences of CSI amplitudes for activity
+               trained state inference model (a CNN architecture) to predict                                        segmentation because they are more efficient than the raw
+               state labels of bins. Therefore, we first present how to train                                       amplitudes. According to this definition, each activity sample
+               this model, and then illustrate the detailed algorithm.                                              can generate four bins. And these bins are used to train the
+                                                                                                                    state inference model.
+                                                                                                                    TABLE I: Start and end points of four states for model training
+                                                                                                                       No. Label name                      Start point                         End point
+                                                                                                                       1      static-state              tend + w/2                        tend + w/2 + w
+                                                                                                                       2       start-state             tstart − w/2                         tstart + w/2
+                                                                                                                       3      motion-state        (tstart +tend )/2−w/2               (tstart +tend )/2+w/2
+                                                                                                                       4       end-state                tend − w/2                           tend + w/2
+
+
+                                                                                                                       We adopt a CNN architecture as the state inference model.
+                                                                                                                    It can be briefly described as:
+                   Fig. 3: Four kinds of states extracted from an activity
+                                                                                                                                                         L = CN N (X)                                           (1)
+                  To train the state inference model, we extract training
+               data from CSI streams with start and end tags of activities.                                         where X is the input CSI data, and L is the output of the final
+               Specifically, we portion continuously received CSI streams                                           fully connected layer. This structure is composed of convolu-
+               into bins with equal size, and define four state labels for these                                    tion layers, dropout layers and max pooling layers. And the
+               bins: static-state: the bin is full of CSI data in the absence                                       convolution parameters are Wf and bf . The probability for
+               of activities; start-state: the bin contains the start point of                                      state prediction p(r|x; Φ) is presented as follows:
+               an activity; motion-state: the bin is full of CSI data in the
+               presence of activities; end-state: the bin contains the end point                                                        p(r|x; Φ) = sof tmax(Wr ∗ L + br )                                      (2)
+               of an activity. Figure 3 presents the examples of these four                                         where Wr and br are parameters in the fully-connected layer
+               states extracted from an activity. This figure shows the first-                                      and Φ = {Wf , bf , Wr , br }. Given the training set {X}, the
+               order differences of CSI amplitudes of one subcarrier as a                                           objective function of the state inference model using cross-
+               function of time, where the dotted red lines are the real start                                      entropy is defined as follows:
+               and end points of the activity. As shown in this figure, start-
+                                                                                                                                                                   |X|
+               state contains half of the non-action part and half of the action                                                                             1 ∑
+               part, and end-state also contains both them, but the action part                                                           J (Φ) = −                 log p(ri |xi ; Φ)                           (3)
+                                                                                                                                                            |X| i=1
+               is in front. Instead, static-state only contains the non-action
+               part, and motion-state only contains the action part.                                                The Adam algorithm [51] is adopted as the optimization
+                  The details of extracting these bins for training the state                                       method with the default hyper-parameters.
+               inference model are presented in Table I. Here, tstart and                                              After training the state inference model, we identify the start
+               tend refer to the real start and end points of human activities                                      and end points of activities according to the following three
+               respectively, and w means the window size (the length of                                             steps. (1) We divide CSI streams into bins using a w-point
+               the bin). In this table, the start point and end point for                                           sliding window, where the sliding step is 1, and (2) adopt the
+               each state are shown in the third and fourth columns. For                                            trained state inference model to infer labels of bins. (3) Based
+               example, given an activity sample, CSI data from tend + w/2                                          on the labels of bins, we identify the start and end points of
+               to tend + w/2 + w is labeled with static-state. Note that we                                         human activities by investigating the changes of the mode of a
+This article has been accepted for publication in a future issue of this journal, but has not been fully edited. Content may change prior to final publication. Citation information: DOI 10.1109/JIOT.2020.3033173, IEEE Internet of
+                                                                                                               Things Journal
+               JOURNAL OF LATEX CLASS FILES, VOL. 14, NO. 8, AUGUST 2015                                                                                                                                            6
+
+
+
+               set of bin labels. Here the mode is the number which appears                                         Algorithm 1 CNN-based activity segmentation algorithm
+               most often in the set. In other words, if the mode changes                                           Input: Trained state inference model, CSI streams, window
+               from 1 (static-state) to 2 (start-state), the corresponding bin                                          size w, length for calculating the mode m
+               is regarded as the start of an activity. And if it changes from                                      Output: Start point tstart and end point tend of the activity
+               4 (end-state) to 1 (static-state), this bin is regarded as the                                        1: Divide CSI streams into equal bins with the size of w,
+               end. Algorithm 1 presents the details about this method. The                                             where the sliding step is set to 1
+               algorithm first divides input CSI streams into bins with the                                          2: Use the trained state inference model to infer labels of
+               size w (Line 1), and adopts the trained state inference model                                            bins, and save the label sequence as inf erred label
+               to predict state labels of bins, which are stacked as the vector                                      3: last mode = 0
+               inf erred label (Line 2). After that, the algorithm tries to                                          4: current mode = 0
+               traverse inf erred label to detect the start and end points of                                        5: f lag start = F alse
+               human activities (Line 6). During the detection process, line                                         6: for i = m, ..., length(inf erred label) do
+               8-13 is used to determine whether the human activity starts                                           7:    current mode = the mode of the list from
+               or not. If the state mode changes from 1 (static-state) to 2                                                inf erred labeli−m to inf erred labeli
+               (start-state), we set i − m/2 + 1 as the start of an activity                                         8:    if f lag start == F alse then
+               (Line 11), where m is the length of the list of bin labels for                                        9:       if last mode == 1 and current mode == 2 then
+               mode calculation. Line 13-18 is used to determine whether the                                        10:          f lag start = T rue
+               human activity is over or not. If the state mode changes from                                        11:          tstart = i − m/2 + 1
+               4 (end-state) to 1 (static-state), we set i − m/2 + 1 − w as the                                     12:       end if
+               end of the activity (Line 16). Here the reason of subtracting w                                      13:    else
+               for the end is because the current bin is full of the non-action                                     14:       if last mode == 4 and current mode == 1 then
+               part when the state mode becomes 1, the start point of the                                           15:          f lag start = F alse
+               activities should be the beginning of this bin instead of the                                        16:          tend = i − m/2 + 1 − w
+               ending.                                                                                              17:       end if
+                                                                                                                    18:    end if
+                                                                                                                    19:    last mode = current mode
+                                                                                                                    20: end for
+
+
+
+                                                                                                                    activity sample, the concentration degree of its probability
+                    Fig. 4: An example about how to obtain the start point
+                                                                                                                    distribution can reflect the confidence of this sample belonging
+                  For visual inspection, Figure 4 presents an example about                                         to the category. The high confidence suggests that it is an
+               how to obtain the start point by investigating the change of                                         expected sample for activity recognition, if the predicted
+               the mode, where the length of the list of bin labels for mode                                        category is the same to the real one. Therefore, similar to
+               calculation, m, is set to 10. In this figure, when i=10, the                                         works [21], [53], we adopt the confidence degree as the reward
+               mode of the list of state labels from index 1 to 10 is 1. When                                       (feedback) to the activity segmentation algorithm. Based on
+               i = 11, the mode of the list from index 2 to 11 is 2, and the                                        this feedback, the activity segmentation algorithm is adjusted
+               mode changes from 1 (static-state) to 2 (start-state). Note that                                     by forcing it to output more expected samples.
+               when there are multiple values occurring equally frequently,                                            For a given sample, we use the combination of its maximum
+               the mode is set to the biggest of those values. Therefore, the                                       probability and probability entropy to represent the concentra-
+               start point, tstart , is set to i−m/2+1. When i = 11 and m =                                         tion degree as the feedback. Here, the maximum probability
+               10, tstart is equal to the real start point, 7, in this example.                                     refers to the highest value among its probabilistic outputs. And
+               After segmenting human activities, these data will be used for                                       the category with the maximum probability is regarded as the
+               activity classification.                                                                             final classification of the input data. The probability entropy
+                                                                                                                    is used to reflect other probabilities besides the maximum
+               C. Activity Classification                                                                           one. Their combination can comprehensively represent the
+                                                                                                                    probability distribution.
+                  For CSI-based activity classification, deep learning models
+                                                                                                                       Specifically, assume that P ∈ RC×1  +     is the probabilistic
+               are generally regarded as more accurate and efficient methods
+                                                                                                                    output of the activity classification model for a segmented
+               because they can automatically select representative features
+                                                                                                                    activity sample, where C is the number of activity categories.
+               and pre-train the models [13], [52]. Therefore, we adopt the
+                                                                                                                    Each of its elements p(c|xi ) refers to the probability that
+               deep learning model, CNN, to conduct activity classification,
+                                                                                                                    the input data xi belongs to the category c. The maximum
+               and this model takes the amplitudes of segmented CSI data
+                                                                                                                    probability is calculated as follows:
+               as input and outputs the probability distribution over activity
+               categories.
+                  Apart from activity classification, the probability distribu-                                                                     Mi = max (p(c|xi ))                                         (4)
+                                                                                                                                                              c∈[1,C]
+               tion is also used to compute the concentration degree as
+               the feedback for the activity segmentation algorithm. For an                                             For sample xi , its probability entropy is computed as
+This article has been accepted for publication in a future issue of this journal, but has not been fully edited. Content may change prior to final publication. Citation information: DOI 10.1109/JIOT.2020.3033173, IEEE Internet of
+                                                                                                               Things Journal
+               JOURNAL OF LATEX CLASS FILES, VOL. 14, NO. 8, AUGUST 2015                                                                                                                                            7
+
+
+
+               follows:                                                                                             Algorithm 2 Overall Training Procedure
+
+                                             1   ∑
+                                                 C                                                                  Input: Labeled segmentation data (Datalab   seg ), labeled activity
+                                    Ei = −     ∗    p(c|xi ) ln p(c|xi )                                   (5)          data (Datalab
+                                                                                                                                    act ), training epochs N epoch .
+                                           ln C c=1
+                                                                                                                     1: Pre-train the state inference model Lseg using Datalab    seg
+               A smaller Ei means it is easy to discriminate the input sample                                        2: Pre-train the activity recognition model Lact using
+               with more confidence. For example, when only the first item                                              Datalab
+                                                                                                                              act
+               in P is 100% and others are 0, the probability entropy will                                           3: for num epoch = 0, ..., Nepoch do
+               be 0. This means that this sample will be labeled as the                                              4:   Use Algorithm 1 to automatically segment activities,
+               first category with the highest confidence. The more flat the                                              and save results as Dataautoact
+               probability distribution is, the higher the probability entropy                                       5:   For each sample xi , use Equation 6 to generate its
+               is. And correspondingly, it is more difficult to distinguish the                                           feedback Di
+               input sample.                                                                                         6:   Update the parameters of Lseg using the loss function
+                  Further, by combining the maximum probability and prob-                                                 in Equation 7 based on Datalab   seg
+               ability entropy, the feedback of sample xi is calculated as                                           7:   Update the parameters of Lact based on Dataauto     act
+               follows:                                                                                              8: end for
+                             {
+                               α ∗ Mi + (1 − α) ∗ (1 − Ei ), y = y ∗
+                        Di =                                                (6)
+                               α ∗ (1 − Mi ) + (1 − α) ∗ Ei , y ̸= y ∗                                              model is refined by using the new loss function in Equation 7
+                                                                                                                    (Line 6), and the activity classification model is trained based
+               where α is the parameter for adjusting the weights of the
+                                                                                                                    on Dataauto     (Line 7). When all the training is finished,
+               two parts, and y and y ∗ are the predicted and real labels                                                       act
+                                                                                                                    the activity classification model will be adopted to classify
+               respectively. If the predicted categories are equal to the real
+                                                                                                                    activities.
+               ones, higher confidence will generate bigger Di . These values
+               will be used as the feedback to adjust the activity segmentation
+                                                                                                                                         IV. E XPERIMENTAL E VALUATION
+               algorithm for enhancing overall performance.
+                                                                                                                      In this section, we evaluate the effectiveness of DeepSeg
+                                                                                                                    on the data sets of coarse-grained, fine-grained and mixed
+               D. Joint Training                                                                                    activities. Also, the roles of classification models and training
+                  To improve the overall performance, we incorporate the                                            data size are investigated.
+               feedback from the activity classification model into the activity
+               segmentation algorithm, and train them jointly. We mainly                                            A. Experiment Setup
+               apply the feedback to the state inference model. The main
+                                                                                                                       To collect CSI data of human activities, we deploy a
+               idea is that training samples with high confidence will play an
+                                                                                                                    commercial WiFi router and a laptop with the Intel 5300
+               important role in training the state inference model. The reason
+                                                                                                                    NIC in an ordinary meeting room. Figure 6 presents the room
+               behind this is because increasing the weights of expected sam-
+                                                                                                                    layout for data collection. We use the router with 1 antenna as
+               ples for model training can effectively improve classification
+                                                                                                                    the transmitter and the laptop with 3 antennas as the receiver.
+               performance [54], [21].
+                                                                                                                    And the CSI sampling rate is set to 50 packets/s. The collection
+                  Specifically, by taking the feedback into account, the object
+                                                                                                                    tool [55] we used can acquire CSI of 30 subcarriers from each
+               function of the state inference model becomes:
+                                                                                                                    pair of transmit-receive antennas. Based on these devices, we
+                                                          |X|
+                                                    1 ∑                                                             employ 5 volunteers with different body shape and age to
+                                 J (Φ) = −                 log Di ∗ p(ri |xi ; Φ)                          (7)      operate 10 kinds of activities. These behaviors are composed
+                                                   |X| i=1
+                                                                                                                    of 5 fine-grained activities (hand swing, hand raising, pushing,
+               where Di is the confidence of the i-th sample and is com-                                            drawing O and drawing X ) and 5 coarse-grained activities
+               puted using Equation 6. Compared with the loss function in                                           (boxing, picking up, running, squatting and walking). For each
+               Equation 3, this loss function considers the difference about                                        CSI series, the volunteers are asked to operate a fine-grained
+               the importance of various samples.                                                                   activity five times and a coarse-grained activity five times. And
+                  Considering the new loss function, we jointly train the ac-                                       they are requested to take brief pauses before and after each
+               tivity segmentation algorithm and activity classification model                                      activity. We collect 30 samples for each activity per user. As
+               to improve overall performance. The complete joint training                                          a result, there are 1,500 samples for these experiments, and
+               process is presented in Algorithm 2. The algorithm first                                             80% of them are regarded as training set and the rest as test
+               pre-trains the state inference model Lseg and the activity                                           set.
+               classification model Lact based on labeled data (Line 1 and 2).                                         We set the hyper-parameters empirically by performing a 5-
+               After pre-training, the training proceeds by iteratively updating                                    fold cross-validation on the training set. And the learning rate
+               the parameters of Lseg and Lact (Line 3-8). Specifically,                                            and the mini-batch size are set to 0.006 and 16, individually.
+               Algorithm 1 is used to extract activity data from continuously                                       We optimize parameter α in Equation 6 by conducting a grid
+               captured CSI steams, and save extracted samples as Dataauto  act                                     search on the values between 0.1 and 1. The accuracy is not
+               (Line 4). And, for each sample i, its feedback Di is computed                                        sensitive to α. Thus, we set α = 0.8 because it can obtain a
+               using Equation 6 (Line 5). After that, the state inference                                           slightly better result. Similarly, the window size w in Table I
+This article has been accepted for publication in a future issue of this journal, but has not been fully edited. Content may change prior to final publication. Citation information: DOI 10.1109/JIOT.2020.3033173, IEEE Internet of
+                                                                                                               Things Journal
+               JOURNAL OF LATEX CLASS FILES, VOL. 14, NO. 8, AUGUST 2015                                                                                                                                            8
+
+
+
+                     1                                                                             1                                                     1
+
+                   0.95                                                                       0.95                                                    0.95
+
+                    0.9                                                                           0.9                                                  0.9
+
+                   0.85                                                                       0.85                                                    0.85
+
+                    0.8                                                       WiAG                0.8                               WiAG               0.8                                           WiAG
+                                                                              Tw-See                                                Tw-See                                                           Tw-See
+                   0.75                                                       Wi-Multi        0.75                                  Wi-Multi          0.75                                           Wi-Multi
+                                                                              AR1seg                                                AR1seg                                                           AR1seg
+                    0.7                                                       SEPseg              0.7                               SEPseg             0.7                                           SEPseg
+                                                                              CPDact                                                CPDact                                                           CPDact
+                   0.65                                                       NoFeedback      0.65                                  NoFeedback        0.65                                           NoFeedback
+                                                                              DeepSeg                                               DeepSeg                                                          DeepSeg
+                    0.6                                                                           0.6                                                  0.6
+                                Accuracy                               F1 Score                          Accuracy            F1 Score                               Accuracy                  F1 Score
+
+
+                                    (a) Mixed activity                                                  (b) Coarse-grained activity                                 (c) Fine-grained activity
+
+                                                                                           Fig. 5: Performance of activity recognition
+                                                                        10m
+                                                                                                                       unsupervised segmentation techniques as the baselines. For
+                                                                                                                       threshold-based approaches, we choose the three segmentation
+                                                            Receiver
+                                                                                            5.6m                       algorithms for CSI-based activity recognition [17], [14], [15].
+
+                                      Experimenter
+                                                     1.8m                                                              For CPD-based approaches, we select the three representative
+                                                         2m
+                                                     1.8m
+                                                                                                                       methods [33], [36], [37], each of which can represent a
+                                                              Transmitter                                              kind of CPD approach. (1) WiAG [17]: A typical threshold-
+                                                                                                                       based segmentation method for gesture extraction. The method
+                          Fig. 6: The meeting room layout for data collection                                          identifies the start and end of a gesture by comparing the
+               is empirically set to 120. For implementation details about                                             amplitudes of the principal component streams with a given
+               DeepSeg, Table II demonstrates the CNN architecture of the                                              threshold. (2) Tw-See [14]: An effective activity segmentation
+               state inference model. In this table, Conv, T-conv, BN, WN,                                             method for the scenarios of the signals through the wall.
+               FM and NiN stand for Convolution, Transposed-Convolution,                                               This method can eliminate the influence of slight fluctuations
+               Batch Normalization, Weight Normalization, Feature Maps                                                 of the waveforms and further accurately detect the start and
+               and Network in Network, respectively. The activity classifica-                                          end points of activities. (3) Wi-Multi [15]: A novel activity
+               tion model adopts the same architecture except that the input                                           segmentation algorithm under noisy environment with multiple
+               in Line 1 is 200×30×3 CSI and the stride in Line 5 and 9 is                                             subjects. The algorithm can eliminate potential false detection
+               5×2.                                                                                                    by calculating the largest eigenvalues from both amplitude
+                          TABLE II: Network architecture of CNN                                                        and calibrated phase correlation matrices, and can improve
+                                                                                                                       accuracy for noisy environments or/and multiple subject ac-
+                   NO.        Operation                                           Configuration                        tivities. (4) AR1seg [33]: A typical change point detection
+                     1         Input                              120×30×3 (CSI values)                                method in the area of statistics. This approach estimates
+                     2        Dropout                                    p = 0.2                                       change-points using an autoregressive process of order 1.
+                     3         Conv                           Kernel=3×3 FM=96 WN lReLU
+                     4         Conv                           Kernel=3×3 FM=96 WN lReLU                                (5) SEPseg [36]: A start-of-the-art method to detect change
+                     5         Conv                     Kernel=3×3 Stride=4×2 FM=96 WN lReLU                           points for time series data. This algorithm uses separation
+                     6        Dropout                                    p = 0.5                                       distance as a divergence measure to detect change points and
+                     7         Conv                           Kernel=3×3 FM=192 WN lReLU
+                     8         Conv                           Kernel=3×3 FM=192 WN lReLU                               outperforms existing methods on real and synthetic data. (6)
+                     9         Conv                     Kernel=3×3 Stride=4×2 FM=192 WN IReLU                          CPDact [37]: A CPD-based segmentation method specifically
+                     10       Dropout                                    p = 0.5                                       designed for activity recognition. This approach can efficiently
+                     11        Conv                           Kernel=3×3 FM=192 WN IReLU
+                     12         NiN                                 FM=192 WN IReLU                                    enhance the performance of identifying activity boundaries and
+                     13         NiN                                 FM=192 WN IReLU                                    recognizing human daily activities. (7) NoFeedback: Our pro-
+                     14       Pooling                             FM=192 Global Pooling                                posed DeepSeg but removing the feedback mechanism. This
+                     15        Dense                                    FM=4 WN
+                                                                                                                       model uses the same segmentation algorithm and classification
+                                                                                                                       model as DeepSeg, but there is no feedback for the activity
+               B. Performance of Activity Recognition
+                                                                                                                       segmentation algorithm.
+                  We first illustrate the performance of DeepSeg on activity
+               recognition. The distinctive component in DeepSeg is the                                                   The results of activity recognition for mixed, coarse-grained
+               CNN-based activity segmentation algorithm. Therefore, to                                                and fine-grained activities are shown in Figure 5. For mixed
+               explicitly reveal its segmentation effectiveness, we freeze the                                         activity, as shown in Figure 5(a), our proposed CNN-based
+               activity classification model and compare the performance of                                            segmentation algorithms, NoFeedback and DeepSeg, obvious-
+               DeepSeg with the one when replacing the activity segmen-                                                ly outperform the threshold-based and CPD-based segmenta-
+               tation algorithm with other segmentation techniques. Since                                              tion methods. This is primarily attributed to the deep learning
+               existing supervised segmentation methods do not exhibit su-                                             model which can effectively deal with the difference between
+               perior performance compared with unsupervised methods [56]                                              amplitudes of different kinds of activities. These two deep
+               and cannot meet the requirement of the real-time nature of                                              learning-based models can more accurately identify the start
+               the applications needing activity segmentation, more recent                                             and end of activities. And therefore, despite using the same
+               studies focus on unsupervised methods for CPD-based ac-                                                 activity recognition model, both accurate and F1-score of
+               tivity segmentation [30], [57]. Therefore, we select a few                                              their activity recognition are significantly higher than both
+This article has been accepted for publication in a future issue of this journal, but has not been fully edited. Content may change prior to final publication. Citation information: DOI 10.1109/JIOT.2020.3033173, IEEE Internet of
+                                                                                                               Things Journal
+               JOURNAL OF LATEX CLASS FILES, VOL. 14, NO. 8, AUGUST 2015                                                                                                                                            9
+
+
+
+               threshold-based and CPD-based baselines. While, in these                                                               1
+
+               two CNN-based algorithms, DeepSeg further improves the                                                                0.9
+
+               recognition performance, which indicates that our proposed                                                            0.8
+
+               framework with the feedback mechanism can further enhance                                                             0.7
+               the final recognition performance.                                                                                    0.6
+                  In addition, for coarse-grained activities in Figure 5(b),                                                         0.5
+                                                                                                                                                                              NoFeedback-LSTM
+               since the amplitudes of their CSI data have relatively small                                                                                                     DeepSeg-LSTM
+                                                                                                                                     0.4
+               differences, the threshold-based and CPD-based methods can                                                                     Mixed Coarse   Fine           Mixed Coarse      Fine
+                                                                                                                                                  Accuracy                         F1 score
+               accurately segment activities, and correspondingly acquire
+               relatively high recognition accuracy. For example, the accuracy                                       Fig. 7: The performance of activity recognition using LSTM
+               of WiAG arrives at near 94%, which is close to the result of                                                           1
+               NoFeedback. However, the performance of all the baselines                                                             0.9
+               is lower than our proposed DeepSeg. The similar trend can
+                                                                                                                                     0.8
+               be found for fine-grained activities in Figure 5(c). These
+                                                                                                                                     0.7
+               results suggest that, compared with the baseline methods,
+                                                                                                                                     0.6
+               DeepSeg can efficiently improve the recognition performance
+               even though there are only activities at similar levels.                                                              0.5
+                                                                                                                                                                               NoFeedback-SVM
+                                                                                                                                                                                 DeepSeg-SVM
+                                                                                                                                     0.4
+                                                                                                                                              Mixed Coarse   Fine           Mixed Coarse      Fine
+                                                                                                                                                  Accuracy                         F1 score
+               C. Role of Activity Classification Models
+                                                                                                                      Fig. 8: The performance of activity recognition using SVM
+                  The analyses in the previous section show that DeepSeg
+               achieves better performance when using the CNN architecture
+                                                                                                                    and this framework can apply to different supervised learning
+               as the activity classification model. To evaluate the effective-
+                                                                                                                    models.
+               ness of the feedback mechanism in this framework, here we
+               freeze the activity segmentation algorithm, and evaluate the
+               performance of DeepSeg when replacing the CNN architecture                                           D. Performance of Activity Segmentation
+               with other machine learning models for activity classification.                                         We have shown that DeepSeg can consistently achieve
+               There are three typical approaches for CSI-based activity clas-                                      better performance on activity recognition than the baseline
+               sification: Dynamic Time Warping (DTW), shallow learning                                             methods. However, it is not clear how its activity segmentation
+               and deep learning based methods [22], [15]. Since it is difficult                                    performance is. Next, we conduct experiments to compare
+               for DTW-based methods to output classification probabilities                                         the segmentation accuracy of the activity segmentation al-
+               of an input sample, which is required for DeepSeg, we select                                         gorithm from DeepSeg with three threshold-based methods
+               the support vector machine (SVM) and long short-term memo-                                           (WiAG [17], Tw-See [14] and Wi-Multi [15]) and three CPD-
+               ry (LSTM) as the representations of shallow learning and deep                                        based methods (AR1seg [33], SEPseg [36] and CPDact [37]).
+               learning based methods respectively. These two models are                                            For a given activity, we define the segmentation accuracy as
+               widely used for different CSI-based applications and achieve                                         |A ∩ B|/ max{|A|, |B|}, where A refers to the real set of
+               expected performance, such as gesture recognition [58], [41],                                        packet indexes for this activity, and B is the predicted set.
+               fall detection [11], [47] and activity recognition [59], [60].                                       By intuition, accurate segmentation will be helpful to activity
+               For the SVM model, we adopt the same features and settings                                           classification. Note that the activity classification accuracy
+               as the work [11]. For the LSTM model, similar to [59], the                                           may exceed the segmentation one, because an activity can be
+               model is composed of three LSTM hidden layers and one fully                                          correctly classified by the activity classification model even
+               connected dense layer.                                                                               though the start and end of this activity are not precisely
+                  The accuracy and F1 score using the LSTM and SVM                                                  detected. If the predicted start and end points are close to the
+               models are presented in Figure 7 and Figure 8, respectively,                                         real ones, the majority of the activity data can be extracted
+               for mixed, coarse-grained and fine-grained activities. Here,                                         and might be adequate for activity classification.
+               DeepSeg-LSTM in Figure 7 means our proposed framework                                                   Figure 9 presents the segmentation accuracy for coarse-
+               but replacing the CNN with the LSTM for activity classi-                                             grained, fine-grained and mixed activities. The solid lines
+               fication, and NoFeedback-LSTM refers to the one without                                              represent the accuracies of the baseline methods with different
+               the feedback component. The similar explanation can apply                                            thresholds. The dotted lines are the ones of DeepSeg. Since
+               to DeepSeg-SVM and NoFeedback-SVM in Figure 8. When                                                  DeepSeg does not need the threshold, its accuracies are the
+               using the LSTM for activity classification, shown in Figure 7,                                       horizontal lines. Note that Wi-Multi adopts a dynamic thresh-
+               the performance of DeepSeg-LSTM is obviously better than                                             old to segment activities. However, for a given CSI series,
+               that of NoFeedback-LSTM for different types of activities.                                           the threshold is determined only by the sampling rate. The
+               For example, for mixed activity, the accuracy of DeepSeg-                                            x-axis in Figure 9(c) refers to the sampling rate, and we call
+               LSTM is around 3% higher than that of NoFeedback-LSTM.                                               it the threshold for convenience of description. For AR1seg, a
+               The similar trend can be found for the SVM in Figure 8.                                              penalty is regarded as the threshold value, because it has the
+               These results indicate that the framework with the feedback                                          same function with the threshold. When a penalty is too small,
+               component always outperforms the ones without the feedback,                                          many change points are detected, even those that are the result
+This article has been accepted for publication in a future issue of this journal, but has not been fully edited. Content may change prior to final publication. Citation information: DOI 10.1109/JIOT.2020.3033173, IEEE Internet of
+                                                                                                               Things Journal
+               JOURNAL OF LATEX CLASS FILES, VOL. 14, NO. 8, AUGUST 2015                                                                                                                                                                                                                                        10
+
+
+
+
+                                               1                                                                                                 1                                                                                         1
+
+
+
+
+                   Accuracy of segmentation                                                                          Accuracy of segmentation                                                                  Accuracy of segmentation
+                                              0.9                                                                                               0.9                                                                                       0.9
+
+                                              0.8                                                                                               0.8                                                                                       0.8
+
+                                              0.7                                                                                               0.7                                                                                       0.7
+
+                                              0.6                                                                                               0.6                                                                                       0.6
+
+                                              0.5                                                                                               0.5            Tw-See+Coarse            DeepSeg+Coarse                                    0.5
+                                                                 WiAG+Coarse                DeepSeg+Coarse                                                     Tw-See+Fine              DeepSeg+Fine
+                                                                 WiAG+Fine                  DeepSeg+Fine                                                                                                                                                     Wi-Multi+Coarse           DeepSeg+Coarse
+                                              0.4                                                                                               0.4            Tw-See+Mixed             DeepSeg+Mixed                                     0.4                Wi-Multi+Fine             DeepSeg+Fine
+                                                                 WiAG+Mixed                 DeepSeg+Mixed
+                                                                                                                                                                                                                                                             Wi-Multi+Mixed            DeepSeg+Mixed
+                                              0.3                                                                                               0.3                                                                                       0.3
+                                                    0.1   0.2     0.3     0.4   0.5     0.6  0.7   0.8    0.9   1                                     0.02 0.04 0.06 0.08 0.1 0.12 0.14 0.16 0.18        0.2                                        50      100       150       200    250       300     350
+                                                                        Threshold for segmentation                                                                 Threshold for segmentation                                                                     Threshold for segmentation
+
+                                                                (a) WiAG and DeepSeg                                                                       (b) Tw-See and DeepSeg                                                                    (c) Wi-Multi and DeepSeg
+                                               1                                                                                                 1                                                                                         1
+
+
+
+
+                   Accuracy of segmentation                                                                          Accuracy of segmentation                                                                  Accuracy of segmentation
+                                              0.8                                                                                               0.8                                                                                       0.8
+
+                                              0.6                                                                                               0.6                                                                                       0.6
+
+                                              0.4                                                                                               0.4                                                                                       0.4
+                                                                AR1seg+Coarse              DeepSeg+Coarse
+                                              0.2               AR1seg+Fine                DeepSeg+Fine                                         0.2       SEPseg+Coarse            DeepSeg+Coarse                                         0.2              CPDact+Coarse             DeepSeg+Coarse
+                                                                AR1seg+Mixed               DeepSeg+Mixed                                                  SEPseg+Fine              DeepSeg+Fine                                                            CPDact+Fine               DeepSeg+Fine
+                                                                                                                                                          SEPseg+Mixed             DeepSeg+Mixed                                                           CPDact+Mixed              DeepSeg+Mixed
+                                               0                                                                                                 0                                                                                         0
+                                                    2            4            6           8          10         12                                      0.55      0.6       0.65      0.7       0.75     0.8                                    2    2.1     2.2    2.3     2.4    2.5     2.6     2.7    2.8
+                                                                        Threshold for segmentation                                                                 Threshold for segmentation                                                                   Threshold for segmentation
+
+                                                            (d) AR1seg and DeepSeg                                                                         (e) SEPseg and DeepSeg                                                                        (f) CPDact and DeepSeg
+
+                                              Fig. 9: The performance of activity segmentation. Here, Coarse, Fine and Mixed refer to coarse-grained activities,
+                                                                          fine-grained activities and mixed activities respectively.
+
+               of noise. Conversely, too much penalization only detects the                                                                                                    performance for activities with similar granularity. But when
+               most significant changes, or even none [33], [29]. The x-axis                                                                                                   applying to mixed activities, they may suffer from distinct
+               in Figure 9(d) means the penalty, which is also called as the                                                                                                   performance degradation. However, our proposed DeepSeg
+               threshold.                                                                                                                                                      can obtain relatively stable expected performance for different
+                  We make three observations from the figures. First, the                                                                                                      kinds of activities.
+               segmentation performance of DeepSeg always outperforms
+               the threshold-based and CPD-based methods no matter how
+               the threshold changes, especially for mixed activities. For                                                                                                     E. Impact of the Training Data Size
+               example, as shown in Figure 9, the accuracies of DeepSeg                                                                                                           Here we exploit the impact of labeled data size on the seg-
+               for mixed activities are around 10%, 10% and 6% higher                                                                                                          mentation and recognition performance. To this end, we keep
+               than that of WiAG, Tw-See and Wi-Multi respectively. While,                                                                                                     the test data fixed, and select the different percent of training
+               for activities with similar granularity, such as coarse-grained                                                                                                 data as the training set, and the mixed activity data is used for
+               activities, the performance of the baseline methods tends                                                                                                       these experiments. We compare our proposed DeepSeg with
+               to approach DeepSeg. This is because CSI amplitudes of                                                                                                          the three threshold-based methods: WiAG, Tw-See and Wi-
+               these activities have a small difference, and further a given                                                                                                   Multi. For DeepSeg, the training set is used to train the state
+               threshold can be used to accurately detect the start and end of                                                                                                 inference model which will be adopted to segment activities
+               these activities. Nevertheless, these six methods consistently                                                                                                  in the test set. For these three threshold-based methods, the
+               exhibit an inferior performance compared to DeepSeg for                                                                                                         training set is used to seek optimal thresholds for activity
+               different kinds of activities. These results strongly indicate that                                                                                             segmentation.
+               DeepSeg can effectively enhance segmentation performance                                                                                                           The segmentation accuracy and corresponding classification
+               compared with the baselines, especially for mixed activity.                                                                                                     accuracy are shown in Figure 10(a) and Figure 10(b), indi-
+                  Second, for DeepSeg, different types of activities obtain                                                                                                    vidually. Figure 10(a) shows that DeepSeg obtains increasing
+               quite similar performance. For example, the difference be-                                                                                                      segmentation accuracy with the rise of the labeled data size,
+               tween the accuracies of mixed activities and fine-grained activ-                                                                                                which indicates that the labeled data size has an important
+               ities is less than 1%. This suggests that our proposed DeepSeg                                                                                                  impact on segmentation performance for our proposed method.
+               can achieve relatively stable performance when applying to                                                                                                      Besides, except at a small number of training data such as
+               different kinds of activities. Third, for both threshold-based                                                                                                  10% of data, DeepSeg significantly outperforms the three
+               and CPD-based methods, activities with different granularity                                                                                                    threshold-based methods. The reason behind this is because
+               should adopt different thresholds to obtain better segmentation                                                                                                 DeegSeg uses the deep learning model to segment activities
+               performance. For instance, for WiAG in Figure 9(a), when the                                                                                                    and requires a certain number of samples for model training.
+               threshold is 0.25, the segmentation accuracy of fine-grained ac-                                                                                                However, when the data size reaches 20% of labeled data,
+               tivity arrives at the highest value, 83.89%. But coarse-grained                                                                                                 the performance becomes obviously higher than the baselines.
+               activity only obtains 81.83% accuracy, which is near 9%                                                                                                         The similar trend can be found for the activity classification
+               lower than its best one at the threshold 0.6. The similar trend                                                                                                 in Figure 10(b). These results indicate that DeepSeg requires
+               can be found for the other five baselines in Figure 9. These                                                                                                    a certain number of training data to obtain better performance.
+               results suggest that these baseline methods can acquire good                                                                                                    However, the number of labeled data, such as 20% of training
+This article has been accepted for publication in a future issue of this journal, but has not been fully edited. Content may change prior to final publication. Citation information: DOI 10.1109/JIOT.2020.3033173, IEEE Internet of
+                                                                                                               Things Journal
+               JOURNAL OF LATEX CLASS FILES, VOL. 14, NO. 8, AUGUST 2015                                                                                                                                          11
+
+
+
+
+                               1
+                                                                                                                                                                        Segmentation accuracy
+                                                                                                                                   1
+                             0.9
+                                                                                                                                 0.9
+                             0.8
+                                                           DeepSeg                                                               0.8
+                             0.7                            Wi-Multi
+                                                            Tw-See                                                               0.7
+                             0.6                              WiAG
+                                                                                                                                 0.6
+                             0.5
+                                                                                                                                 0.5
+                                   0         0.2      0.4        0.6       0.8              1                                          60 70 80 90 100 110 120 130 140 150 160 170 180 190
+                                                Proportion of labeled data (%)                                                                          The window size
+
+                                            (a) The segmentation accuracy                                                                        (a) The segmentation accuracy
+
+                               1
+                                                                                                                                                                         Recognition accuracy
+                                                                                                                                  1
+                            0.9
+                                                                                                                                 0.9
+                            0.8
+                                                           DeepSeg                                                               0.8
+                            0.7                             Wi-Multi
+                                                            Tw-See                                                               0.7
+                            0.6                               WiAG
+                                                                                                                                 0.6
+                            0.5
+                                                                                                                                 0.5
+                                   0        0.2      0.4        0.6       0.8              1                                           60 70 80 90 100 110 120 130 140 150 160 170 180 190
+                                               Proportion of labeled data (%)                                                                           The window size
+
+                                            (b) The recognition accuracy                                                                          (b) The recognition accuracy
+                Fig. 10: The performance with different size of labeled data                                             Fig. 11: The performance with different windows sizes
+
+               data which means 25 samples per category, is easily affordable                                       the average length of activities can be selected as the window
+               by human labeling.                                                                                   size.
+
+               F. Impact of the Window Size                                                                                                           V. C ONCLUSIONS
+                  In the segmentation algorithm, we divide CSI streams into                                            In this paper, we presented DeepSeg, a deep learning-based
+               bins of equal size. In this set of experiments, we examine how                                       activity segmentation framework for activity recognition using
+               the window size (the bin size) impacts the accuracy of activity                                      WiFi signals. Instead of adopting the threshold to segment
+               segmentation and activity recognition. The mixed activity data                                       activities, we proposed a CNN-based activity segmentation al-
+               is used for these experiments.                                                                       gorithm, which can avoid experience-dependent noise removal
+                  Figure 11(a) and Figure 11(b) present the accuracy of the                                         and threshold calculation and address the performance de-
+               activity segmentation and activity recognition, respectively, for                                    cline problem for mixed activities. Unlike existing approaches
+               various window sizes. The x-axis corresponds to the window                                           which treat activity segmentation and activity classification as
+               size. The two figures show that the performance is decreasing                                        two independent stages, we designed a feedback mechanism
+               when the bin size is becoming extremely small or large. The                                          to refine the activity segmentation algorithm by considering
+               reason is that, when the size is too large, a whole activity                                         the feedback extracted from activity classification results. Ex-
+               data might fall into one bin. And, it is not easy to predict the                                     tensive experiments demonstrate that our proposed framework
+               state labels of this kind of bin by the state inference model,                                       outperforms state-of-the-art methods for the scenario with fine-
+               which makes it difficult to segment activities. When the size is                                     grained and/or coarse-grained activities.
+               too small, fluctuations caused by noises might be mistakenly
+               regarded as activity data, which can degrades segmentation                                                                                 R EFERENCES
+               performance. In other words, DeepSeg can only apply to the                                             [1] A. Al-Fuqaha, M. Guizani, M. Mohammadi, M. Aledhari, and
+               scenario that there is an interval (such as more than two                                                  M. Ayyash, “Internet of things: A survey on enabling technologies,
+               seconds) between two activities.                                                                           protocols, and applications,” IEEE Communications Surveys Tutorials,
+                                                                                                                          vol. 17, no. 4, pp. 2347–2376, 2015.
+                  However, the accuracy of segmentation and recognition                                               [2] M. Z. Uddin and M. M. Hassan, “Activity recognition for cognitive assis-
+               keeps relatively stable when the window size is near the middle                                            tance using body sensors data and deep convolutional neural network,”
+               part (ranging from 90 to 150). This indicates that our proposed                                            IEEE Sensors Journal, pp. 1–8, 2019.
+                                                                                                                      [3] Z. Qin, Y. Zhang, S. Meng, Z. Qin, and K.-K. R. Choo, “Imaging and
+               algorithm can achieve expected performance for a wide range                                                fusing time series for wearable sensor-based human activity recognition,”
+               of the window sizes. In our data, the average and standard                                                 Information Fusion, vol. 53, pp. 80–87, 2020.
+               deviation of the length of activities are 219 and 58 individually.                                     [4] J. Wannenburg and R. Malekian, “Physical activity recognition from
+                                                                                                                          smartphone accelerometer data for user context awareness sensing,”
+               Hence, when the window size is close to the half of the average                                            IEEE Transactions on Systems, Man, and Cybernetics: Systems, vol. 47,
+               length of activities, DeepSeg can obtain stable and expected                                               no. 12, pp. 3142–3149, 2017.
+               performance. These analyses indicate that the window size                                              [5] M. M. Hassan, M. Z. Uddin, A. Mohamed, and A. Almogren, “A robust
+                                                                                                                          human activity recognition system using smartphone sensors and deep
+               can influence the segmentation and recognition accuracy of                                                 learning,” Future Generation Computer Systems, vol. 81, no. 4, pp. 307–
+               DeepSeg. To obtain better performance, values near the half of                                             313, 2018.
+This article has been accepted for publication in a future issue of this journal, but has not been fully edited. Content may change prior to final publication. Citation information: DOI 10.1109/JIOT.2020.3033173, IEEE Internet of
+                                                                                                               Things Journal
+               JOURNAL OF LATEX CLASS FILES, VOL. 14, NO. 8, AUGUST 2015                                                                                                                                          12
+
+
+
+                [6] R. Bodor, B. Jackson, N. Papanikolopoulos, and H. Tracking, “Vision-                            [28] W. Wang, A. X. Liu, and M. Shahzad, “Gait recognition using wifi
+                    based human tracking and activity recognition,” in Proceedings of the                                signals,” in ACM International Joint Conference on Pervasive and
+                    11th Mediterranean Conference on Control and Automation, 2003, pp.                                   Ubiquitous Computing, 2016, pp. 363–373.
+                    18–20.                                                                                          [29] C. Truong, L. Oudre, and N. Vayatis, “Selective review of offline change
+                [7] A. Jalal, Y.-H. Kim, Y.-J. Kim, S. Kamal, and D. Kim, “Robust human                                  point detection methods,” Signal Processing, vol. 167, pp. 1–20, 2020.
+                    activity recognition from depth video using spatiotemporal multi-fused                          [30] S. Aminikhanghahi and D. J. Cook, “Enhancing activity recognition us-
+                    features,” Pattern Recognition, vol. 61, no. 1, pp. 295–308, 2017.                                   ing cpd-based activity segmentation,” Pervasive and Mobile Computing,
+                [8] H. Abdelnasser, K. A. Harras, and M. Youssef, “A ubiquitous wifi-based                               vol. 53, pp. 75–89, 2019.
+                    fine-grained gesture recognition system,” IEEE Transactions on Mobile                           [31] Q. Ni, T. Patterson, I. Cleland, and C. Nugent, “Dynamic detection
+                    Computing, vol. 4, no. 11, pp. 1–14, 2018.                                                           of window starting positions and its implementation within an activity
+                [9] Y. Ma, G. Zhou, S. Wang, H. Zhao, and W. Jung, “Signfi: Sign language                                recognition framework,” Journal of Biomedical Informatics, vol. 62, pp.
+                    recognition using wifi,” Proceedings of the ACM on Interactive, Mobile,                              171–x180, 2016.
+                    Wearable and Ubiquitous Technologies, vol. 2, no. 1, pp. 1–21, 2018.                            [32] M. A. U. Alam, N. Roy, A. Gangopadhyay, and E. Galik, “A smart seg-
+               [10] H. Zou, Y. Zhou, R. Arghandeh, and C. J. Spanos, “Multiple kernel                                    mentation technique towards improved infrequent non-speech gestural
+                    semi-representation learning with its application to device-free human                               activity recognition model,” Pervasive and Mobile Computing, vol. 34,
+                    activity recognition,” IEEE Internet of Things Journal, vol. 6, no. 5, pp.                           pp. 25 – 45, 2017, pervasive Computing for Gerontechnology.
+                    7670–7680, 2019.                                                                                [33] S. Chakar, E. Lebarbier, C. Lvy-Leduc, and S. Robin, “A robust ap-
+               [11] S. Palipana, D. Rojas, P. Agrawal, and D. Pesch, “Falldefi: Ubiquitous                               proach for estimating change-points in the mean of an AR(1) process,”
+                    fall detection using commodity wi-fi devices,” Proceedings of the ACM                                Bernoulli, vol. 23, no. 2, pp. 1408–1447, 05 2017.
+                    on Interactive, Mobile, Wearable and Ubiquitous Technologies, vol. 1,                           [34] M. Raja, V. Ghaderi, and S. Sigg, “Wibot! in-vehicle behaviour and
+                    no. 4, pp. 1–25, 2018.                                                                               gesture recognition using wireless network edge,” in IEEE 38th Inter-
+               [12] L. Chen, X. Chen, L. Ni, Y. Peng, and D. Fang, “Human behavior                                       national Conference on Distributed Computing Systems, 2018, pp. 376–
+                    recognition using wi-fi csi: Challenges and opportunities,” IEEE Com-                                387.
+                    munications Magazine, vol. 55, no. 10, pp. 112–117, 2017.                                       [35] M. Raja, Z. Vali, S. Palipana, D. G. Michelson, and S. Sigg, “3d head
+               [13] Y. Ma, G. Zhou, and S. Wang, “Wifi sensing with channel state                                        motion detection using millimeter-wave doppler radar,” IEEE Access,
+                    information: A survey,” ACM Computing Surveys, vol. 52, no. 3, pp.                                   vol. 8, pp. 32 321–32 331, 2020.
+                    1–36, 2019.                                                                                     [36] S. Aminikhanghahi, T. Wang, and D. J. Cook, “Real-time change
+               [14] X. Wu, Z. Chu, P. Yang, C. Xiang, X. Zheng, and W. Huang, “Tw-                                       point detection with application to smart home time series data,” IEEE
+                    see: Human activity recognition through the wall with commodity wi-fi                                Transactions on Knowledge and Data Engineering, vol. 31, no. 5, pp.
+                    devices,” IEEE Transactions on Vehicular Technology, vol. 68, no. 1,                                 1010–1023, 2019.
+                    pp. 306–319, 2019.                                                                              [37] S. Aminikhanghahi and D. J. Cook, “Enhancing activity recognition us-
+                                                                                                                         ing cpd-based activity segmentation,” Pervasive and Mobile Computing,
+               [15] C. Feng, S. Arshad, S. Zhou, D. Cao, and Y. Liu, “Wi-multi: A three-
+                                                                                                                         vol. 53, pp. 75–89, 2019.
+                    phase system for multiple human activity recognition with commercial
+                    wifi devices,” IEEE Internet of Things Journal, vol. 6, no. 4, pp. 7293–                        [38] K. Ali, A. X. Liu, W. Wang, and M. Shahzad, “Keystroke recognition
+                    7304, 2019.                                                                                          using wifi signals,” in Proceedings of the 21st Annual International
+                                                                                                                         Conference on Mobile Computing and Networking, 2015, pp. 90–102.
+               [16] W. Wang, A. X. Liu, M. Shahzad, K. Ling, and S. Lu, “Understanding
+                                                                                                                    [39] M. Li, Y. Meng, J. Liu, H. Zhu, X. Liang, Y. Liu, and N. Ruan, “When
+                    and modeling of wifi signal based human activity recognition,” in
+                                                                                                                         csi meets public wifi: Inferring your mobile phone password via wifi sig-
+                    Proceedings of the 21st Annual International Conference on Mobile
+                                                                                                                         nals,” in ACM SIGSAC Conference on Computer and Communications
+                    Computing and Networking, 2015, pp. 65–76.
+                                                                                                                         Security, 2016, pp. 1068–1079.
+               [17] A. Virmani and M. Shahzad, “Position and orientation agnostic gesture
+                                                                                                                    [40] G. Wang, Y. Zou, Z. Zhou, K. Wu, and L. M. Ni, “We can hear you
+                    recognition using wifi,” in Proceedings of the 15th Annual International
+                                                                                                                         with wi-fi!” IEEE Transactions on Mobile Computing, vol. 15, no. 11,
+                    Conference on Mobile Systems, Applications, and Services, 2017, pp.
+                                                                                                                         pp. 2907–2920, 2016.
+                    252–264.
+                                                                                                                    [41] J. Yang, H. Zou, Y. Zhou, and L. Xie, “Learning gestures from wifi: A
+               [18] R. Killick, P. Fearnhead, and I. A. Eckley, “Optimal detection of
+                                                                                                                         siamese recurrent convolutional architecture,” IEEE Internet of Things
+                    changepoints with a linear computational cost,” Journal of the American
+                                                                                                                         Journal, vol. 6, no. 6, pp. 10 763–10 772, 2019.
+                    Statistical Association, vol. 107, no. 500, pp. 1590–1598, 2012.
+                                                                                                                    [42] N. Yu, W. Wang, A. X. Liu, and L. Kong, “Qgesture: Quantifying gesture
+               [19] S. Aminikhanghahi and D. J. Cook, “A survey of methods for time series                               distance and direction with wifi signals,” Proc. ACM Interact. Mob.
+                    change point detection,” Knowledge and Information Systems, vol. 51,                                 Wearable Ubiquitous Technol., vol. 2, no. 1, 2018.
+                    no. 2, pp. 339–367, 2017.                                                                       [43] Y. Wang, J. Liu, Y. Chen, M. Gruteser, J. Yang, and H. Liu, “E-
+               [20] M. A. Wiering, H. van Hasselt, A. Pietersma, and L. Schomaker,                                       eyes: device-free location-oriented activity identification using fine-
+                    “Reinforcement learning algorithms for solving classification problems,”                             grained wifi signatures,” in Proceedings of the 20th annual international
+                    in IEEE Symposium on Adaptive Dynamic Programming and Reinforce-                                     conference on Mobile computing and networking, 2014, pp. 617–628.
+                    ment Learning, 2011, pp. 91–96.                                                                 [44] J. Yang, H. Zou, H. Jiang, and L. Xie, “Device-free occupant activity
+               [21] J. Feng, M. Huang, L. Zhao, Y. Yang, and X. Zhu, “Reinforcement                                      sensing using wifi-enabled iot devices for smart homes,” IEEE Internet
+                    learning for relation classification from noisy data,” in The Thirty-Second                          of Things Journal, vol. 5, no. 5, pp. 3991–4002, 2018.
+                    AAAI Conference on Artificial Intelligence, 2018, pp. 5779–5786.                                [45] F. Xiao, J. Chen, X. H. Xie, L. Gui, J. L. Sun, and W. Ruchuan, “Seare: A
+               [22] Z. Wang, B. Guo, Z. Yu, and X. Zhou, “Wi-fi csi-based behavior recog-                                system for exercise activity recognition and quality evaluation based on
+                    nition: From signals and actions to activities,” IEEE Communications                                 green sensing,” IEEE Transactions on Emerging Topics in Computing,
+                    Magazine, vol. 56, no. 5, pp. 109–115, 2018.                                                         pp. 1–10, 2018.
+               [23] B. Sheng, F. Xiao, L. Sha, and L. Sun, “Deep spatial-temporal model                             [46] L. Wenyuan, W. Siyang, and W. Lin, “A multiperson behavior feature
+                    based cross-scene action recognition using commodity wifi,” IEEE                                     generation model based on noise reduction using wifi,” IEEE Transac-
+                    Internet of Things Journal, pp. 1–10, 2020.                                                          tions on Industrial Electronics, vol. 67, no. 6, pp. 5179–5186, 2020.
+               [24] Q. Bu, G. Yang, X. Ming, T. Zhang, J. Feng, and J. Zhang, “Deep                                 [47] C. Han, K. Wu, Y. Wang, and L. M. Ni, “Wifall: Device-free fall
+                    transfer learning for gesture recognition with wifi signals,” Personal and                           detection by wireless networks,” in IEEE Conference on Computer
+                    Ubiquitous Computing, no. 1, pp. 1617–4917, 2020.                                                    Communications, 2014, pp. 271–279.
+               [25] H. Wang, D. Zhang, Y. Wang, J. Ma, Y. Wang, and S. Li, “Rt-fall:                                [48] J. Liu, W.-C. Chang, Y. Wu, and Y. Yang, “Deep learning for extreme
+                    A real-time and contactless fall detection system with commodity wifi                                multi-label text classification,” in Proceedings of the 40th International
+                    devices,” IEEE Transactions on Mobile Computing, vol. 16, no. 2, pp.                                 ACM SIGIR Conference on Research and Development in Information
+                    511–526, 2017.                                                                                       Retrieval, 2017, p. 115C124.
+               [26] F. Wang, W. Gong, and J. Liu, “On spatial diversity in wifi-based human                         [49] H. Li, K. Ota, M. Dong, and M. Guo, “Learning human activities
+                    activity recognition: A deep learning based approach,” IEEE Internet of                              through wi-fi channel state information with multiple access points,”
+                    Things Journal, vol. 6, no. 2, pp. 2035–2047, 2019.                                                  IEEE Communications Magazine, vol. 56, no. 5, pp. 124–129, 2018.
+               [27] H. Yan, Y. Zhang, Y. Wang, and K. Xu, “Wiact: A passive wifi-based                              [50] C. Xiao, D. Han, Y. Ma, and Z. Qin, “Csigan: Robust channel state
+                    human activity recognition system,” IEEE Sensors Journal, vol. 20,                                   information-based activity recognition with gans,” IEEE Internet of
+                    no. 1, pp. 296–305, 2020.                                                                            Things Journal, vol. 6, no. 6, pp. 10 191–10 204, 2019.
+This article has been accepted for publication in a future issue of this journal, but has not been fully edited. Content may change prior to final publication. Citation information: DOI 10.1109/JIOT.2020.3033173, IEEE Internet of
+                                                                                                               Things Journal
+               JOURNAL OF LATEX CLASS FILES, VOL. 14, NO. 8, AUGUST 2015                                                                                                                                          13
+
+
+
+               [51] D. P. Kingma and J. Ba, “Adam: A method for stochastic optimization,”
+                    in Proceedings of the International Conference on Learning Represen-
+                    tations, 2015.
+               [52] S. Yousefi, H. Narui, S. Dayal, S. Ermon, and S. Valaee, “A survey
+                    on behavior recognition using wifi channel state information,” IEEE
+                    Communications Magazine, vol. 55, no. 10, pp. 98–104, 2017.
+               [53] D. Zhao, Y. Chen, and L. Lv, “Deep reinforcement learning with visual
+                    attention for vehicle classification,” IEEE Transactions on Cognitive and
+                    Developmental Systems, vol. 9, no. 4, pp. 356–367, 2017.
+               [54] Y. Lin, S. Shen, Z. Liu, H. Luan, and M. Sun, “Neural relation extraction
+                    with selective attention over instances,” in Proceedings of the 54th
+                    Annual Meeting of the Association for Computational Linguistics, 2016,
+                    pp. 2124–2133.
+               [55] D. Halperin, W. Hu, A. Sheth, and D. Wetherall, “Tool release: Gathering
+                    802.11n traces with channel state information,” SIGCOMM Comput.
+                    Commun. Rev., vol. 41, no. 1, pp. 53–53, 2011.
+               [56] K. D. Feuz, D. J. Cook, C. Rosasco, K. Robertson, and M. Schmitter-
+                    Edgecombe, “Automated detection of activity transitions for prompting,”
+                    IEEE Transactions on Human-Machine Systems, vol. 45, no. 5, pp. 575–
+                    585, 2015.
+               [57] S. Deldari, D. V. Smith, A. Sadri, and F. Salim, “Espresso: Entropy
+                    and shape aware time-series segmentation for processing heterogeneous
+                    sensor data,” Proceedings of the ACM on Interactive, Mobile, Wearable
+                    and Ubiquitous Technologies, vol. 4, no. 3, 2020.
+               [58] W. He, K. Wu, Y. Zou, and Z. Ming, “Wig: Wifi-based gesture
+                    recognition system,” in The 24th International Conference on Computer
+                    Communication and Networks, 2015, pp. 1–7.
+               [59] C. Feng, S. Arshad, R. Yu, and Y. Liu, “Evaluation and improvement of
+                    activity detection systems with recurrent neural network,” in 2018 IEEE
+                    International Conference on Communications, 2018, pp. 1–6.
+               [60] L. Zhang, C. Wang, M. Ma, and D. Zhang, “Widigr: Direction-
+                    independent gait recognition system using commercial wi-fi devices,”
+                    IEEE Internet of Things Journal, vol. 7, no. 2, pp. 1178–1191, 2020.
+
+               Chunjing Xiao received the Ph.D. degree from the University of Electronic
+               Science and Technology of China, Chengdu, China.
+                  He is currently an Associate Professor with the School of Computer and
+               Information Engineering, Henan University, Kaifeng, China. He was a Visiting
+               Scholar with the Department of Electrical Engineering and Computer Science,
+               Northwestern University, Evanston, IL, USA. His current research interests in-
+               clude online social networks, information retrieval, machine learning, wireless
+               networks, and Internet of Things.
+               Yue Lei received the B.E degree from the School of Computer and Informa-
+               tion Engineering, Henan University, China, in 2019. He is currently pursuing
+               the M.S. degree in the School of Computer and Information Engineering,
+               Henan University.
+                  His research interests include deep learning, data analytics and signal
+               processing.
+               Yongsen Ma received the B.S. degree in control science and engineering from
+               Shandong University, Jinan, China, and the M.S. degree in control science
+               and engineering from Shanghai Jiao Tong University, Shanghai, China. He is
+               currently pursuing the Ph.D. degree with the Department of Computer Science,
+               College of William and Mary, Williamsburg, VA, USA.
+                  He is currently a member of the LENS Research Group, Williamsburg,
+               where he is advised by Dr. G. Zhou. He was a Research Assistant with
+               Intel, Shanghai. His current research interests include wireless networking,
+               ubiquitous sensing, and mobile systems.
+               Fan Zhou received the B.S. degree in computer science from Sichuan
+               University, Chengdu, China, in 2003, and the M.S. and Ph.D. degrees from
+               the University of Electronic Science and Technology of China, Chengdu, in
+               2006 and 2012, respectively.
+                  He is currently an Associate Professor with the School of Information and
+               Software Engineering, University of Electronic Science and Technology of
+               China. His research interests include machine learning, spatiotemporal data
+               management, and social network knowledge discovery.
+               Zhiguang Qin received the Ph.D. degree from the University of Electronic
+               Science and Technology of China, Chengdu, China.
+                  He is a Full Professor with the School of Information and Software
+               Engineering, University of Electronic Science and Technology of China
+               (UESTC), Chengdu, where he is also the Director of the Key Laboratory of
+               New Computer Application Technology and UESTC-IBM Technology Center.
+               His current research interests include medical image processing, computer
+               networking, information security, cryptography, information management,
+               intelligent traffic, electronic commerce, distribution, and middleware.
+

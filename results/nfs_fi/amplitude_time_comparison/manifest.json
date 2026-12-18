@@ -1,0 +1,111 @@
+{
+  "target": 1,
+  "split": "target_val",
+  "examples": [
+    {
+      "id": "domain1_row51",
+      "label": 0,
+      "packets": 81,
+      "native_duration_seconds": 1.9791057115944568,
+      "constant_duration_seconds": 1.8418176472187042
+    },
+    {
+      "id": "domain1_row205",
+      "label": 1,
+      "packets": 45,
+      "native_duration_seconds": 1.939725042320788,
+      "constant_duration_seconds": 1.0129997059702873
+    },
+    {
+      "id": "domain1_row263",
+      "label": 2,
+      "packets": 78,
+      "native_duration_seconds": 1.8778454234998208,
+      "constant_duration_seconds": 1.7727494854480028
+    },
+    {
+      "id": "domain1_row398",
+      "label": 3,
+      "packets": 62,
+      "native_duration_seconds": 1.8598175160586834,
+      "constant_duration_seconds": 1.404385956004262
+    },
+    {
+      "id": "domain1_row546",
+      "label": 4,
+      "packets": 61,
+      "native_duration_seconds": 1.907081600278616,
+      "constant_duration_seconds": 1.3813632354140282
+    },
+    {
+      "id": "domain1_row644",
+      "label": 5,
+      "packets": 99,
+      "native_duration_seconds": 1.8974390011280775,
+      "constant_duration_seconds": 2.2562266178429127
+    },
+    {
+      "id": "domain1_row859",
+      "label": 6,
+      "packets": 75,
+      "native_duration_seconds": 1.9480997323989868,
+      "constant_duration_seconds": 1.7036813236773014
+    },
+    {
+      "id": "domain1_row1072",
+      "label": 7,
+      "packets": 107,
+      "native_duration_seconds": 1.9701555967330933,
+      "constant_duration_seconds": 2.440408382564783
+    },
+    {
+      "id": "domain1_row1188",
+      "label": 8,
+      "packets": 98,
+      "native_duration_seconds": 1.897969838726567,
+      "constant_duration_seconds": 2.233203897252679
+    },
+    {
+      "id": "domain1_row1276",
+      "label": 9,
+      "packets": 92,
+      "native_duration_seconds": 1.9512888193130493,
+      "constant_duration_seconds": 2.095067573711276
+    }
+  ],
+  "selected_channels_1based": [
+    104,
+    105,
+    113
+  ],
+  "selection": "Same examples and training-selected subcarriers as previous amplitude plots",
+  "constant_seconds": 0.02302272116005007,
+  "stored_constant_float32_seconds": 0.023022720590233803,
+  "constant_source": "Mean of all positive source_train intervals; verified against experiment config",
+  "config": "results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_10/cfc_constant/config.json",
+  "normalization": {
+    "mode": "amplitude_sequence_zscore",
+    "input_size": 117,
+    "source_columns": [
+      19,
+      136
+    ],
+    "epsilon": 1e-08,
+    "constant_channels_zeroed": 0,
+    "max_abs_normalized_mean": 1.862645149230957e-08,
+    "max_abs_normalized_std_minus_one": 5.0579464505595695e-08,
+    "statistics": "Own valid sequence packets per subcarrier, population std; no labels or other samples",
+    "exclusions": "No RSSI, phase, time embedding. Padding -1 excluded from normalization.",
+    "causality": "Offline full-window classification; statistics unavailable before window completion"
+  },
+  "plotting": "Exactly identical amplitudes, order and count in both columns. Only x-coordinates change. No resampling/interpolation, no duration matching. Lines join observed packets.",
+  "axes": "Same time and amplitude limits across columns, activities and pages per PDF",
+  "raw": "Published amplitude values retain original official domain scaling; no extra zscore",
+  "pdfs": {
+    "raw": "amplitude_native_vs_constant.pdf",
+    "normalized": "normalized_amplitude_native_vs_constant.pdf"
+  },
+  "font": "Computer Modern Roman 12 pt",
+  "width_cm": 16,
+  "raw_layout": "One page, ten activity rows and two time-axis columns, 16x25 cm"
+}

@@ -1,0 +1,267 @@
+{
+  "results": [
+    {
+      "name": "baseline_seconds_lr001",
+      "learning_rate": 0.001,
+      "time_mode": "seconds",
+      "phase": "pretraining",
+      "epoch": 21,
+      "loss": 0.9712323613986847,
+      "accuracy": 0.5766454352441613,
+      "val_loss": 1.0113186021755634,
+      "val_accuracy": 0.574585635359116,
+      "seconds": 6.803685438004322
+    },
+    {
+      "name": "seconds_lr0003",
+      "learning_rate": 0.0003,
+      "time_mode": "seconds",
+      "seconds": 338.0314416370238,
+      "selected": {
+        "epoch": 45,
+        "loss": 0.5183834728162,
+        "accuracy": 0.7762208067940553,
+        "val_loss": 0.5553884205458134,
+        "val_accuracy": 0.7826887661141805,
+        "gradient_norm_median": 5.54635214805603,
+        "gradient_norm_max": 20.809242248535156,
+        "seconds": 6.620731229952071
+      },
+      "validation": {
+        "loss": 0.5553884205458134,
+        "accuracy": 0.7826887661141805,
+        "samples": 543,
+        "macro_f1": 0.7966384764994512
+      },
+      "diagnostics": {
+        "loss": 0.7059494256973267,
+        "local_sensitivity_note": "Absolute input-gradient mass on a fixed balanced20-sample source-validation subset; not proof of recurrent memory.",
+        "gradient_norms": {
+          "mlp": 8.416088104248047,
+          "gru": 2.2554714679718018,
+          "fc": 0.8737760782241821,
+          "classifier": 0.6972644925117493
+        },
+        "last10_packet_gradient_fraction": 0.9837620739497746,
+        "last_quarter_gradient_fraction": 0.9987756270556837,
+        "time_gradient_abs_mean": 4.6254241169663146e-05,
+        "gate": {
+          "mean": 0.4921865463256836,
+          "minimum": 0.005221970845013857,
+          "maximum": 0.9938585162162781,
+          "saturation_fraction": 0.0007391364136413642,
+          "mean_abs_time_contribution": 0.026148507371544838,
+          "mean_abs_offset": 1.2697229385375977
+        },
+        "padding_and_individual_sequence_checks": "passed"
+      }
+    },
+    {
+      "name": "seconds_lr0001",
+      "learning_rate": 0.0001,
+      "time_mode": "seconds",
+      "seconds": 339.4217450739816,
+      "selected": {
+        "epoch": 50,
+        "loss": 0.3070672439288688,
+        "accuracy": 0.8806794055201699,
+        "val_loss": 0.39236360579783963,
+        "val_accuracy": 0.8655616942909761,
+        "gradient_norm_median": 9.432832717895508,
+        "gradient_norm_max": 46.390750885009766,
+        "seconds": 6.816667443024926
+      },
+      "validation": {
+        "loss": 0.39236360579783963,
+        "accuracy": 0.8655616942909761,
+        "samples": 543,
+        "macro_f1": 0.8744996398437095
+      },
+      "diagnostics": {
+        "loss": 0.3715604245662689,
+        "local_sensitivity_note": "Absolute input-gradient mass on a fixed balanced20-sample source-validation subset; not proof of recurrent memory.",
+        "gradient_norms": {
+          "mlp": 9.438029289245605,
+          "gru": 3.062060594558716,
+          "fc": 0.9812395572662354,
+          "classifier": 0.5635589361190796
+        },
+        "last10_packet_gradient_fraction": 0.9232601307968045,
+        "last_quarter_gradient_fraction": 0.9907483541570539,
+        "time_gradient_abs_mean": 7.0259025960695e-05,
+        "gate": {
+          "mean": 0.4863293468952179,
+          "minimum": 0.010210399515926838,
+          "maximum": 0.9909390211105347,
+          "saturation_fraction": 8.594609460946094e-06,
+          "mean_abs_time_contribution": 0.019630596041679382,
+          "mean_abs_offset": 0.9670855402946472
+        },
+        "padding_and_individual_sequence_checks": "passed"
+      }
+    },
+    {
+      "name": "normalized_lr0003",
+      "learning_rate": 0.0003,
+      "time_mode": "train_mean",
+      "seconds": 340.13022056099726,
+      "selected": {
+        "epoch": 50,
+        "loss": 0.6541015597412287,
+        "accuracy": 0.7329087048832271,
+        "val_loss": 0.6255092535229677,
+        "val_accuracy": 0.7532228360957642,
+        "gradient_norm_median": 5.785722970962524,
+        "gradient_norm_max": 85.55859375,
+        "seconds": 6.809036137012299
+      },
+      "validation": {
+        "loss": 0.6255092535229677,
+        "accuracy": 0.7532228360957642,
+        "samples": 543,
+        "macro_f1": 0.7664309864464565
+      },
+      "diagnostics": {
+        "loss": 0.6196112632751465,
+        "local_sensitivity_note": "Absolute input-gradient mass on a fixed balanced20-sample source-validation subset; not proof of recurrent memory.",
+        "gradient_norms": {
+          "mlp": 3.12166166305542,
+          "gru": 1.4853935241699219,
+          "fc": 0.9490500688552856,
+          "classifier": 0.6036019325256348
+        },
+        "last10_packet_gradient_fraction": 0.9839334871303675,
+        "last_quarter_gradient_fraction": 0.9945473709019709,
+        "time_gradient_abs_mean": 1.5848145267227665e-05,
+        "gate": {
+          "mean": 0.5103695392608643,
+          "minimum": 7.522238496109673e-31,
+          "maximum": 1.0,
+          "saturation_fraction": 0.09506497524752475,
+          "mean_abs_time_contribution": 1.0565098524093628,
+          "mean_abs_offset": 1.4558990001678467
+        },
+        "padding_and_individual_sequence_checks": "passed"
+      }
+    },
+    {
+      "name": "constant1_lr0003",
+      "learning_rate": 0.0003,
+      "time_mode": "constant_one",
+      "seconds": 343.66072789399186,
+      "selected": {
+        "epoch": 20,
+        "loss": 0.9181590737051265,
+        "accuracy": 0.6511677282377919,
+        "val_loss": 0.6670795384911103,
+        "val_accuracy": 0.7495395948434622,
+        "gradient_norm_median": 10.073225975036621,
+        "gradient_norm_max": 64.00811004638672,
+        "seconds": 6.957169221015647
+      },
+      "validation": {
+        "loss": 0.6670795384911103,
+        "accuracy": 0.7495395948434622,
+        "samples": 543,
+        "macro_f1": 0.7522616489366184
+      },
+      "diagnostics": {
+        "loss": 0.7108522653579712,
+        "local_sensitivity_note": "Absolute input-gradient mass on a fixed balanced20-sample source-validation subset; not proof of recurrent memory.",
+        "gradient_norms": {
+          "mlp": 5.861586093902588,
+          "gru": 2.821193218231201,
+          "fc": 0.9952611923217773,
+          "classifier": 0.6003071665763855
+        },
+        "last10_packet_gradient_fraction": 0.9732253640138779,
+        "last_quarter_gradient_fraction": 0.995818509907522,
+        "time_gradient_abs_mean": 2.965860221593175e-05,
+        "gate": {
+          "mean": 0.5399349927902222,
+          "minimum": 0.001333025866188109,
+          "maximum": 0.9996683597564697,
+          "saturation_fraction": 0.03709433443344334,
+          "mean_abs_time_contribution": 1.1562968492507935,
+          "mean_abs_offset": 1.076290488243103
+        },
+        "padding_and_individual_sequence_checks": "passed"
+      }
+    }
+  ],
+  "best_by_source_validation_loss": "seconds_lr0001",
+  "baseline_diagnostics": {
+    "gru_initial": {
+      "loss": 2.4178404808044434,
+      "local_sensitivity_note": "Absolute input-gradient mass on a fixed balanced20-sample source-validation subset; not proof of recurrent memory.",
+      "gradient_norms": {
+        "mlp": 4.598018169403076,
+        "gru": 1.1156117916107178,
+        "fc": 1.0944383144378662,
+        "classifier": 0.5390564203262329
+      },
+      "last10_packet_gradient_fraction": 0.9830097240993865,
+      "last_quarter_gradient_fraction": 0.9983491088714201,
+      "padding_and_individual_sequence_checks": "passed"
+    },
+    "gru_best_pretraining": {
+      "loss": 0.2689421772956848,
+      "local_sensitivity_note": "Absolute input-gradient mass on a fixed balanced20-sample source-validation subset; not proof of recurrent memory.",
+      "gradient_norms": {
+        "mlp": 8.404810905456543,
+        "gru": 3.4719855785369873,
+        "fc": 1.5514194965362549,
+        "classifier": 0.7351266145706177
+      },
+      "last10_packet_gradient_fraction": 0.2482664416866874,
+      "last_quarter_gradient_fraction": 0.38303439008866547,
+      "padding_and_individual_sequence_checks": "passed"
+    },
+    "cfc_initial": {
+      "loss": 2.4129996299743652,
+      "local_sensitivity_note": "Absolute input-gradient mass on a fixed balanced20-sample source-validation subset; not proof of recurrent memory.",
+      "gradient_norms": {
+        "mlp": 7.755143165588379,
+        "gru": 1.8871861696243286,
+        "fc": 1.4934755563735962,
+        "classifier": 0.719340443611145
+      },
+      "last10_packet_gradient_fraction": 0.9996265915264868,
+      "last_quarter_gradient_fraction": 0.9999788527358568,
+      "time_gradient_abs_mean": 5.0273851229576394e-05,
+      "gate": {
+        "mean": 0.4941902756690979,
+        "minimum": 0.04297899454832077,
+        "maximum": 0.9588168263435364,
+        "saturation_fraction": 0.0,
+        "mean_abs_time_contribution": 0.014484145678579807,
+        "mean_abs_offset": 0.7280452251434326
+      },
+      "padding_and_individual_sequence_checks": "passed"
+    },
+    "cfc_best_pretraining": {
+      "loss": 1.06914222240448,
+      "local_sensitivity_note": "Absolute input-gradient mass on a fixed balanced20-sample source-validation subset; not proof of recurrent memory.",
+      "gradient_norms": {
+        "mlp": 3.2305612564086914,
+        "gru": 1.274271845817566,
+        "fc": 0.8571757674217224,
+        "classifier": 0.978791356086731
+      },
+      "last10_packet_gradient_fraction": 0.9995371737079116,
+      "last_quarter_gradient_fraction": 0.9999755341059968,
+      "time_gradient_abs_mean": 7.769466901663691e-05,
+      "gate": {
+        "mean": 0.5001816153526306,
+        "minimum": 4.5566634071292356e-05,
+        "maximum": 0.9999665021896362,
+        "saturation_fraction": 0.13494396314631463,
+        "mean_abs_time_contribution": 0.048508573323488235,
+        "mean_abs_offset": 2.600517749786377
+      },
+      "padding_and_individual_sequence_checks": "passed"
+    }
+  },
+  "no_target_inference": true,
+  "note": "Bounded pretraining study, one seed, unchanged architecture/readout/signals. Does not establish target performance or general time-information benefit."
+}

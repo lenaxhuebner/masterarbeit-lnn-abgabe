@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "rtol": 1e-05,
+  "atol": 1e-06,
+  "max_absolute_errors": {
+    "weight_0": 0.0,
+    "weight_1": 0.0,
+    "weight_2": 0.0,
+    "weight_3": 0.0,
+    "weight_4": 0.0,
+    "weight_5": 1.6391277313232422e-07,
+    "weight_6": 0.0,
+    "weight_7": 0.0,
+    "weight_8": 1.1175870895385742e-07,
+    "weight_9": 0.0,
+    "weight_10": 0.0,
+    "weight_11": 0.0
+  },
+  "note": "CPU/GPU QR roundoff in orthogonal LSTM recurrent kernels"
+}

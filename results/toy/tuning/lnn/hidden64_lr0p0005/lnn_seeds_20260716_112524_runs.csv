@@ -1,0 +1,4 @@
+run_id,seed,best_epoch,best_val_accuracy,best_val_loss,test_accuracy,test_loss,checkpoint_path
+lnn_seed1_20260716_112524,1,18,1.0,0.20301568143897586,1.0,0.1567647033267551,results\tuning\lnn\hidden64_lr0p0005\lnn_seed1_20260716_112524_best_model.pt
+lnn_seed2_20260716_112548,2,16,0.9888888888888889,0.22771061956882477,0.9666666666666667,0.2931615312894185,results\tuning\lnn\hidden64_lr0p0005\lnn_seed2_20260716_112548_best_model.pt
+lnn_seed3_20260716_112615,3,17,1.0,0.15351089934508005,1.0,0.15534318784872692,results\tuning\lnn\hidden64_lr0p0005\lnn_seed3_20260716_112615_best_model.pt

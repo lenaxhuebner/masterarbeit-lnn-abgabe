@@ -1,0 +1,70 @@
+{
+  "rows": [
+    {
+      "case": "lstm",
+      "representation": "original amplitude",
+      "split": "validation",
+      "accuracy": 0.9575091575091575,
+      "macro_f1": 0.958068888528533
+    },
+    {
+      "case": "lstm",
+      "representation": "window z-score",
+      "split": "validation",
+      "accuracy": 0.76996336996337,
+      "macro_f1": 0.7711937882381649
+    },
+    {
+      "case": "lstm",
+      "representation": "amplitude differences",
+      "split": "validation",
+      "accuracy": 0.8087912087912088,
+      "macro_f1": 0.8087991346680089
+    },
+    {
+      "case": "cfc_real",
+      "representation": "original amplitude",
+      "split": "validation",
+      "accuracy": 0.9413919413919414,
+      "macro_f1": 0.9424238569423286
+    },
+    {
+      "case": "cfc_real",
+      "representation": "window z-score",
+      "split": "validation",
+      "accuracy": 0.7282051282051282,
+      "macro_f1": 0.7235237889469994
+    },
+    {
+      "case": "cfc_real",
+      "representation": "amplitude differences",
+      "split": "validation",
+      "accuracy": 0.7421245421245422,
+      "macro_f1": 0.7406976357524836
+    },
+    {
+      "case": "cfc_constant",
+      "representation": "original amplitude",
+      "split": "validation",
+      "accuracy": 0.936996336996337,
+      "macro_f1": 0.9382480719226193
+    },
+    {
+      "case": "cfc_constant",
+      "representation": "window z-score",
+      "split": "validation",
+      "accuracy": 0.7326007326007326,
+      "macro_f1": 0.7272506416809539
+    },
+    {
+      "case": "cfc_constant",
+      "representation": "amplitude differences",
+      "split": "validation",
+      "accuracy": 0.7567765567765568,
+      "macro_f1": 0.7553086601279286
+    }
+  ],
+  "seed": 1,
+  "scope": "Same existing validation split; no test evaluation",
+  "limitations": "One exploratory seed, known validation and shared recordings across splits. Prior global clipping retained."
+}

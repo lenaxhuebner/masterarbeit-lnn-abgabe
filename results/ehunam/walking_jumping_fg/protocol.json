@@ -1,0 +1,127 @@
+{
+  "runs": [
+    {
+      "model": "cfc",
+      "subject": "f",
+      "seed": 1,
+      "summary": "results/ehunam/runs/final_mlp_cfc_fixed_lr_loso_seeds123/fold_test_f/cfc_seed1_20261006_082557_summary.json",
+      "summary_sha256": "61dd74f094090dc1027e5fa5f7351c3bf9dae6f798bce2e7db127f120bcd286a",
+      "checkpoint_sha256": "d2f854111de1d50cbfe9112f6afcc6484cd53062d52e512b55ad8849d64c5a90"
+    },
+    {
+      "model": "cfc",
+      "subject": "f",
+      "seed": 2,
+      "summary": "results/ehunam/runs/final_mlp_cfc_fixed_lr_loso_seeds123/fold_test_f/cfc_seed2_20261007_164420_summary.json",
+      "summary_sha256": "b87666e3ad63c19059b873eafff2632e41812886caec980349a136c81467aba1",
+      "checkpoint_sha256": "65683f83be8a25c772d0b1b9d414255e25f59d37d981f134c9708fb5b3cd28ae"
+    },
+    {
+      "model": "cfc",
+      "subject": "f",
+      "seed": 3,
+      "summary": "results/ehunam/runs/final_mlp_cfc_fixed_lr_loso_seeds123/fold_test_f/cfc_seed3_20261007_224226_summary.json",
+      "summary_sha256": "a7707a3b5295102764dcb38d9b2deb33b9f5a195bd3be3ffd0e7f777a6c058aa",
+      "checkpoint_sha256": "7693f6ce815f1373de8527b0a64940ac11d7cdde5d56747fcafd8daa1973defe"
+    },
+    {
+      "model": "cfc",
+      "subject": "g",
+      "seed": 1,
+      "summary": "results/ehunam/runs/final_mlp_cfc_fixed_lr_loso_seeds123/fold_test_g/cfc_seed1_20261008_060551_summary.json",
+      "summary_sha256": "fb54206ea148f4f402b7e3f0e83426e2c0adef28661795a1cbec3f43d72b2080",
+      "checkpoint_sha256": "bc3f6f9565f51331e91f8def3cc75bace5377990ed48d7de6209ce1c28114445"
+    },
+    {
+      "model": "cfc",
+      "subject": "g",
+      "seed": 2,
+      "summary": "results/ehunam/runs/final_mlp_cfc_fixed_lr_loso_seeds123/fold_test_g/cfc_seed2_20261008_121327_summary.json",
+      "summary_sha256": "130c30eb739c8aa5b3f085c41b1a354661a94df8831492182bed8455659fd397",
+      "checkpoint_sha256": "b4b2d455cdce8475066b8671a3125a52c5739ab0d044d475f4d5fb09e958d817"
+    },
+    {
+      "model": "cfc",
+      "subject": "g",
+      "seed": 3,
+      "summary": "results/ehunam/runs/final_mlp_cfc_fixed_lr_loso_seeds123/fold_test_g/cfc_seed3_20261008_172801_summary.json",
+      "summary_sha256": "ce621d6b93ab54f6334fdd09437d89c688e3da68a00d83ebc8b615da12b61fd4",
+      "checkpoint_sha256": "2a62fe10060cb5a50cfc37e6b37ed2a1cbdfc7b63bb0579f6724ae37c6ce6565"
+    },
+    {
+      "model": "cfc_autoncp",
+      "subject": "f",
+      "seed": 1,
+      "summary": "/home/lena/Projects/lnn_har/results/ehunam/runs/final_mlp_cfc_autoncp_fixed_lr_loso_seed_major/seed_1/fold_test_f/cfc_autoncp_seed1_20261026_054915_summary.json",
+      "summary_sha256": "e30da34fffdfd159b34f0220752c53447b03f1375cd8362bbc335842b9901f60",
+      "checkpoint_sha256": "2d0000fefbb3c170dd0216309826405f263a03195d5d1d9dd77dabfe8ecf6e61"
+    },
+    {
+      "model": "cfc_autoncp",
+      "subject": "f",
+      "seed": 2,
+      "summary": "/home/lena/Projects/lnn_har/results/ehunam/runs/final_mlp_cfc_autoncp_fixed_lr_loso_seed_major/seed_2/fold_test_f/cfc_autoncp_seed2_20261028_214910_summary.json",
+      "summary_sha256": "53a18d3b13850afadeeba0f7ae0163a9a5e2f5f39cc6ffc0048364af51594dc9",
+      "checkpoint_sha256": "41d47f8c6da7ed54aaae45c9236def4b350df4ac17f588eb24011c9c9eb869f4"
+    },
+    {
+      "model": "cfc_autoncp",
+      "subject": "f",
+      "seed": 3,
+      "summary": "/home/lena/Projects/lnn_har/results/ehunam/runs/final_mlp_cfc_autoncp_fixed_lr_loso_seed_major/seed_3/fold_test_f/cfc_autoncp_seed3_20261031_165843_summary.json",
+      "summary_sha256": "1a81ad7082563fd162356cf7b02624a949c14cb91635a24cdf3198f1d2759fda",
+      "checkpoint_sha256": "b546a1d797649c65823e1140eca0d325f087859aae3495dd86d44aaa6f8b0969"
+    },
+    {
+      "model": "cfc_autoncp",
+      "subject": "g",
+      "seed": 1,
+      "summary": "/home/lena/Projects/lnn_har/results/ehunam/runs/final_mlp_cfc_autoncp_fixed_lr_loso_seed_major/seed_1/fold_test_g/cfc_autoncp_seed1_20261026_152914_summary.json",
+      "summary_sha256": "ca353742b904f96b85d2ddd2ccc9acc403d832e52370d8283ef8e806808256ca",
+      "checkpoint_sha256": "32e14d4b06771ec2dcf0f2dfc46855b81e2cb12c1db4128568cfa8e454219ee6"
+    },
+    {
+      "model": "cfc_autoncp",
+      "subject": "g",
+      "seed": 2,
+      "summary": "/home/lena/Projects/lnn_har/results/ehunam/runs/final_mlp_cfc_autoncp_fixed_lr_loso_seed_major/seed_2/fold_test_g/cfc_autoncp_seed2_20261029_102434_summary.json",
+      "summary_sha256": "829a65b2dd3721553725f93a8d5f806610d814f28b06c22cdf855d0db2b67fe0",
+      "checkpoint_sha256": "185b321eaed5546ac243a9361130906dfd6ef93f3c535bb0ecefe3d577a9d0a2"
+    },
+    {
+      "model": "cfc_autoncp",
+      "subject": "g",
+      "seed": 3,
+      "summary": "/home/lena/Projects/lnn_har/results/ehunam/runs/final_mlp_cfc_autoncp_fixed_lr_loso_seed_major/seed_3/fold_test_g/cfc_autoncp_seed3_20261101_024128_summary.json",
+      "summary_sha256": "97ea4464309901bf9ae1fd50b11fb76610ea0982268b85c593836e051acb4d44",
+      "checkpoint_sha256": "ca19a0e1888dc66f09f93856e6f5ff2f4bea4ad999fc91ef0ab58ff6b661db6e"
+    }
+  ],
+  "subjects": [
+    "f",
+    "g"
+  ],
+  "activities": [
+    "W",
+    "J"
+  ],
+  "set": "06",
+  "receivers": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "source_sha256": "da0e96d07dee8f7c1c4c3f02cc950363ca504f900c42685998ad5d207562cf96",
+  "selection": "Evaluate all receivers, select highest mean dense-CfC G W-to-J/J-to-W confusion rate, equal class/seed weight; tie lower receiver ID. Test-based exploratory receiver selection, no signal-based selection.",
+  "windows": "Same common chronological indices for all four panels, quantiles.17/.5/.83. Middle window on first PDF page, early/late on pages2/3. Not selected on individual mistakes or amplitude.",
+  "normalization": "Own fold training standardization for model input, common color limits. Additional amplitude PDF before standardization. Native cleaned timestamps, active241 subcarriers; no interpolation.",
+  "limitations": "One independent recording per person/activity/set. Three windows and four simultaneous receivers are not independent recording repetitions. Model weights and normalization differ across folds. No causal explanation of errors.",
+  "inference_source_sha256_before_layout_adjustment": "53b0231d2617fa1b6d8721af16f776c4bbb61dcf76511a872bd7222af084c8cc",
+  "layout_adjustment": "Only right plot margin/colorbar position changed after inference; inference code unchanged."
+}

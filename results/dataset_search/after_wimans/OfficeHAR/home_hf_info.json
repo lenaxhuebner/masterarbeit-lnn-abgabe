@@ -1,0 +1,145 @@
+{
+  "_id": "69c8382017242a3b2379ae04",
+  "id": "gadgadgad/HomeHAR",
+  "author": "gadgadgad",
+  "sha": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+  "lastModified": "2026-04-14T04:04:33.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "task_categories:time-series-forecasting",
+    "language:en",
+    "license:cc-by-4.0",
+    "size_categories:1M<n<10M",
+    "doi:10.57967/hf/8181",
+    "region:us",
+    "wifi-sensing",
+    "csi",
+    "human-activity-recognition",
+    "esp32",
+    "smart-home",
+    "indoor-sensing"
+  ],
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tHome HAR \u2014 WiFi CSI Human Activity Recognition (Home Environment)\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Description\n\t\n\nHome HAR is a WiFi Channel State Information (CSI) dataset for human activity recognition collected in a residential (home) environment using two ESP32-C6 microcontrollers operating as commodity 802.11n access points. It contains 7 activity classes recorded across 3 temporally separated data-collection sessions, totaling approximately 2.7 million CSI packets and ~465 minutes of\u2026 See the full description on the dataset page: https://huggingface.co/datasets/gadgadgad/HomeHAR.",
+  "downloads": 173,
+  "likes": 0,
+  "cardData": {
+    "language": [
+      "en"
+    ],
+    "license": "cc-by-4.0",
+    "task_categories": [
+      "time-series-forecasting"
+    ],
+    "tags": [
+      "wifi-sensing",
+      "csi",
+      "human-activity-recognition",
+      "esp32",
+      "smart-home",
+      "indoor-sensing"
+    ],
+    "pretty_name": "Home HAR \u2014 WiFi CSI Human Activity Recognition (Home)",
+    "size_categories": [
+      "1M<n<10M"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "data1/drink.csv"
+    },
+    {
+      "rfilename": "data1/eat.csv"
+    },
+    {
+      "rfilename": "data1/empty.csv"
+    },
+    {
+      "rfilename": "data1/sleep.csv"
+    },
+    {
+      "rfilename": "data1/smoke.csv"
+    },
+    {
+      "rfilename": "data1/watch.csv"
+    },
+    {
+      "rfilename": "data1/work.csv"
+    },
+    {
+      "rfilename": "data2/drink2.csv"
+    },
+    {
+      "rfilename": "data2/eat2.csv"
+    },
+    {
+      "rfilename": "data2/empty2.csv"
+    },
+    {
+      "rfilename": "data2/sleep2.csv"
+    },
+    {
+      "rfilename": "data2/smoke2.csv"
+    },
+    {
+      "rfilename": "data2/watch2.csv"
+    },
+    {
+      "rfilename": "data2/work2.csv"
+    },
+    {
+      "rfilename": "data3/drink_1.csv"
+    },
+    {
+      "rfilename": "data3/drink_2.csv"
+    },
+    {
+      "rfilename": "data3/eat_1.csv"
+    },
+    {
+      "rfilename": "data3/eat_2.csv"
+    },
+    {
+      "rfilename": "data3/empty_1.csv"
+    },
+    {
+      "rfilename": "data3/empty_2.csv"
+    },
+    {
+      "rfilename": "data3/sleep_1.csv"
+    },
+    {
+      "rfilename": "data3/sleep_2.csv"
+    },
+    {
+      "rfilename": "data3/smoke_1.csv"
+    },
+    {
+      "rfilename": "data3/smoke_2.csv"
+    },
+    {
+      "rfilename": "data3/watch_1.csv"
+    },
+    {
+      "rfilename": "data3/watch_2.csv"
+    },
+    {
+      "rfilename": "data3/work_1.csv"
+    },
+    {
+      "rfilename": "data3/work_2.csv"
+    },
+    {
+      "rfilename": "dataset_metadata.json"
+    }
+  ],
+  "createdAt": "2026-03-28T20:20:48.000Z",
+  "usedStorage": 2528046870
+}

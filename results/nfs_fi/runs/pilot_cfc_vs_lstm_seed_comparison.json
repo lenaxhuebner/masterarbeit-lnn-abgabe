@@ -1,0 +1,206 @@
+{
+  "selection_metric": "validation_loss",
+  "test_group_persons": [
+    36,
+    37
+  ],
+  "all_test_metrics_null": true,
+  "cfc": {
+    "best_val_loss": {
+      "mean": 0.4957819152403441,
+      "sample_std": 0.007637472831947946,
+      "min": 0.48724273921124595,
+      "max": 0.5019601273186626,
+      "range": 0.014717388107416629
+    },
+    "best_val_accuracy": {
+      "mean": 0.8224279178636025,
+      "sample_std": 0.0027886673948464965,
+      "min": 0.8193424832428982,
+      "max": 0.8247685924034471,
+      "range": 0.005426109160548975
+    },
+    "best_val_f1_macro": {
+      "mean": 0.8224494152899875,
+      "sample_std": 0.0013683259741200172,
+      "min": 0.8214421905876342,
+      "max": 0.8240072760799482,
+      "range": 0.0025650854923139343
+    },
+    "max_val_f1_macro": {
+      "mean": 0.8236898988461139,
+      "sample_std": 0.0008216146603235973,
+      "min": 0.8227569335224301,
+      "max": 0.8243054869359634,
+      "range": 0.0015485534135333268
+    },
+    "best_epoch": {
+      "mean": 27.666666666666668,
+      "sample_std": 0.5773502691896257,
+      "min": 27.0,
+      "max": 28.0,
+      "range": 1.0
+    },
+    "training_elapsed_seconds": {
+      "mean": 3742.1414203449967,
+      "sample_std": 33.13602171845077,
+      "min": 3715.878564930993,
+      "max": 3779.370415448999,
+      "range": 63.49185051800623
+    }
+  },
+  "lstm": {
+    "best_val_loss": {
+      "mean": 0.4634342224074876,
+      "sample_std": 0.005253763878537407,
+      "min": 0.45786574135715497,
+      "max": 0.4683031808957101,
+      "range": 0.010437439538555138
+    },
+    "best_val_accuracy": {
+      "mean": 0.836312373656772,
+      "sample_std": 0.0051077574065667,
+      "min": 0.8311522502393872,
+      "max": 0.8413661027768912,
+      "range": 0.010213852537503953
+    },
+    "best_val_f1_macro": {
+      "mean": 0.836215995204203,
+      "sample_std": 0.0057324585773501045,
+      "min": 0.8303099858780975,
+      "max": 0.8417575074915444,
+      "range": 0.011447521613446976
+    },
+    "max_val_f1_macro": {
+      "mean": 0.8421927538992201,
+      "sample_std": 0.001172441387703651,
+      "min": 0.8413001792688615,
+      "max": 0.8435205749372544,
+      "range": 0.0022203956683929382
+    },
+    "best_epoch": {
+      "mean": 21.333333333333332,
+      "sample_std": 2.516611478423583,
+      "min": 19.0,
+      "max": 24.0,
+      "range": 5.0
+    },
+    "training_elapsed_seconds": {
+      "mean": 424.6694479673333,
+      "sample_std": 32.581179087175634,
+      "min": 395.12760568299973,
+      "max": 459.61443405799974,
+      "range": 64.48682837500002
+    }
+  },
+  "cfc_minus_lstm": {
+    "selected_val_loss_mean": 0.03234769283285649,
+    "selected_val_accuracy_mean": -0.013884455793169548,
+    "selected_val_f1_macro_mean": -0.013766579914215482,
+    "max_val_f1_macro_mean": -0.018502855053106226
+  },
+  "runs": [
+    {
+      "model": "cfc",
+      "seed": 1,
+      "epochs_completed": 30,
+      "best_epoch": 28,
+      "best_val_loss": 0.48724273921124595,
+      "best_val_accuracy": 0.8193424832428982,
+      "best_val_f1_macro": 0.8218987792023802,
+      "best_f1_epoch": 27,
+      "max_val_f1_macro": 0.8243054869359634,
+      "training_elapsed_seconds": 3779.370415448999,
+      "trainable_parameters": 56354,
+      "test_loss": null,
+      "test_accuracy": null,
+      "test_f1_macro": null,
+      "summary_path": "results/nfs_fi/runs/pilot_mlp_cfc_group36_37/cfc_seed1_20261009_105117_summary.json"
+    },
+    {
+      "model": "cfc",
+      "seed": 2,
+      "epochs_completed": 30,
+      "best_epoch": 28,
+      "best_val_loss": 0.5019601273186626,
+      "best_val_accuracy": 0.8247685924034471,
+      "best_val_f1_macro": 0.8240072760799482,
+      "best_f1_epoch": 28,
+      "max_val_f1_macro": 0.8240072760799482,
+      "training_elapsed_seconds": 3715.878564930993,
+      "trainable_parameters": 56354,
+      "test_loss": null,
+      "test_accuracy": null,
+      "test_f1_macro": null,
+      "summary_path": "results/nfs_fi/runs/pilot_mlp_cfc_group36_37_seeds23/cfc_seed2_20261009_115544_summary.json"
+    },
+    {
+      "model": "cfc",
+      "seed": 3,
+      "epochs_completed": 30,
+      "best_epoch": 27,
+      "best_val_loss": 0.49814287919112377,
+      "best_val_accuracy": 0.8231726779444621,
+      "best_val_f1_macro": 0.8214421905876342,
+      "best_f1_epoch": 30,
+      "max_val_f1_macro": 0.8227569335224301,
+      "training_elapsed_seconds": 3731.1752806549976,
+      "trainable_parameters": 56354,
+      "test_loss": null,
+      "test_accuracy": null,
+      "test_f1_macro": null,
+      "summary_path": "results/nfs_fi/runs/pilot_mlp_cfc_group36_37_seeds23/cfc_seed3_20261009_125856_summary.json"
+    },
+    {
+      "model": "lstm",
+      "seed": 1,
+      "epochs_completed": 30,
+      "best_epoch": 24,
+      "best_val_loss": 0.4641337449695978,
+      "best_val_accuracy": 0.8413661027768912,
+      "best_val_f1_macro": 0.8417575074915444,
+      "best_f1_epoch": 24,
+      "max_val_f1_macro": 0.8417575074915444,
+      "training_elapsed_seconds": 459.61443405799974,
+      "trainable_parameters": 50278,
+      "test_loss": null,
+      "test_accuracy": null,
+      "test_f1_macro": null,
+      "summary_path": "results/nfs_fi/runs/pilot_mlp_lstm_group36_37/lstm_seed1_20261009_101640_summary.json"
+    },
+    {
+      "model": "lstm",
+      "seed": 2,
+      "epochs_completed": 26,
+      "best_epoch": 19,
+      "best_val_loss": 0.45786574135715497,
+      "best_val_accuracy": 0.8364187679540377,
+      "best_val_f1_macro": 0.8365804922429672,
+      "best_f1_epoch": 21,
+      "max_val_f1_macro": 0.8435205749372544,
+      "training_elapsed_seconds": 395.12760568299973,
+      "trainable_parameters": 50278,
+      "test_loss": null,
+      "test_accuracy": null,
+      "test_f1_macro": null,
+      "summary_path": "results/nfs_fi/runs/pilot_mlp_lstm_group36_37_seeds23/lstm_seed2_20261009_102652_summary.json"
+    },
+    {
+      "model": "lstm",
+      "seed": 3,
+      "epochs_completed": 28,
+      "best_epoch": 21,
+      "best_val_loss": 0.4683031808957101,
+      "best_val_accuracy": 0.8311522502393872,
+      "best_val_f1_macro": 0.8303099858780975,
+      "best_f1_epoch": 20,
+      "max_val_f1_macro": 0.8413001792688615,
+      "training_elapsed_seconds": 419.26630416100056,
+      "trainable_parameters": 50278,
+      "test_loss": null,
+      "test_accuracy": null,
+      "test_f1_macro": null,
+      "summary_path": "results/nfs_fi/runs/pilot_mlp_lstm_group36_37_seeds23/lstm_seed3_20261009_103343_summary.json"
+    }
+  ]
+}

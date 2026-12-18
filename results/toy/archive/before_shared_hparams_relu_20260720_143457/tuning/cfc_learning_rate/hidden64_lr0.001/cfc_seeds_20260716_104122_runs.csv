@@ -1,0 +1,4 @@
+run_id,seed,best_epoch,best_val_accuracy,best_val_loss,test_accuracy,test_loss,checkpoint_path
+cfc_seed1_20260716_104122,1,10,0.8777777777777778,0.3188316133287218,0.9222222222222223,0.21990306774775187,results\tuning\cfc_learning_rate\hidden64_lr0.001\cfc_seed1_20260716_104122_best_model.pt
+cfc_seed2_20260716_104200,2,20,0.9777777777777777,0.2083114508125517,0.9666666666666667,0.17561270429028406,results\tuning\cfc_learning_rate\hidden64_lr0.001\cfc_seed2_20260716_104200_best_model.pt
+cfc_seed3_20260716_104238,3,20,0.8333333333333334,0.5870772547192044,0.8,0.6248839537302653,results\tuning\cfc_learning_rate\hidden64_lr0.001\cfc_seed3_20260716_104238_best_model.pt

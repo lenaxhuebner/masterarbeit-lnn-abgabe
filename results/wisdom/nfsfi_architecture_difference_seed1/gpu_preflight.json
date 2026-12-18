@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "gpu": "NVIDIA GeForce RTX 3070 Ti",
+  "training_windows_per_case": 8,
+  "models": {
+    "gru64": {
+      "finite_forward_and_gradients": true,
+      "seconds_one_batch": 0.26510066199989524,
+      "peak_allocated_bytes": 31044608
+    },
+    "gru98": {
+      "finite_forward_and_gradients": true,
+      "seconds_one_batch": 0.00696619700465817,
+      "peak_allocated_bytes": 32643072
+    },
+    "cfc_real": {
+      "finite_forward_and_gradients": true,
+      "seconds_one_batch": 0.027670453004247975,
+      "peak_allocated_bytes": 21974528
+    },
+    "cfc_constant": {
+      "finite_forward_and_gradients": true,
+      "seconds_one_batch": 0.024527166002371814,
+      "peak_allocated_bytes": 21974528
+    }
+  },
+  "optimizer_steps": 0
+}

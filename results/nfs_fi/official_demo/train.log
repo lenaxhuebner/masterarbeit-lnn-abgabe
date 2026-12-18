@@ -1,0 +1,219 @@
+['Domain1_for_py_dataset.mat', 'Domain2_for_py_dataset.mat', 'Domain3_for_py_dataset.mat', 'Domain4_for_py_dataset.mat', 'Domain5_for_py_dataset.mat']
+/home/lena/Projects/lnn_har/data/raw/nfs_fi/official_processed_demo/Domain1_for_py_dataset.mat
+/home/lena/Projects/lnn_har/data/raw/nfs_fi/official_processed_demo/Domain2_for_py_dataset.mat
+/home/lena/Projects/lnn_har/data/raw/nfs_fi/official_processed_demo/Domain3_for_py_dataset.mat
+/home/lena/Projects/lnn_har/data/raw/nfs_fi/official_processed_demo/Domain4_for_py_dataset.mat
+/home/lena/Projects/lnn_har/data/raw/nfs_fi/official_processed_demo/Domain5_for_py_dataset.mat
+(6610,)
+(6610,)
+(6610,)
+2
+3
+4
+5
+FT_size: 300, per_class_FT_size: [30, 30, 30, 30, 30, 30, 30, 30, 30, 30], pure_test_size: 1057
+/home/lena/Projects/lnn_har/data/processed/wimans/env/lib/python3.9/site-packages/torch/nn/modules/rnn.py:71: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.1 and num_layers=1
+  warnings.warn("dropout option adds dropout after all but last "
+Epoch [1/50], Loss: 1.5955, Training accuracy: 25.7537%
+FT Epoch [1/50] Test accuracy of target domain: 20.52980132450331%
+FT Epoch [1/50] Test accuracy of source domain: 44.01473296500921%
+Epoch [2/50], Loss: 0.8713, Training accuracy: 55.7537%
+FT Epoch [2/50] Test accuracy of target domain: 27.436140018921474%
+FT Epoch [2/50] Test accuracy of source domain: 65.93001841620627%
+Epoch [3/50], Loss: 0.7206, Training accuracy: 73.9278%
+FT Epoch [3/50] Test accuracy of target domain: 27.62535477767266%
+FT Epoch [3/50] Test accuracy of source domain: 80.47882136279927%
+Epoch [4/50], Loss: 0.4563, Training accuracy: 80.9554%
+FT Epoch [4/50] Test accuracy of target domain: 26.584673604541155%
+FT Epoch [4/50] Test accuracy of source domain: 85.6353591160221%
+Epoch [5/50], Loss: 0.1970, Training accuracy: 85.3928%
+FT Epoch [5/50] Test accuracy of target domain: 27.1523178807947%
+FT Epoch [5/50] Test accuracy of source domain: 90.42357274401473%
+Epoch [6/50], Loss: 0.1735, Training accuracy: 88.2166%
+FT Epoch [6/50] Test accuracy of target domain: 31.788079470198674%
+FT Epoch [6/50] Test accuracy of source domain: 89.68692449355433%
+Epoch [7/50], Loss: 0.1810, Training accuracy: 91.1040%
+FT Epoch [7/50] Test accuracy of target domain: 21.570482497634817%
+FT Epoch [7/50] Test accuracy of source domain: 90.79189686924494%
+Epoch [8/50], Loss: 0.4241, Training accuracy: 91.4225%
+FT Epoch [8/50] Test accuracy of target domain: 20.245979186376537%
+FT Epoch [8/50] Test accuracy of source domain: 90.79189686924494%
+Epoch [9/50], Loss: 0.1932, Training accuracy: 92.5478%
+FT Epoch [9/50] Test accuracy of target domain: 33.39640491958373%
+FT Epoch [9/50] Test accuracy of source domain: 93.92265193370166%
+Epoch [10/50], Loss: 0.0903, Training accuracy: 94.2038%
+FT Epoch [10/50] Test accuracy of target domain: 28.38221381267739%
+FT Epoch [10/50] Test accuracy of source domain: 90.97605893186004%
+Epoch [11/50], Loss: 0.0848, Training accuracy: 94.7134%
+FT Epoch [11/50] Test accuracy of target domain: 25.922421948912014%
+FT Epoch [11/50] Test accuracy of source domain: 92.81767955801105%
+Epoch [12/50], Loss: 0.0892, Training accuracy: 95.4565%
+FT Epoch [12/50] Test accuracy of target domain: 29.23368022705771%
+FT Epoch [12/50] Test accuracy of source domain: 94.65930018416206%
+Epoch [13/50], Loss: 0.3463, Training accuracy: 95.7749%
+FT Epoch [13/50] Test accuracy of target domain: 30.558183538315987%
+FT Epoch [13/50] Test accuracy of source domain: 91.34438305709024%
+Epoch [14/50], Loss: 0.1297, Training accuracy: 96.2208%
+FT Epoch [14/50] Test accuracy of target domain: 29.517502365184484%
+FT Epoch [14/50] Test accuracy of source domain: 93.37016574585635%
+Epoch [15/50], Loss: 0.0568, Training accuracy: 96.8365%
+FT Epoch [15/50] Test accuracy of target domain: 28.571428571428573%
+FT Epoch [15/50] Test accuracy of source domain: 95.76427255985267%
+Epoch [16/50], Loss: 0.0234, Training accuracy: 97.4522%
+FT Epoch [16/50] Test accuracy of target domain: 36.04541154210028%
+FT Epoch [16/50] Test accuracy of source domain: 95.58011049723757%
+Epoch [17/50], Loss: 0.0709, Training accuracy: 97.1550%
+FT Epoch [17/50] Test accuracy of target domain: 28.949858088930938%
+FT Epoch [17/50] Test accuracy of source domain: 93.55432780847146%
+Epoch [18/50], Loss: 0.0524, Training accuracy: 96.1359%
+FT Epoch [18/50] Test accuracy of target domain: 28.38221381267739%
+FT Epoch [18/50] Test accuracy of source domain: 95.39594843462247%
+Epoch [19/50], Loss: 0.0371, Training accuracy: 97.9830%
+FT Epoch [19/50] Test accuracy of target domain: 31.31504257332072%
+FT Epoch [19/50] Test accuracy of source domain: 93.92265193370166%
+Epoch [20/50], Loss: 0.1456, Training accuracy: 97.4522%
+FT Epoch [20/50] Test accuracy of target domain: 24.597918637653738%
+FT Epoch [20/50] Test accuracy of source domain: 95.76427255985267%
+Epoch [21/50], Loss: 0.0514, Training accuracy: 97.7919%
+FT Epoch [21/50] Test accuracy of target domain: 33.58561967833491%
+FT Epoch [21/50] Test accuracy of source domain: 95.58011049723757%
+Epoch [22/50], Loss: 0.0235, Training accuracy: 98.1953%
+FT Epoch [22/50] Test accuracy of target domain: 32.07190160832545%
+FT Epoch [22/50] Test accuracy of source domain: 95.58011049723757%
+Epoch [23/50], Loss: 0.0138, Training accuracy: 98.3227%
+FT Epoch [23/50] Test accuracy of target domain: 35.28855250709555%
+FT Epoch [23/50] Test accuracy of source domain: 93.92265193370166%
+Epoch [24/50], Loss: 0.0460, Training accuracy: 98.0255%
+FT Epoch [24/50] Test accuracy of target domain: 33.207190160832546%
+FT Epoch [24/50] Test accuracy of source domain: 96.13259668508287%
+Epoch [25/50], Loss: 0.0283, Training accuracy: 97.7495%
+FT Epoch [25/50] Test accuracy of target domain: 31.693472090823086%
+FT Epoch [25/50] Test accuracy of source domain: 96.68508287292818%
+Epoch [26/50], Loss: 0.1504, Training accuracy: 98.8110%
+FT Epoch [26/50] Test accuracy of target domain: 39.26206244087039%
+FT Epoch [26/50] Test accuracy of source domain: 96.50092081031308%
+Epoch [27/50], Loss: 0.1863, Training accuracy: 97.8556%
+FT Epoch [27/50] Test accuracy of target domain: 34.34247871333964%
+FT Epoch [27/50] Test accuracy of source domain: 94.84346224677716%
+Epoch [28/50], Loss: 0.1015, Training accuracy: 98.1316%
+FT Epoch [28/50] Test accuracy of target domain: 31.882686849574267%
+FT Epoch [28/50] Test accuracy of source domain: 96.13259668508287%
+Epoch [29/50], Loss: 0.0044, Training accuracy: 99.0658%
+FT Epoch [29/50] Test accuracy of target domain: 32.07190160832545%
+FT Epoch [29/50] Test accuracy of source domain: 96.86924493554328%
+Epoch [30/50], Loss: 0.0235, Training accuracy: 98.5987%
+FT Epoch [30/50] Test accuracy of target domain: 30.085146641438033%
+FT Epoch [30/50] Test accuracy of source domain: 96.50092081031308%
+Epoch [31/50], Loss: 0.0383, Training accuracy: 98.2378%
+FT Epoch [31/50] Test accuracy of target domain: 31.5042573320719%
+FT Epoch [31/50] Test accuracy of source domain: 97.23756906077348%
+Epoch [32/50], Loss: 0.0181, Training accuracy: 99.4480%
+FT Epoch [32/50] Test accuracy of target domain: 31.22043519394513%
+FT Epoch [32/50] Test accuracy of source domain: 97.05340699815838%
+Epoch [33/50], Loss: 0.1240, Training accuracy: 98.9809%
+FT Epoch [33/50] Test accuracy of target domain: 23.935666982024596%
+FT Epoch [33/50] Test accuracy of source domain: 95.39594843462247%
+Epoch [34/50], Loss: 0.0084, Training accuracy: 99.0021%
+FT Epoch [34/50] Test accuracy of target domain: 30.65279091769158%
+FT Epoch [34/50] Test accuracy of source domain: 97.23756906077348%
+Epoch [35/50], Loss: 0.0298, Training accuracy: 99.4904%
+FT Epoch [35/50] Test accuracy of target domain: 33.49101229895932%
+FT Epoch [35/50] Test accuracy of source domain: 96.50092081031308%
+Epoch [36/50], Loss: 0.0082, Training accuracy: 98.9809%
+FT Epoch [36/50] Test accuracy of target domain: 30.842005676442763%
+FT Epoch [36/50] Test accuracy of source domain: 95.02762430939227%
+Epoch [37/50], Loss: 0.0338, Training accuracy: 98.5987%
+FT Epoch [37/50] Test accuracy of target domain: 32.73415326395459%
+FT Epoch [37/50] Test accuracy of source domain: 97.23756906077348%
+Epoch [38/50], Loss: 0.0218, Training accuracy: 99.0658%
+FT Epoch [38/50] Test accuracy of target domain: 32.26111636707663%
+FT Epoch [38/50] Test accuracy of source domain: 96.68508287292818%
+Epoch [39/50], Loss: 0.0569, Training accuracy: 98.7049%
+FT Epoch [39/50] Test accuracy of target domain: 42.28949858088931%
+FT Epoch [39/50] Test accuracy of source domain: 96.50092081031308%
+Epoch [40/50], Loss: 0.0022, Training accuracy: 99.5966%
+FT Epoch [40/50] Test accuracy of target domain: 34.91012298959319%
+FT Epoch [40/50] Test accuracy of source domain: 96.50092081031308%
+Epoch [41/50], Loss: 0.0033, Training accuracy: 99.7240%
+FT Epoch [41/50] Test accuracy of target domain: 33.964049195837276%
+FT Epoch [41/50] Test accuracy of source domain: 97.23756906077348%
+Epoch [42/50], Loss: 0.0022, Training accuracy: 99.8938%
+FT Epoch [42/50] Test accuracy of target domain: 34.91012298959319%
+FT Epoch [42/50] Test accuracy of source domain: 97.97421731123389%
+Epoch [43/50], Loss: 0.0039, Training accuracy: 99.9575%
+FT Epoch [43/50] Test accuracy of target domain: 35.00473036896878%
+FT Epoch [43/50] Test accuracy of source domain: 97.97421731123389%
+Epoch [44/50], Loss: 0.0006, Training accuracy: 99.8938%
+FT Epoch [44/50] Test accuracy of target domain: 35.572374645222325%
+FT Epoch [44/50] Test accuracy of source domain: 97.79005524861878%
+Epoch [45/50], Loss: 0.0417, Training accuracy: 99.7877%
+FT Epoch [45/50] Test accuracy of target domain: 31.5042573320719%
+FT Epoch [45/50] Test accuracy of source domain: 95.58011049723757%
+Epoch [46/50], Loss: 0.1263, Training accuracy: 97.9193%
+FT Epoch [46/50] Test accuracy of target domain: 23.178807947019866%
+FT Epoch [46/50] Test accuracy of source domain: 90.97605893186004%
+Epoch [47/50], Loss: 0.0179, Training accuracy: 97.5159%
+FT Epoch [47/50] Test accuracy of target domain: 22.04351939451277%
+FT Epoch [47/50] Test accuracy of source domain: 94.47513812154696%
+Epoch [48/50], Loss: 0.1364, Training accuracy: 97.0488%
+FT Epoch [48/50] Test accuracy of target domain: 35.66698202459792%
+FT Epoch [48/50] Test accuracy of source domain: 95.39594843462247%
+Epoch [49/50], Loss: 0.0033, Training accuracy: 98.4289%
+FT Epoch [49/50] Test accuracy of target domain: 36.14001892147588%
+FT Epoch [49/50] Test accuracy of source domain: 96.86924493554328%
+Epoch [50/50], Loss: 0.0072, Training accuracy: 99.3631%
+FT Epoch [50/50] Test accuracy of target domain: 37.55912961210974%
+FT Epoch [50/50] Test accuracy of source domain: 96.86924493554328%
+/home/lena/Projects/lnn_har/results/nfs_fi/official_demo/main_demo_adapted.py:213: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  batch_src_seq = torch.tensor(batch_src_seq,dtype=torch.float32).to(DEVICE)
+/home/lena/Projects/lnn_har/results/nfs_fi/official_demo/main_demo_adapted.py:214: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  batch_src_label = torch.tensor(batch_src_label,dtype=torch.float32).to(DEVICE)
+FT Epoch [1/200], Loss: 3.9380
+FT Epoch [1/200] Test accuracy of FT_target domain: 49.290444654683064%
+FT Epoch [1/200] Test accuracy of FT_source domain: 76.79558011049724%
+FT Epoch [2/200], Loss: 1.4719
+FT Epoch [2/200] Test accuracy of FT_target domain: 66.60359508041627%
+FT Epoch [2/200] Test accuracy of FT_source domain: 82.13627992633518%
+FT Epoch [3/200], Loss: 0.9574
+FT Epoch [3/200] Test accuracy of FT_target domain: 70.38789025543993%
+FT Epoch [3/200] Test accuracy of FT_source domain: 88.95027624309392%
+FT Epoch [4/200], Loss: 0.7197
+FT Epoch [4/200] Test accuracy of FT_target domain: 82.02459791863765%
+FT Epoch [4/200] Test accuracy of FT_source domain: 92.26519337016575%
+FT Epoch [5/200], Loss: 0.4071
+FT Epoch [5/200] Test accuracy of FT_target domain: 82.78145695364239%
+FT Epoch [5/200] Test accuracy of FT_source domain: 91.71270718232044%
+FT Epoch [6/200], Loss: 0.4000
+FT Epoch [6/200] Test accuracy of FT_target domain: 85.24124881740775%
+FT Epoch [6/200] Test accuracy of FT_source domain: 93.37016574585635%
+FT Epoch [7/200], Loss: 0.3588
+FT Epoch [7/200] Test accuracy of FT_target domain: 88.55250709555345%
+FT Epoch [7/200] Test accuracy of FT_source domain: 95.21178637200737%
+FT Epoch [8/200], Loss: 0.1864
+FT Epoch [8/200] Test accuracy of FT_target domain: 87.60643330179754%
+FT Epoch [8/200] Test accuracy of FT_source domain: 94.47513812154696%
+FT Epoch [9/200], Loss: 0.0711
+FT Epoch [9/200] Test accuracy of FT_target domain: 88.93093661305582%
+FT Epoch [9/200] Test accuracy of FT_source domain: 94.47513812154696%
+FT Epoch [10/200], Loss: 0.1342
+FT Epoch [10/200] Test accuracy of FT_target domain: 88.74172185430463%
+FT Epoch [10/200] Test accuracy of FT_source domain: 94.84346224677716%
+FT Epoch [11/200], Loss: 0.1159
+FT Epoch [11/200] Test accuracy of FT_target domain: 88.74172185430463%
+FT Epoch [11/200] Test accuracy of FT_source domain: 94.47513812154696%
+FT Epoch [12/200], Loss: 0.0743
+FT Epoch [12/200] Test accuracy of FT_target domain: 89.87701040681173%
+FT Epoch [12/200] Test accuracy of FT_source domain: 94.47513812154696%
+FT Epoch [13/200], Loss: 0.1375
+FT Epoch [13/200] Test accuracy of FT_target domain: 89.78240302743615%
+FT Epoch [13/200] Test accuracy of FT_source domain: 95.02762430939227%
+FT Epoch [14/200], Loss: 0.0587
+FT Epoch [14/200] Test accuracy of FT_target domain: 88.17407757805108%
+FT Epoch [14/200] Test accuracy of FT_source domain: 94.65930018416206%
+FT Epoch [15/200], Loss: 0.0826
+FT Epoch [15/200] Test accuracy of FT_target domain: 90.91769157994324%
+FT Epoch [15/200] Test accuracy of FT_source domain: 93.55432780847146%
+Early Stopping at Epoch: 14
+FT Epoch [200/200] Test accuracy of FT_target domain: 90.91769157994324%
+FT Epoch [200/200] Test accuracy of FT_source domain: 93.55432780847146%
+FINAL_RESULTS {"target": {"samples": 1057, "accuracy": 0.37559129612109743, "macro_f1": 0.3207141284784873, "confusion_counts": [[2, 28, 7, 3, 10, 13, 0, 0, 0, 7], [10, 11, 9, 0, 3, 51, 0, 0, 1, 0], [26, 27, 19, 6, 2, 0, 4, 1, 0, 0], [0, 0, 19, 9, 3, 58, 0, 6, 0, 0], [0, 23, 19, 0, 17, 54, 0, 0, 0, 0], [5, 18, 3, 7, 1, 102, 3, 0, 0, 0], [4, 2, 1, 2, 0, 2, 77, 19, 7, 9], [0, 0, 1, 0, 0, 0, 33, 77, 4, 18], [0, 3, 0, 5, 0, 0, 12, 36, 27, 19], [0, 0, 0, 0, 0, 12, 0, 41, 3, 56]]}, "source": {"samples": 543, "accuracy": 0.9686924493554327, "macro_f1": 0.9712176212900763, "confusion_counts": [[43, 2, 0, 0, 0, 0, 0, 0, 0, 0], [0, 45, 0, 0, 0, 0, 0, 0, 0, 0], [0, 0, 45, 0, 0, 0, 0, 0, 0, 0], [0, 0, 0, 48, 0, 0, 0, 0, 0, 0], [0, 0, 0, 0, 43, 0, 0, 0, 0, 0], [0, 0, 0, 0, 0, 73, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 55, 2, 3, 0], [0, 0, 0, 0, 0, 0, 0, 57, 1, 1], [0, 0, 0, 0, 0, 0, 4, 4, 58, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 59]]}, "FT_target": {"samples": 1057, "accuracy": 0.9091769157994324, "macro_f1": 0.907549264550678, "confusion_counts": [[62, 3, 0, 4, 1, 0, 0, 0, 0, 0], [0, 79, 0, 3, 0, 1, 0, 0, 0, 2], [1, 0, 72, 9, 0, 1, 2, 0, 0, 0], [0, 0, 2, 89, 0, 3, 0, 1, 0, 0], [0, 3, 0, 0, 110, 0, 0, 0, 0, 0], [1, 2, 0, 1, 0, 135, 0, 0, 0, 0], [0, 0, 0, 1, 0, 0, 100, 12, 10, 0], [0, 0, 0, 0, 0, 0, 1, 128, 3, 1], [0, 0, 0, 1, 0, 0, 5, 21, 74, 1], [0, 0, 0, 0, 0, 0, 0, 0, 0, 112]]}, "FT_source": {"samples": 543, "accuracy": 0.9355432780847146, "macro_f1": 0.9364115272173971, "confusion_counts": [[40, 1, 0, 4, 0, 0, 0, 0, 0, 0], [1, 44, 0, 0, 0, 0, 0, 0, 0, 0], [0, 1, 39, 4, 0, 1, 0, 0, 0, 0], [0, 0, 0, 48, 0, 0, 0, 0, 0, 0], [0, 0, 0, 1, 42, 0, 0, 0, 0, 0], [0, 1, 0, 1, 0, 71, 0, 0, 0, 0], [0, 0, 0, 0, 0, 0, 56, 4, 0, 0], [0, 0, 0, 0, 0, 0, 1, 55, 3, 0], [0, 0, 0, 0, 0, 0, 7, 5, 54, 0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 59]]}, "seconds": 121.97291866794694, "note": "Final outputs of original demo; stopping used target test accuracy. No independent validation. No WiAnchor main-result reproduction."}

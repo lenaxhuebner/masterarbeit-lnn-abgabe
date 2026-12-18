@@ -1,0 +1,29 @@
+{
+  "test_subject": "f",
+  "head": "linear",
+  "selection": "validation only; test reported without changing configuration",
+  "variants": {
+    "attention": {
+      "test_macro_f1_mean": 0.4881012369217746,
+      "test_macro_f1_std": 0.055107718508293844,
+      "test_accuracy_mean": 0.49743050689091334,
+      "validation_macro_f1_mean": 0.38021197421448233,
+      "seeds": [
+        1,
+        2,
+        3
+      ]
+    },
+    "last_attention": {
+      "test_macro_f1_mean": 0.5310313272240194,
+      "test_macro_f1_std": 0.06611510953700793,
+      "test_accuracy_mean": 0.5364400840925017,
+      "validation_macro_f1_mean": 0.4471890376195741,
+      "seeds": [
+        1,
+        2,
+        3
+      ]
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "evaluation_split": "validation",
+  "epochs": 31,
+  "seconds": 117.02574003100744,
+  "early_stopping_best_epoch": 21,
+  "validation_loss": 0.38721514551630826,
+  "validation_accuracy_sample_weighted": 0.8695970695970696,
+  "validation_macro_f1": 0.8686110227448257,
+  "confusion_matrix": [
+    [
+      180,
+      13,
+      1,
+      1,
+      2,
+      6
+    ],
+    [
+      0,
+      197,
+      1,
+      4,
+      2,
+      3
+    ],
+    [
+      1,
+      1,
+      247,
+      1,
+      4,
+      0
+    ],
+    [
+      3,
+      4,
+      5,
+      183,
+      19,
+      18
+    ],
+    [
+      5,
+      5,
+      2,
+      17,
+      160,
+      34
+    ],
+    [
+      1,
+      1,
+      1,
+      12,
+      11,
+      220
+    ]
+  ],
+  "parameters": 43078,
+  "peak_gpu_allocated_bytes": 62417920,
+  "test_evaluated": false
+}

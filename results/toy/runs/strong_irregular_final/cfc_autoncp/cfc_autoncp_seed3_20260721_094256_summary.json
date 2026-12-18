@@ -1,0 +1,29 @@
+{
+  "run_id": "cfc_autoncp_seed3_20260721_094256",
+  "model_name": "cfc_autoncp",
+  "dataset_path": "data/generated/toy_dataset_strong_irregular.npz",
+  "dataset_variant": "irregular",
+  "device": "cpu",
+  "seed": 3,
+  "batch_size": 32,
+  "epochs": 20,
+  "learning_rate": 0.0007,
+  "hidden_size": 64,
+  "num_layers": 1,
+  "activation": "autoncp_wiring",
+  "wiring_sparsity_level": 0.2,
+  "n_samples": 600,
+  "split_sizes": {
+    "train": 420,
+    "val": 90,
+    "test": 90
+  },
+  "best_epoch": 17,
+  "best_val_loss": 0.7306345833672417,
+  "best_val_accuracy": 0.9555555555555556,
+  "best_val_f1_macro": 0.9526143790849674,
+  "test_loss": 0.7268749713897705,
+  "test_accuracy": 0.9444444444444444,
+  "test_f1_macro": 0.9441441441441442,
+  "checkpoint_path": "results\\runs\\strong_irregular_final\\cfc_autoncp\\cfc_autoncp_seed3_20260721_094256_best_model.pt"
+}

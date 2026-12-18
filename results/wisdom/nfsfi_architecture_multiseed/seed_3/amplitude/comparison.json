@@ -1,0 +1,261 @@
+{
+  "completed": 4,
+  "planned": 4,
+  "seed": 3,
+  "rows": [
+    {
+      "case": "gru64",
+      "evaluation_split": "validation",
+      "epochs": 33,
+      "seconds": 122.29928757599555,
+      "early_stopping_best_epoch": 23,
+      "validation_loss": 0.24570953173515125,
+      "validation_accuracy_sample_weighted": 0.9157509157509157,
+      "validation_macro_f1": 0.916253613329248,
+      "confusion_matrix": [
+        [
+          198,
+          0,
+          2,
+          0,
+          3,
+          0
+        ],
+        [
+          0,
+          201,
+          3,
+          2,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          248,
+          2,
+          4,
+          0
+        ],
+        [
+          6,
+          9,
+          12,
+          188,
+          11,
+          6
+        ],
+        [
+          3,
+          0,
+          1,
+          0,
+          206,
+          13
+        ],
+        [
+          5,
+          0,
+          4,
+          7,
+          21,
+          209
+        ]
+      ],
+      "parameters": 43078,
+      "peak_gpu_allocated_bytes": 62417920,
+      "test_evaluated": false
+    },
+    {
+      "case": "gru98",
+      "evaluation_split": "validation",
+      "epochs": 33,
+      "seconds": 121.5410781380051,
+      "early_stopping_best_epoch": 23,
+      "validation_loss": 0.23194558699052412,
+      "validation_accuracy_sample_weighted": 0.9186813186813186,
+      "validation_macro_f1": 0.919022825618187,
+      "confusion_matrix": [
+        [
+          195,
+          0,
+          1,
+          0,
+          6,
+          1
+        ],
+        [
+          0,
+          204,
+          1,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          245,
+          8,
+          0,
+          1
+        ],
+        [
+          9,
+          6,
+          9,
+          192,
+          9,
+          7
+        ],
+        [
+          3,
+          0,
+          1,
+          1,
+          199,
+          19
+        ],
+        [
+          4,
+          3,
+          1,
+          8,
+          11,
+          219
+        ]
+      ],
+      "parameters": 67422,
+      "peak_gpu_allocated_bytes": 75246080,
+      "test_evaluated": false
+    },
+    {
+      "case": "cfc_real",
+      "evaluation_split": "validation",
+      "epochs": 45,
+      "seconds": 1418.3445778909954,
+      "early_stopping_best_epoch": 35,
+      "validation_loss": 0.23099848848559482,
+      "validation_accuracy_sample_weighted": 0.9201465201465201,
+      "validation_macro_f1": 0.9199839168011712,
+      "confusion_matrix": [
+        [
+          198,
+          2,
+          0,
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          204,
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          250,
+          0,
+          1,
+          2
+        ],
+        [
+          5,
+          9,
+          11,
+          188,
+          11,
+          8
+        ],
+        [
+          5,
+          0,
+          2,
+          1,
+          206,
+          9
+        ],
+        [
+          4,
+          1,
+          2,
+          14,
+          15,
+          210
+        ]
+      ],
+      "parameters": 67654,
+      "peak_gpu_allocated_bytes": 26474496,
+      "test_evaluated": false
+    },
+    {
+      "case": "cfc_constant",
+      "evaluation_split": "validation",
+      "epochs": 47,
+      "seconds": 1428.1391566029924,
+      "early_stopping_best_epoch": 37,
+      "validation_loss": 0.22755487323243975,
+      "validation_accuracy_sample_weighted": 0.9296703296703297,
+      "validation_macro_f1": 0.9300875003015117,
+      "confusion_matrix": [
+        [
+          202,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          204,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          248,
+          0,
+          0,
+          4
+        ],
+        [
+          6,
+          4,
+          3,
+          202,
+          9,
+          8
+        ],
+        [
+          2,
+          0,
+          2,
+          1,
+          206,
+          12
+        ],
+        [
+          4,
+          8,
+          1,
+          15,
+          11,
+          207
+        ]
+      ],
+      "parameters": 67654,
+      "peak_gpu_allocated_bytes": 26474496,
+      "test_evaluated": false
+    }
+  ],
+  "scope": "Validation only; NFS-Fi architecture, unchanged WISDOM training budget",
+  "representation": "Original clipped amplitudes, no extra z-score or differences"
+}

@@ -1,0 +1,72 @@
+{
+  "_id": "69c882dde047ead239c9f0c8",
+  "id": "gadgadgad/OfficeHAR",
+  "author": "gadgadgad",
+  "sha": "09ba0b924224b9fb457547d248f872907eaf95cf",
+  "lastModified": "2026-04-14T04:05:21.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "task_categories:time-series-forecasting",
+    "language:en",
+    "license:cc-by-4.0",
+    "size_categories:100K<n<1M",
+    "region:us",
+    "wifi-sensing",
+    "csi",
+    "human-activity-recognition",
+    "esp32",
+    "smart-home",
+    "indoor-sensing"
+  ],
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tOffice HAR \u2014 WiFi CSI Human Activity Recognition (Office Environment)\n\t\n\n\n\t\n\t\t\n\t\n\t\n\t\tDataset Description\n\t\n\nOffice HAR is a WiFi Channel State Information (CSI) dataset for human activity recognition collected in an office environment using two ESP32-C6 microcontrollers operating as commodity 802.11n access points. It contains 4 activity classes with approximately 0.8 million CSI packets and ~66 minutes of continuous recording.\nThis dataset is part of the research paper:\n\nWiFi\u2026 See the full description on the dataset page: https://huggingface.co/datasets/gadgadgad/OfficeHAR.",
+  "downloads": 35,
+  "likes": 0,
+  "cardData": {
+    "language": [
+      "en"
+    ],
+    "license": "cc-by-4.0",
+    "task_categories": [
+      "time-series-forecasting"
+    ],
+    "tags": [
+      "wifi-sensing",
+      "csi",
+      "human-activity-recognition",
+      "esp32",
+      "smart-home",
+      "indoor-sensing"
+    ],
+    "pretty_name": "Office HAR \u2014 WiFi CSI Human Activity Recognition (Office)",
+    "size_categories": [
+      "100K<n<1M"
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "dataset_metadata.json"
+    },
+    {
+      "rfilename": "eat_1.csv"
+    },
+    {
+      "rfilename": "empty_1.csv"
+    },
+    {
+      "rfilename": "watch_1.csv"
+    },
+    {
+      "rfilename": "work.csv"
+    }
+  ],
+  "createdAt": "2026-03-29T01:39:41.000Z",
+  "usedStorage": 360499778
+}

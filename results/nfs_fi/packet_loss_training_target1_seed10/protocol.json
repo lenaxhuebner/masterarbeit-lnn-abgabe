@@ -1,0 +1,37 @@
+{
+  "target": 1,
+  "seed": 10,
+  "pt_epochs": 50,
+  "ft_epochs": 200,
+  "models": [
+    "gru",
+    "cfc"
+  ],
+  "readout": "mean",
+  "embedding": "All16 channels zero",
+  "augmentation": {
+    "rates": [
+      0,
+      0.2,
+      0.5,
+      0.7
+    ],
+    "rate_sampling": "Uniform per sample/epoch",
+    "patterns": [
+      "iid",
+      "block"
+    ],
+    "pattern_sampling": "Equal probability",
+    "source_train": true,
+    "target_train": true,
+    "replay": true,
+    "validation": false,
+    "test": false,
+    "masks": "Deterministic sample/phase/epoch; equality checked against GRU at each CfC epoch",
+    "endpoints": "First and last retained",
+    "time": "Actual elapsed intervals accumulated"
+  },
+  "selection": "Uncorrupted respective validation loss; fixed50/200 budgets",
+  "comparison": "Clean-trained and augmented models on identical original inference masks; additional constant-time inference of augmented CfC",
+  "limitations": "One target, one seed, already inspected test, original domain normalization before split. No90percent training loss;90percent test is extrapolation."
+}

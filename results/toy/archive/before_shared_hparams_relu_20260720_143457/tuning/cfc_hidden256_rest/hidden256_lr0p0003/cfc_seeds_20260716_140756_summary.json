@@ -1,0 +1,93 @@
+{
+  "group_id": "cfc_seeds_20260716_140756",
+  "model_name": "cfc",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "epochs": 20,
+  "learning_rate": 0.0003,
+  "hidden_size": 256,
+  "batch_size": 32,
+  "test_accuracy_mean": 0.8518518518518517,
+  "test_accuracy_std": 0.08339503888294593,
+  "test_loss_mean": 0.4316731604161086,
+  "test_loss_std": 0.2220133786777519,
+  "best_val_accuracy_mean": 0.9037037037037036,
+  "best_val_accuracy_std": 0.012830005981991702,
+  "runs": [
+    {
+      "run_id": "cfc_seed1_20260716_140756",
+      "model_name": "cfc",
+      "dataset_path": "data/generated/toy_dataset.npz",
+      "dataset_variant": "irregular",
+      "device": "cpu",
+      "seed": 1,
+      "batch_size": 32,
+      "epochs": 20,
+      "learning_rate": 0.0003,
+      "hidden_size": 256,
+      "n_samples": 600,
+      "split_sizes": {
+        "train": 420,
+        "val": 90,
+        "test": 90
+      },
+      "best_epoch": 15,
+      "best_val_loss": 0.24707857966423036,
+      "best_val_accuracy": 0.9111111111111111,
+      "test_loss": 0.19734242591593001,
+      "test_accuracy": 0.9333333333333333,
+      "checkpoint_path": "results\\tuning\\cfc_hidden256_rest\\hidden256_lr0p0003\\cfc_seed1_20260716_140756_best_model.pt"
+    },
+    {
+      "run_id": "cfc_seed2_20260716_140857",
+      "model_name": "cfc",
+      "dataset_path": "data/generated/toy_dataset.npz",
+      "dataset_variant": "irregular",
+      "device": "cpu",
+      "seed": 2,
+      "batch_size": 32,
+      "epochs": 20,
+      "learning_rate": 0.0003,
+      "hidden_size": 256,
+      "n_samples": 600,
+      "split_sizes": {
+        "train": 420,
+        "val": 90,
+        "test": 90
+      },
+      "best_epoch": 12,
+      "best_val_loss": 0.46148543092939587,
+      "best_val_accuracy": 0.8888888888888888,
+      "test_loss": 0.45880092183748883,
+      "test_accuracy": 0.8555555555555555,
+      "checkpoint_path": "results\\tuning\\cfc_hidden256_rest\\hidden256_lr0p0003\\cfc_seed2_20260716_140857_best_model.pt"
+    },
+    {
+      "run_id": "cfc_seed3_20260716_140958",
+      "model_name": "cfc",
+      "dataset_path": "data/generated/toy_dataset.npz",
+      "dataset_variant": "irregular",
+      "device": "cpu",
+      "seed": 3,
+      "batch_size": 32,
+      "epochs": 20,
+      "learning_rate": 0.0003,
+      "hidden_size": 256,
+      "n_samples": 600,
+      "split_sizes": {
+        "train": 420,
+        "val": 90,
+        "test": 90
+      },
+      "best_epoch": 19,
+      "best_val_loss": 0.5029888722631667,
+      "best_val_accuracy": 0.9111111111111111,
+      "test_loss": 0.6388761334949069,
+      "test_accuracy": 0.7666666666666667,
+      "checkpoint_path": "results\\tuning\\cfc_hidden256_rest\\hidden256_lr0p0003\\cfc_seed3_20260716_140958_best_model.pt"
+    }
+  ]
+}

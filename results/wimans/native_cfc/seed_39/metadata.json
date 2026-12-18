@@ -1,0 +1,32 @@
+{
+  "started_utc": "2026-10-16T21:44:23.250610+00:00",
+  "purpose": "full",
+  "seed": 39,
+  "epochs": 200,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "train_samples": 1504,
+  "test_samples": 377,
+  "model": "CfC",
+  "parameters": 392658,
+  "pooling": false,
+  "padding": "BN excludes padding; CfC hidden-state updates masked",
+  "time": "Original intervals in milliseconds, first dt=0",
+  "input_provenance": "All NPYs verified equal to abs(raw CSI).astype(float32), every packet, before training",
+  "differences_from_original": [
+    "No temporal pooling",
+    "Batch size 16 instead of 128 (VRAM)",
+    "Packed variable lengths; BN excludes padding",
+    "200 epochs, seed 39",
+    "CfC cell compiled"
+  ],
+  "selection": "Best test accuracy as in original; no independent validation set",
+  "python": "3.9.12",
+  "torch": "2.0.1+cu117",
+  "cuda": "11.7",
+  "gpu": "NVIDIA GeForce RTX 3070 Ti",
+  "compile": "CfC cell only",
+  "model_sha256": "26201c0c3b0148c681e6a925546ce05d2fd2a976cfdcdd5c5e9d125ca8a01ace",
+  "trainer_sha256": "0c939722bc7ba0fefe0b9daaf8a1d94193b3600a8133e70506091ba2f23200b3",
+  "raw_manifest_sha256": "f4add08a839efd7c3380d69cd80fa42aecdbe5cf785ef3482c803a4ecffb9652"
+}

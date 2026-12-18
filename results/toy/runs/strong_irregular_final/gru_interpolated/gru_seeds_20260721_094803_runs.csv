@@ -1,0 +1,4 @@
+run_id,seed,num_layers,activation,best_epoch,best_val_accuracy,best_val_f1_macro,best_val_loss,test_accuracy,test_f1_macro,test_loss,checkpoint_path
+gru_seed1_20260721_094803,1,2,gru_internal,16,0.6444444444444445,0.638333045828302,0.9911020901468065,0.7555555555555555,0.6599462365591398,0.8541486872567071,results\runs\strong_irregular_final\gru_interpolated\gru_seed1_20260721_094803_best_model.pt
+gru_seed2_20260721_094823,2,2,gru_internal,17,0.9777777777777777,0.9611111111111111,0.4905046588844723,0.9,0.9062430851904537,0.5424331532584297,results\runs\strong_irregular_final\gru_interpolated\gru_seed2_20260721_094823_best_model.pt
+gru_seed3_20260721_094850,3,2,gru_internal,20,0.9777777777777777,0.9603174603174603,0.313943213224411,0.9777777777777777,0.9790849673202615,0.3659009602334764,results\runs\strong_irregular_final\gru_interpolated\gru_seed3_20260721_094850_best_model.pt

@@ -1,0 +1,11 @@
+{
+  "pooled_lstm_accuracy_percent": 60.59681697612731,
+  "native_lstm_accuracy_percent": 59.314765694076044,
+  "native_lstm_std_percentage_points": 0.2638112952756102,
+  "difference_percentage_points": -1.2820512820512664,
+  "changes": [
+    "No pooling",
+    "Batch 16 instead of 128",
+    "Packed sequences, padding excluded from BN and LSTM"
+  ]
+}

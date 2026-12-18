@@ -1,0 +1,39 @@
+{
+    "name": "home_har_data",
+    "description": "Home Human Activity Recognition dataset. 7 activities recorded in a home environment across 3 data collection sessions.",
+    "environment": "home",
+    "task": "har",
+    "labels": ["drink", "eat", "empty", "sleep", "smoke", "watch", "work"],
+    "files": [
+        {"path": "data1/drink.csv",   "label": "drink", "split": "train"},
+        {"path": "data1/eat.csv",     "label": "eat",   "split": "train"},
+        {"path": "data1/empty.csv",   "label": "empty", "split": "train"},
+        {"path": "data1/sleep.csv",   "label": "sleep", "split": "train"},
+        {"path": "data1/smoke.csv",   "label": "smoke", "split": "train"},
+        {"path": "data1/watch.csv",   "label": "watch", "split": "train"},
+        {"path": "data1/work.csv",    "label": "work",  "split": "train"},
+
+        {"path": "data2/drink2.csv",  "label": "drink", "split": "train"},
+        {"path": "data2/eat2.csv",    "label": "eat",   "split": "train"},
+        {"path": "data2/empty2.csv",  "label": "empty", "split": "train"},
+        {"path": "data2/sleep_1.csv", "label": "sleep", "split": "train"},
+        {"path": "data2/smoke2.csv",  "label": "smoke", "split": "train"},
+        {"path": "data2/watch2.csv",  "label": "watch", "split": "train"},
+        {"path": "data2/work2.csv",   "label": "work",  "split": "train"},
+
+        {"path": "data3/drink_1.csv", "label": "drink", "split": "test"},
+        {"path": "data3/drink_2.csv", "label": "drink", "split": "test"},
+        {"path": "data3/eat_1.csv",   "label": "eat",   "split": "test"},
+        {"path": "data3/eat_2.csv",   "label": "eat",   "split": "test"},
+        {"path": "data3/empty_1.csv", "label": "empty", "split": "test"},
+        {"path": "data3/empty_2.csv", "label": "empty", "split": "test"},
+        {"path": "data3/sleep_1.csv", "label": "sleep", "split": "test"},
+        {"path": "data3/sleep_2.csv", "label": "sleep", "split": "test"},
+        {"path": "data3/smoke_1.csv", "label": "smoke", "split": "test"},
+        {"path": "data3/smoke_2.csv", "label": "smoke", "split": "test"},
+        {"path": "data3/watch_1.csv", "label": "watch", "split": "test"},
+        {"path": "data3/watch_2.csv", "label": "watch", "split": "test"},
+        {"path": "data3/work_1.csv",  "label": "work",  "split": "test"},
+        {"path": "data3/work_2.csv",  "label": "work",  "split": "test"}
+    ]
+}

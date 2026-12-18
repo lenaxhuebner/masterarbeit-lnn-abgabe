@@ -1,0 +1,76 @@
+{
+  "file": "data3/drink_1.csv",
+  "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+  "bytes": 92104752,
+  "sha256": "9976028a8c67fc9cd114ff806a25e87f064c1380a3e6bf29ffaef6835c8f44cd",
+  "counts": {
+    "physical_rows": 208385,
+    "valid_csi_rows": 208354,
+    "all_zero_csi_rows": 0,
+    "first_word_flag_nonzero": 0,
+    "rx_state_nonzero": 0,
+    "invalid_rows": 31
+  },
+  "field_counts": {
+    "15": 208354,
+    "11": 1,
+    "10": 2
+  },
+  "bad_examples": [
+    {
+      "line": 6072,
+      "error": "unexpected end of data",
+      "prefix": "CSI_DATA,30461133,1a:00:00:00:00:00,-60,11,-95,4,44,6,30461133,47,0,128,0,\"[0,0,0,0,0,0,0,0,15,-1,15,-1,16,1,17,3,16,3,17,5,16,6,15,7,16,8,1"
+    },
+    {
+      "line": 12130,
+      "error": "unexpected end of data",
+      "prefix": "CSI_DATA,60448362,1a:00:00:00:00:00,-60,11,-95,4,44,6,60448362,47,0,128,0,\"[0,0,0,0,0,0,0,0,-10,12,-9,9,-10,12,-12,10,-12,10,-14,11,-14,8,-1"
+    },
+    {
+      "line": 18122,
+      "error": "field_count=11",
+      "prefix": "CSI_DATA,90450506,1a:00:00:00:00:00,-61,11,-95,4,44,6,90450506,4E (90735) task_wdt: Task watchdog got triggered. The following tasks/users d"
+    },
+    {
+      "line": 24090,
+      "error": "unexpected end of data",
+      "prefix": "CSI_DATA,120452995,1a:00:00:00:00:00,-61,11,-95,4,44,6,120452995,47,0,128,0,\"[0,0,0,0,0,0,0,0,16,3,13,4,13,5,15,6,15,8,16,9,14,9,14,10,15,11"
+    },
+    {
+      "line": 30037,
+      "error": "unexpected end of data",
+      "prefix": "CSI_DATA,150454792,1a:00:00:00:00:00,-60,11,-95,4,44,6,150454792,47,0,128,0,\"[0,0,0,0,0,0,0,0,-7,-13,-6,-11,-7,-13,-8,-13,-6,-14,-8,-16,-7,-"
+    }
+  ],
+  "csi_integer_range": [
+    -27,
+    27
+  ],
+  "first_1000_payloads_sha256": "74e50c126d2c437434b7ee9ea97d5c46d629c7658c0b76e00417d38d9c7dc2d3",
+  "start_timestamp_us": 500471,
+  "end_timestamp_us": 999948617,
+  "duration_seconds": 999.448146,
+  "observed_packet_rate_hz": 208.4690444760703,
+  "seq_equals_local_timestamp": true,
+  "dt_zero": 0,
+  "dt_negative": 0,
+  "positive_dt_us": {
+    "0": 140.0,
+    "1": 152.0,
+    "50": 4000.0,
+    "95": 7735.0,
+    "99": 12000.0,
+    "100": 56925.0
+  },
+  "gaps_gt_10ms": 3762,
+  "gaps_gt_100ms": 0,
+  "gaps_gt_1s": 0,
+  "official_timestamp_index_mismatches_line_parser": 0,
+  "official_resampled_count_estimate": 149918,
+  "official_nonoverlap_windows_estimate": {
+    "500": 299,
+    "1000": 149,
+    "2000": 74
+  }
+}

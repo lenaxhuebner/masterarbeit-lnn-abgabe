@@ -1,0 +1,535 @@
+  On-Device Deep Learning for IoT-based Wireless Sensing Applications
+                                          Manoj Lenka and Ayon Chakraborty
+                             S ENSE L AB, Department of Computer Science and Engineering
+                                                     IIT Madras
+
+
+   Abstract—Recent innovations in Wi-Fi sensing capitalizes on                                                  Beagle Play
+                                                                                             RaspberryPi 4 Model B             High                     Coverage    Accuracy
+                                                                                                     RaspberryPi Zero 2
+                                                                                             BeagleBone Black                                  100
+
+
+
+                                                                    Memory Capacity
+a host of powerful deep neural network architectures that
+make inferences based on minute spatio-temporal dynamics in
+                                                                                                                                                   75
+
+                                                                                                                                      Percentage
+the wireless channel. Many of such inference techniques being
+                                                                                                                              Power
+                                                                                                             Teensy 4.1
+resource intensive, conventional wisdom recommends offloading                                          STM32H5 SMT32H7
+                                                                                          STM32F4 ESP32-C3-Mini
+                                                                                                                                                   50
+them to the network edge for further processing. In this paper,                                         RaspberryPi Pico
+                                                                                               Arduino Nano 33 BLE Sense
+we argue that edge based sensing is often not a viable option                                STM32F0                                               25
+for many applications (cost, bandwidth, latency etc). Rather, we                             STM32C0
+explore the paradigm of on-device Wi-Fi sensing where inference
+                                                                                      Teensy++ 2.0
+                                                                                      Arduino Uno
+                                                                                                                               Low                  0 None Moderate Heavy
+is carried out locally on resource constrained IoT platforms. We                      Compute Capacity                                                    Compression
+present extensive benchmark results characterizing the resource
+consumption (memory, energy) and the performance (accuracy,
+inference rate) of some typical sensing tasks. We propose              Fig. 1: Only 25% of the test devices are able to host the original model.
+                                                                       Although model compression improves the deployablity/coverage, the model’s
+Wisdom, a framework that, depending on capabilities of the             accuracy takes a drastic hit, from 95% in the original model to ≈50% in
+hardware platform and application’s requirements, can compress         the highly compressed version. Figure on the left shows increase in energy
+the inference model. Such context aware compression aims to            consumption with increase in resources
+improve the overall utility of the system - maximal inference          tasks. Such tasks are often claimed to be resource intensive
+performance at minimal resource costs. We demonstrate that
+models obtained using the Wisdom framework achieve higher              and the conventional folk wisdom conveniently recommends
+utility compared to baseline models in more than 85% of cases.         offloading them off the device - for instance, to the network
+                                                                       edge.
+                      I. I NTRODUCTION                                    However, if wireless data communication and sensing need
+   Wi-Fi sensing has gained significant traction from the              to co-exist, improving sensing at the cost of communication
+research community due to its ability to leverage existing             is clearly not a proposition that scales well. For instance, the
+wireless infrastructure as a sensing modality. The recent              wireless sensory data footprint takes a toll on the network
+IEEE 802.11bf [1] amendment outlines sensing specific                  performance, degrading QoS/QoE for regular data traffic. Sim-
+procedures and protocols in a WLAN setting, advocating                 ilarly, deploying models for on-device inference tasks needs
+for large scale adoption, standardization and interoperability         tailor made solutions that do not scale well, often affecting
+among Wi-Fi devices doubling as ‘wireless sensors’. This               applications running locally on the same device.
+opens up new opportunities for IoT platforms to perform                   In this paper, we extensively benchmark neural network
+large scale wireless sensing, specifically leveraging Wi-Fi            models commonly used in wireless sensing applications and
+networks. Recent literature in this area have majorly focused          demonstrate how specific parameterization or compression of
+on designing sophisticated inference models (e.g., utilizing           such models improves overall system performance. In partic-
+deep neural networks) [2] to make Wi-Fi sensing robust and             ular, we consider architectures based on Convolutional Neural
+accurate. While such efforts have lead to several pioneering           Network (CNN), Recurrent Neural Network (RNN) and Fully
+contributions in the Wi-Fi sensing landscape, a prominent re-          Connected Network (FCN) and explore various compression
+search gap exists in realizing the systemic bottlenecks involved       strategies including quantization, pruning, clustering or their
+in translating such solutions to an IoT based ecosystem. In this       specific combinations. We highlight how specific strategies for
+paper, we highlight the key challenges associated with Wi-             compression impact various key performance metrics includ-
+Fi sensing on resource constrained IoT devices and perform             ing inference accuracy, inferencing rate, energy consumption
+extensive benchmark experiments to understand the various              per inference and memory usage. We propose Wisdom1 , a
+system bottlenecks.                                                    framework that can cater to specific constraints related to a
+   In a nutshell, Wi-Fi sensing leverages the multipath charac-        particular deployment and fine tune sensing models accord-
+teristics of the underlying wireless channel as a sensing metric.      ingly. Wisdom internally implements a decision tree based
+The Channel State Information (CSI) estimated on a Wi-Fi               structure that recommends best effort compression strategies to
+receiver captures such multipath effects that can be utilized          meet such constraints. Our framework recommended models
+to learn specific dynamics within a physical environment.              outperform vanilla compression strategies like weight quanti-
+In this paper, we consider Wi-Fi enabled IoT devices which             zation (often a de facto choice) in 85–95% of the cases.
+have access to their respective CSI estimates, that can be                1 All data, traces, scripts related to the Wisdom framework are open sourced
+further used to train sensing models and/or perform inference          at https://cse.iitm.ac.in/∼sense/wisdom/.
+  We make the following key contributions:                          removing irrelevant or low-magnitude weights, thus inducing
+• We provide extensive benchmark results to demonstrate that        sparsity in the model.
+  no single sensing model exists that can suit heterogeneous        Weight Clustering [10]. Weight clustering involves grouping
+  IoT platforms with diverse performance requirements.              similar weights together into clusters and then representing
+                                                                    all the weights in a cluster with a single centroid value. This
+• We propose an automated framework, Wisdom, that can
+                                                                    reduces the number of unique weight values in a layer to
+  optimize a sensing model while satisfying a set of user pro-
+                                                                    a maximum of C, where C is the number of clusters. The
+  vided constraints related to expected performance measures
+                                                                    centroids are estimated using clustering methods, such as K-
+  or hardware capabilities.
+                                                                    means clustering.
+    II. W I -F I S ENSING P RIMER AND R ELATED W ORKS                                    Uncompressed     Pruned   Weight Clustered Pruned & Clustered
+                                                                                             (U)            (P)           (C)             (P&C)
+
+
+
+
+                                                                    Non-Quantized (NQ)
+A. Wi-Fi Sensing and the CSI metric.
+   Wi-Fi sensing leverages from the phenomenon of multipath
+reflections within the wireless channel. When a modulated RF
+signal is transmitted, it not only reaches the receiver device
+                                                                                               original
+along a direct path, but also gets reflected and scattered around
+by reflectors (obstacles) present in the environment before
+
+
+                                                                     Quantized (Q)
+finally reaching the receiver at delayed intervals. Such delays
+in the time domain introduce distortions in the corresponding
+frequency response. Wi-Fi receivers estimate the Channel State
+Information (CSI) that captures such frequency response at the
+granularity of individual OFDM subcarriers present within its
+modulation bandwidth (e.g., 20 MHz or 40 MHz etc.). The CSI         Fig. 2: Schematic of various model compression techniques. For weight
+is estimated from the preamble symbols each time the a new          clustering, only two clusters (colored red and blue) are used. The solid lines
+                                                                    (top row) denote non-quantized weights while the dashed lines (bottom row)
+data packet arrives at the receiver. Note that, such information    denote quantized weights.
+is environmentally superimposed on the signal itself and is not
+affected by the actual data bits being communicated.                Weight Quantization [11]. Quantization reduces the precision
+CSI Toolkits. A host of hardware-software solutions exist that      of the weights, for instance from single precision (4 byte
+make CSI available from specific Wi-Fi chipsets. Some of the        float) to a single byte. This is achieved by creating a
+foremost solutions include the L INUX 802.11n CSI toolkit [3]       mapping between the real valued weights (r) and the quantized
+(on I NTEL -5300 chipset), toolkits for the Qualcomm Atheros        weight values (q). The discretization is done at a desired scale
+chipsets [4] followed by software defined radio based solutions     (S) with an origin or zero-point at Z. The mapping can be
+like O PEN W I F I [5] or P ICOSCENES [6]. Note that majority       expressed as r = S(q − Z). Note that quantization can occur
+of the research on Wi-Fi sensing in the past decade was             (a) post training, i.e., the model is trained using floating point
+based on one of such tools that mandated heavy compute              weights and the trained weights are then quantized, or, (b)
+machinery to capture or process such data. Recently, the            the training can itself be quantization aware, i.e., quantized
+community have explored portable options like the N EXMON           weight values are introduced during the forward propagation
+toolkit [7] for Broadcom chipsets (Raspberry Pi, Google             in neural network.
+Nexus smartphones) or the ESP-CSI toolkit [8] for the E SP 32       C. Existing Research Gaps in Related Literature
+based microcontrollers. Such recent developments have made             Existing literature on Wi-Fi sensing increasingly tends to ex-
+it possible to experiment with CSI data available from low          plore deep learning models with the primary goal of improving
+cost, microcontroller based systems resembling IoT devices.         inference accuracy. However, majority of such works do not
+Sensing with CSI Spectrograms. CSI captures the instanta-           highlight the feasibility or challenges related to deployment of
+neous state of the channel (coherence time), however, often         such models on IoT class hardware. Second, often the CSI data
+the phenomena we want to sense span a duration of time that         considered in such works are obtained from well provisioned
+is several orders of magnitude more than the coherence time.        systems- for instance the L INUX 802.11n CSI toolkit [3]
+Naturally, instead of analyzing such CSI vectors individually,      or SDR based solutions like P ICOSCENES can generate upto
+a common practice is to look at an aggregation of such vectors      1000 CSI samples/sec, an order of magnitude more than what
+obtained within a specific time window. Such time ordered and       IoT class devices can barely support. Although such high
+aggregated vectors represent a CSI spectrogram (see fig 4).         data rates facilitate noise filtering or estimating Doppler shifts
+                                                                    accurately etc., eventually leading to accurate modes, however,
+B. Compressing Neural Network Models                                it is equally important to cope with low fidelity CSI data
+   Following are the techniques we utilize for compressing the      being processed on barely provisioned devices. Some initial
+neural network models used for sensing.                             works on model compression are reported in the work by
+Pruning [9]. Pruning is used to reduce the size and compu-          Hernandez [12] [8], but it focuses on only model quantization
+tational complexity of a neural network by identifying and          aspects.
+                                                                                                              Empty    Stand       Sit   Up/Down      Walk       Jump
+   We resort to some recent works and platforms that en-                                                                                                                    16
+
+
+
+
+                                                                                                                                                                                 CSI Amplitude
+able performing neural network compute on embedded de-                                                                                                                      12
+
+
+                                                                                                       Time
+vices, particularly techniques for model compression [9]–[11].                                                                                                              8
+Frameworks like Google’s TensorFlow (TF) [13] along with                                                                                                                    4
+
+tools like TFL ITE or TFL ITE -M ICRO [14] provides hooks                                                                                                                   0
+to make models optimized and lightweight for various target                                                                       Subcarriers
+microcontroller architectures. Motivated by the existing re-                                           Fig. 4: Sample CSI spectrograms for the six activity classes in our dataset.
+search gap and equipped with the recent advances in embedded                                           Each spectrogram is a 100×48 dimensional real valued matrix
+ML/DL frameworks, we move forward to investigate on-device
+                                                                                                       programs. The RAM holds the runtime parameters such as
+inferencing for Wi-Fi sensing tasks.
+                                                                                                       inputs, outputs and the values of the intermediate layers.
+                III. W IRELESS S ENSING T ESTBED                                                       On-Device Deployment. We create various optimized ver-
+   To perform benchmark experiments we create a measure-                                               sions of a given inference model by applying the respective
+ment setup to estimate various parameters related to the                                               compression techniques or their combination as discussed
+inference tasks, along with generating our dataset and models.                                         earlier. In order to deploy such models on a microcontroller
+                                                                                                       based device (E SP -32), we use the Tensorflow [13] Model
+A. Measurement Setup                                                                                   Optimization Toolkit and TFL ITE -M IRO [14] that provides
+   As shown in fig. 1, we perform preliminary experiments on                                           necessary hooks to achieve the same.
+a host of twenty test devices. While single board computers                                            B. Target Application and Models
+like Raspberry Pi or Beagle Boards prove to be over provi-                                             Dataset. We create an extensive dataset to test the performance
+sioned and have higher energy consumption, 8-bit microcon-                                             of our models. The target wireless sensing application we
+trollers (e.g., ATMEGA 328P used in some Arduino devices)                                              choose is Human Activity Recognition (HAR). We consider six
+have insufficient resources to demonstrate any interesting cost-                                       activity classes – two static: stand and sit, three dynamic: sit
+performance trade-off. For the various micro-benchmarks, we                                            up/down, jump, walk, and a class indicating human absence.
+choose E SP 32-C3-M INI that features a 160 MHz single core                                            To make the dataset robust, we collect data at four different
+RISC-V processor with a 400 KB main memory (RAM)                                                       locations – two indoors and two outdoors – using five different
+and a 4 MB on-chip flash memory. This device allows us                                                 human volunteers. For each location, every volunteer performs
+a sweet spot to experiment with various cost-performance                                               five different activities each for 30 seconds while the CSI
+configurations and make observations representative of IoT                                             was simultaneously recorded, roughly at 90–100 samples/sec.
+class devices. Most importantly, E SP -32 has an integrated                                            The experiments were repeated ten times, at different times
+Wi-Fi chip that exports CSI making it convenient to build                                              of the day to reduce any bias. Overall, we record a rich
+a complete on-device sensing application.                                                              dataset of ≈300K CSI samples spanning all the six classes,
+Energy Measurement. We advocate reporting energy con-                                                  more or less uniformly. Each CSI sample contains 52 complex
+sumption per inference. This helps us make a fair comparison                                           IQ components along the 52 OFDM subcarriers at 20 M HZ
+across various models and compression techniques. We use a                                             bandwidth. Out of 52, we only consider 48 data subcarriers
+Nordic Semiconductor Power Profiler Kit II (P PK 2) for such                                           leaving out the four pilot subcarriers. We use 100 CSI samples
+measurements. The P PK 2 supplies a constant voltage of 5V                                             per spectrogram i.e., each spectrogram has a dimension of
+to the device, and measures the current drawn. For relative                                            100×48 amplitude values.
+comparison across inference models MA and MB , we take                                                 Neural Network Architectures. Existing neural network
+                    i2 TA
+the ratio, RAB = i2A TB   , where iA , iB are the current draws                                        models for HAR (using Wi-Fi sensing) majorly comprise of
+                     B
+and TA , TB are the inference times respectively.                                                      CNN, RNN or FCN based architectures. For each architecture,
+                                                                                                       we create nine models with increasing number of parameters,
+ Inferencing Task   ESP-32                  60       Inferencing Time                    CNN Model A   viz., 250, 1.5K, 3K, 6K, 12K, 24K, 50K, 90K and 180K.
+                                            45                                                         Each model takes the 100×48 dimensional CSI spectrogram
+
+                             Current (mA)
+                                            30                                                         as input and predicts one of the six HAR classes. For the CNN,
+                                            60               Inferencing Time            CNN Model B   we use a R ES N ET-like structure where the number of residual
+   Voltage Supply                           45                                                         blocks are increased to capture higher number of parameters.
+     Real-time Current                                                                                 For FCN, we simply increase the number of layers in the
+    Measurement Setup                       30
+                                                 0                 Time (milliseconds)          1000   network, as well as the number of neurons in each layer. We
+                                                                                                       use a specific variant of RNN called Long Short Term Memory
+Fig. 3: The P PK 2-based measurement setup shows a couple of sample current                            (LSTM), that helps in preserving long distance relationship
+draw profiles for two different inference models. Note the difference in                               within the samples. To increase the number of parameters we
+inference times.
+                                                                                                       increase size of the weight matrix for the different gates in an
+Memory Usage. Memory availability directly modulates the                                               LSTM cell, later we also stack multiple LSTM cells on top of
+size of the inference model that can be hosted. The device flash                                       each other. To avoid over-fitting, we use standard techniques
+is a non-volatile memory that holds models and application                                             like batch normalization and drop-out at each layer.
+                                                                                                                                        Pruned (P)          Clustered (C)                        P&C
+                                                                                                                        80
+
+
+
+                                                                                                Drop in Accuracy (in %)
+  C. Relative Performance Benchmarks                                                                                                                                                       RNN
+
+
+                                                                                                                                                        Drop in Flash (in %)
+                                                                                                                                            RNN                            60
+                                     RNN                CNN              FCN                                            60
+                                                                                                                        40                                                 40
+                                                              403
+                                                                                                                        20                                                 20
+
+                                                Eng/Inf (in mJ)
+                 0.8                                           55
+  Accuracy                                                      7                                                         0                                                    0
+                                                                                                                           250     3K 12K 50K 180K                              250     3K 12K 50K 180K
+                 0.6                                                                                                             Number of parameters                                 Number of Parameters
+                                                                1
+                                                                                                                        60
+
+
+
+
+                                                                                                Drop in Accuracy (in %)
+                                                                0                                                                     CNN
+
+
+                                                                                                                                                        Drop in Flash (in %)
+                   250     3K 12K 50K 180K                       250     3K 12K 50K 180K                                                                                   60              CNN
+                         Number of parameters                          Number of parameters                             40
+                                                                                                                                                                           40
+                                                              403                                                       20
+
+Inference Rate
+             148                                                                                                                                                           20
+
+                                                RAM (in KB)
+                                                               55
+                                                                7                                                         0                                                    0
+                  1                                                                                                        250     3K 12K 50K 180K                              250     3K 12K 50K 180K
+                                                                1                                                                Number of parameters                                 Number of Parameters
+                  0                                                                                                       4
+
+
+
+                                                                                              Drop in Accuracy (in %)
+                   250     3K 12K 50K 180K                      0250     3K 12K 50K 180K                                              FCN
+
+
+
+                                                                                                                                                        Drop in Flash (in %)
+                                                                                                                                                                                           FCN
+                         Number of parameters                          Number of parameters                               2                                                60
+
+  Fig. 5: Comparison of accuracy, energy per inference, inference rate, and
+                                                                                                                          0                                                40
+  runtime memory reserved for the different architectures as we increase the                                              2                                                20
+  number of parameters. The models presented here are uncompressed.
+                                                                                                                          4                                                    0
+     Before we delve deeper into model compression in the                                                                  250     3K 12K 50K 180K                              250     3K 12K 50K 180K
+                                                                                                                                 Number of parameters                                 Number of Parameters
+  next section, we showcase some macro performance results
+  and discuss their implications. Fig. 5 demonstrates a com-                                      Fig. 6: Percentage decrease in accuracy and flash memory consumption
+  parison among the RNN, CNN and FCN derived models                                               due to Clustering (C), Pruning (P) and both (P&C) when compared to a
+                                                                                                  uncompressed model. The left column shows decrease in accuracy, while the
+  for all their parameterized versions. We focus on four key                                      right one shows decrease in flash consumption.
+  performance indicators – the accuracy obtained by the model,
+  energy consumed per inference, inference rate and the amount                                    model. Even after compression, CNNs continue to provide
+  of runtime memory (RAM) required. For CNN as well as                                            higher accuracy. Though uncompressed RNNs provided a rea-
+  RNN, their accuracy saturates to about 95%, beyond 12K                                          sonable middle ground between CNNs and FCNs, its accuracy
+  parameters. FCN can only yield 80% accuracy even with                                           is quite sensitive to model compression (see fig. 6 – top-
+  judicious over-parameterization. However, CNNs are at least                                     left). While quantizing, for smaller models, the drop is not
+  two orders of magnitude slower than their FCN counterparts.                                     much as the absolute accuracy itself is poor. For moderate-
+  Being on the slower side, the energy consumed per inference is                                  sized models it impacts accuracy, before the models become
+  also relatively high for CNNs and RNNs. Another interesting                                     over-parametrized and robust against quantization.
+  observation is how CNN’s runtime memory consumption                                             Inference Rate. Pruning and clustering have minimal effects
+  is always much higher compared to the RNN and FCN                                               on the execution time of the inference task, primarily because
+  counterparts. Fig. 5 implicitly indicates a room for trade-off                                  of the floating point operations. However, quantization bumps
+  with prioritizing one performance metric over the other. For                                    up the inference rate to as high as 30×, see fig. 7 (left).
+  instance, if accuracy is of the highest priority, CNNs are the                                  Quantization optimizes the model for integer arithmetic, hence
+  way to go, while if it is higher inference rates or low energy                                  offers a substantial benefit.
+  consumption FCNs can be a good choice.                                                          Cost Measures. We benchmark the system resource con-
+                                                                                                  sumption and observe how it is impacted by various compres-
+                             IV. C OMPRESSION B ENCHMARKS
+                                                                                                  sion strategies.
+     In the previous section, we discuss general performance                                      Energy Consumption. We observe that energy consumption is
+  trends and the way it is affected by a model’s architecture                                     heavily affected by the arithmetic type - integer versus floating
+  and parameter count. In the following, we re-examine these                                      point operations. Hence, in this case also (like inference rate),
+  trends in the premise of model compression. In particular,                                      quantization provides the expected benefits. Fig. 7 (right)
+  we analyze, (i) sensing performance related measures, viz.,                                     shows how the energy consumed per inference improves
+  accuracy and inference rate, (ii) cost measures, viz., energy                                   with quantization, particularly for models with high parameter
+  and runtime/flash memory consumption.                                                           count.
+  Sensing Performance. In addition to inference accuracy, we                                      Flash Memory Consumption. As the parameter count in-
+  also consider the inference rate as a performance metric that                                   creases, the accuracy figures remain robust in the face of
+  is crucial for real-time sensing systems.                                                       compression. This is accompanied with significant savings
+  Accuracy. Fig. 6 (left column) shows the impact of pruning,                                     in the flash memory consumption, so much so that the flash
+  clustering and both combined on the classification accuracy                                     consumption figures become equivalent to models with lower
+  when compared to an uncompressed version of the same                                            parameter count (with lower accuracy) – refer fig. 6 (right
+                                          RNN                           CNN              FCN
+                          Inference Rate                                           Energy per Inference                           find suitable a middle ground where neither the performance
+               30x                                                            30x                                                 is critically affected due to lower costs, nor does the cost-
+               24x                                                            24x                                                 performance trade-off result in diminishing returns. To capture
+Increase                                                               Decrease
+               18x                                                            18x                                                 this trade-off between cost and performance, we define a utility
+               12x                                                            12x                                                 function U (eqn. 1) that we intend to maximize.
+                6x                                                             6x
+                0x                                                             0x250 3K 12K 50K 180K
+                  250 3K 12K 50K 180K                                                                                                                   U(i) = P(i) − C(i)                        (1)
+                     Number of Parameters                                           Number of Parameters
+                                                                                                                                    In the above equation, we use i to encode details of the
+   Fig. 7: Percentage decrease in inference rate and energy per inference of
+   quantized models compared to their non-quantized counterparts for different                                                    underlying model architecture (t) along with its parameter
+   model architectures                                                                                                            count (n) and compression technique (o) being used. The
+                                                                                                                                  various choices for t, n and o, that we use in this work, are
+   column). A rule of the thumb will be to choose a compressed                                                                    provided in eqn. 2.
+   model with a higher parameter count than an uncompressed                                                                              i ∈ I = {[t, n, o]|t ∈ T, n ∈ N, o ∈ O} where
+   model with a lower parameter count. Quantizing models that
+   are already weight-clustered provides minimal improvements                                                                                               T = {F CN, CN N, LST M }
+                                                                                                                                                                                                  (2)
+   in saving flash. This is because clustering, in effect, has an                                                                                 N = {250, 1.5K, 3K, 6K, . . . , 180K}
+   approach that is similar to quantization in representing the                                                                            O = {none, prune, cluster, qat, . . . , pcptq}
+   weights, although the weights themselves are still floats.
+                                                                                                                                     P(i) denotes performance and C(i) denotes the cost of
+                                   Non-Quantized                       Quantized        QAT                 PTQ                   running an inference model with configuration i. We define
+                         RNN                                           CNN                                        FCN
+                                                     150
+                                                                                                                                  P (eqn. 3) as a weighted sum of accuracy (A) and inference
+           40                                                                                       3
+
+RAM (in KBs)                              RAM (in KBs)                                   RAM (in KBs)
+                                                                                                                                  throughput (I), where the respective weights wacc and winf
+           30                                        100                                            2
+           20
+                                                                                                                                  can be tuned by the user adhering to application requirements.
+                                                         50                                         1
+             250     3K 12K 50K 180K                       250     3K 12K 50K 180K                   250     3K 12K 50K 180K
+                   Number of Parameters                          Number of Parameters                      Number of Parameters
+                                                                                                                                                       P(i) = wacc A(i) + winf I(i)
+                                                                                                                                                                                                  (3)
+   Fig. 8: Comparison of runtime memory usage for different architectures when                                                                 where        A ≥ Amin         I ≥ Imin
+   quantized or otherwise. For CNN and RNN, QAT (quantization aware training)
+   and PTQ (post training quantization) reserve the same amount of RAM, while                                                        Similarly, we define the cost C(i) (eqn. 4) as the weighted
+   for FCN they are different.
+                                                                                                                                  sum of the energy per inference (E), runtime memory re-
+   Runtime memory / RAM Usage. We show the impact on run-                                                                         quirements (R) and flash memory (F) consumed by the model
+   time memory consumption in fig. 8. For a CNN, although the                                                                     configuration i. The respective weights are denoted by
+   RAM consumption does not change appreciably with the size                                                                      weng , wram and wf lh respectively. Such weights directly de-
+   of the model, i.e., parameter count, quantization can improve                                                                  termine the priority a user assigns to various system resources.
+   this by upto 72%. For, RNNs, quantized models do free
+   up the RAM, but note that it affects accuracy non-trivially.
+   Overall RAM usage for FCNs are much lower compared to                                                                                        C(i) = weng E(i) + wram R(i) + wf lh F(i)
+                                                                                                                                                                                                  (4)
+   CNNs/RNNs.                                                                                                                       where        E ≤ Emax         R ≤ Rmax          F ≤ Fmax
+                     V. W I S D O M F RAMEWORK                                                                                       Henceforth, we use a weight vector w to denote all the
+      The results above demonstrate a complicated interplay                                                                       different weights [wacc , winf , weng , wram , wf lh ]. Also all the
+   among various system parameters and its impact on the over-                                                                    metrics are subject to constrains as defined in eqns. 3 and 4.
+   all performance. This necessitates a unified framework that                                                                    For performance metrics A and I, we define Amin and Imin
+   draws intelligent conclusions on such performance data and                                                                     as respective lower bounds. For cost metrics E, R and F, we
+   recommends a suitable model optimization strategy. We define                                                                   define Emax , Rmax , and Fmax as upper bounds. c denotes
+   Wisdom, a framework that can automate the process of pick-                                                                     the vector [Amin , Imin , Emax , Rmax , Fmax ] for all the con-
+   ing the best compression strategy based on specific contexts,                                                                  straints. Note that the metrics A, I, E, F and R are normalized
+   for instance, accuracy requirements, hardware constraints, la-                                                                 in the range [0,1] using min-max feature scaling. Similarly, the
+   tency constraints, energy goals etc. In short, Wisdom provides                                                                 weight vector w ∈ [0, 1]5 . We also ensure that wacc +winf = 1
+   a tuning knob that allows users to specify relative priorities                                                                 for performance P, and wram + wf lh + weng = 1 for cost C.
+   among such factors – e.g., lower energy usage over higher                                                                      This leads both P and C to be in the range [0,1] and the utility
+   accuracy, or lower memory usage over higher accuracy and so                                                                    metric U in the range [-1, 1].
+   on.                                                                                                                            B. Representative Scenarios
+   A. The Utility Metric                                                                                                             We present a few representative scenarios to demonstrate
+     A system with more resources (higher cost) naturally offers                                                                  the impact of weight vector (w) on the C and P metrics and
+   a better performance and vice versa. The challenge is to                                                                       how it modulates the choice of the model configuration.
+         1.0                                                                  1.0                                                                  1.0                                                                  1.0
+
+         0.5                                                                  0.5                                                                  0.5                                                                  0.5
+                  FCN-Q              RNN-Q             CNN-Q                           FCN-Q              RNN-Q             CNN-Q                           FCN-Q              RNN-Q             CNN-Q                           FCN-Q              RNN-Q             CNN-Q
+
+Performance                                                          Performance                                                          Performance                                                          Performance
+         0.0                                                                  0.0                                                                  0.0                                                                  0.0
+         1.0                                                                  1.0                                                                  1.0                                                                  1.0
+
+         0.5                                                                  0.5                                                                  0.5                                                                  0.5
+                  FCN-NQ             RNN-NQ            CNN-NQ                          FCN-NQ             RNN-NQ            CNN-NQ                          FCN-NQ             RNN-NQ            CNN-NQ                          FCN-NQ             RNN-NQ            CNN-NQ
+         0.00.0    0.5     1.0 0.0    0.5    1.0 0.0    0.5    1.0            0.00.0    0.5     1.0 0.0    0.5    1.0 0.0    0.5    1.0            0.00.0    0.5     1.0 0.0    0.5    1.0 0.0    0.5    1.0            0.00.0    0.5     1.0 0.0    0.5    1.0 0.0    0.5    1.0
+                                     Cost                                                                 Cost                                                                 Cost                                                                 Cost
+                           (a) Scenario-1                                                      (b) Scenario-2                                                        (c) Scenario-3                                                      (d) Scenario-4
+Fig. 9: The cost-performance trade-off as exhibited by various model architectures in the four representative scenarios. For each scenario, a specific combination
+of weights are assigned to the vector, [wacc , winf , weng , wram , wf lh ].
+
+
+
+ • Scenario-1 (S1): In this scenario, we assign a higher weight                                                                      C. Model Selection using Decision Trees
+   to accuracy (wacc = 0.9) compared to the inference rate (                                                                           The goal of Wisdom framework is to choose a model i that
+   winf = 0.1). The weights related to the cost metrics are                                                                          maximizes the utility metric U, given weight vector w and a
+   assigned uniformly ( weng , wram and wf lh are all assigned                                                                       constraint vector c. Overall we can summarize our objective
+   0.33). From fig. 9a we observe that CNNs and RNNs (both                                                                           as finding the optimal model i∗ as defined below:
+   quantized and non-quantized) exhibit better performance –
+   higher accuracy with lower inference rate. However, FCNs
+   are significantly cost efficient compared to CNNs/RNNs                                                                                                              i∗ = argmax U(Wisdom(w, c))
+                                                                                                                                                                                        i                                                                        (5)
+   with a minor compromise in performance. CNNs/RNNs are
+   typically energy hungry and memory intensive compared to                                                                                                                    where Wisdom : {w, c} → I
+   FCNs.                                                                                                                                Wisdom uses a decision tree that takes as input w, c and
+ • Scenario-2 (S2): In contrast to S1, in this case, we as-                                                                          outputs i. As dim(i) = 3 denoting the model architecture
+   sign equal weights to accuracy and inference rate (wacc =                                                                         t, number of parameters n and compression technique o as
+   winf = 0.5). Weights related to the cost metrics remain the                                                                       defined in eqn. 2, it therefore performs three classification
+   same, as in S1. FCNs perform significantly better providing                                                                       tasks simultaneously. We decide to use a single decision tree
+   reasonable accuracy (≈70-80%) and higher inference rate                                                                           with three outputs instead of three independent decision trees,
+   (by upto two orders of magnitude) (see fig. 9b).                                                                                  because the outputs t, n and o are correlated to each other,
+ • Scenario-3 (S3): In this case, we prioritize accuracy mod-                                                                        e.g., certain compression techniques work better with certain
+   erately higher than inference rate (wacc = 0.7 and winf =                                                                         architectures (refer sec. IV).
+   0.3). Regarding the cost metrics, primary importance is                                                                              In order to train the decision tree we create a dataset with
+   given to lower the flash memory consumption (wf lh = 0.8).                                                                        ≈ 27K different w and c configurations. For each w, we
+   Energy and runtime memory related metrics are assigned                                                                            calculate U for all the models we have trained (i.e., 3 ar-
+   equal weights of 0.1. Although CNNs/RNNs are energy                                                                               chitectures, 9 different parameter counts, and 12 compression
+   intensive and showcase a higher runtime memory footprint                                                                          techniques yielding a total of 324 models). We choose the one
+   compared to FCNs, it has negligible effect on the cost                                                                            (i∗ ) that has maximum utility while satisfying the constraints
+   due to the minimal weights assigned to such factors. It is                                                                        c. i∗ serves as our ground truth for a given weight vector
+   important to note that the flash memory footprint for all                                                                         w. We handcraft 126 unique test cases covering different
+   the three architectures are roughly similar (depends on the                                                                       scenarios like the ones described in sec. V-B, and ensure that
+   number of parameters). We do not observe a prominent cost-                                                                        these are not part of training set. The trained decision tree has
+   performance trade-off in such scenarios.                                                                                          an accuracy of 97.61%, where accuracy denotes the fraction
+ • Scenario-4 (S4): In contrast to S3, we assign higher weights                                                                      of cases the optimal model i∗ is chosen.
+    to runtime memory consumption and energy per inference
+                                                                                                                                     D. Comparison with baseline models
+    (weng , wram = 0.45 and wf lh = 0.1). The performance
+    related metrics are the same as in S3. Fig. 9d shows a clear                                                                        We demonstrate the effectiveness of Wisdom in choosing
+    trade-off in terms of model selection - the FCN exhibits the                                                                     the optimal model i∗ by comparing utilities of the chosen
+    maximal performance at minimal cost.                                                                                             model over a host of baselines.
+    The constrains used for all the above scenarios are                                                                              Baseline Models. The baseline models span three architecture
+as follows: Amin = 0.70, Imin = 0.03 Hz, Rmax = 200 KB,                                                                              types (FCN, CNN and RNN). For each type, we consider
+Fmax = 2048 KB and Emax = 50 mA (please note that these                                                                              three different parameter counts (≈1500, ≈6K and ≈24K)
+absolute values are normalized when actually applied for                                                                             regulating the overall size of the model – small, moderate
+filtering). All the points in fig. 9 are of valid models that satisfy                                                                and large. This yields nine uncompressed model configurations
+these constraints.                                                                                                                   (NQ). We also create a quantized counterpart of these nine
+         FCN              NQ-CNN/RNN       NQ                         NQ         Q            WISDOM       1.0         NQ                                                      Quantized        WISDOM
+         Q-CNN/RNN        WISDOM           Q                                                                                                                          100
+        0.5                                                    1.00                                                    Q
+
+
+                                                                                                                                                    Percentage Decrease
+                                                                                                          0.75                                                            75
+
+
+                                                Relative Utility
+        0.4                                                    0.75
+        0.3                                                                                            CDF 0.5                                                            50
+                                                               0.50
+  Utility
+        0.2                                                                                               0.25                                                            25
+        0.1
+                                                               0.25
+                                                                                                           0.0                                                             0
+        0.00.0                                                 0.00                                          -1.0    -0.5 0.0 0.5             1.0                              Acc Eng/ Infer RAM Flash
+                 0.2       0.4      0.6                               S1     S2      S3       S4                                                                                   Infer Time
+                         Cost                                                Scenarios                                Utility Difference                                                Metrics
+            (a) Utility (U ) vs Cost (C)                               (b) Relative utility            (c) CDF for difference in relative utilities             (d) Comparing A, E, 1/I, R and F
+Fig. 10: Fig. 10a shows the diminishing return of utility with increase in cost for a particular configuration of w . Fig. 10b compares the utility of all NQ
+baseline model and all Q baseline model, and the model recommended by Wisdom. The utility is relative to the model with highest utility for that scenario
+i.e., i∗ . Here S1, S2, S3 and S4 denote different scenarios with different weights w, as defined in sec. V-B. Fig. 10c shows CDF of the utility difference
+between Wisdom recommended model and utility values of all the Q and NQ baseline models for all test cases. Fig. 10d shows the percentage decrease in
+various cost/performance metrics of models chosen by Wisdom and compare it with Q baseline models. The percentage decrease is w.r.t NQ models.
+
+models referred as Q. The baseline models are indicative of a                                      the related challenges and demonstrate that a one-size-fits-
+naive (non-informed) choice.                                                                       all type of model is infeasible given the heterogeneity of
+   As shown in fig. 10a, for scenario S1, increasing the cost                                      IoT-class devices and diverse user requirements/priorities. We
+increases the utility till a certain point after which it starts                                   propose Wisdom, a framework that, depending on capabilities
+decreasing (diminishing returns). i∗ is the model whose C                                          of the hardware platform (memory availability, energy con-
+corresponds to the peak of the plot i.e., maximum utility. The                                     straints) and application’s requirements (accuracy, inference
+three dashed vertical lines correspond to the best quantized                                       rate), can compress the inference model. Such context aware
+(Q), non-quantized (NQ) and Wisdom recommended mod-                                                compression aims to improve the overall utility of the system
+els. Observe that, compared to the Wisdom recommended                                              - maximal inference performance at minimal resource costs.
+model, the best non-quantizd model (FCN) has lower cost as                                         We demonstrate that models obtained using the Wisdom
+well as lower accuracy. Similarly, the best quantized model                                        framework achieve higher utility compared to baseline models
+(CNN/RNN) has greater cost but lower accuracy.                                                     in more than 85% of cases.
+   Fig. 10b presents the (average) relative utility of the quan-
+                                                                                                                                    R EFERENCES
+tized, non-quantized and Wisdom recommended models. The
+relative utility is measured as UU(i(i)∗ . First, the Wisdom
+                                        )
+                                                                                                    [1] E. Cianca et al., “Radios as sensors,” IEEE IoT Journal, 2016.
+                                                                                                    [2] Y. Ma et al., “Wifi sensing with channel state information: A survey,”
+recommended models achieve a relative utility close to one.                                             ACM Comp. Sur., 2019.
+Second, in terms of relative utility, such models outperform                                        [3] D. Halperin et al., “Tool release: Gathering 802.11 n traces with channel
+the Q and NQ counterparts by 0.5 or more. In fig. 10c, we                                               state information,” SIGCOMM Comput. Commun. Rev., 2011.
+                                                                                                    [4] Y. Xie et al., “Precise power delay profiling with commodity wifi,” in
+plot the empirical CDF for the difference in relative utility                                           ACM MobiCom, 2015.
+values between the Wisdom recommended models and the                                                [5] X. Jiao et al., “openwifi: a free and open-source ieee802. 11 sdr
+Q/NQ models respectively. For both cases, the median stands                                             implementation on soc,” in IEEE VTC, 2020.
+                                                                                                    [6] Z. Jiang et al., “Eliminating the barriers: Demystifying wi-fi baseband
+at ≈ 0.5 while the 75th percentile is at ≈ 0.7. Overall, the                                            design and introducing the picoscenes wi-fi sensing platform,” IEEE IoT
+Wisdom recommended model achieves a higher utility over                                                 Journal, 2022.
+the Q and NQ baseline models 85% and 99% of the test cases                                          [7] F. Gringoli et al., “Free your csi: A channel state information extraction
+                                                                                                        platform for modern wi-fi chipsets,” in WiNTECH, 2019.
+respectively. Further, we observe that models recommended                                           [8] Hernandez et al., “Lightweight and standalone IoT based WiFi sensing
+by Wisdom on average consumes similar amount of resources                                               for active repositioning and mobility,” in IEEE WoWMoM, 2020.
+compared to Q models, but have negligible decrease in accu-                                         [9] M. Zhu et al., “To prune, or not to prune: exploring the efficacy of
+                                                                                                        pruning for model compression,” arXiv, 2017.
+racy. However, if the models are simply quantized, we observe                                      [10] S. Han et al., “Deep compression: Compressing deep neural networks
+a ≈ 15% drop in accuracy on an average (see fig. 10d).                                                  with pruning, trained quantization and huffman coding,” arXiv, 2015.
+                                                                                                   [11] B. Jacob et al., “Quantization and training of neural networks for
+                                                                                                        efficient integer-arithmetic-only inference,” in IEEE CVPR, 2018.
+                                 VI. C ONCLUSIONS                                                  [12] S. M. Hernandez et al., “Wifi sensing on the edge: Signal processing
+                                                                                                        techniques and challenges for real-world systems,” IEEE Communica-
+   Wireless sensing has gained significant traction, particularly                                       tions Surveys & Tutorials, 2022.
+with its proliferation among resource-constrained IoT devices.                                     [13] M. Abadi et al., “TensorFlow: Large-scale machine learning on hetero-
+Traditionally, such wireless sensing applications assume an                                             geneous systems,” 2015.
+                                                                                                   [14] R. David et al., “Tensorflow lite micro: Embedded machine learning on
+edge oriented architecture where the sensory information (CSI)                                          tinyml systems,” arXiv, 2020.
+is communicated to the edge for inference tasks. Such archi-
+tecture has some apparent drawbacks related to sharing of the
+network bandwidth and edge processing costs. In this paper,
+we explore on-device wireless sensing that advocates hosting
+the inference models on the IoT device itself. We showcase
+

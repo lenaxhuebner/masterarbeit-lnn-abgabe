@@ -1,0 +1,2540 @@
+{
+  "locked_before_test": true,
+  "criterion": "Minimum target-validation loss, lower factor tie-break",
+  "candidates": [
+    {
+      "mode": "cfc_full",
+      "factor": 0.3,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_full_lr0p3",
+      "validation": {
+        "best_pretraining": {
+          "phase": "pretraining",
+          "epoch": 50,
+          "loss": 0.9941059080658445,
+          "accuracy": 0.6509554140127388,
+          "val_loss": 1.2294685256634847,
+          "val_accuracy": 0.5359116022099447,
+          "seconds": 6.660374465980567
+        },
+        "best_finetuning": {
+          "phase": "finetuning",
+          "epoch": 194,
+          "loss": 1.1192531029383341,
+          "accuracy": 0.9791666666666666,
+          "val_loss": 0.6376476883888245,
+          "val_accuracy": 0.8666666666666667,
+          "seconds": 0.738013552967459
+        },
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "test_evaluated": false,
+        "seconds": 478.8630850899499
+      },
+      "config": {
+        "model": "cfc",
+        "seed": 10,
+        "split_seed": 20261027,
+        "source_train": 4710,
+        "source_val": 543,
+        "replay": 600,
+        "target_train": 240,
+        "target_val": 60,
+        "target_test": 1057,
+        "batch_size": 64,
+        "pt_epochs": 50,
+        "ft_epochs": 200,
+        "pt_lr": 3e-05,
+        "ft_mlp_lr": 0.0009,
+        "ft_temporal_lr": 0.00027,
+        "pt_weight_decay": 0.001,
+        "ft_weight_decay": 0.001,
+        "readout": "mean",
+        "readout_features": 64,
+        "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+        "timing_control": {
+          "mode": "no_embedding",
+          "constant_seconds": 0.02302272116005007,
+          "estimated_from": "Positive intervals of source_train only",
+          "first_delta": 0,
+          "padding_delta": 0,
+          "embedding": "All16 channels zero at valid packets; padding -1"
+        },
+        "feature_control": {
+          "mode": "amplitude_difference",
+          "input_size": 118,
+          "source_columns": [
+            19,
+            136
+          ],
+          "amplitude_features": 117,
+          "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+          "extra_channel": "Zero dummy channel",
+          "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+          "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+          "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+          "causality": "Only current and previous packet amplitude needed"
+        },
+        "packet_loss_augmentation": {
+          "enabled": false,
+          "rates": [
+            0,
+            0.2,
+            0.5,
+            0.7
+          ],
+          "patterns": [
+            "iid",
+            "block"
+          ],
+          "scope": "source_train,target_train,replay only",
+          "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+          "validation": "Uncorrupted",
+          "time": "Real intervals accumulated after deletion",
+          "retain_endpoints": true
+        },
+        "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+        "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+        "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+        "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+        "architecture": "Packet MLP 118->128->64, original projection/classifier, hidden64, readout=mean, padding excluded; CfC backbone128x1 lecun_tanh",
+        "parameter_count": 76490,
+        "common_initial_sha256": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "full_initial_sha256": "aac80d28d3bc44ffca9ee4137225f74ac9a895a5613cd14d7fc61de7fd573f05",
+        "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+        "torch": "2.0.1+cu117",
+        "gpu": "NVIDIA GeForce RTX 3070 Ti",
+        "gpu_memory_fraction": 0.4
+      }
+    },
+    {
+      "mode": "cfc_full",
+      "factor": 1.0,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_full_lr1p0",
+      "validation": {
+        "best_pretraining": {
+          "phase": "pretraining",
+          "epoch": 48,
+          "loss": 0.47899660117560383,
+          "accuracy": 0.8271762208067941,
+          "val_loss": 0.5108013626181179,
+          "val_accuracy": 0.7974217311233885,
+          "seconds": 6.761970667052083
+        },
+        "best_finetuning": {
+          "phase": "finetuning",
+          "epoch": 200,
+          "loss": 0.1646073559919993,
+          "accuracy": 1.0,
+          "val_loss": 0.33914628624916077,
+          "val_accuracy": 0.9,
+          "seconds": 0.7266567250480875
+        },
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "test_evaluated": false,
+        "seconds": 483.72830404294655
+      },
+      "config": {
+        "model": "cfc",
+        "seed": 10,
+        "split_seed": 20261027,
+        "source_train": 4710,
+        "source_val": 543,
+        "replay": 600,
+        "target_train": 240,
+        "target_val": 60,
+        "target_test": 1057,
+        "batch_size": 64,
+        "pt_epochs": 50,
+        "ft_epochs": 200,
+        "pt_lr": 0.0001,
+        "ft_mlp_lr": 0.003,
+        "ft_temporal_lr": 0.0009,
+        "pt_weight_decay": 0.001,
+        "ft_weight_decay": 0.001,
+        "readout": "mean",
+        "readout_features": 64,
+        "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+        "timing_control": {
+          "mode": "no_embedding",
+          "constant_seconds": 0.02302272116005007,
+          "estimated_from": "Positive intervals of source_train only",
+          "first_delta": 0,
+          "padding_delta": 0,
+          "embedding": "All16 channels zero at valid packets; padding -1"
+        },
+        "feature_control": {
+          "mode": "amplitude_difference",
+          "input_size": 118,
+          "source_columns": [
+            19,
+            136
+          ],
+          "amplitude_features": 117,
+          "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+          "extra_channel": "Zero dummy channel",
+          "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+          "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+          "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+          "causality": "Only current and previous packet amplitude needed"
+        },
+        "packet_loss_augmentation": {
+          "enabled": false,
+          "rates": [
+            0,
+            0.2,
+            0.5,
+            0.7
+          ],
+          "patterns": [
+            "iid",
+            "block"
+          ],
+          "scope": "source_train,target_train,replay only",
+          "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+          "validation": "Uncorrupted",
+          "time": "Real intervals accumulated after deletion",
+          "retain_endpoints": true
+        },
+        "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+        "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+        "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+        "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+        "architecture": "Packet MLP 118->128->64, original projection/classifier, hidden64, readout=mean, padding excluded; CfC backbone128x1 lecun_tanh",
+        "parameter_count": 76490,
+        "common_initial_sha256": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "full_initial_sha256": "aac80d28d3bc44ffca9ee4137225f74ac9a895a5613cd14d7fc61de7fd573f05",
+        "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+        "torch": "2.0.1+cu117",
+        "gpu": "NVIDIA GeForce RTX 3070 Ti",
+        "gpu_memory_fraction": 0.4
+      }
+    },
+    {
+      "mode": "cfc_full",
+      "factor": 3.0,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_full_lr3p0",
+      "validation": {
+        "best_pretraining": {
+          "phase": "pretraining",
+          "epoch": 50,
+          "loss": 0.12054678227934361,
+          "accuracy": 0.9596602972399151,
+          "val_loss": 0.2522525285708531,
+          "val_accuracy": 0.9042357274401474,
+          "seconds": 6.700091795064509
+        },
+        "best_finetuning": {
+          "phase": "finetuning",
+          "epoch": 167,
+          "loss": 0.028802395984530448,
+          "accuracy": 1.0,
+          "val_loss": 0.4895620346069336,
+          "val_accuracy": 0.8166666666666667,
+          "seconds": 0.7330524399876595
+        },
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "test_evaluated": false,
+        "seconds": 480.8085539409658
+      },
+      "config": {
+        "model": "cfc",
+        "seed": 10,
+        "split_seed": 20261027,
+        "source_train": 4710,
+        "source_val": 543,
+        "replay": 600,
+        "target_train": 240,
+        "target_val": 60,
+        "target_test": 1057,
+        "batch_size": 64,
+        "pt_epochs": 50,
+        "ft_epochs": 200,
+        "pt_lr": 0.00030000000000000003,
+        "ft_mlp_lr": 0.009000000000000001,
+        "ft_temporal_lr": 0.0027,
+        "pt_weight_decay": 0.001,
+        "ft_weight_decay": 0.001,
+        "readout": "mean",
+        "readout_features": 64,
+        "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+        "timing_control": {
+          "mode": "no_embedding",
+          "constant_seconds": 0.02302272116005007,
+          "estimated_from": "Positive intervals of source_train only",
+          "first_delta": 0,
+          "padding_delta": 0,
+          "embedding": "All16 channels zero at valid packets; padding -1"
+        },
+        "feature_control": {
+          "mode": "amplitude_difference",
+          "input_size": 118,
+          "source_columns": [
+            19,
+            136
+          ],
+          "amplitude_features": 117,
+          "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+          "extra_channel": "Zero dummy channel",
+          "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+          "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+          "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+          "causality": "Only current and previous packet amplitude needed"
+        },
+        "packet_loss_augmentation": {
+          "enabled": false,
+          "rates": [
+            0,
+            0.2,
+            0.5,
+            0.7
+          ],
+          "patterns": [
+            "iid",
+            "block"
+          ],
+          "scope": "source_train,target_train,replay only",
+          "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+          "validation": "Uncorrupted",
+          "time": "Real intervals accumulated after deletion",
+          "retain_endpoints": true
+        },
+        "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+        "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+        "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+        "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+        "architecture": "Packet MLP 118->128->64, original projection/classifier, hidden64, readout=mean, padding excluded; CfC backbone128x1 lecun_tanh",
+        "parameter_count": 76490,
+        "common_initial_sha256": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "full_initial_sha256": "aac80d28d3bc44ffca9ee4137225f74ac9a895a5613cd14d7fc61de7fd573f05",
+        "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+        "torch": "2.0.1+cu117",
+        "gpu": "NVIDIA GeForce RTX 3070 Ti",
+        "gpu_memory_fraction": 0.4
+      }
+    },
+    {
+      "mode": "cfc_no_time",
+      "factor": 0.3,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_no_time_lr0p3",
+      "validation": {
+        "best_pretraining": {
+          "phase": "pretraining",
+          "epoch": 50,
+          "loss": 1.0214317595376583,
+          "accuracy": 0.6397027600849257,
+          "val_loss": 1.1979996042796042,
+          "val_accuracy": 0.5524861878453039,
+          "seconds": 5.857906811055727
+        },
+        "best_finetuning": {
+          "phase": "finetuning",
+          "epoch": 198,
+          "loss": 1.1034441947937013,
+          "accuracy": 0.9916666666666667,
+          "val_loss": 0.6826115846633911,
+          "val_accuracy": 0.8,
+          "seconds": 0.6986109389690682
+        },
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "test_evaluated": false,
+        "seconds": 428.6599293210311
+      },
+      "config": {
+        "model": "cfc",
+        "seed": 10,
+        "split_seed": 20261027,
+        "source_train": 4710,
+        "source_val": 543,
+        "replay": 600,
+        "target_train": 240,
+        "target_val": 60,
+        "target_test": 1057,
+        "batch_size": 64,
+        "pt_epochs": 50,
+        "ft_epochs": 200,
+        "pt_lr": 3e-05,
+        "ft_mlp_lr": 0.0009,
+        "ft_temporal_lr": 0.00027,
+        "pt_weight_decay": 0.001,
+        "ft_weight_decay": 0.001,
+        "readout": "mean",
+        "readout_features": 64,
+        "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+        "timing_control": {
+          "mode": "no_embedding",
+          "constant_seconds": 0.02302272116005007,
+          "estimated_from": "Positive intervals of source_train only",
+          "first_delta": 0,
+          "padding_delta": 0,
+          "embedding": "All16 channels zero at valid packets; padding -1"
+        },
+        "feature_control": {
+          "mode": "amplitude_difference",
+          "input_size": 118,
+          "source_columns": [
+            19,
+            136
+          ],
+          "amplitude_features": 117,
+          "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+          "extra_channel": "Zero dummy channel",
+          "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+          "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+          "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+          "causality": "Only current and previous packet amplitude needed"
+        },
+        "packet_loss_augmentation": {
+          "enabled": false,
+          "rates": [
+            0,
+            0.2,
+            0.5,
+            0.7
+          ],
+          "patterns": [
+            "iid",
+            "block"
+          ],
+          "scope": "source_train,target_train,replay only",
+          "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+          "validation": "Uncorrupted",
+          "time": "Real intervals accumulated after deletion",
+          "retain_endpoints": true
+        },
+        "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+        "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+        "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+        "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+        "architecture": "Packet MLP 118->128->64, CfC hidden64 backbone128, gate=no_time; unused gate heads removed, mean readout, projection64->32->32->10",
+        "parameter_count": 68234,
+        "common_initial_sha256": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "full_initial_sha256": "ce2761d2f68be0b9843b0267eaece3cd3a7fe0623840de8669ed2a280f0140b2",
+        "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+        "torch": "2.0.1+cu117",
+        "gpu": "NVIDIA GeForce RTX 3070 Ti",
+        "gpu_memory_fraction": 0.4,
+        "cfc_gate_mode": "no_time",
+        "cfc_backbone_units": 128
+      }
+    },
+    {
+      "mode": "cfc_no_time",
+      "factor": 1.0,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_no_time_lr1p0",
+      "validation": {
+        "best_pretraining": {
+          "phase": "pretraining",
+          "epoch": 50,
+          "loss": 0.45269989048599435,
+          "accuracy": 0.8416135881104034,
+          "val_loss": 0.5025514503649365,
+          "val_accuracy": 0.8047882136279927,
+          "seconds": 5.8065093900077045
+        },
+        "best_finetuning": {
+          "phase": "finetuning",
+          "epoch": 123,
+          "loss": 0.24743637243906658,
+          "accuracy": 1.0,
+          "val_loss": 0.30577048659324646,
+          "val_accuracy": 0.8833333333333333,
+          "seconds": 0.6124074260005727
+        },
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "test_evaluated": false,
+        "seconds": 427.87196302600205
+      },
+      "config": {
+        "model": "cfc",
+        "seed": 10,
+        "split_seed": 20261027,
+        "source_train": 4710,
+        "source_val": 543,
+        "replay": 600,
+        "target_train": 240,
+        "target_val": 60,
+        "target_test": 1057,
+        "batch_size": 64,
+        "pt_epochs": 50,
+        "ft_epochs": 200,
+        "pt_lr": 0.0001,
+        "ft_mlp_lr": 0.003,
+        "ft_temporal_lr": 0.0009,
+        "pt_weight_decay": 0.001,
+        "ft_weight_decay": 0.001,
+        "readout": "mean",
+        "readout_features": 64,
+        "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+        "timing_control": {
+          "mode": "no_embedding",
+          "constant_seconds": 0.02302272116005007,
+          "estimated_from": "Positive intervals of source_train only",
+          "first_delta": 0,
+          "padding_delta": 0,
+          "embedding": "All16 channels zero at valid packets; padding -1"
+        },
+        "feature_control": {
+          "mode": "amplitude_difference",
+          "input_size": 118,
+          "source_columns": [
+            19,
+            136
+          ],
+          "amplitude_features": 117,
+          "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+          "extra_channel": "Zero dummy channel",
+          "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+          "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+          "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+          "causality": "Only current and previous packet amplitude needed"
+        },
+        "packet_loss_augmentation": {
+          "enabled": false,
+          "rates": [
+            0,
+            0.2,
+            0.5,
+            0.7
+          ],
+          "patterns": [
+            "iid",
+            "block"
+          ],
+          "scope": "source_train,target_train,replay only",
+          "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+          "validation": "Uncorrupted",
+          "time": "Real intervals accumulated after deletion",
+          "retain_endpoints": true
+        },
+        "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+        "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+        "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+        "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+        "architecture": "Packet MLP 118->128->64, CfC hidden64 backbone128, gate=no_time; unused gate heads removed, mean readout, projection64->32->32->10",
+        "parameter_count": 68234,
+        "common_initial_sha256": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "full_initial_sha256": "ce2761d2f68be0b9843b0267eaece3cd3a7fe0623840de8669ed2a280f0140b2",
+        "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+        "torch": "2.0.1+cu117",
+        "gpu": "NVIDIA GeForce RTX 3070 Ti",
+        "gpu_memory_fraction": 0.4,
+        "cfc_gate_mode": "no_time",
+        "cfc_backbone_units": 128
+      }
+    },
+    {
+      "mode": "cfc_no_time",
+      "factor": 3.0,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_no_time_lr3p0",
+      "validation": {
+        "best_pretraining": {
+          "phase": "pretraining",
+          "epoch": 44,
+          "loss": 0.1690104600983314,
+          "accuracy": 0.943312101910828,
+          "val_loss": 0.2658960814853619,
+          "val_accuracy": 0.9079189686924494,
+          "seconds": 5.815029068035074
+        },
+        "best_finetuning": {
+          "phase": "finetuning",
+          "epoch": 53,
+          "loss": 0.36450934410095215,
+          "accuracy": 0.9916666666666667,
+          "val_loss": 0.5473012924194336,
+          "val_accuracy": 0.8333333333333334,
+          "seconds": 0.6239320540335029
+        },
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "test_evaluated": false,
+        "seconds": 424.4747068079887
+      },
+      "config": {
+        "model": "cfc",
+        "seed": 10,
+        "split_seed": 20261027,
+        "source_train": 4710,
+        "source_val": 543,
+        "replay": 600,
+        "target_train": 240,
+        "target_val": 60,
+        "target_test": 1057,
+        "batch_size": 64,
+        "pt_epochs": 50,
+        "ft_epochs": 200,
+        "pt_lr": 0.00030000000000000003,
+        "ft_mlp_lr": 0.009000000000000001,
+        "ft_temporal_lr": 0.0027,
+        "pt_weight_decay": 0.001,
+        "ft_weight_decay": 0.001,
+        "readout": "mean",
+        "readout_features": 64,
+        "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+        "timing_control": {
+          "mode": "no_embedding",
+          "constant_seconds": 0.02302272116005007,
+          "estimated_from": "Positive intervals of source_train only",
+          "first_delta": 0,
+          "padding_delta": 0,
+          "embedding": "All16 channels zero at valid packets; padding -1"
+        },
+        "feature_control": {
+          "mode": "amplitude_difference",
+          "input_size": 118,
+          "source_columns": [
+            19,
+            136
+          ],
+          "amplitude_features": 117,
+          "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+          "extra_channel": "Zero dummy channel",
+          "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+          "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+          "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+          "causality": "Only current and previous packet amplitude needed"
+        },
+        "packet_loss_augmentation": {
+          "enabled": false,
+          "rates": [
+            0,
+            0.2,
+            0.5,
+            0.7
+          ],
+          "patterns": [
+            "iid",
+            "block"
+          ],
+          "scope": "source_train,target_train,replay only",
+          "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+          "validation": "Uncorrupted",
+          "time": "Real intervals accumulated after deletion",
+          "retain_endpoints": true
+        },
+        "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+        "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+        "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+        "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+        "architecture": "Packet MLP 118->128->64, CfC hidden64 backbone128, gate=no_time; unused gate heads removed, mean readout, projection64->32->32->10",
+        "parameter_count": 68234,
+        "common_initial_sha256": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "full_initial_sha256": "ce2761d2f68be0b9843b0267eaece3cd3a7fe0623840de8669ed2a280f0140b2",
+        "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+        "torch": "2.0.1+cu117",
+        "gpu": "NVIDIA GeForce RTX 3070 Ti",
+        "gpu_memory_fraction": 0.4,
+        "cfc_gate_mode": "no_time",
+        "cfc_backbone_units": 128
+      }
+    },
+    {
+      "mode": "cfc_fixed_half",
+      "factor": 0.3,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_fixed_half_lr0p3",
+      "validation": {
+        "best_pretraining": {
+          "phase": "pretraining",
+          "epoch": 46,
+          "loss": 1.1651854306522702,
+          "accuracy": 0.5740976645435244,
+          "val_loss": 1.3463031907547025,
+          "val_accuracy": 0.4861878453038674,
+          "seconds": 4.972113193944097
+        },
+        "best_finetuning": {
+          "phase": "finetuning",
+          "epoch": 198,
+          "loss": 1.4243900458017984,
+          "accuracy": 0.9833333333333333,
+          "val_loss": 0.7181365489959717,
+          "val_accuracy": 0.8833333333333333,
+          "seconds": 0.507866638014093
+        },
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "test_evaluated": false,
+        "seconds": 361.33749029401224
+      },
+      "config": {
+        "model": "cfc",
+        "seed": 10,
+        "split_seed": 20261027,
+        "source_train": 4710,
+        "source_val": 543,
+        "replay": 600,
+        "target_train": 240,
+        "target_val": 60,
+        "target_test": 1057,
+        "batch_size": 64,
+        "pt_epochs": 50,
+        "ft_epochs": 200,
+        "pt_lr": 3e-05,
+        "ft_mlp_lr": 0.0009,
+        "ft_temporal_lr": 0.00027,
+        "pt_weight_decay": 0.001,
+        "ft_weight_decay": 0.001,
+        "readout": "mean",
+        "readout_features": 64,
+        "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+        "timing_control": {
+          "mode": "no_embedding",
+          "constant_seconds": 0.02302272116005007,
+          "estimated_from": "Positive intervals of source_train only",
+          "first_delta": 0,
+          "padding_delta": 0,
+          "embedding": "All16 channels zero at valid packets; padding -1"
+        },
+        "feature_control": {
+          "mode": "amplitude_difference",
+          "input_size": 118,
+          "source_columns": [
+            19,
+            136
+          ],
+          "amplitude_features": 117,
+          "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+          "extra_channel": "Zero dummy channel",
+          "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+          "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+          "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+          "causality": "Only current and previous packet amplitude needed"
+        },
+        "packet_loss_augmentation": {
+          "enabled": false,
+          "rates": [
+            0,
+            0.2,
+            0.5,
+            0.7
+          ],
+          "patterns": [
+            "iid",
+            "block"
+          ],
+          "scope": "source_train,target_train,replay only",
+          "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+          "validation": "Uncorrupted",
+          "time": "Real intervals accumulated after deletion",
+          "retain_endpoints": true
+        },
+        "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+        "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+        "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+        "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+        "architecture": "Packet MLP 118->128->64, CfC hidden64 backbone128, gate=fixed_half; unused gate heads removed, mean readout, projection64->32->32->10",
+        "parameter_count": 59978,
+        "common_initial_sha256": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "full_initial_sha256": "11dda84460f2cb6311f856e83640f7b9e70e223cc1ee0fbed5e49ba4af90f97a",
+        "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+        "torch": "2.0.1+cu117",
+        "gpu": "NVIDIA GeForce RTX 3070 Ti",
+        "gpu_memory_fraction": 0.4,
+        "cfc_gate_mode": "fixed_half",
+        "cfc_backbone_units": 128
+      }
+    },
+    {
+      "mode": "cfc_fixed_half",
+      "factor": 1.0,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_fixed_half_lr1p0",
+      "validation": {
+        "best_pretraining": {
+          "phase": "pretraining",
+          "epoch": 49,
+          "loss": 0.4880577981725114,
+          "accuracy": 0.8116772823779194,
+          "val_loss": 0.4846411801833474,
+          "val_accuracy": 0.8103130755064457,
+          "seconds": 5.15951627807226
+        },
+        "best_finetuning": {
+          "phase": "finetuning",
+          "epoch": 52,
+          "loss": 0.4859628697236379,
+          "accuracy": 0.9625,
+          "val_loss": 0.4272659122943878,
+          "val_accuracy": 0.8166666666666667,
+          "seconds": 0.584969551069662
+        },
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "test_evaluated": false,
+        "seconds": 366.1464709889842
+      },
+      "config": {
+        "model": "cfc",
+        "seed": 10,
+        "split_seed": 20261027,
+        "source_train": 4710,
+        "source_val": 543,
+        "replay": 600,
+        "target_train": 240,
+        "target_val": 60,
+        "target_test": 1057,
+        "batch_size": 64,
+        "pt_epochs": 50,
+        "ft_epochs": 200,
+        "pt_lr": 0.0001,
+        "ft_mlp_lr": 0.003,
+        "ft_temporal_lr": 0.0009,
+        "pt_weight_decay": 0.001,
+        "ft_weight_decay": 0.001,
+        "readout": "mean",
+        "readout_features": 64,
+        "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+        "timing_control": {
+          "mode": "no_embedding",
+          "constant_seconds": 0.02302272116005007,
+          "estimated_from": "Positive intervals of source_train only",
+          "first_delta": 0,
+          "padding_delta": 0,
+          "embedding": "All16 channels zero at valid packets; padding -1"
+        },
+        "feature_control": {
+          "mode": "amplitude_difference",
+          "input_size": 118,
+          "source_columns": [
+            19,
+            136
+          ],
+          "amplitude_features": 117,
+          "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+          "extra_channel": "Zero dummy channel",
+          "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+          "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+          "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+          "causality": "Only current and previous packet amplitude needed"
+        },
+        "packet_loss_augmentation": {
+          "enabled": false,
+          "rates": [
+            0,
+            0.2,
+            0.5,
+            0.7
+          ],
+          "patterns": [
+            "iid",
+            "block"
+          ],
+          "scope": "source_train,target_train,replay only",
+          "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+          "validation": "Uncorrupted",
+          "time": "Real intervals accumulated after deletion",
+          "retain_endpoints": true
+        },
+        "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+        "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+        "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+        "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+        "architecture": "Packet MLP 118->128->64, CfC hidden64 backbone128, gate=fixed_half; unused gate heads removed, mean readout, projection64->32->32->10",
+        "parameter_count": 59978,
+        "common_initial_sha256": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "full_initial_sha256": "11dda84460f2cb6311f856e83640f7b9e70e223cc1ee0fbed5e49ba4af90f97a",
+        "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+        "torch": "2.0.1+cu117",
+        "gpu": "NVIDIA GeForce RTX 3070 Ti",
+        "gpu_memory_fraction": 0.4,
+        "cfc_gate_mode": "fixed_half",
+        "cfc_backbone_units": 128
+      }
+    },
+    {
+      "mode": "cfc_fixed_half",
+      "factor": 3.0,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_fixed_half_lr3p0",
+      "validation": {
+        "best_pretraining": {
+          "phase": "pretraining",
+          "epoch": 45,
+          "loss": 0.1716011762872117,
+          "accuracy": 0.9407643312101911,
+          "val_loss": 0.25414235113294964,
+          "val_accuracy": 0.8950276243093923,
+          "seconds": 5.003993995022029
+        },
+        "best_finetuning": {
+          "phase": "finetuning",
+          "epoch": 90,
+          "loss": 0.12753996352354685,
+          "accuracy": 0.9875,
+          "val_loss": 0.24585483968257904,
+          "val_accuracy": 0.9,
+          "seconds": 0.5970319960033521
+        },
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "test_evaluated": false,
+        "seconds": 363.91544999100734
+      },
+      "config": {
+        "model": "cfc",
+        "seed": 10,
+        "split_seed": 20261027,
+        "source_train": 4710,
+        "source_val": 543,
+        "replay": 600,
+        "target_train": 240,
+        "target_val": 60,
+        "target_test": 1057,
+        "batch_size": 64,
+        "pt_epochs": 50,
+        "ft_epochs": 200,
+        "pt_lr": 0.00030000000000000003,
+        "ft_mlp_lr": 0.009000000000000001,
+        "ft_temporal_lr": 0.0027,
+        "pt_weight_decay": 0.001,
+        "ft_weight_decay": 0.001,
+        "readout": "mean",
+        "readout_features": 64,
+        "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+        "timing_control": {
+          "mode": "no_embedding",
+          "constant_seconds": 0.02302272116005007,
+          "estimated_from": "Positive intervals of source_train only",
+          "first_delta": 0,
+          "padding_delta": 0,
+          "embedding": "All16 channels zero at valid packets; padding -1"
+        },
+        "feature_control": {
+          "mode": "amplitude_difference",
+          "input_size": 118,
+          "source_columns": [
+            19,
+            136
+          ],
+          "amplitude_features": 117,
+          "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+          "extra_channel": "Zero dummy channel",
+          "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+          "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+          "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+          "causality": "Only current and previous packet amplitude needed"
+        },
+        "packet_loss_augmentation": {
+          "enabled": false,
+          "rates": [
+            0,
+            0.2,
+            0.5,
+            0.7
+          ],
+          "patterns": [
+            "iid",
+            "block"
+          ],
+          "scope": "source_train,target_train,replay only",
+          "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+          "validation": "Uncorrupted",
+          "time": "Real intervals accumulated after deletion",
+          "retain_endpoints": true
+        },
+        "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+        "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+        "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+        "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+        "architecture": "Packet MLP 118->128->64, CfC hidden64 backbone128, gate=fixed_half; unused gate heads removed, mean readout, projection64->32->32->10",
+        "parameter_count": 59978,
+        "common_initial_sha256": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "full_initial_sha256": "11dda84460f2cb6311f856e83640f7b9e70e223cc1ee0fbed5e49ba4af90f97a",
+        "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+        "torch": "2.0.1+cu117",
+        "gpu": "NVIDIA GeForce RTX 3070 Ti",
+        "gpu_memory_fraction": 0.4,
+        "cfc_gate_mode": "fixed_half",
+        "cfc_backbone_units": 128
+      }
+    },
+    {
+      "mode": "cfc_no_time_matched",
+      "factor": 0.3,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_no_time_matched_lr0p3",
+      "validation": {
+        "best_pretraining": {
+          "phase": "pretraining",
+          "epoch": 48,
+          "loss": 1.1687649921247154,
+          "accuracy": 0.5728237791932059,
+          "val_loss": 1.262887624306793,
+          "val_accuracy": 0.5193370165745856,
+          "seconds": 6.066124478005804
+        },
+        "best_finetuning": {
+          "phase": "finetuning",
+          "epoch": 194,
+          "loss": 1.5094850699106852,
+          "accuracy": 0.9708333333333333,
+          "val_loss": 0.799353837966919,
+          "val_accuracy": 0.8666666666666667,
+          "seconds": 0.6591436850139871
+        },
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "test_evaluated": false,
+        "seconds": 439.8661842639558
+      },
+      "config": {
+        "model": "cfc",
+        "seed": 10,
+        "split_seed": 20261027,
+        "source_train": 4710,
+        "source_val": 543,
+        "replay": 600,
+        "target_train": 240,
+        "target_val": 60,
+        "target_test": 1057,
+        "batch_size": 64,
+        "pt_epochs": 50,
+        "ft_epochs": 200,
+        "pt_lr": 3e-05,
+        "ft_mlp_lr": 0.0009,
+        "ft_temporal_lr": 0.00027,
+        "pt_weight_decay": 0.001,
+        "ft_weight_decay": 0.001,
+        "readout": "mean",
+        "readout_features": 64,
+        "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+        "timing_control": {
+          "mode": "no_embedding",
+          "constant_seconds": 0.02302272116005007,
+          "estimated_from": "Positive intervals of source_train only",
+          "first_delta": 0,
+          "padding_delta": 0,
+          "embedding": "All16 channels zero at valid packets; padding -1"
+        },
+        "feature_control": {
+          "mode": "amplitude_difference",
+          "input_size": 118,
+          "source_columns": [
+            19,
+            136
+          ],
+          "amplitude_features": 117,
+          "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+          "extra_channel": "Zero dummy channel",
+          "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+          "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+          "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+          "causality": "Only current and previous packet amplitude needed"
+        },
+        "packet_loss_augmentation": {
+          "enabled": false,
+          "rates": [
+            0,
+            0.2,
+            0.5,
+            0.7
+          ],
+          "patterns": [
+            "iid",
+            "block"
+          ],
+          "scope": "source_train,target_train,replay only",
+          "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+          "validation": "Uncorrupted",
+          "time": "Real intervals accumulated after deletion",
+          "retain_endpoints": true
+        },
+        "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+        "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+        "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+        "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+        "architecture": "Packet MLP 118->128->64, CfC hidden64 backbone154, gate=no_time; unused gate heads removed, mean readout, projection64->32->32->10",
+        "parameter_count": 76580,
+        "common_initial_sha256": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "full_initial_sha256": "b630cb167e965e027e6467cd379ccb14fa2255601c62b99452137176694a0824",
+        "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+        "torch": "2.0.1+cu117",
+        "gpu": "NVIDIA GeForce RTX 3070 Ti",
+        "gpu_memory_fraction": 0.4,
+        "cfc_gate_mode": "no_time",
+        "cfc_backbone_units": 154
+      }
+    },
+    {
+      "mode": "cfc_no_time_matched",
+      "factor": 1.0,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_no_time_matched_lr1p0",
+      "validation": {
+        "best_pretraining": {
+          "phase": "pretraining",
+          "epoch": 46,
+          "loss": 0.5358072260382828,
+          "accuracy": 0.8148619957537155,
+          "val_loss": 0.5042983221085691,
+          "val_accuracy": 0.8084714548802947,
+          "seconds": 6.065443133935332
+        },
+        "best_finetuning": {
+          "phase": "finetuning",
+          "epoch": 192,
+          "loss": 0.22603152791659037,
+          "accuracy": 0.9958333333333333,
+          "val_loss": 0.3296056389808655,
+          "val_accuracy": 0.8666666666666667,
+          "seconds": 0.672691349987872
+        },
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "test_evaluated": false,
+        "seconds": 439.47445209301077
+      },
+      "config": {
+        "model": "cfc",
+        "seed": 10,
+        "split_seed": 20261027,
+        "source_train": 4710,
+        "source_val": 543,
+        "replay": 600,
+        "target_train": 240,
+        "target_val": 60,
+        "target_test": 1057,
+        "batch_size": 64,
+        "pt_epochs": 50,
+        "ft_epochs": 200,
+        "pt_lr": 0.0001,
+        "ft_mlp_lr": 0.003,
+        "ft_temporal_lr": 0.0009,
+        "pt_weight_decay": 0.001,
+        "ft_weight_decay": 0.001,
+        "readout": "mean",
+        "readout_features": 64,
+        "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+        "timing_control": {
+          "mode": "no_embedding",
+          "constant_seconds": 0.02302272116005007,
+          "estimated_from": "Positive intervals of source_train only",
+          "first_delta": 0,
+          "padding_delta": 0,
+          "embedding": "All16 channels zero at valid packets; padding -1"
+        },
+        "feature_control": {
+          "mode": "amplitude_difference",
+          "input_size": 118,
+          "source_columns": [
+            19,
+            136
+          ],
+          "amplitude_features": 117,
+          "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+          "extra_channel": "Zero dummy channel",
+          "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+          "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+          "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+          "causality": "Only current and previous packet amplitude needed"
+        },
+        "packet_loss_augmentation": {
+          "enabled": false,
+          "rates": [
+            0,
+            0.2,
+            0.5,
+            0.7
+          ],
+          "patterns": [
+            "iid",
+            "block"
+          ],
+          "scope": "source_train,target_train,replay only",
+          "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+          "validation": "Uncorrupted",
+          "time": "Real intervals accumulated after deletion",
+          "retain_endpoints": true
+        },
+        "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+        "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+        "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+        "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+        "architecture": "Packet MLP 118->128->64, CfC hidden64 backbone154, gate=no_time; unused gate heads removed, mean readout, projection64->32->32->10",
+        "parameter_count": 76580,
+        "common_initial_sha256": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "full_initial_sha256": "b630cb167e965e027e6467cd379ccb14fa2255601c62b99452137176694a0824",
+        "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+        "torch": "2.0.1+cu117",
+        "gpu": "NVIDIA GeForce RTX 3070 Ti",
+        "gpu_memory_fraction": 0.4,
+        "cfc_gate_mode": "no_time",
+        "cfc_backbone_units": 154
+      }
+    },
+    {
+      "mode": "cfc_no_time_matched",
+      "factor": 3.0,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_no_time_matched_lr3p0",
+      "validation": {
+        "best_pretraining": {
+          "phase": "pretraining",
+          "epoch": 43,
+          "loss": 0.1892773472294686,
+          "accuracy": 0.9358811040339703,
+          "val_loss": 0.2946112690490034,
+          "val_accuracy": 0.8931860036832413,
+          "seconds": 6.064836808014661
+        },
+        "best_finetuning": {
+          "phase": "finetuning",
+          "epoch": 82,
+          "loss": 0.15059289634227752,
+          "accuracy": 0.9916666666666667,
+          "val_loss": 0.37709084153175354,
+          "val_accuracy": 0.8666666666666667,
+          "seconds": 0.6881965040229261
+        },
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "test_evaluated": false,
+        "seconds": 438.77362345694564
+      },
+      "config": {
+        "model": "cfc",
+        "seed": 10,
+        "split_seed": 20261027,
+        "source_train": 4710,
+        "source_val": 543,
+        "replay": 600,
+        "target_train": 240,
+        "target_val": 60,
+        "target_test": 1057,
+        "batch_size": 64,
+        "pt_epochs": 50,
+        "ft_epochs": 200,
+        "pt_lr": 0.00030000000000000003,
+        "ft_mlp_lr": 0.009000000000000001,
+        "ft_temporal_lr": 0.0027,
+        "pt_weight_decay": 0.001,
+        "ft_weight_decay": 0.001,
+        "readout": "mean",
+        "readout_features": 64,
+        "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+        "timing_control": {
+          "mode": "no_embedding",
+          "constant_seconds": 0.02302272116005007,
+          "estimated_from": "Positive intervals of source_train only",
+          "first_delta": 0,
+          "padding_delta": 0,
+          "embedding": "All16 channels zero at valid packets; padding -1"
+        },
+        "feature_control": {
+          "mode": "amplitude_difference",
+          "input_size": 118,
+          "source_columns": [
+            19,
+            136
+          ],
+          "amplitude_features": 117,
+          "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+          "extra_channel": "Zero dummy channel",
+          "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+          "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+          "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+          "causality": "Only current and previous packet amplitude needed"
+        },
+        "packet_loss_augmentation": {
+          "enabled": false,
+          "rates": [
+            0,
+            0.2,
+            0.5,
+            0.7
+          ],
+          "patterns": [
+            "iid",
+            "block"
+          ],
+          "scope": "source_train,target_train,replay only",
+          "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+          "validation": "Uncorrupted",
+          "time": "Real intervals accumulated after deletion",
+          "retain_endpoints": true
+        },
+        "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+        "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+        "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+        "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+        "architecture": "Packet MLP 118->128->64, CfC hidden64 backbone154, gate=no_time; unused gate heads removed, mean readout, projection64->32->32->10",
+        "parameter_count": 76580,
+        "common_initial_sha256": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "full_initial_sha256": "b630cb167e965e027e6467cd379ccb14fa2255601c62b99452137176694a0824",
+        "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+        "torch": "2.0.1+cu117",
+        "gpu": "NVIDIA GeForce RTX 3070 Ti",
+        "gpu_memory_fraction": 0.4,
+        "cfc_gate_mode": "no_time",
+        "cfc_backbone_units": 154
+      }
+    },
+    {
+      "mode": "cfc_fixed_half_matched",
+      "factor": 0.3,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_fixed_half_matched_lr0p3",
+      "validation": {
+        "best_pretraining": {
+          "phase": "pretraining",
+          "epoch": 48,
+          "loss": 1.1609775190900087,
+          "accuracy": 0.5906581740976645,
+          "val_loss": 1.2659350814740302,
+          "val_accuracy": 0.5230202578268877,
+          "seconds": 5.054059836897068
+        },
+        "best_finetuning": {
+          "phase": "finetuning",
+          "epoch": 195,
+          "loss": 1.4177666187286377,
+          "accuracy": 0.9458333333333333,
+          "val_loss": 0.7961694598197937,
+          "val_accuracy": 0.85,
+          "seconds": 0.5487887139897794
+        },
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "test_evaluated": false,
+        "seconds": 370.3738265950233
+      },
+      "config": {
+        "model": "cfc",
+        "seed": 10,
+        "split_seed": 20261027,
+        "source_train": 4710,
+        "source_val": 543,
+        "replay": 600,
+        "target_train": 240,
+        "target_val": 60,
+        "target_test": 1057,
+        "batch_size": 64,
+        "pt_epochs": 50,
+        "ft_epochs": 200,
+        "pt_lr": 3e-05,
+        "ft_mlp_lr": 0.0009,
+        "ft_temporal_lr": 0.00027,
+        "pt_weight_decay": 0.001,
+        "ft_weight_decay": 0.001,
+        "readout": "mean",
+        "readout_features": 64,
+        "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+        "timing_control": {
+          "mode": "no_embedding",
+          "constant_seconds": 0.02302272116005007,
+          "estimated_from": "Positive intervals of source_train only",
+          "first_delta": 0,
+          "padding_delta": 0,
+          "embedding": "All16 channels zero at valid packets; padding -1"
+        },
+        "feature_control": {
+          "mode": "amplitude_difference",
+          "input_size": 118,
+          "source_columns": [
+            19,
+            136
+          ],
+          "amplitude_features": 117,
+          "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+          "extra_channel": "Zero dummy channel",
+          "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+          "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+          "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+          "causality": "Only current and previous packet amplitude needed"
+        },
+        "packet_loss_augmentation": {
+          "enabled": false,
+          "rates": [
+            0,
+            0.2,
+            0.5,
+            0.7
+          ],
+          "patterns": [
+            "iid",
+            "block"
+          ],
+          "scope": "source_train,target_train,replay only",
+          "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+          "validation": "Uncorrupted",
+          "time": "Real intervals accumulated after deletion",
+          "retain_endpoints": true
+        },
+        "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+        "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+        "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+        "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+        "architecture": "Packet MLP 118->128->64, CfC hidden64 backbone192, gate=fixed_half; unused gate heads removed, mean readout, projection64->32->32->10",
+        "parameter_count": 76426,
+        "common_initial_sha256": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "full_initial_sha256": "d3e7e98852f3cc837ecb18074242a8a378a527e28543635faecdc0667541578f",
+        "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+        "torch": "2.0.1+cu117",
+        "gpu": "NVIDIA GeForce RTX 3070 Ti",
+        "gpu_memory_fraction": 0.4,
+        "cfc_gate_mode": "fixed_half",
+        "cfc_backbone_units": 192
+      }
+    },
+    {
+      "mode": "cfc_fixed_half_matched",
+      "factor": 1.0,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_fixed_half_matched_lr1p0",
+      "validation": {
+        "best_pretraining": {
+          "phase": "pretraining",
+          "epoch": 48,
+          "loss": 0.644366111193493,
+          "accuracy": 0.7624203821656051,
+          "val_loss": 0.5643325206544079,
+          "val_accuracy": 0.8066298342541437,
+          "seconds": 5.072880116989836
+        },
+        "best_finetuning": {
+          "phase": "finetuning",
+          "epoch": 171,
+          "loss": 0.32588702042897544,
+          "accuracy": 1.0,
+          "val_loss": 0.4197305142879486,
+          "val_accuracy": 0.8666666666666667,
+          "seconds": 0.5496870939387009
+        },
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "test_evaluated": false,
+        "seconds": 368.64392364700325
+      },
+      "config": {
+        "model": "cfc",
+        "seed": 10,
+        "split_seed": 20261027,
+        "source_train": 4710,
+        "source_val": 543,
+        "replay": 600,
+        "target_train": 240,
+        "target_val": 60,
+        "target_test": 1057,
+        "batch_size": 64,
+        "pt_epochs": 50,
+        "ft_epochs": 200,
+        "pt_lr": 0.0001,
+        "ft_mlp_lr": 0.003,
+        "ft_temporal_lr": 0.0009,
+        "pt_weight_decay": 0.001,
+        "ft_weight_decay": 0.001,
+        "readout": "mean",
+        "readout_features": 64,
+        "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+        "timing_control": {
+          "mode": "no_embedding",
+          "constant_seconds": 0.02302272116005007,
+          "estimated_from": "Positive intervals of source_train only",
+          "first_delta": 0,
+          "padding_delta": 0,
+          "embedding": "All16 channels zero at valid packets; padding -1"
+        },
+        "feature_control": {
+          "mode": "amplitude_difference",
+          "input_size": 118,
+          "source_columns": [
+            19,
+            136
+          ],
+          "amplitude_features": 117,
+          "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+          "extra_channel": "Zero dummy channel",
+          "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+          "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+          "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+          "causality": "Only current and previous packet amplitude needed"
+        },
+        "packet_loss_augmentation": {
+          "enabled": false,
+          "rates": [
+            0,
+            0.2,
+            0.5,
+            0.7
+          ],
+          "patterns": [
+            "iid",
+            "block"
+          ],
+          "scope": "source_train,target_train,replay only",
+          "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+          "validation": "Uncorrupted",
+          "time": "Real intervals accumulated after deletion",
+          "retain_endpoints": true
+        },
+        "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+        "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+        "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+        "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+        "architecture": "Packet MLP 118->128->64, CfC hidden64 backbone192, gate=fixed_half; unused gate heads removed, mean readout, projection64->32->32->10",
+        "parameter_count": 76426,
+        "common_initial_sha256": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "full_initial_sha256": "d3e7e98852f3cc837ecb18074242a8a378a527e28543635faecdc0667541578f",
+        "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+        "torch": "2.0.1+cu117",
+        "gpu": "NVIDIA GeForce RTX 3070 Ti",
+        "gpu_memory_fraction": 0.4,
+        "cfc_gate_mode": "fixed_half",
+        "cfc_backbone_units": 192
+      }
+    },
+    {
+      "mode": "cfc_fixed_half_matched",
+      "factor": 3.0,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_fixed_half_matched_lr3p0",
+      "validation": {
+        "best_pretraining": {
+          "phase": "pretraining",
+          "epoch": 43,
+          "loss": 0.20532240799910956,
+          "accuracy": 0.9314225053078556,
+          "val_loss": 0.26363388774144714,
+          "val_accuracy": 0.9079189686924494,
+          "seconds": 5.282400276046246
+        },
+        "best_finetuning": {
+          "phase": "finetuning",
+          "epoch": 139,
+          "loss": 0.11023617386817933,
+          "accuracy": 1.0,
+          "val_loss": 0.4241841733455658,
+          "val_accuracy": 0.8833333333333333,
+          "seconds": 0.5616238649236038
+        },
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "test_evaluated": false,
+        "seconds": 372.3087108960608
+      },
+      "config": {
+        "model": "cfc",
+        "seed": 10,
+        "split_seed": 20261027,
+        "source_train": 4710,
+        "source_val": 543,
+        "replay": 600,
+        "target_train": 240,
+        "target_val": 60,
+        "target_test": 1057,
+        "batch_size": 64,
+        "pt_epochs": 50,
+        "ft_epochs": 200,
+        "pt_lr": 0.00030000000000000003,
+        "ft_mlp_lr": 0.009000000000000001,
+        "ft_temporal_lr": 0.0027,
+        "pt_weight_decay": 0.001,
+        "ft_weight_decay": 0.001,
+        "readout": "mean",
+        "readout_features": 64,
+        "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+        "timing_control": {
+          "mode": "no_embedding",
+          "constant_seconds": 0.02302272116005007,
+          "estimated_from": "Positive intervals of source_train only",
+          "first_delta": 0,
+          "padding_delta": 0,
+          "embedding": "All16 channels zero at valid packets; padding -1"
+        },
+        "feature_control": {
+          "mode": "amplitude_difference",
+          "input_size": 118,
+          "source_columns": [
+            19,
+            136
+          ],
+          "amplitude_features": 117,
+          "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+          "extra_channel": "Zero dummy channel",
+          "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+          "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+          "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+          "causality": "Only current and previous packet amplitude needed"
+        },
+        "packet_loss_augmentation": {
+          "enabled": false,
+          "rates": [
+            0,
+            0.2,
+            0.5,
+            0.7
+          ],
+          "patterns": [
+            "iid",
+            "block"
+          ],
+          "scope": "source_train,target_train,replay only",
+          "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+          "validation": "Uncorrupted",
+          "time": "Real intervals accumulated after deletion",
+          "retain_endpoints": true
+        },
+        "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+        "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+        "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+        "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+        "architecture": "Packet MLP 118->128->64, CfC hidden64 backbone192, gate=fixed_half; unused gate heads removed, mean readout, projection64->32->32->10",
+        "parameter_count": 76426,
+        "common_initial_sha256": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "full_initial_sha256": "d3e7e98852f3cc837ecb18074242a8a378a527e28543635faecdc0667541578f",
+        "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+        "torch": "2.0.1+cu117",
+        "gpu": "NVIDIA GeForce RTX 3070 Ti",
+        "gpu_memory_fraction": 0.4,
+        "cfc_gate_mode": "fixed_half",
+        "cfc_backbone_units": 192
+      }
+    },
+    {
+      "mode": "gru98",
+      "factor": 0.3,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/gru98_lr0p3",
+      "validation": {
+        "best_pretraining": {
+          "phase": "pretraining",
+          "epoch": 39,
+          "loss": 0.14982443424989716,
+          "accuracy": 0.9511677282377919,
+          "val_loss": 0.23219679216434064,
+          "val_accuracy": 0.9171270718232044,
+          "seconds": 0.611700466950424
+        },
+        "best_finetuning": {
+          "phase": "finetuning",
+          "epoch": 200,
+          "loss": 0.04491587082544963,
+          "accuracy": 1.0,
+          "val_loss": 0.49839308857917786,
+          "val_accuracy": 0.8666666666666667,
+          "seconds": 0.07500101102050394
+        },
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "test_evaluated": false,
+        "seconds": 45.692678047926165
+      },
+      "config": {
+        "model": "gru",
+        "seed": 10,
+        "split_seed": 20261027,
+        "source_train": 4710,
+        "source_val": 543,
+        "replay": 600,
+        "target_train": 240,
+        "target_val": 60,
+        "target_test": 1057,
+        "batch_size": 64,
+        "pt_epochs": 50,
+        "ft_epochs": 200,
+        "pt_lr": 0.0003,
+        "ft_mlp_lr": 0.0009,
+        "ft_temporal_lr": 0.00027,
+        "pt_weight_decay": 0.01,
+        "ft_weight_decay": 0.001,
+        "readout": "mean",
+        "readout_features": 64,
+        "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+        "timing_control": {
+          "mode": "no_embedding",
+          "constant_seconds": 0.02302272116005007,
+          "estimated_from": "Positive intervals of source_train only",
+          "first_delta": 0,
+          "padding_delta": 0,
+          "embedding": "All16 channels zero at valid packets; padding -1"
+        },
+        "feature_control": {
+          "mode": "amplitude_difference",
+          "input_size": 118,
+          "source_columns": [
+            19,
+            136
+          ],
+          "amplitude_features": 117,
+          "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+          "extra_channel": "Zero dummy channel",
+          "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+          "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+          "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+          "causality": "Only current and previous packet amplitude needed"
+        },
+        "packet_loss_augmentation": {
+          "enabled": false,
+          "rates": [
+            0,
+            0.2,
+            0.5,
+            0.7
+          ],
+          "patterns": [
+            "iid",
+            "block"
+          ],
+          "scope": "source_train,target_train,replay only",
+          "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+          "validation": "Uncorrupted",
+          "time": "Real intervals accumulated after deletion",
+          "retain_endpoints": true
+        },
+        "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+        "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+        "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+        "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+        "architecture": "Packet MLP 118->128->64, GRU input64 hidden98, mean/last readout, projection 98->32->32, classifier32->10; padding excluded",
+        "parameter_count": 76258,
+        "common_initial_sha256": "f89828996a767425cdd2f4989b74f9c880c3247f209495ea0b61c62230ab715a",
+        "full_initial_sha256": "2b068dadeaf3835ca24a0d3a148dc31ea663e6c68d345c4c44bdb5346c3a8a6e",
+        "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+        "torch": "2.0.1+cu117",
+        "gpu": "NVIDIA GeForce RTX 3070 Ti",
+        "gpu_memory_fraction": 0.4,
+        "gru_hidden_size": 98
+      }
+    },
+    {
+      "mode": "gru98",
+      "factor": 1.0,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/gru98_lr1p0",
+      "validation": {
+        "best_pretraining": {
+          "phase": "pretraining",
+          "epoch": 28,
+          "loss": 0.05610369553358439,
+          "accuracy": 0.9834394904458599,
+          "val_loss": 0.23428430028163708,
+          "val_accuracy": 0.9152854511970534,
+          "seconds": 0.5944418489234522
+        },
+        "best_finetuning": {
+          "phase": "finetuning",
+          "epoch": 63,
+          "loss": 0.033923348784446715,
+          "accuracy": 1.0,
+          "val_loss": 0.7558349967002869,
+          "val_accuracy": 0.8,
+          "seconds": 0.0733861280605197
+        },
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "test_evaluated": false,
+        "seconds": 46.23622660699766
+      },
+      "config": {
+        "model": "gru",
+        "seed": 10,
+        "split_seed": 20261027,
+        "source_train": 4710,
+        "source_val": 543,
+        "replay": 600,
+        "target_train": 240,
+        "target_val": 60,
+        "target_test": 1057,
+        "batch_size": 64,
+        "pt_epochs": 50,
+        "ft_epochs": 200,
+        "pt_lr": 0.001,
+        "ft_mlp_lr": 0.003,
+        "ft_temporal_lr": 0.0009,
+        "pt_weight_decay": 0.01,
+        "ft_weight_decay": 0.001,
+        "readout": "mean",
+        "readout_features": 64,
+        "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+        "timing_control": {
+          "mode": "no_embedding",
+          "constant_seconds": 0.02302272116005007,
+          "estimated_from": "Positive intervals of source_train only",
+          "first_delta": 0,
+          "padding_delta": 0,
+          "embedding": "All16 channels zero at valid packets; padding -1"
+        },
+        "feature_control": {
+          "mode": "amplitude_difference",
+          "input_size": 118,
+          "source_columns": [
+            19,
+            136
+          ],
+          "amplitude_features": 117,
+          "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+          "extra_channel": "Zero dummy channel",
+          "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+          "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+          "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+          "causality": "Only current and previous packet amplitude needed"
+        },
+        "packet_loss_augmentation": {
+          "enabled": false,
+          "rates": [
+            0,
+            0.2,
+            0.5,
+            0.7
+          ],
+          "patterns": [
+            "iid",
+            "block"
+          ],
+          "scope": "source_train,target_train,replay only",
+          "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+          "validation": "Uncorrupted",
+          "time": "Real intervals accumulated after deletion",
+          "retain_endpoints": true
+        },
+        "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+        "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+        "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+        "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+        "architecture": "Packet MLP 118->128->64, GRU input64 hidden98, mean/last readout, projection 98->32->32, classifier32->10; padding excluded",
+        "parameter_count": 76258,
+        "common_initial_sha256": "f89828996a767425cdd2f4989b74f9c880c3247f209495ea0b61c62230ab715a",
+        "full_initial_sha256": "2b068dadeaf3835ca24a0d3a148dc31ea663e6c68d345c4c44bdb5346c3a8a6e",
+        "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+        "torch": "2.0.1+cu117",
+        "gpu": "NVIDIA GeForce RTX 3070 Ti",
+        "gpu_memory_fraction": 0.4,
+        "gru_hidden_size": 98
+      }
+    },
+    {
+      "mode": "gru98",
+      "factor": 3.0,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/gru98_lr3p0",
+      "validation": {
+        "best_pretraining": {
+          "phase": "pretraining",
+          "epoch": 35,
+          "loss": 0.0432600829627705,
+          "accuracy": 0.9849256900212314,
+          "val_loss": 0.37072770640555885,
+          "val_accuracy": 0.9042357274401474,
+          "seconds": 0.6265319989761338
+        },
+        "best_finetuning": {
+          "phase": "finetuning",
+          "epoch": 156,
+          "loss": 0.0067680156168838344,
+          "accuracy": 1.0,
+          "val_loss": 0.6973543167114258,
+          "val_accuracy": 0.8333333333333334,
+          "seconds": 0.08940575004089624
+        },
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "test_evaluated": false,
+        "seconds": 46.8889691659715
+      },
+      "config": {
+        "model": "gru",
+        "seed": 10,
+        "split_seed": 20261027,
+        "source_train": 4710,
+        "source_val": 543,
+        "replay": 600,
+        "target_train": 240,
+        "target_val": 60,
+        "target_test": 1057,
+        "batch_size": 64,
+        "pt_epochs": 50,
+        "ft_epochs": 200,
+        "pt_lr": 0.003,
+        "ft_mlp_lr": 0.009000000000000001,
+        "ft_temporal_lr": 0.0027,
+        "pt_weight_decay": 0.01,
+        "ft_weight_decay": 0.001,
+        "readout": "mean",
+        "readout_features": 64,
+        "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+        "timing_control": {
+          "mode": "no_embedding",
+          "constant_seconds": 0.02302272116005007,
+          "estimated_from": "Positive intervals of source_train only",
+          "first_delta": 0,
+          "padding_delta": 0,
+          "embedding": "All16 channels zero at valid packets; padding -1"
+        },
+        "feature_control": {
+          "mode": "amplitude_difference",
+          "input_size": 118,
+          "source_columns": [
+            19,
+            136
+          ],
+          "amplitude_features": 117,
+          "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+          "extra_channel": "Zero dummy channel",
+          "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+          "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+          "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+          "causality": "Only current and previous packet amplitude needed"
+        },
+        "packet_loss_augmentation": {
+          "enabled": false,
+          "rates": [
+            0,
+            0.2,
+            0.5,
+            0.7
+          ],
+          "patterns": [
+            "iid",
+            "block"
+          ],
+          "scope": "source_train,target_train,replay only",
+          "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+          "validation": "Uncorrupted",
+          "time": "Real intervals accumulated after deletion",
+          "retain_endpoints": true
+        },
+        "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+        "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+        "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+        "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+        "architecture": "Packet MLP 118->128->64, GRU input64 hidden98, mean/last readout, projection 98->32->32, classifier32->10; padding excluded",
+        "parameter_count": 76258,
+        "common_initial_sha256": "f89828996a767425cdd2f4989b74f9c880c3247f209495ea0b61c62230ab715a",
+        "full_initial_sha256": "2b068dadeaf3835ca24a0d3a148dc31ea663e6c68d345c4c44bdb5346c3a8a6e",
+        "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+        "torch": "2.0.1+cu117",
+        "gpu": "NVIDIA GeForce RTX 3070 Ti",
+        "gpu_memory_fraction": 0.4,
+        "gru_hidden_size": 98
+      }
+    }
+  ],
+  "selected": {
+    "cfc_full": {
+      "mode": "cfc_full",
+      "factor": 1.0,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_full_lr1p0",
+      "validation": {
+        "best_pretraining": {
+          "phase": "pretraining",
+          "epoch": 48,
+          "loss": 0.47899660117560383,
+          "accuracy": 0.8271762208067941,
+          "val_loss": 0.5108013626181179,
+          "val_accuracy": 0.7974217311233885,
+          "seconds": 6.761970667052083
+        },
+        "best_finetuning": {
+          "phase": "finetuning",
+          "epoch": 200,
+          "loss": 0.1646073559919993,
+          "accuracy": 1.0,
+          "val_loss": 0.33914628624916077,
+          "val_accuracy": 0.9,
+          "seconds": 0.7266567250480875
+        },
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "test_evaluated": false,
+        "seconds": 483.72830404294655
+      },
+      "config": {
+        "model": "cfc",
+        "seed": 10,
+        "split_seed": 20261027,
+        "source_train": 4710,
+        "source_val": 543,
+        "replay": 600,
+        "target_train": 240,
+        "target_val": 60,
+        "target_test": 1057,
+        "batch_size": 64,
+        "pt_epochs": 50,
+        "ft_epochs": 200,
+        "pt_lr": 0.0001,
+        "ft_mlp_lr": 0.003,
+        "ft_temporal_lr": 0.0009,
+        "pt_weight_decay": 0.001,
+        "ft_weight_decay": 0.001,
+        "readout": "mean",
+        "readout_features": 64,
+        "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+        "timing_control": {
+          "mode": "no_embedding",
+          "constant_seconds": 0.02302272116005007,
+          "estimated_from": "Positive intervals of source_train only",
+          "first_delta": 0,
+          "padding_delta": 0,
+          "embedding": "All16 channels zero at valid packets; padding -1"
+        },
+        "feature_control": {
+          "mode": "amplitude_difference",
+          "input_size": 118,
+          "source_columns": [
+            19,
+            136
+          ],
+          "amplitude_features": 117,
+          "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+          "extra_channel": "Zero dummy channel",
+          "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+          "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+          "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+          "causality": "Only current and previous packet amplitude needed"
+        },
+        "packet_loss_augmentation": {
+          "enabled": false,
+          "rates": [
+            0,
+            0.2,
+            0.5,
+            0.7
+          ],
+          "patterns": [
+            "iid",
+            "block"
+          ],
+          "scope": "source_train,target_train,replay only",
+          "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+          "validation": "Uncorrupted",
+          "time": "Real intervals accumulated after deletion",
+          "retain_endpoints": true
+        },
+        "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+        "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+        "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+        "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+        "architecture": "Packet MLP 118->128->64, original projection/classifier, hidden64, readout=mean, padding excluded; CfC backbone128x1 lecun_tanh",
+        "parameter_count": 76490,
+        "common_initial_sha256": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "full_initial_sha256": "aac80d28d3bc44ffca9ee4137225f74ac9a895a5613cd14d7fc61de7fd573f05",
+        "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+        "torch": "2.0.1+cu117",
+        "gpu": "NVIDIA GeForce RTX 3070 Ti",
+        "gpu_memory_fraction": 0.4
+      }
+    },
+    "cfc_no_time": {
+      "mode": "cfc_no_time",
+      "factor": 1.0,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_no_time_lr1p0",
+      "validation": {
+        "best_pretraining": {
+          "phase": "pretraining",
+          "epoch": 50,
+          "loss": 0.45269989048599435,
+          "accuracy": 0.8416135881104034,
+          "val_loss": 0.5025514503649365,
+          "val_accuracy": 0.8047882136279927,
+          "seconds": 5.8065093900077045
+        },
+        "best_finetuning": {
+          "phase": "finetuning",
+          "epoch": 123,
+          "loss": 0.24743637243906658,
+          "accuracy": 1.0,
+          "val_loss": 0.30577048659324646,
+          "val_accuracy": 0.8833333333333333,
+          "seconds": 0.6124074260005727
+        },
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "test_evaluated": false,
+        "seconds": 427.87196302600205
+      },
+      "config": {
+        "model": "cfc",
+        "seed": 10,
+        "split_seed": 20261027,
+        "source_train": 4710,
+        "source_val": 543,
+        "replay": 600,
+        "target_train": 240,
+        "target_val": 60,
+        "target_test": 1057,
+        "batch_size": 64,
+        "pt_epochs": 50,
+        "ft_epochs": 200,
+        "pt_lr": 0.0001,
+        "ft_mlp_lr": 0.003,
+        "ft_temporal_lr": 0.0009,
+        "pt_weight_decay": 0.001,
+        "ft_weight_decay": 0.001,
+        "readout": "mean",
+        "readout_features": 64,
+        "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+        "timing_control": {
+          "mode": "no_embedding",
+          "constant_seconds": 0.02302272116005007,
+          "estimated_from": "Positive intervals of source_train only",
+          "first_delta": 0,
+          "padding_delta": 0,
+          "embedding": "All16 channels zero at valid packets; padding -1"
+        },
+        "feature_control": {
+          "mode": "amplitude_difference",
+          "input_size": 118,
+          "source_columns": [
+            19,
+            136
+          ],
+          "amplitude_features": 117,
+          "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+          "extra_channel": "Zero dummy channel",
+          "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+          "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+          "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+          "causality": "Only current and previous packet amplitude needed"
+        },
+        "packet_loss_augmentation": {
+          "enabled": false,
+          "rates": [
+            0,
+            0.2,
+            0.5,
+            0.7
+          ],
+          "patterns": [
+            "iid",
+            "block"
+          ],
+          "scope": "source_train,target_train,replay only",
+          "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+          "validation": "Uncorrupted",
+          "time": "Real intervals accumulated after deletion",
+          "retain_endpoints": true
+        },
+        "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+        "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+        "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+        "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+        "architecture": "Packet MLP 118->128->64, CfC hidden64 backbone128, gate=no_time; unused gate heads removed, mean readout, projection64->32->32->10",
+        "parameter_count": 68234,
+        "common_initial_sha256": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "full_initial_sha256": "ce2761d2f68be0b9843b0267eaece3cd3a7fe0623840de8669ed2a280f0140b2",
+        "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+        "torch": "2.0.1+cu117",
+        "gpu": "NVIDIA GeForce RTX 3070 Ti",
+        "gpu_memory_fraction": 0.4,
+        "cfc_gate_mode": "no_time",
+        "cfc_backbone_units": 128
+      }
+    },
+    "cfc_fixed_half": {
+      "mode": "cfc_fixed_half",
+      "factor": 3.0,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_fixed_half_lr3p0",
+      "validation": {
+        "best_pretraining": {
+          "phase": "pretraining",
+          "epoch": 45,
+          "loss": 0.1716011762872117,
+          "accuracy": 0.9407643312101911,
+          "val_loss": 0.25414235113294964,
+          "val_accuracy": 0.8950276243093923,
+          "seconds": 5.003993995022029
+        },
+        "best_finetuning": {
+          "phase": "finetuning",
+          "epoch": 90,
+          "loss": 0.12753996352354685,
+          "accuracy": 0.9875,
+          "val_loss": 0.24585483968257904,
+          "val_accuracy": 0.9,
+          "seconds": 0.5970319960033521
+        },
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "test_evaluated": false,
+        "seconds": 363.91544999100734
+      },
+      "config": {
+        "model": "cfc",
+        "seed": 10,
+        "split_seed": 20261027,
+        "source_train": 4710,
+        "source_val": 543,
+        "replay": 600,
+        "target_train": 240,
+        "target_val": 60,
+        "target_test": 1057,
+        "batch_size": 64,
+        "pt_epochs": 50,
+        "ft_epochs": 200,
+        "pt_lr": 0.00030000000000000003,
+        "ft_mlp_lr": 0.009000000000000001,
+        "ft_temporal_lr": 0.0027,
+        "pt_weight_decay": 0.001,
+        "ft_weight_decay": 0.001,
+        "readout": "mean",
+        "readout_features": 64,
+        "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+        "timing_control": {
+          "mode": "no_embedding",
+          "constant_seconds": 0.02302272116005007,
+          "estimated_from": "Positive intervals of source_train only",
+          "first_delta": 0,
+          "padding_delta": 0,
+          "embedding": "All16 channels zero at valid packets; padding -1"
+        },
+        "feature_control": {
+          "mode": "amplitude_difference",
+          "input_size": 118,
+          "source_columns": [
+            19,
+            136
+          ],
+          "amplitude_features": 117,
+          "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+          "extra_channel": "Zero dummy channel",
+          "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+          "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+          "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+          "causality": "Only current and previous packet amplitude needed"
+        },
+        "packet_loss_augmentation": {
+          "enabled": false,
+          "rates": [
+            0,
+            0.2,
+            0.5,
+            0.7
+          ],
+          "patterns": [
+            "iid",
+            "block"
+          ],
+          "scope": "source_train,target_train,replay only",
+          "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+          "validation": "Uncorrupted",
+          "time": "Real intervals accumulated after deletion",
+          "retain_endpoints": true
+        },
+        "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+        "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+        "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+        "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+        "architecture": "Packet MLP 118->128->64, CfC hidden64 backbone128, gate=fixed_half; unused gate heads removed, mean readout, projection64->32->32->10",
+        "parameter_count": 59978,
+        "common_initial_sha256": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "full_initial_sha256": "11dda84460f2cb6311f856e83640f7b9e70e223cc1ee0fbed5e49ba4af90f97a",
+        "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+        "torch": "2.0.1+cu117",
+        "gpu": "NVIDIA GeForce RTX 3070 Ti",
+        "gpu_memory_fraction": 0.4,
+        "cfc_gate_mode": "fixed_half",
+        "cfc_backbone_units": 128
+      }
+    },
+    "cfc_no_time_matched": {
+      "mode": "cfc_no_time_matched",
+      "factor": 1.0,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_no_time_matched_lr1p0",
+      "validation": {
+        "best_pretraining": {
+          "phase": "pretraining",
+          "epoch": 46,
+          "loss": 0.5358072260382828,
+          "accuracy": 0.8148619957537155,
+          "val_loss": 0.5042983221085691,
+          "val_accuracy": 0.8084714548802947,
+          "seconds": 6.065443133935332
+        },
+        "best_finetuning": {
+          "phase": "finetuning",
+          "epoch": 192,
+          "loss": 0.22603152791659037,
+          "accuracy": 0.9958333333333333,
+          "val_loss": 0.3296056389808655,
+          "val_accuracy": 0.8666666666666667,
+          "seconds": 0.672691349987872
+        },
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "test_evaluated": false,
+        "seconds": 439.47445209301077
+      },
+      "config": {
+        "model": "cfc",
+        "seed": 10,
+        "split_seed": 20261027,
+        "source_train": 4710,
+        "source_val": 543,
+        "replay": 600,
+        "target_train": 240,
+        "target_val": 60,
+        "target_test": 1057,
+        "batch_size": 64,
+        "pt_epochs": 50,
+        "ft_epochs": 200,
+        "pt_lr": 0.0001,
+        "ft_mlp_lr": 0.003,
+        "ft_temporal_lr": 0.0009,
+        "pt_weight_decay": 0.001,
+        "ft_weight_decay": 0.001,
+        "readout": "mean",
+        "readout_features": 64,
+        "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+        "timing_control": {
+          "mode": "no_embedding",
+          "constant_seconds": 0.02302272116005007,
+          "estimated_from": "Positive intervals of source_train only",
+          "first_delta": 0,
+          "padding_delta": 0,
+          "embedding": "All16 channels zero at valid packets; padding -1"
+        },
+        "feature_control": {
+          "mode": "amplitude_difference",
+          "input_size": 118,
+          "source_columns": [
+            19,
+            136
+          ],
+          "amplitude_features": 117,
+          "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+          "extra_channel": "Zero dummy channel",
+          "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+          "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+          "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+          "causality": "Only current and previous packet amplitude needed"
+        },
+        "packet_loss_augmentation": {
+          "enabled": false,
+          "rates": [
+            0,
+            0.2,
+            0.5,
+            0.7
+          ],
+          "patterns": [
+            "iid",
+            "block"
+          ],
+          "scope": "source_train,target_train,replay only",
+          "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+          "validation": "Uncorrupted",
+          "time": "Real intervals accumulated after deletion",
+          "retain_endpoints": true
+        },
+        "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+        "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+        "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+        "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+        "architecture": "Packet MLP 118->128->64, CfC hidden64 backbone154, gate=no_time; unused gate heads removed, mean readout, projection64->32->32->10",
+        "parameter_count": 76580,
+        "common_initial_sha256": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "full_initial_sha256": "b630cb167e965e027e6467cd379ccb14fa2255601c62b99452137176694a0824",
+        "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+        "torch": "2.0.1+cu117",
+        "gpu": "NVIDIA GeForce RTX 3070 Ti",
+        "gpu_memory_fraction": 0.4,
+        "cfc_gate_mode": "no_time",
+        "cfc_backbone_units": 154
+      }
+    },
+    "cfc_fixed_half_matched": {
+      "mode": "cfc_fixed_half_matched",
+      "factor": 1.0,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_fixed_half_matched_lr1p0",
+      "validation": {
+        "best_pretraining": {
+          "phase": "pretraining",
+          "epoch": 48,
+          "loss": 0.644366111193493,
+          "accuracy": 0.7624203821656051,
+          "val_loss": 0.5643325206544079,
+          "val_accuracy": 0.8066298342541437,
+          "seconds": 5.072880116989836
+        },
+        "best_finetuning": {
+          "phase": "finetuning",
+          "epoch": 171,
+          "loss": 0.32588702042897544,
+          "accuracy": 1.0,
+          "val_loss": 0.4197305142879486,
+          "val_accuracy": 0.8666666666666667,
+          "seconds": 0.5496870939387009
+        },
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "test_evaluated": false,
+        "seconds": 368.64392364700325
+      },
+      "config": {
+        "model": "cfc",
+        "seed": 10,
+        "split_seed": 20261027,
+        "source_train": 4710,
+        "source_val": 543,
+        "replay": 600,
+        "target_train": 240,
+        "target_val": 60,
+        "target_test": 1057,
+        "batch_size": 64,
+        "pt_epochs": 50,
+        "ft_epochs": 200,
+        "pt_lr": 0.0001,
+        "ft_mlp_lr": 0.003,
+        "ft_temporal_lr": 0.0009,
+        "pt_weight_decay": 0.001,
+        "ft_weight_decay": 0.001,
+        "readout": "mean",
+        "readout_features": 64,
+        "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+        "timing_control": {
+          "mode": "no_embedding",
+          "constant_seconds": 0.02302272116005007,
+          "estimated_from": "Positive intervals of source_train only",
+          "first_delta": 0,
+          "padding_delta": 0,
+          "embedding": "All16 channels zero at valid packets; padding -1"
+        },
+        "feature_control": {
+          "mode": "amplitude_difference",
+          "input_size": 118,
+          "source_columns": [
+            19,
+            136
+          ],
+          "amplitude_features": 117,
+          "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+          "extra_channel": "Zero dummy channel",
+          "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+          "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+          "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+          "causality": "Only current and previous packet amplitude needed"
+        },
+        "packet_loss_augmentation": {
+          "enabled": false,
+          "rates": [
+            0,
+            0.2,
+            0.5,
+            0.7
+          ],
+          "patterns": [
+            "iid",
+            "block"
+          ],
+          "scope": "source_train,target_train,replay only",
+          "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+          "validation": "Uncorrupted",
+          "time": "Real intervals accumulated after deletion",
+          "retain_endpoints": true
+        },
+        "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+        "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+        "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+        "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+        "architecture": "Packet MLP 118->128->64, CfC hidden64 backbone192, gate=fixed_half; unused gate heads removed, mean readout, projection64->32->32->10",
+        "parameter_count": 76426,
+        "common_initial_sha256": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "full_initial_sha256": "d3e7e98852f3cc837ecb18074242a8a378a527e28543635faecdc0667541578f",
+        "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+        "torch": "2.0.1+cu117",
+        "gpu": "NVIDIA GeForce RTX 3070 Ti",
+        "gpu_memory_fraction": 0.4,
+        "cfc_gate_mode": "fixed_half",
+        "cfc_backbone_units": 192
+      }
+    },
+    "gru98": {
+      "mode": "gru98",
+      "factor": 0.3,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/gru98_lr0p3",
+      "validation": {
+        "best_pretraining": {
+          "phase": "pretraining",
+          "epoch": 39,
+          "loss": 0.14982443424989716,
+          "accuracy": 0.9511677282377919,
+          "val_loss": 0.23219679216434064,
+          "val_accuracy": 0.9171270718232044,
+          "seconds": 0.611700466950424
+        },
+        "best_finetuning": {
+          "phase": "finetuning",
+          "epoch": 200,
+          "loss": 0.04491587082544963,
+          "accuracy": 1.0,
+          "val_loss": 0.49839308857917786,
+          "val_accuracy": 0.8666666666666667,
+          "seconds": 0.07500101102050394
+        },
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "test_evaluated": false,
+        "seconds": 45.692678047926165
+      },
+      "config": {
+        "model": "gru",
+        "seed": 10,
+        "split_seed": 20261027,
+        "source_train": 4710,
+        "source_val": 543,
+        "replay": 600,
+        "target_train": 240,
+        "target_val": 60,
+        "target_test": 1057,
+        "batch_size": 64,
+        "pt_epochs": 50,
+        "ft_epochs": 200,
+        "pt_lr": 0.0003,
+        "ft_mlp_lr": 0.0009,
+        "ft_temporal_lr": 0.00027,
+        "pt_weight_decay": 0.01,
+        "ft_weight_decay": 0.001,
+        "readout": "mean",
+        "readout_features": 64,
+        "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+        "timing_control": {
+          "mode": "no_embedding",
+          "constant_seconds": 0.02302272116005007,
+          "estimated_from": "Positive intervals of source_train only",
+          "first_delta": 0,
+          "padding_delta": 0,
+          "embedding": "All16 channels zero at valid packets; padding -1"
+        },
+        "feature_control": {
+          "mode": "amplitude_difference",
+          "input_size": 118,
+          "source_columns": [
+            19,
+            136
+          ],
+          "amplitude_features": 117,
+          "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+          "extra_channel": "Zero dummy channel",
+          "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+          "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+          "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+          "causality": "Only current and previous packet amplitude needed"
+        },
+        "packet_loss_augmentation": {
+          "enabled": false,
+          "rates": [
+            0,
+            0.2,
+            0.5,
+            0.7
+          ],
+          "patterns": [
+            "iid",
+            "block"
+          ],
+          "scope": "source_train,target_train,replay only",
+          "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+          "validation": "Uncorrupted",
+          "time": "Real intervals accumulated after deletion",
+          "retain_endpoints": true
+        },
+        "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+        "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+        "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+        "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+        "architecture": "Packet MLP 118->128->64, GRU input64 hidden98, mean/last readout, projection 98->32->32, classifier32->10; padding excluded",
+        "parameter_count": 76258,
+        "common_initial_sha256": "f89828996a767425cdd2f4989b74f9c880c3247f209495ea0b61c62230ab715a",
+        "full_initial_sha256": "2b068dadeaf3835ca24a0d3a148dc31ea663e6c68d345c4c44bdb5346c3a8a6e",
+        "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+        "torch": "2.0.1+cu117",
+        "gpu": "NVIDIA GeForce RTX 3070 Ti",
+        "gpu_memory_fraction": 0.4,
+        "gru_hidden_size": 98
+      }
+    }
+  }
+}

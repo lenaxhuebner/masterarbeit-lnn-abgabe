@@ -1,0 +1,94 @@
+[2026-09-25T09:39:07+02:00] Starting screen_dual_mlp_asymmetric_phase8_seed1_fold_f
+
+========================================================================
+LOSO: test subject f
+========================================================================
+
+Running lstm with seed 1
+Epoch 01 | train loss 1.7045, train acc 0.241, train f1 0.236 | val loss 1.9143, val acc 0.083, val f1 0.073 | time 113.9 s
+Epoch 02 | train loss 1.5988, train acc 0.298, train f1 0.290 | val loss 1.9023, val acc 0.179, val f1 0.180 | time 60.6 s
+Epoch 03 | train loss 1.5235, train acc 0.328, train f1 0.321 | val loss 1.9030, val acc 0.146, val f1 0.142 | time 57.2 s
+Epoch 04 | train loss 1.5554, train acc 0.325, train f1 0.320 | val loss 1.9632, val acc 0.125, val f1 0.122 | time 56.4 s
+Epoch 05 | train loss 1.5665, train acc 0.322, train f1 0.318 | val loss 1.9178, val acc 0.139, val f1 0.158 | time 57.1 s
+Epoch 06 | train loss 1.5013, train acc 0.352, train f1 0.346 | val loss 1.9938, val acc 0.112, val f1 0.122 | time 56.8 s
+Epoch 07 | train loss 1.4965, train acc 0.366, train f1 0.359 | val loss 1.8832, val acc 0.151, val f1 0.154 | time 56.4 s
+Epoch 08 | train loss 1.5033, train acc 0.360, train f1 0.353 | val loss 1.8283, val acc 0.189, val f1 0.187 | time 56.5 s
+Epoch 09 | train loss 1.4730, train acc 0.371, train f1 0.362 | val loss 1.8763, val acc 0.201, val f1 0.189 | time 57.7 s
+Epoch 10 | train loss 1.4467, train acc 0.368, train f1 0.363 | val loss 1.8177, val acc 0.162, val f1 0.163 | time 56.2 s
+Epoch 11 | train loss 1.4390, train acc 0.385, train f1 0.382 | val loss 1.8061, val acc 0.212, val f1 0.209 | time 56.1 s
+Epoch 12 | train loss 1.4654, train acc 0.372, train f1 0.366 | val loss 1.9180, val acc 0.154, val f1 0.154 | time 58.9 s
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/lena/Projects/lnn_har/src/experiments/ehunam/run.py", line 601, in <module>
+    main()
+    ~~~~^^
+  File "/home/lena/Projects/lnn_har/src/experiments/ehunam/run.py", line 587, in main
+    run_loso(
+    ~~~~~~~~^
+        settings_path=args.settings,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+        else DEFAULT_LOSO_SUBJECTS,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/lena/Projects/lnn_har/src/experiments/ehunam/run.py", line 490, in run_loso
+    fold_results[test_subject] = _run_config(
+                                 ~~~~~~~~~~~^
+        settings_path=settings_path,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+        evaluate_test=True,
+        ^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/lena/Projects/lnn_har/src/experiments/config_runner.py", line 168, in run_config
+    return _run_model_settings(
+        model_settings=settings,
+    ...<7 lines>...
+        evaluate_test=evaluate_test,
+    )
+  File "/home/lena/Projects/lnn_har/src/experiments/config_runner.py", line 76, in _run_model_settings
+    return run_multiple_seeds(
+        seeds=tuple(int(seed) for seed in common_settings["seeds"]),
+    ...<54 lines>...
+        **optional_model_settings,
+    )
+  File "/home/lena/Projects/lnn_har/src/experiments/ehunam/run.py", line 331, in run_multiple_seeds
+    return _run_multiple_seeds(*args, **kwargs)
+  File "/home/lena/Projects/lnn_har/src/experiments/runner.py", line 725, in run_multiple_seeds
+    summary = run_experiment(
+        model_name=model_name,
+    ...<28 lines>...
+        model_factory=model_factory,
+    )
+  File "/home/lena/Projects/lnn_har/src/experiments/runner.py", line 387, in run_experiment
+    val_metrics = evaluate(model, val_loader, loss_fn, device)
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/lena/Projects/lnn_har/src/training/evaluate.py", line 24, in evaluate
+    for batch in dataloader:
+                 ^^^^^^^^^^
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/utils/data/dataloader.py", line 718, in __next__
+    data = self._next_data()
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/utils/data/dataloader.py", line 778, in _next_data
+    data = self._dataset_fetcher.fetch(index)  # may raise StopIteration
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/utils/data/_utils/fetch.py", line 52, in fetch
+    data = self.dataset.__getitems__(possibly_batched_index)
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/utils/data/dataset.py", line 443, in __getitems__
+    return [self.dataset[self.indices[idx]] for idx in indices]
+            ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/home/lena/Projects/lnn_har/src/data/ehunam/dataset.py", line 344, in __getitem__
+    signals = self._window_features(prepared, frame_start, frame_stop)
+  File "/home/lena/Projects/lnn_har/src/data/ehunam/dataset.py", line 300, in _window_features
+    return np.concatenate(
+           ~~~~~~~~~~~~~~^
+        (
+        ^
+    ...<3 lines>...
+        axis=1,
+        ^^^^^^^
+    )
+    ^
+KeyboardInterrupt

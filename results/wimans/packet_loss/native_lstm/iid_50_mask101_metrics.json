@@ -1,0 +1,20 @@
+{
+  "model": "native_lstm",
+  "training_seed": 39,
+  "loss_model": "iid",
+  "loss_rate": 0.5,
+  "mask_seed": 101,
+  "actual_removed_fraction": 0.49991013196312284,
+  "checkpoint_sha256": "127afef6c6b1b4c503322c4438bc4bf015408ab7ecd24a3e37d05ffe915b6ce0",
+  "seconds": 0.0022282509598881006,
+  "person_positions": 2262,
+  "present_positions": 982,
+  "absent_positions": 1280,
+  "overall_accuracy": 0.5888594164456233,
+  "present_activity_accuracy": 0.07128309572301425,
+  "absent_accuracy": 0.9859375,
+  "presence_recall": 0.6680244399185336,
+  "multiple_activity_predictions_percent": 8.488063660477453,
+  "always_absent_accuracy": 0.5658709106984969,
+  "present_macro_f1": 0.12739446758243697
+}

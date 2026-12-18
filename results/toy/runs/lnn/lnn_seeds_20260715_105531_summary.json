@@ -1,0 +1,86 @@
+{
+  "group_id": "lnn_seeds_20260715_105531",
+  "model_name": "lnn",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "epochs": 20,
+  "learning_rate": 0.0001,
+  "batch_size": 32,
+  "test_accuracy_mean": 0.7333333333333334,
+  "test_accuracy_std": 0.04843221048378526,
+  "test_loss_mean": 1.1547274011152764,
+  "test_loss_std": 0.11815627065877332,
+  "best_val_accuracy_mean": 0.7185185185185187,
+  "best_val_accuracy_std": 0.08190127550924438,
+  "runs": [
+    {
+      "run_id": "lnn_seed1_20260715_105531",
+      "model_name": "lnn",
+      "dataset_path": "data/generated/toy_dataset.npz",
+      "device": "cpu",
+      "seed": 1,
+      "batch_size": 32,
+      "epochs": 20,
+      "learning_rate": 0.0001,
+      "n_samples": 600,
+      "split_sizes": {
+        "train": 420,
+        "val": 90,
+        "test": 90
+      },
+      "best_epoch": 20,
+      "best_val_loss": 1.1904409964879354,
+      "best_val_accuracy": 0.6555555555555556,
+      "test_loss": 1.0302145706282722,
+      "test_accuracy": 0.7555555555555555,
+      "checkpoint_path": "results\\lnn_seed1_20260715_105531_best_model.pt"
+    },
+    {
+      "run_id": "lnn_seed2_20260715_105553",
+      "model_name": "lnn",
+      "dataset_path": "data/generated/toy_dataset.npz",
+      "device": "cpu",
+      "seed": 2,
+      "batch_size": 32,
+      "epochs": 20,
+      "learning_rate": 0.0001,
+      "n_samples": 600,
+      "split_sizes": {
+        "train": 420,
+        "val": 90,
+        "test": 90
+      },
+      "best_epoch": 19,
+      "best_val_loss": 1.1988154146406385,
+      "best_val_accuracy": 0.6888888888888889,
+      "test_loss": 1.1686793592241076,
+      "test_accuracy": 0.6777777777777778,
+      "checkpoint_path": "results\\lnn_seed2_20260715_105553_best_model.pt"
+    },
+    {
+      "run_id": "lnn_seed3_20260715_105619",
+      "model_name": "lnn",
+      "dataset_path": "data/generated/toy_dataset.npz",
+      "device": "cpu",
+      "seed": 3,
+      "batch_size": 32,
+      "epochs": 20,
+      "learning_rate": 0.0001,
+      "n_samples": 600,
+      "split_sizes": {
+        "train": 420,
+        "val": 90,
+        "test": 90
+      },
+      "best_epoch": 15,
+      "best_val_loss": 1.1949713230133057,
+      "best_val_accuracy": 0.8111111111111111,
+      "test_loss": 1.265288273493449,
+      "test_accuracy": 0.7666666666666667,
+      "checkpoint_path": "results\\lnn_seed3_20260715_105619_best_model.pt"
+    }
+  ]
+}

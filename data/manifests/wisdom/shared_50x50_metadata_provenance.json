@@ -1,0 +1,68 @@
+{
+  "format_version": 1,
+  "scope": "Shared labels and provenance of the original 50x50, window-zscore and adjacent-amplitude-difference variants; excludes 100x48 data",
+  "contents_changed": false,
+  "original_paths_preserved_as": "relative symbolic links",
+  "files": [
+    {
+      "file": "data/processed/wisdom/shared_50x50_metadata/train_y.npy",
+      "sha256": "a07365108b54f6f4c046b8f1be5af39c6adc5e6c90b8b944df73b4fad785431b",
+      "bytes": 294968,
+      "legacy_paths": [
+        "data/processed/wisdom/original_code_50x50/train_y.npy",
+        "data/processed/wisdom/window_zscore_50x50/train_y.npy",
+        "data/processed/wisdom/amplitude_difference_50x50/train_y.npy"
+      ]
+    },
+    {
+      "file": "data/processed/wisdom/shared_50x50_metadata/train_provenance.npz",
+      "sha256": "9aeb1a10a43d555da7b048a4d3056a4d1942436159c241c0b09810851e0c792a",
+      "bytes": 5209886,
+      "legacy_paths": [
+        "data/processed/wisdom/original_code_50x50/train_provenance.npz",
+        "data/processed/wisdom/window_zscore_50x50/train_provenance.npz",
+        "data/processed/wisdom/amplitude_difference_50x50/train_provenance.npz"
+      ]
+    },
+    {
+      "file": "data/processed/wisdom/shared_50x50_metadata/validation_y.npy",
+      "sha256": "1b927b2a053851a540bec3341264119da8600a8c6594ac719f69a34e5f78a140",
+      "bytes": 32888,
+      "legacy_paths": [
+        "data/processed/wisdom/original_code_50x50/validation_y.npy",
+        "data/processed/wisdom/window_zscore_50x50/validation_y.npy",
+        "data/processed/wisdom/amplitude_difference_50x50/validation_y.npy"
+      ]
+    },
+    {
+      "file": "data/processed/wisdom/shared_50x50_metadata/validation_provenance.npz",
+      "sha256": "2315a00da90cb07a62e518b3fd0131598583847de0486372ba2fb06d8ce22ec4",
+      "bytes": 579806,
+      "legacy_paths": [
+        "data/processed/wisdom/original_code_50x50/validation_provenance.npz",
+        "data/processed/wisdom/window_zscore_50x50/validation_provenance.npz",
+        "data/processed/wisdom/amplitude_difference_50x50/validation_provenance.npz"
+      ]
+    },
+    {
+      "file": "data/processed/wisdom/shared_50x50_metadata/test_y.npy",
+      "sha256": "60c25ef47c16948079fbd698105b9207c8efcee08245a3f50bf80830159effa7",
+      "bytes": 36536,
+      "legacy_paths": [
+        "data/processed/wisdom/original_code_50x50/test_y.npy",
+        "data/processed/wisdom/window_zscore_50x50/test_y.npy",
+        "data/processed/wisdom/amplitude_difference_50x50/test_y.npy"
+      ]
+    },
+    {
+      "file": "data/processed/wisdom/shared_50x50_metadata/test_provenance.npz",
+      "sha256": "4970478f2cd294ce132aa7ba7f6c60dc3f61b79ddd59f76feae4f5348c57a85a",
+      "bytes": 644254,
+      "legacy_paths": [
+        "data/processed/wisdom/original_code_50x50/test_provenance.npz",
+        "data/processed/wisdom/window_zscore_50x50/test_provenance.npz",
+        "data/processed/wisdom/amplitude_difference_50x50/test_provenance.npz"
+      ]
+    }
+  ]
+}

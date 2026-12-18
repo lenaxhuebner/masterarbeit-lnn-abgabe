@@ -1,0 +1,420 @@
+{
+  "targets": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "seeds": [
+    10,
+    11,
+    12
+  ],
+  "readout": "mean",
+  "pt_epochs": 50,
+  "ft_epochs": 200,
+  "source_split": "Per source domain/class ~90/10; fixed across models/seeds",
+  "target_split": "Up to30 adaptation-pool examples/class; ~80/20 train/validation; at least half retained for test in small classes",
+  "target1": "Exact existing split retained, including sample order; seed10 GRU/CfC reused after compatibility checks",
+  "split_seed": "20261027+target for new target splits; target1 prior canonical split",
+  "pt_gru": {
+    "learning_rate": 0.001,
+    "weight_decay": 0.01
+  },
+  "pt_cfc": {
+    "learning_rate": 0.0001,
+    "weight_decay": 0.001
+  },
+  "ft": {
+    "mlp_lr": 0.003,
+    "temporal_lr": 0.0009,
+    "weight_decay": 0.001,
+    "replay_per_class": 60
+  },
+  "time_controls": {
+    "target": 1,
+    "seeds": [
+      10,
+      11,
+      12
+    ],
+    "native": "True deltas + original16 time features",
+    "constant_cell": "Source-training mean positive delta in cell; original16 time features",
+    "constant_all": "Same constant in cell and all16 regenerated time features",
+    "first_delta": 0,
+    "padding_delta": 0
+  },
+  "selection": "Minimum validation loss within each fixed training budget; target test evaluated after FT checkpoint selection",
+  "limitations": [
+    "Exploratory previously inspected target1 test",
+    "Official normalization before split retained",
+    "Domains1-5 do not cover all environments",
+    "Small Domain4 classes and unequal target support",
+    "CfC additionally receives direct deltas; model-specific PT hyperparameters and search budgets"
+  ],
+  "jobs": [
+    {
+      "id": "t01_s10_gru_native",
+      "target": 1,
+      "seed": 10,
+      "model": "gru",
+      "time_mode": "native",
+      "run_name": "gru",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/seed_10",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+      "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/readout_comparison_seed10/gru_mean"
+    },
+    {
+      "id": "t01_s10_cfc_native",
+      "target": 1,
+      "seed": 10,
+      "model": "cfc",
+      "time_mode": "native",
+      "run_name": "cfc",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/seed_10",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+      "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/readout_comparison_seed10/cfc_mean"
+    },
+    {
+      "id": "t01_s11_gru_native",
+      "target": 1,
+      "seed": 11,
+      "model": "gru",
+      "time_mode": "native",
+      "run_name": "gru",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/seed_11",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json"
+    },
+    {
+      "id": "t01_s11_cfc_native",
+      "target": 1,
+      "seed": 11,
+      "model": "cfc",
+      "time_mode": "native",
+      "run_name": "cfc",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/seed_11",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json"
+    },
+    {
+      "id": "t01_s12_gru_native",
+      "target": 1,
+      "seed": 12,
+      "model": "gru",
+      "time_mode": "native",
+      "run_name": "gru",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/seed_12",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json"
+    },
+    {
+      "id": "t01_s12_cfc_native",
+      "target": 1,
+      "seed": 12,
+      "model": "cfc",
+      "time_mode": "native",
+      "run_name": "cfc",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/seed_12",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json"
+    },
+    {
+      "id": "t02_s10_gru_native",
+      "target": 2,
+      "seed": 10,
+      "model": "gru",
+      "time_mode": "native",
+      "run_name": "gru",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/seed_10",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/splits.json"
+    },
+    {
+      "id": "t02_s10_cfc_native",
+      "target": 2,
+      "seed": 10,
+      "model": "cfc",
+      "time_mode": "native",
+      "run_name": "cfc",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/seed_10",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/splits.json"
+    },
+    {
+      "id": "t02_s11_gru_native",
+      "target": 2,
+      "seed": 11,
+      "model": "gru",
+      "time_mode": "native",
+      "run_name": "gru",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/seed_11",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/splits.json"
+    },
+    {
+      "id": "t02_s11_cfc_native",
+      "target": 2,
+      "seed": 11,
+      "model": "cfc",
+      "time_mode": "native",
+      "run_name": "cfc",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/seed_11",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/splits.json"
+    },
+    {
+      "id": "t02_s12_gru_native",
+      "target": 2,
+      "seed": 12,
+      "model": "gru",
+      "time_mode": "native",
+      "run_name": "gru",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/seed_12",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/splits.json"
+    },
+    {
+      "id": "t02_s12_cfc_native",
+      "target": 2,
+      "seed": 12,
+      "model": "cfc",
+      "time_mode": "native",
+      "run_name": "cfc",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/seed_12",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/splits.json"
+    },
+    {
+      "id": "t03_s10_gru_native",
+      "target": 3,
+      "seed": 10,
+      "model": "gru",
+      "time_mode": "native",
+      "run_name": "gru",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/seed_10",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/splits.json"
+    },
+    {
+      "id": "t03_s10_cfc_native",
+      "target": 3,
+      "seed": 10,
+      "model": "cfc",
+      "time_mode": "native",
+      "run_name": "cfc",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/seed_10",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/splits.json"
+    },
+    {
+      "id": "t03_s11_gru_native",
+      "target": 3,
+      "seed": 11,
+      "model": "gru",
+      "time_mode": "native",
+      "run_name": "gru",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/seed_11",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/splits.json"
+    },
+    {
+      "id": "t03_s11_cfc_native",
+      "target": 3,
+      "seed": 11,
+      "model": "cfc",
+      "time_mode": "native",
+      "run_name": "cfc",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/seed_11",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/splits.json"
+    },
+    {
+      "id": "t03_s12_gru_native",
+      "target": 3,
+      "seed": 12,
+      "model": "gru",
+      "time_mode": "native",
+      "run_name": "gru",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/seed_12",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/splits.json"
+    },
+    {
+      "id": "t03_s12_cfc_native",
+      "target": 3,
+      "seed": 12,
+      "model": "cfc",
+      "time_mode": "native",
+      "run_name": "cfc",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/seed_12",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/splits.json"
+    },
+    {
+      "id": "t04_s10_gru_native",
+      "target": 4,
+      "seed": 10,
+      "model": "gru",
+      "time_mode": "native",
+      "run_name": "gru",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_04/seed_10",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_04/splits.json"
+    },
+    {
+      "id": "t04_s10_cfc_native",
+      "target": 4,
+      "seed": 10,
+      "model": "cfc",
+      "time_mode": "native",
+      "run_name": "cfc",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_04/seed_10",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_04/splits.json"
+    },
+    {
+      "id": "t04_s11_gru_native",
+      "target": 4,
+      "seed": 11,
+      "model": "gru",
+      "time_mode": "native",
+      "run_name": "gru",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_04/seed_11",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_04/splits.json"
+    },
+    {
+      "id": "t04_s11_cfc_native",
+      "target": 4,
+      "seed": 11,
+      "model": "cfc",
+      "time_mode": "native",
+      "run_name": "cfc",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_04/seed_11",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_04/splits.json"
+    },
+    {
+      "id": "t04_s12_gru_native",
+      "target": 4,
+      "seed": 12,
+      "model": "gru",
+      "time_mode": "native",
+      "run_name": "gru",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_04/seed_12",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_04/splits.json"
+    },
+    {
+      "id": "t04_s12_cfc_native",
+      "target": 4,
+      "seed": 12,
+      "model": "cfc",
+      "time_mode": "native",
+      "run_name": "cfc",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_04/seed_12",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_04/splits.json"
+    },
+    {
+      "id": "t05_s10_gru_native",
+      "target": 5,
+      "seed": 10,
+      "model": "gru",
+      "time_mode": "native",
+      "run_name": "gru",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_05/seed_10",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_05/splits.json"
+    },
+    {
+      "id": "t05_s10_cfc_native",
+      "target": 5,
+      "seed": 10,
+      "model": "cfc",
+      "time_mode": "native",
+      "run_name": "cfc",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_05/seed_10",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_05/splits.json"
+    },
+    {
+      "id": "t05_s11_gru_native",
+      "target": 5,
+      "seed": 11,
+      "model": "gru",
+      "time_mode": "native",
+      "run_name": "gru",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_05/seed_11",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_05/splits.json"
+    },
+    {
+      "id": "t05_s11_cfc_native",
+      "target": 5,
+      "seed": 11,
+      "model": "cfc",
+      "time_mode": "native",
+      "run_name": "cfc",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_05/seed_11",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_05/splits.json"
+    },
+    {
+      "id": "t05_s12_gru_native",
+      "target": 5,
+      "seed": 12,
+      "model": "gru",
+      "time_mode": "native",
+      "run_name": "gru",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_05/seed_12",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_05/splits.json"
+    },
+    {
+      "id": "t05_s12_cfc_native",
+      "target": 5,
+      "seed": 12,
+      "model": "cfc",
+      "time_mode": "native",
+      "run_name": "cfc",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_05/seed_12",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_05/splits.json"
+    },
+    {
+      "id": "t01_s10_cfc_constant_cell",
+      "target": 1,
+      "seed": 10,
+      "model": "cfc",
+      "time_mode": "constant_cell",
+      "run_name": "cfc_constant_cell",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/seed_10",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json"
+    },
+    {
+      "id": "t01_s10_cfc_constant_all",
+      "target": 1,
+      "seed": 10,
+      "model": "cfc",
+      "time_mode": "constant_all",
+      "run_name": "cfc_constant_all",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/seed_10",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json"
+    },
+    {
+      "id": "t01_s11_cfc_constant_cell",
+      "target": 1,
+      "seed": 11,
+      "model": "cfc",
+      "time_mode": "constant_cell",
+      "run_name": "cfc_constant_cell",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/seed_11",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json"
+    },
+    {
+      "id": "t01_s11_cfc_constant_all",
+      "target": 1,
+      "seed": 11,
+      "model": "cfc",
+      "time_mode": "constant_all",
+      "run_name": "cfc_constant_all",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/seed_11",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json"
+    },
+    {
+      "id": "t01_s12_cfc_constant_cell",
+      "target": 1,
+      "seed": 12,
+      "model": "cfc",
+      "time_mode": "constant_cell",
+      "run_name": "cfc_constant_cell",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/seed_12",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json"
+    },
+    {
+      "id": "t01_s12_cfc_constant_all",
+      "target": 1,
+      "seed": 12,
+      "model": "cfc",
+      "time_mode": "constant_all",
+      "run_name": "cfc_constant_all",
+      "output": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/seed_12",
+      "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json"
+    }
+  ]
+}

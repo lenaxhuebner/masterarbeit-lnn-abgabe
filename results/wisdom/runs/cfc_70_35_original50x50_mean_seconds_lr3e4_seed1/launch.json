@@ -1,0 +1,22 @@
+{
+  "pid": 2667510,
+  "command": [
+    "/home/lena/Projects/lnn_har/results/deepseg/setup/venv/bin/python",
+    "-u",
+    "scripts/run_wisdom_original.py",
+    "train",
+    "--variant",
+    "original_50x50",
+    "--temporal",
+    "cfc",
+    "--readout",
+    "mean",
+    "--learning-rate",
+    "0.0003",
+    "--seed",
+    "1",
+    "--run-dir",
+    "/home/lena/Projects/lnn_har/results/wisdom/runs/cfc_70_35_original50x50_mean_seconds_lr3e4_seed1"
+  ],
+  "started_at_utc": "2026-10-21T11:53:01.389603+00:00"
+}

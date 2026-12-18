@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "models": {
+    "gru64": {
+      "parameters": 43078,
+      "initial_sha256": "dbab2d3eda291dd4cc537f46f435e2a1b3cc219fb2385aae93f690728cb13179",
+      "common_initial_sha256": "b42e7030cbbf1f50d6822264bbc7e0bfce2e70250931a00747119bec41fac0fe",
+      "finite_forward_and_gradients": true,
+      "padding_invariance_max_abs_error": 8.940696716308594e-08
+    },
+    "gru98": {
+      "parameters": 67422,
+      "initial_sha256": "aced85120988b7e55ff1ddbcf62b9ca2c9faf9e4e1ab76c188c0ef7216e30dfa",
+      "common_initial_sha256": "b42e7030cbbf1f50d6822264bbc7e0bfce2e70250931a00747119bec41fac0fe",
+      "finite_forward_and_gradients": true,
+      "padding_invariance_max_abs_error": 2.384185791015625e-07
+    },
+    "cfc_real": {
+      "parameters": 67654,
+      "initial_sha256": "f33157cd85db2f7236f25d93da86c449c4e18bb8892ae5d341b6d384a695e831",
+      "common_initial_sha256": "b42e7030cbbf1f50d6822264bbc7e0bfce2e70250931a00747119bec41fac0fe",
+      "finite_forward_and_gradients": true,
+      "padding_invariance_max_abs_error": 1.1920928955078125e-07
+    },
+    "cfc_constant": {
+      "parameters": 67654,
+      "initial_sha256": "f33157cd85db2f7236f25d93da86c449c4e18bb8892ae5d341b6d384a695e831",
+      "common_initial_sha256": "b42e7030cbbf1f50d6822264bbc7e0bfce2e70250931a00747119bec41fac0fe",
+      "finite_forward_and_gradients": true,
+      "padding_invariance_max_abs_error": 2.980232238769531e-07
+    }
+  },
+  "exact_shared_initialization": true,
+  "real_constant_same_weights_same_times_exact_output": true,
+  "training_windows_used": 4,
+  "test_evaluated": false
+}

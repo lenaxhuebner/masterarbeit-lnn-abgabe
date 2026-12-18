@@ -1,0 +1,33 @@
+{
+  "run_id": "cfc_seed2_20260728_182634",
+  "model_name": "cfc",
+  "dataset_path": "data\\generated\\toy_dataset_regular_3s_noise0p3.npz",
+  "dataset_variant": "regular_fixed_duration",
+  "device": "cpu",
+  "seed": 2,
+  "batch_size": 32,
+  "epochs": 20,
+  "epochs_completed": 20,
+  "early_stopping_patience": null,
+  "learning_rate": 0.0007,
+  "hidden_size": 32,
+  "num_layers": 2,
+  "activation": "relu",
+  "wiring_sparsity_level": null,
+  "training_data_fraction": 1.0,
+  "n_samples": 600,
+  "full_train_size": 420,
+  "split_sizes": {
+    "train": 420,
+    "val": 90,
+    "test": 90
+  },
+  "best_epoch": 20,
+  "best_val_loss": 0.023002903370393648,
+  "best_val_accuracy": 1.0,
+  "best_val_f1_macro": 1.0,
+  "test_loss": 0.021053790632221434,
+  "test_accuracy": 1.0,
+  "test_f1_macro": 1.0,
+  "checkpoint_path": "results\\runs\\regular_3s_noise0p3_final\\cfc\\cfc_seed2_20260728_182634_best_model.pt"
+}

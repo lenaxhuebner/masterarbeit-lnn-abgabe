@@ -1,0 +1,340 @@
+{
+  "settings_path": "configs/ehunam/cnn_search_17h_settings.json",
+  "selection_metric": "test_f1_macro_mean_on_subjects_a_d_f",
+  "test_subjects": [
+    "a",
+    "d",
+    "f"
+  ],
+  "stage1_depth_channels": [
+    {
+      "name": "c12_24_k5_p8",
+      "channels": [
+        12,
+        24
+      ],
+      "kernel_size": 5,
+      "pooled_subcarriers": 8,
+      "test_f1_macro_mean": 0.31195220343080043,
+      "test_accuracy_mean": 0.3264347299655745,
+      "trainable_parameters": 31820,
+      "results_dir": "results/ehunam/runs/cnn_search_17h/screening/c12_24_k5_p8_seeds_1"
+    },
+    {
+      "name": "c16_k5_p8",
+      "channels": [
+        16
+      ],
+      "kernel_size": 5,
+      "pooled_subcarriers": 8,
+      "test_f1_macro_mean": 0.27473223978675054,
+      "test_accuracy_mean": 0.2887208103194134,
+      "trainable_parameters": 28332,
+      "results_dir": "results/ehunam/runs/cnn_search_17h/screening/c16_k5_p8_seeds_1"
+    },
+    {
+      "name": "c16_32_k5_p8",
+      "channels": [
+        16,
+        32
+      ],
+      "kernel_size": 5,
+      "pooled_subcarriers": 8,
+      "test_f1_macro_mean": 0.25795944892921013,
+      "test_accuracy_mean": 0.27034827083002183,
+      "trainable_parameters": 35020,
+      "results_dir": "results/ehunam/runs/cnn_search_17h/screening/c16_32_k5_p8_seeds_1"
+    },
+    {
+      "name": "c8_16_k5_p8",
+      "channels": [
+        8,
+        16
+      ],
+      "kernel_size": 5,
+      "pooled_subcarriers": 8,
+      "test_f1_macro_mean": 0.23960006659887334,
+      "test_accuracy_mean": 0.26361529329515,
+      "trainable_parameters": 28940,
+      "results_dir": "results/ehunam/runs/cnn_search_17h/screening/c8_16_k5_p8_seeds_1"
+    }
+  ],
+  "stage1_winner": {
+    "name": "c12_24_k5_p8",
+    "channels": [
+      12,
+      24
+    ],
+    "kernel_size": 5,
+    "pooled_subcarriers": 8,
+    "test_f1_macro_mean": 0.31195220343080043,
+    "test_accuracy_mean": 0.3264347299655745,
+    "trainable_parameters": 31820,
+    "results_dir": "results/ehunam/runs/cnn_search_17h/screening/c12_24_k5_p8_seeds_1"
+  },
+  "stage2_kernels": [
+    {
+      "name": "c12_24_k3_p8",
+      "channels": [
+        12,
+        24
+      ],
+      "kernel_size": 3,
+      "pooled_subcarriers": 8,
+      "test_f1_macro_mean": 0.40892050354483045,
+      "test_accuracy_mean": 0.4075961712808529,
+      "trainable_parameters": 31220,
+      "results_dir": "results/ehunam/runs/cnn_search_17h/screening/c12_24_k3_p8_seeds_1"
+    },
+    {
+      "name": "c12_24_k7_p8",
+      "channels": [
+        12,
+        24
+      ],
+      "kernel_size": 7,
+      "pooled_subcarriers": 8,
+      "test_f1_macro_mean": 0.38540582583417415,
+      "test_accuracy_mean": 0.39716336277517855,
+      "trainable_parameters": 32420,
+      "results_dir": "results/ehunam/runs/cnn_search_17h/screening/c12_24_k7_p8_seeds_1"
+    },
+    {
+      "name": "c12_24_k5_p8",
+      "channels": [
+        12,
+        24
+      ],
+      "kernel_size": 5,
+      "pooled_subcarriers": 8,
+      "test_f1_macro_mean": 0.31195220343080043,
+      "test_accuracy_mean": 0.3264347299655745,
+      "trainable_parameters": 31820,
+      "results_dir": "results/ehunam/runs/cnn_search_17h/screening/c12_24_k5_p8_seeds_1"
+    }
+  ],
+  "stage2_winner": {
+    "name": "c12_24_k3_p8",
+    "channels": [
+      12,
+      24
+    ],
+    "kernel_size": 3,
+    "pooled_subcarriers": 8,
+    "test_f1_macro_mean": 0.40892050354483045,
+    "test_accuracy_mean": 0.4075961712808529,
+    "trainable_parameters": 31220,
+    "results_dir": "results/ehunam/runs/cnn_search_17h/screening/c12_24_k3_p8_seeds_1"
+  },
+  "stage3_pooling": [
+    {
+      "name": "c12_24_k3_p8",
+      "channels": [
+        12,
+        24
+      ],
+      "kernel_size": 3,
+      "pooled_subcarriers": 8,
+      "test_f1_macro_mean": 0.40892050354483045,
+      "test_accuracy_mean": 0.4075961712808529,
+      "trainable_parameters": 31220,
+      "results_dir": "results/ehunam/runs/cnn_search_17h/screening/c12_24_k3_p8_seeds_1"
+    },
+    {
+      "name": "c12_24_k3_p16",
+      "channels": [
+        12,
+        24
+      ],
+      "kernel_size": 3,
+      "pooled_subcarriers": 16,
+      "test_f1_macro_mean": 0.3517320380008679,
+      "test_accuracy_mean": 0.3683275007191165,
+      "trainable_parameters": 37364,
+      "results_dir": "results/ehunam/runs/cnn_search_17h/screening/c12_24_k3_p16_seeds_1"
+    },
+    {
+      "name": "c12_24_k3_p4",
+      "channels": [
+        12,
+        24
+      ],
+      "kernel_size": 3,
+      "pooled_subcarriers": 4,
+      "test_f1_macro_mean": 0.24346467775345118,
+      "test_accuracy_mean": 0.259779277213935,
+      "trainable_parameters": 28148,
+      "results_dir": "results/ehunam/runs/cnn_search_17h/screening/c12_24_k3_p4_seeds_1"
+    }
+  ],
+  "screening_ranking": [
+    {
+      "name": "c12_24_k3_p8",
+      "channels": [
+        12,
+        24
+      ],
+      "kernel_size": 3,
+      "pooled_subcarriers": 8,
+      "test_f1_macro_mean": 0.40892050354483045,
+      "test_accuracy_mean": 0.4075961712808529,
+      "trainable_parameters": 31220,
+      "results_dir": "results/ehunam/runs/cnn_search_17h/screening/c12_24_k3_p8_seeds_1"
+    },
+    {
+      "name": "c12_24_k7_p8",
+      "channels": [
+        12,
+        24
+      ],
+      "kernel_size": 7,
+      "pooled_subcarriers": 8,
+      "test_f1_macro_mean": 0.38540582583417415,
+      "test_accuracy_mean": 0.39716336277517855,
+      "trainable_parameters": 32420,
+      "results_dir": "results/ehunam/runs/cnn_search_17h/screening/c12_24_k7_p8_seeds_1"
+    },
+    {
+      "name": "c12_24_k3_p16",
+      "channels": [
+        12,
+        24
+      ],
+      "kernel_size": 3,
+      "pooled_subcarriers": 16,
+      "test_f1_macro_mean": 0.3517320380008679,
+      "test_accuracy_mean": 0.3683275007191165,
+      "trainable_parameters": 37364,
+      "results_dir": "results/ehunam/runs/cnn_search_17h/screening/c12_24_k3_p16_seeds_1"
+    },
+    {
+      "name": "c12_24_k5_p8",
+      "channels": [
+        12,
+        24
+      ],
+      "kernel_size": 5,
+      "pooled_subcarriers": 8,
+      "test_f1_macro_mean": 0.31195220343080043,
+      "test_accuracy_mean": 0.3264347299655745,
+      "trainable_parameters": 31820,
+      "results_dir": "results/ehunam/runs/cnn_search_17h/screening/c12_24_k5_p8_seeds_1"
+    },
+    {
+      "name": "c16_k5_p8",
+      "channels": [
+        16
+      ],
+      "kernel_size": 5,
+      "pooled_subcarriers": 8,
+      "test_f1_macro_mean": 0.27473223978675054,
+      "test_accuracy_mean": 0.2887208103194134,
+      "trainable_parameters": 28332,
+      "results_dir": "results/ehunam/runs/cnn_search_17h/screening/c16_k5_p8_seeds_1"
+    },
+    {
+      "name": "c16_32_k5_p8",
+      "channels": [
+        16,
+        32
+      ],
+      "kernel_size": 5,
+      "pooled_subcarriers": 8,
+      "test_f1_macro_mean": 0.25795944892921013,
+      "test_accuracy_mean": 0.27034827083002183,
+      "trainable_parameters": 35020,
+      "results_dir": "results/ehunam/runs/cnn_search_17h/screening/c16_32_k5_p8_seeds_1"
+    },
+    {
+      "name": "c12_24_k3_p4",
+      "channels": [
+        12,
+        24
+      ],
+      "kernel_size": 3,
+      "pooled_subcarriers": 4,
+      "test_f1_macro_mean": 0.24346467775345118,
+      "test_accuracy_mean": 0.259779277213935,
+      "trainable_parameters": 28148,
+      "results_dir": "results/ehunam/runs/cnn_search_17h/screening/c12_24_k3_p4_seeds_1"
+    },
+    {
+      "name": "c8_16_k5_p8",
+      "channels": [
+        8,
+        16
+      ],
+      "kernel_size": 5,
+      "pooled_subcarriers": 8,
+      "test_f1_macro_mean": 0.23960006659887334,
+      "test_accuracy_mean": 0.26361529329515,
+      "trainable_parameters": 28940,
+      "results_dir": "results/ehunam/runs/cnn_search_17h/screening/c8_16_k5_p8_seeds_1"
+    }
+  ],
+  "confirmed_ranking": [
+    {
+      "name": "c12_24_k7_p8",
+      "channels": [
+        12,
+        24
+      ],
+      "kernel_size": 7,
+      "pooled_subcarriers": 8,
+      "test_f1_macro_mean": 0.3211102147147353,
+      "test_accuracy_mean": 0.33246205705922527,
+      "trainable_parameters": 32420,
+      "results_dir": "results/ehunam/runs/cnn_search_17h/screening/c12_24_k7_p8_seeds_1",
+      "confirmation_results_dir": "results/ehunam/runs/cnn_search_17h/confirmation/c12_24_k7_p8_seeds_2_3",
+      "combined_seeds": [
+        1,
+        2,
+        3
+      ],
+      "test_f1_macro_std": 0.11173242817460118,
+      "test_f1_macro_median": 0.30682127665930814
+    },
+    {
+      "name": "c12_24_k3_p8",
+      "channels": [
+        12,
+        24
+      ],
+      "kernel_size": 3,
+      "pooled_subcarriers": 8,
+      "test_f1_macro_mean": 0.29218725385103356,
+      "test_accuracy_mean": 0.3064005186718289,
+      "trainable_parameters": 31220,
+      "results_dir": "results/ehunam/runs/cnn_search_17h/screening/c12_24_k3_p8_seeds_1",
+      "confirmation_results_dir": "results/ehunam/runs/cnn_search_17h/confirmation/c12_24_k3_p8_seeds_2_3",
+      "combined_seeds": [
+        1,
+        2,
+        3
+      ],
+      "test_f1_macro_std": 0.005956024680226513,
+      "test_f1_macro_median": 0.2945896628786376
+    }
+  ],
+  "winner": {
+    "name": "c12_24_k7_p8",
+    "channels": [
+      12,
+      24
+    ],
+    "kernel_size": 7,
+    "pooled_subcarriers": 8,
+    "test_f1_macro_mean": 0.3211102147147353,
+    "test_accuracy_mean": 0.33246205705922527,
+    "trainable_parameters": 32420,
+    "results_dir": "results/ehunam/runs/cnn_search_17h/screening/c12_24_k7_p8_seeds_1",
+    "confirmation_results_dir": "results/ehunam/runs/cnn_search_17h/confirmation/c12_24_k7_p8_seeds_2_3",
+    "combined_seeds": [
+      1,
+      2,
+      3
+    ],
+    "test_f1_macro_std": 0.11173242817460118,
+    "test_f1_macro_median": 0.30682127665930814
+  }
+}

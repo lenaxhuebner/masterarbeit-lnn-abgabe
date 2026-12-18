@@ -1,0 +1,511 @@
+{
+  "sha": "a0f0d115b427f328280c4df4ae7ed2b6be1bac35",
+  "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/trees/a0f0d115b427f328280c4df4ae7ed2b6be1bac35",
+  "tree": [
+    {
+      "path": "01Data_PreProcess",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "50a80f1a49e2adc2885d91347c720f7c05e4e7d8",
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/trees/50a80f1a49e2adc2885d91347c720f7c05e4e7d8"
+    },
+    {
+      "path": "01Data_PreProcess/DataSet_Data_RawCSIDat_Readme.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7349ecb96d7a2fb9aae3ec39afaed79a3b38caaf",
+      "size": 91,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/7349ecb96d7a2fb9aae3ec39afaed79a3b38caaf"
+    },
+    {
+      "path": "01Data_PreProcess/Data_CsiAmplitude.rar",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5109e705a8d961468d5412a265648a75399ef004",
+      "size": 381,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/5109e705a8d961468d5412a265648a75399ef004"
+    },
+    {
+      "path": "01Data_PreProcess/Data_CsiAmplitudeCut.rar",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5132f5ac8bfc858ac96eac147f8d029f56bc4a3a",
+      "size": 399,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/5132f5ac8bfc858ac96eac147f8d029f56bc4a3a"
+    },
+    {
+      "path": "01Data_PreProcess/a1_ExtractCsiAmplitude.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d2c72e7d5282f80d16b582a2916985fe625871f8",
+      "size": 2477,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/d2c72e7d5282f80d16b582a2916985fe625871f8"
+    },
+    {
+      "path": "01Data_PreProcess/a2_DataCsiAmplitudeCut.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0a000aab6cbe477633a4da08498d12659328397",
+      "size": 1599,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/c0a000aab6cbe477633a4da08498d12659328397"
+    },
+    {
+      "path": "01Data_PreProcess/matlabCsiTool.rar",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "189ae6e317c772b70655a354b8bf522dffd0157f",
+      "size": 40683,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/189ae6e317c772b70655a354b8bf522dffd0157f"
+    },
+    {
+      "path": "02Segment_ExtractTrainData",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fb0c448cd50d6cc046ae89d46baeba1cf5959c2f",
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/trees/fb0c448cd50d6cc046ae89d46baeba1cf5959c2f"
+    },
+    {
+      "path": "02Segment_ExtractTrainData/DataSet_02Segment_Readme.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab7b92333ff395d98b440098e2ea96b9c2d975c5",
+      "size": 207,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/ab7b92333ff395d98b440098e2ea96b9c2d975c5"
+    },
+    {
+      "path": "02Segment_ExtractTrainData/TrainingDataForSegment.rar",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0da57a62b47c7a1672fd4d150cd24fbf26296345",
+      "size": 466,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/0da57a62b47c7a1672fd4d150cd24fbf26296345"
+    },
+    {
+      "path": "02Segment_ExtractTrainData/a1_segmentExtractTrainDataOne.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c55ab146bcdecd189f661701dc29f44ba5e17baa",
+      "size": 6109,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/c55ab146bcdecd189f661701dc29f44ba5e17baa"
+    },
+    {
+      "path": "02Segment_ExtractTrainData/a2_segmentCombineTrainData.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d3924311d899b58305efa15e703168c837b8abef",
+      "size": 4030,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/d3924311d899b58305efa15e703168c837b8abef"
+    },
+    {
+      "path": "02Segment_ExtractTrainData/signfi_cnn_train_test.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ba7860a9d229163aa21acf7204d7200dc0f56e2",
+      "size": 3429,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/2ba7860a9d229163aa21acf7204d7200dc0f56e2"
+    },
+    {
+      "path": "02Segment_ExtractTrainData/test_stateInference.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89b3b4587e8d9995f0cfbac5059b8249786afb11",
+      "size": 2244,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/89b3b4587e8d9995f0cfbac5059b8249786afb11"
+    },
+    {
+      "path": "03Segment_DiscretizeCsi",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8c40a2033e212cbd5fe9b8a54d3589ad99a6939c",
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/trees/8c40a2033e212cbd5fe9b8a54d3589ad99a6939c"
+    },
+    {
+      "path": "03Segment_DiscretizeCsi/DataSet_Data_CsiAmplitudeCut_Readme.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30e718dca7acb6071b260720b1e307e91e9d4fb4",
+      "size": 99,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/30e718dca7acb6071b260720b1e307e91e9d4fb4"
+    },
+    {
+      "path": "03Segment_DiscretizeCsi/Data_DiscretizeCsi.rar",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "514816faa4716e6281321752d4c7743a75b91a99",
+      "size": 437,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/514816faa4716e6281321752d4c7743a75b91a99"
+    },
+    {
+      "path": "03Segment_DiscretizeCsi/a1_DiscretizeCsiForSegment.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9b18d7f7c6f6e2143fdb6720dc1d48c67b2463db",
+      "size": 1721,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/9b18d7f7c6f6e2143fdb6720dc1d48c67b2463db"
+    },
+    {
+      "path": "04Segment_StateInference",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cc1adbc5c38b1142eacf04ff303f047dfdf1d53e",
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/trees/cc1adbc5c38b1142eacf04ff303f047dfdf1d53e"
+    },
+    {
+      "path": "04Segment_StateInference/1train_4_200_30_3_Mat2npy_Weight_Segm.bat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6916e7799808634036a3bab0b9c9930f970bfe8",
+      "size": 294,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/f6916e7799808634036a3bab0b9c9930f970bfe8"
+    },
+    {
+      "path": "04Segment_StateInference/1train_4_200_30_3_Mat2npy_Weight_Segm.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99c2d5b1e370f7094a349883c4bd4a9a38bcdf4a",
+      "size": 19177,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/99c2d5b1e370f7094a349883c4bd4a9a38bcdf4a"
+    },
+    {
+      "path": "04Segment_StateInference/2test_8_parameterPredictSeg_scaler.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "808f24cbd5e6d68934d42f64b072ef8a86e753bd",
+      "size": 15848,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/808f24cbd5e6d68934d42f64b072ef8a86e753bd"
+    },
+    {
+      "path": "04Segment_StateInference/2test_8_parameterPredictSeg_scaler_1_5.bat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "251c1fed0b90be971bf75e06446155beb6a90535",
+      "size": 17836,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/251c1fed0b90be971bf75e06446155beb6a90535"
+    },
+    {
+      "path": "04Segment_StateInference/2test_8_parameterPredictSeg_scaler_only6.bat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b8864e27d04f9667974adc326bcbb534f83d3e5",
+      "size": 3633,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/5b8864e27d04f9667974adc326bcbb534f83d3e5"
+    },
+    {
+      "path": "04Segment_StateInference/DataSet_Readme.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4094547bf97d61133c55419a4177ec5ba6eb5aff",
+      "size": 554,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/4094547bf97d61133c55419a4177ec5ba6eb5aff"
+    },
+    {
+      "path": "04Segment_StateInference/StateLabel_DiscretizeCsi_1_5.rar",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d56e869faff6779d18e3ed004348af810a9f9d27",
+      "size": 92,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/d56e869faff6779d18e3ed004348af810a9f9d27"
+    },
+    {
+      "path": "04Segment_StateInference/StateLabel_DiscretizeCsi_only6.rar",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9db43faa59ba76e14fb404cdce151fd2390f956",
+      "size": 20366,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/d9db43faa59ba76e14fb404cdce151fd2390f956"
+    },
+    {
+      "path": "04Segment_StateInference/data.rar",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f1cca554bf8afbea2f733f23f3fdfc57598ca46",
+      "size": 707,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/2f1cca554bf8afbea2f733f23f3fdfc57598ca46"
+    },
+    {
+      "path": "04Segment_StateInference/networkCNN_Seg120.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "12cd29dd8e3a1d98c2fb2d1a1246027440f212e5",
+      "size": 2906,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/12cd29dd8e3a1d98c2fb2d1a1246027440f212e5"
+    },
+    {
+      "path": "04Segment_StateInference/nn.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ebc5514f20c75a0e7c7fbf27e5a9634d2554e1fb",
+      "size": 17029,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/ebc5514f20c75a0e7c7fbf27e5a9634d2554e1fb"
+    },
+    {
+      "path": "04Segment_StateInference/saveModel.rar",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f59998ee261d164edefe2f8fd6ad1e89a67500af",
+      "size": 21208581,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/f59998ee261d164edefe2f8fd6ad1e89a67500af"
+    },
+    {
+      "path": "05Segment_CnnSegAlgorithm1",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "81a2e428f35d317c4ecbd0b27baf9ba11b02a635",
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/trees/81a2e428f35d317c4ecbd0b27baf9ba11b02a635"
+    },
+    {
+      "path": "05Segment_CnnSegAlgorithm1/DataSet_05Segment_Readme.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "47ec1eed1c18613e9fe5ad2608fb09a709dfcc1a",
+      "size": 338,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/47ec1eed1c18613e9fe5ad2608fb09a709dfcc1a"
+    },
+    {
+      "path": "05Segment_CnnSegAlgorithm1/SegmentResultCombine.rar",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b51e261d9d1838ffc3900db81ecc1a621f7fc6a",
+      "size": 84,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/7b51e261d9d1838ffc3900db81ecc1a621f7fc6a"
+    },
+    {
+      "path": "05Segment_CnnSegAlgorithm1/SegmentResultOneByOne.rar",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49fa73ca8807da118cc1c1c40a7f29818d59589d",
+      "size": 85,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/49fa73ca8807da118cc1c1c40a7f29818d59589d"
+    },
+    {
+      "path": "05Segment_CnnSegAlgorithm1/Segment_CnnSegAlgorithm1.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "599b3e753f6f242c227aa6bf92795d20dda3e1cc",
+      "size": 17917,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/599b3e753f6f242c227aa6bf92795d20dda3e1cc"
+    },
+    {
+      "path": "05Segment_CnnSegAlgorithm1/Segment_CnnSegAlgorithm1_1_5.bat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8f92035af1f19792c9ece2e040776f941cd104f0",
+      "size": 94,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/8f92035af1f19792c9ece2e040776f941cd104f0"
+    },
+    {
+      "path": "05Segment_CnnSegAlgorithm1/Segment_CnnSegAlgorithm1_only6.bat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a160f7008c6c3d7b7908fb4b4deddf1623408a4f",
+      "size": 96,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/a160f7008c6c3d7b7908fb4b4deddf1623408a4f"
+    },
+    {
+      "path": "05Segment_CnnSegAlgorithm1/StateLabel_DiscretizeCsi_only6.rar",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e521d711d185871e4699824b5efe1729ece4c2e5",
+      "size": 103385,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/e521d711d185871e4699824b5efe1729ece4c2e5"
+    },
+    {
+      "path": "06Classification_ClassifyActivity",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ae26bad2b38dba52188b2e75ce59f1f5d2eee5b5",
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/trees/ae26bad2b38dba52188b2e75ce59f1f5d2eee5b5"
+    },
+    {
+      "path": "06Classification_ClassifyActivity/1train_4_200_30_3_Mat2npy_Weight.bat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0aa9e07d9efdd0aca2f0139845c619c542cd94ee",
+      "size": 138,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/0aa9e07d9efdd0aca2f0139845c619c542cd94ee"
+    },
+    {
+      "path": "06Classification_ClassifyActivity/1train_4_200_30_3_Mat2npy_Weight.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c47a4b87175eda8b779e9250bac2ec470cc166b3",
+      "size": 19174,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/c47a4b87175eda8b779e9250bac2ec470cc166b3"
+    },
+    {
+      "path": "06Classification_ClassifyActivity/2test_7_parameterEntropy.bat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eee8abf3384922dd232fd0a428a81e1dc4d49cbe",
+      "size": 87,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/eee8abf3384922dd232fd0a428a81e1dc4d49cbe"
+    },
+    {
+      "path": "06Classification_ClassifyActivity/2test_7_parameterEntropy.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9986dd62cb275307ef9abd284cb5b06353231d4d",
+      "size": 17822,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/9986dd62cb275307ef9abd284cb5b06353231d4d"
+    },
+    {
+      "path": "06Classification_ClassifyActivity/data.rar",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "29fd75a3bac9092dc8fbf3f3f305efd0615f24c7",
+      "size": 68,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/29fd75a3bac9092dc8fbf3f3f305efd0615f24c7"
+    },
+    {
+      "path": "06Classification_ClassifyActivity/data_06Classification_readme.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "979c3df8febd1cfe660b731304534976bd9a07c0",
+      "size": 1191,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/979c3df8febd1cfe660b731304534976bd9a07c0"
+    },
+    {
+      "path": "06Classification_ClassifyActivity/networkCNN.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c69b87715a610583fc5662e1bf0fc72b9241844f",
+      "size": 2906,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/c69b87715a610583fc5662e1bf0fc72b9241844f"
+    },
+    {
+      "path": "06Classification_ClassifyActivity/nn.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ebc5514f20c75a0e7c7fbf27e5a9634d2554e1fb",
+      "size": 17029,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/ebc5514f20c75a0e7c7fbf27e5a9634d2554e1fb"
+    },
+    {
+      "path": "06Classification_ClassifyActivity/saveModel.rar",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a09f26879dc21038be2bface297526f74802564",
+      "size": 16799,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/3a09f26879dc21038be2bface297526f74802564"
+    },
+    {
+      "path": "11Classification_ExtractTrainData",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1d62d41b1dbade714db96e52bf20578dbfa62be8",
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/trees/1d62d41b1dbade714db96e52bf20578dbfa62be8"
+    },
+    {
+      "path": "11Classification_ExtractTrainData/ExtractedActivitySample.rar",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30928d6ac67eb39abe383d43c10bdb15f3be9589",
+      "size": 472,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/30928d6ac67eb39abe383d43c10bdb15f3be9589"
+    },
+    {
+      "path": "11Classification_ExtractTrainData/a1_ExtractActivitySampleOne.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "644ed60c08263f152404e885c1f72a25ce48b053",
+      "size": 3462,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/644ed60c08263f152404e885c1f72a25ce48b053"
+    },
+    {
+      "path": "11Classification_ExtractTrainData/a2_ExtractActivitySampleCombine.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fbcbab3304f0f3a62a4aec9ba7c67f11a707c773",
+      "size": 3954,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/fbcbab3304f0f3a62a4aec9ba7c67f11a707c773"
+    },
+    {
+      "path": "11Classification_ExtractTrainData/signfi_cnn_train_test.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ba7860a9d229163aa21acf7204d7200dc0f56e2",
+      "size": 3429,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/2ba7860a9d229163aa21acf7204d7200dc0f56e2"
+    },
+    {
+      "path": "11Classification_ExtractTrainData/test_class_train_test_Action.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d444f7d1b07ce0d5586c3b130b7872499298912",
+      "size": 2535,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/6d444f7d1b07ce0d5586c3b130b7872499298912"
+    },
+    {
+      "path": "12Visual_ActivitySegmentation",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2a736a1f62d0b422c28dec513231c8a4448eb5d8",
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/trees/2a736a1f62d0b422c28dec513231c8a4448eb5d8"
+    },
+    {
+      "path": "12Visual_ActivitySegmentation/NewCallback.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "667e75827d44a7f313ad09ef7157ba3d670babe9",
+      "size": 494,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/667e75827d44a7f313ad09ef7157ba3d670babe9"
+    },
+    {
+      "path": "12Visual_ActivitySegmentation/a1_manualSegment_Plot_One.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2749e1f785b386112ee25609454edbe87d6da01",
+      "size": 2785,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/c2749e1f785b386112ee25609454edbe87d6da01"
+    },
+    {
+      "path": "12Visual_ActivitySegmentation/dataReadme.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b549df093e08afcb89f375abed6d780de7e333ae",
+      "size": 356,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/b549df093e08afcb89f375abed6d780de7e333ae"
+    },
+    {
+      "path": "DeepSeg_JIoT_Online.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55aa1b2650962f085ec3b15445d2b0880ce3663d",
+      "size": 579239,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/55aa1b2650962f085ec3b15445d2b0880ce3663d"
+    },
+    {
+      "path": "FigDeepSegFramework.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1a785ae222bb2ec7ad4ca51d7506bdd7d5d7a02",
+      "size": 88813,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/b1a785ae222bb2ec7ad4ca51d7506bdd7d5d7a02"
+    },
+    {
+      "path": "FigDiffThresholdSample.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "71fd6ee0a8a7505195ad9671c1482c2408fef13e",
+      "size": 106339,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/71fd6ee0a8a7505195ad9671c1482c2408fef13e"
+    },
+    {
+      "path": "FigVisualActivitySegmentation.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3188784e8f50d93efc7d70ff4b04e620adc23471",
+      "size": 44022,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/3188784e8f50d93efc7d70ff4b04e620adc23471"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "309f7f2ce3728da734ecf100d3849ca5c3a82708",
+      "size": 6840,
+      "url": "https://api.github.com/repos/ChunjingXiao/DeepSeg/git/blobs/309f7f2ce3728da734ecf100d3849ca5c3a82708"
+    }
+  ],
+  "truncated": false
+}

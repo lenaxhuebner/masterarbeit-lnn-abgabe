@@ -1,0 +1,187 @@
+{
+  "sha": "f2239fcc41b708cfe6d796932698fc22f848db06",
+  "url": "https://api.github.com/repos/ChunjingXiao/WiTeacher/git/trees/f2239fcc41b708cfe6d796932698fc22f848db06",
+  "tree": [
+    {
+      "path": "01Data_PreProcess",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8bb3b976f5389f304885fd9f016015df3992048c",
+      "url": "https://api.github.com/repos/ChunjingXiao/WiTeacher/git/trees/8bb3b976f5389f304885fd9f016015df3992048c"
+    },
+    {
+      "path": "01Data_PreProcess/data_preprocess.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fb4b027a0ddb97b344d6df551817ace1e8db3279",
+      "size": 5076,
+      "url": "https://api.github.com/repos/ChunjingXiao/WiTeacher/git/blobs/fb4b027a0ddb97b344d6df551817ace1e8db3279"
+    },
+    {
+      "path": "02Training_Generator",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "40b541e008f2eb89206198ec6a266930eb483370",
+      "url": "https://api.github.com/repos/ChunjingXiao/WiTeacher/git/trees/40b541e008f2eb89206198ec6a266930eb483370"
+    },
+    {
+      "path": "02Training_Generator/config.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2edd1cfd633ccfc9623c06a9e9d856e41940b7c6",
+      "size": 633,
+      "url": "https://api.github.com/repos/ChunjingXiao/WiTeacher/git/blobs/2edd1cfd633ccfc9623c06a9e9d856e41940b7c6"
+    },
+    {
+      "path": "02Training_Generator/dataset_tool.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a4d075918a6c48c26cdefb1ebed16b6a74aef48",
+      "size": 33612,
+      "url": "https://api.github.com/repos/ChunjingXiao/WiTeacher/git/blobs/9a4d075918a6c48c26cdefb1ebed16b6a74aef48"
+    },
+    {
+      "path": "02Training_Generator/dnnlib.rar",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "396fdd0a927ce5d9f8ad1cabbac2db55c52b2e6a",
+      "size": 28203,
+      "url": "https://api.github.com/repos/ChunjingXiao/WiTeacher/git/blobs/396fdd0a927ce5d9f8ad1cabbac2db55c52b2e6a"
+    },
+    {
+      "path": "02Training_Generator/metrics.rar",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d63a3bb8bfd2a1c25a4f2f5a06e2295ed05e37f",
+      "size": 9504,
+      "url": "https://api.github.com/repos/ChunjingXiao/WiTeacher/git/blobs/9d63a3bb8bfd2a1c25a4f2f5a06e2295ed05e37f"
+    },
+    {
+      "path": "02Training_Generator/pretrained_example.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5787d05703a4131c6fc0c90a437382665af3ea2",
+      "size": 3184,
+      "url": "https://api.github.com/repos/ChunjingXiao/WiTeacher/git/blobs/c5787d05703a4131c6fc0c90a437382665af3ea2"
+    },
+    {
+      "path": "02Training_Generator/run_metrics.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "381ca3742aa8a45a31cf40a8901ee6e37800cf17",
+      "size": 4368,
+      "url": "https://api.github.com/repos/ChunjingXiao/WiTeacher/git/blobs/381ca3742aa8a45a31cf40a8901ee6e37800cf17"
+    },
+    {
+      "path": "02Training_Generator/train.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d45cab4ae0e1f8829533a4ab3e6810928c48db59",
+      "size": 15649,
+      "url": "https://api.github.com/repos/ChunjingXiao/WiTeacher/git/blobs/d45cab4ae0e1f8829533a4ab3e6810928c48db59"
+    },
+    {
+      "path": "02Training_Generator/training.rar",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4ee3589b451bf5d5bccb3712456490fbd7958ec",
+      "size": 34900,
+      "url": "https://api.github.com/repos/ChunjingXiao/WiTeacher/git/blobs/b4ee3589b451bf5d5bccb3712456490fbd7958ec"
+    },
+    {
+      "path": "03Activity_Recognition",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3393c7ade6c42389cf8fa2e3932da2392c31d200",
+      "url": "https://api.github.com/repos/ChunjingXiao/WiTeacher/git/trees/3393c7ade6c42389cf8fa2e3932da2392c31d200"
+    },
+    {
+      "path": "03Activity_Recognition/experiments",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "74c43cd08d7f271ffe58c57fab97b7bf9eedac00",
+      "url": "https://api.github.com/repos/ChunjingXiao/WiTeacher/git/trees/74c43cd08d7f271ffe58c57fab97b7bf9eedac00"
+    },
+    {
+      "path": "03Activity_Recognition/experiments/imagenet_valid.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4232a51335745161418ff0c526e15e2078148b7",
+      "size": 1776,
+      "url": "https://api.github.com/repos/ChunjingXiao/WiTeacher/git/blobs/b4232a51335745161418ff0c526e15e2078148b7"
+    },
+    {
+      "path": "03Activity_Recognition/main.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e15f4fa235daa930f177054c7dd55ce3cc89d142",
+      "size": 21164,
+      "url": "https://api.github.com/repos/ChunjingXiao/WiTeacher/git/blobs/e15f4fa235daa930f177054c7dd55ce3cc89d142"
+    },
+    {
+      "path": "03Activity_Recognition/mean_teacher.rar",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc1595cf0eb060da8d8c0410114984e48a554971",
+      "size": 8765,
+      "url": "https://api.github.com/repos/ChunjingXiao/WiTeacher/git/blobs/dc1595cf0eb060da8d8c0410114984e48a554971"
+    },
+    {
+      "path": "03Activity_Recognition/pytest.ini",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a29e12db4a8258bfd9f149c0e61a3377997a03fa",
+      "size": 34,
+      "url": "https://api.github.com/repos/ChunjingXiao/WiTeacher/git/blobs/a29e12db4a8258bfd9f149c0e61a3377997a03fa"
+    },
+    {
+      "path": "03Activity_Recognition/run.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cdb7b06c9579fb558fe3022bf131bca001593696",
+      "size": 1901,
+      "url": "https://api.github.com/repos/ChunjingXiao/WiTeacher/git/blobs/cdb7b06c9579fb558fe3022bf131bca001593696"
+    },
+    {
+      "path": "FigWiTeacherFramework.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "51a4304c166ac5d30e1a51b6914c907951e68c8a",
+      "size": 238647,
+      "url": "https://api.github.com/repos/ChunjingXiao/WiTeacher/git/blobs/51a4304c166ac5d30e1a51b6914c907951e68c8a"
+    },
+    {
+      "path": "MeanTeacher_WiTeacher_IoTJ.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "267b37571bde8ef72666a58a5942929cdad87e5c",
+      "size": 690004,
+      "url": "https://api.github.com/repos/ChunjingXiao/WiTeacher/git/blobs/267b37571bde8ef72666a58a5942929cdad87e5c"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c9946c2479d265155a412260fd3f20bb48c4bc2",
+      "size": 4820,
+      "url": "https://api.github.com/repos/ChunjingXiao/WiTeacher/git/blobs/3c9946c2479d265155a412260fd3f20bb48c4bc2"
+    },
+    {
+      "path": "main.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1d13418894288956db47dd0adc28fab501e2e275",
+      "size": 21937,
+      "url": "https://api.github.com/repos/ChunjingXiao/WiTeacher/git/blobs/1d13418894288956db47dd0adc28fab501e2e275"
+    },
+    {
+      "path": "run_WiTeacher.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "85a8cd285eb9920def4515672b1b01c5ec4d6165",
+      "size": 1912,
+      "url": "https://api.github.com/repos/ChunjingXiao/WiTeacher/git/blobs/85a8cd285eb9920def4515672b1b01c5ec4d6165"
+    }
+  ],
+  "truncated": false
+}

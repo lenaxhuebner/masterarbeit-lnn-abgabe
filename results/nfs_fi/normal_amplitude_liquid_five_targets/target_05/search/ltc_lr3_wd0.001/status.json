@@ -1,0 +1,26 @@
+{
+  "stage": "completed_validation_only",
+  "pid": 3298270,
+  "best_pretraining": {
+    "phase": "pretraining",
+    "epoch": 46,
+    "loss": 0.09601116548493244,
+    "accuracy": 0.968175993165314,
+    "val_loss": 0.12431911472921019,
+    "val_accuracy": 0.9629629629629629,
+    "seconds": 40.480975311016664
+  },
+  "best_finetuning": {
+    "phase": "finetuning",
+    "epoch": 196,
+    "loss": 0.2972079634666443,
+    "accuracy": 0.9625,
+    "val_loss": 0.23054412007331848,
+    "val_accuracy": 0.9,
+    "seconds": 5.148953428957611
+  },
+  "completed_pt_epochs": 50,
+  "completed_ft_epochs": 200,
+  "test_evaluated": false,
+  "seconds": 3056.9699380459497
+}

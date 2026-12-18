@@ -1,0 +1,84 @@
+{
+  "title": "lstm_seed1_20260929_184955 \u2013 innere Validierung (best_f1)",
+  "run_id": "lstm_seed1_20260929_184955",
+  "summary_path": "results/ehunam/runs/window_overlap_screen/window_1s_stride_0p7s/fold_a_seed1/lstm_seed1_20260929_184955_summary.json",
+  "checkpoint_path": "results/ehunam/runs/window_overlap_screen/window_1s_stride_0p7s/fold_a_seed1/lstm_seed1_20260929_184955_best_f1_model.pt",
+  "checkpoint_kind": "best_f1",
+  "split": "validation",
+  "outer_test_evaluated": false,
+  "dataset_path": "data/manifests/ehunam/window_overlap_screen/1s_stride_0p7s_loso/fold_test_a.csv",
+  "outer_test_subject": "a",
+  "seed": 1,
+  "model_name": "lstm",
+  "validation_loss": 1.6648776570475479,
+  "class_names": [
+    "W",
+    "S",
+    "J",
+    "T",
+    "G",
+    "F"
+  ],
+  "accuracy": 0.5162182549660548,
+  "macro_precision": 0.47895710174637,
+  "macro_recall": 0.5119851568857463,
+  "macro_f1": 0.49051151305876134,
+  "weighted_f1": 0.49435154941771214,
+  "samples": 3977,
+  "per_class": [
+    {
+      "class_index": 0,
+      "activity": "W",
+      "precision": 0.24691358024691357,
+      "recall": 0.206794682422452,
+      "f1": 0.22508038585209003,
+      "support": 677,
+      "predicted_count": 567
+    },
+    {
+      "class_index": 1,
+      "activity": "S",
+      "precision": 0.6823529411764706,
+      "recall": 0.7744807121661721,
+      "f1": 0.7255038220986797,
+      "support": 674,
+      "predicted_count": 765
+    },
+    {
+      "class_index": 2,
+      "activity": "J",
+      "precision": 0.28171641791044777,
+      "recall": 0.2512479201331115,
+      "f1": 0.26561125769569044,
+      "support": 601,
+      "predicted_count": 536
+    },
+    {
+      "class_index": 3,
+      "activity": "T",
+      "precision": 0.799163179916318,
+      "recall": 0.8426470588235294,
+      "f1": 0.8203292770221904,
+      "support": 680,
+      "predicted_count": 717
+    },
+    {
+      "class_index": 4,
+      "activity": "G",
+      "precision": 0.5844298245614035,
+      "recall": 0.7991004497751124,
+      "f1": 0.675110829639012,
+      "support": 667,
+      "predicted_count": 912
+    },
+    {
+      "class_index": 5,
+      "activity": "F",
+      "precision": 0.2791666666666667,
+      "recall": 0.1976401179941003,
+      "f1": 0.23143350604490504,
+      "support": 678,
+      "predicted_count": 480
+    }
+  ]
+}

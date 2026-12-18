@@ -1,0 +1,116 @@
+{
+  "seed": 3,
+  "cases": [
+    [
+      "gru64",
+      "gru",
+      64,
+      "none"
+    ],
+    [
+      "gru98",
+      "gru",
+      98,
+      "none"
+    ],
+    [
+      "cfc_real",
+      "cfc",
+      64,
+      "measured"
+    ],
+    [
+      "cfc_constant",
+      "cfc",
+      64,
+      "constant"
+    ]
+  ],
+  "representation": "Original clipped amplitudes, no extra z-score or differences",
+  "feature_mode": "amplitude",
+  "input_features": 50,
+  "classes": 6,
+  "packets": 50,
+  "split": {
+    "train": 12285,
+    "validation": 1365,
+    "test_evaluation": false
+  },
+  "architecture": "Exact NFS-Fi Model: packet MLP50->128->64 with ReLU/InstanceNorm/dropout.1; one GRU/CfC; mean pooling; projection hidden->32->32 and linear32->6",
+  "cfc": {
+    "hidden": 64,
+    "backbone": 128,
+    "backbone_layers": 1,
+    "activation": "lecun_tanh",
+    "mode": "default",
+    "mixed_memory": false
+  },
+  "instance_norm": "Exact source calls retained; affine=False, track_running_stats=False. On B,T,F input the last feature axis is normalized per packet; on B,F projection it normalizes each feature row.",
+  "training": {
+    "optimizer": "Adam",
+    "learning_rate": 0.0003,
+    "weight_decay": 0,
+    "epsilon": 1e-07,
+    "batch_size": 8,
+    "max_epochs": 100,
+    "early_stopping": {
+      "monitor": "validation_loss",
+      "start_epoch": 6,
+      "patience": 10,
+      "min_delta": 0.0001,
+      "restore_best": true
+    }
+  },
+  "scope": "Transfer architecture only. No NFS-Fi weights or source/target pretraining. WISDOM optimizer/batch/selection retained; framework changes TF to PyTorch.",
+  "parameter_control": {
+    "chosen_gru_width": 98,
+    "method": "Closest integer width1..512 by parameter count, without performance selection"
+  },
+  "initialization": "Fresh seed3, identical shared MLP/last projection/classifier; same complete state for real/constant CfC. New dimensions cannot use old70->35 initial weights.",
+  "time": {
+    "unit": "seconds",
+    "training_mean": 0.006834088295831153,
+    "constant": "Training mean for all steps after first",
+    "first_delta": 0
+  },
+  "models": {
+    "gru64": {
+      "parameters": 43078,
+      "initial_sha256": "59ab74f05fec496e3b9abf6c39b8ac9762b355a1f262564a9808c7dafbc3df67",
+      "common_initial_sha256": "a1357856f35839ec19a8d143fba80dfd30d0f0fa6cb612214886118666a7ee66",
+      "finite_forward_and_gradients": true,
+      "padding_invariance_max_abs_error": 1.4901161193847656e-07
+    },
+    "gru98": {
+      "parameters": 67422,
+      "initial_sha256": "22e36832216233509e6c4481370ba7ead9adc37aed357f46d67feb84d07d8279",
+      "common_initial_sha256": "a1357856f35839ec19a8d143fba80dfd30d0f0fa6cb612214886118666a7ee66",
+      "finite_forward_and_gradients": true,
+      "padding_invariance_max_abs_error": 1.1920928955078125e-07
+    },
+    "cfc_real": {
+      "parameters": 67654,
+      "initial_sha256": "cfbad22fdb6d8ee1431311142a983ced06ddf6c496d3598f74805b7676b65c95",
+      "common_initial_sha256": "a1357856f35839ec19a8d143fba80dfd30d0f0fa6cb612214886118666a7ee66",
+      "finite_forward_and_gradients": true,
+      "padding_invariance_max_abs_error": 7.450580596923828e-08
+    },
+    "cfc_constant": {
+      "parameters": 67654,
+      "initial_sha256": "cfbad22fdb6d8ee1431311142a983ced06ddf6c496d3598f74805b7676b65c95",
+      "common_initial_sha256": "a1357856f35839ec19a8d143fba80dfd30d0f0fa6cb612214886118666a7ee66",
+      "finite_forward_and_gradients": true,
+      "padding_invariance_max_abs_error": 1.1920928955078125e-07
+    }
+  },
+  "data_manifest_sha256": "5af6eff0487dadf0357834b4b7840dbbd1371844e97b614b6fa33ada8a19a1cf",
+  "torch": "2.0.1+cu117",
+  "gpu_policy": "At least2048MiB free, maximum25percent total GPU memory per worker; sequential cases",
+  "source_sha256": {
+    "scripts/run_wisdom_nfsfi_architecture.py": "28a71b00dbad97f0d308916d38d0ffaf1e24ce9f0058ccf60bc4ba7e59a4bc6f",
+    "scripts/run_nfsfi_validation_comparison.py": "3e86537bd93c749725efd1a72b33c44e8eb152c96447c4ec64730c5d6af27615",
+    "results/nfs_fi/official_demo/source/GRU_model.py": "3cddec91a8f32788d09d2f9ad8a307bb20a50602d35d8613582a8c26b8008665",
+    "scripts/run_wisdom_nfsfi_multiseed.py": "baf53bca103a6444e9968806bcfe990a45bb272b4d4643b5023885e5aa736a89"
+  },
+  "limitations": "Exploratory seed3, known validation, original recording-overlapping split/global clipping. GRU vs prior LSTM changes recurrent cell as well as whole architecture. Not architecture-only causal isolation, not the full NFS-Fi training protocol."
+}

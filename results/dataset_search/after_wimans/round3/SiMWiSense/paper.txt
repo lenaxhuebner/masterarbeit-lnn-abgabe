@@ -1,0 +1,880 @@
+                                                                                                                                                                                           2023 IEEE 24th International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM)
+
+
+
+
+2023 IEEE 24th International Symposium on a World of Wireless, Mobile and Multimedia Networks (WoWMoM) | 979-8-3503-3165-3/23/$31.00 ©2023 IEEE | DOI: 10.1109/WoWMoM57956.2023.00019
+                                                                                                                                                                                                    SiMWiSense: Simultaneous Multi-Subject
+                                                                                                                                                                                                    Activity Classiﬁcation Through Wi-Fi Signals
+                                                                                                                                                                                                                           Khandaker Foysal Haque, Milin Zhang, and Francesco Restuccia
+                                                                                                                                                                                                                    Institute for the Wireless Internet of Things, Northeastern University, United States
+                                                                                                                                                                                                                                     {haque.k, zhang.mil, f.restuccia}@northeastern.edu
+
+                                                                                                                                                                                            Abstract—Recent advances in Wi-Fi sensing have ushered in a                realistic) problem is performing simultaneous, multi-subject
+                                                                                                                                                                                        plethora of pervasive applications in home surveillance, remote                Wi-Fi sensing. Moreover, it is well known that Wi-Fi sensing
+                                                                                                                                                                                        healthcare, road safety, and home entertainment, among others.                 is highly-dependent of the considered subject and environment
+                                                                                                                                                                                        Most of the existing works are limited to the activity classiﬁcation
+                                                                                                                                                                                        of a single human subject at a given time. Conversely, a more                  [12]. Although some attempts to address the issue have been
+                                                                                                                                                                                        realistic scenario is to achieve simultaneous, multi-subject activity          made, they consider few activities – less than 5 [13] – or do not
+                                                                                                                                                                                        classiﬁcation. The ﬁrst key challenge in that context is that the              consider multi-subject classiﬁcation [10].
+                                                                                                                                                                                        number of classes grows exponentially with the number of subjects                 In stark contrast to the existing works, we propose
+                                                                                                                                                                                        and activities. Moreover, it is known that Wi-Fi sensing systems               SiMWiSense, a completely novel approach for simultane-
+                                                                                                                                                                                        struggle to adapt to new environments and subjects. To address
+                                                                                                                                                                                        both issues, we propose SiMWiSense, the ﬁrst framework for
+                                                                                                                                                                                                                                                                       ous multi-subject activity classiﬁcation through Wi-Fi. Fig-
+                                                                                                                                                                                        simultaneous multi-subject activity classiﬁcation based on Wi-Fi               ure 1 shows a high-level overview of our approach. Be-
+                                                                                                                                                                                        that generalizes to multiple environments and subjects. We ad-                 yond the generalization issue, the key challenge addressed by
+                                                                                                                                                                                        dress the scalability issue by using the Channel State Information             SiMWiSense is that by deﬁning as n and m respectively
+                                                                                                                                                                                        (CSI) computed from the device positioned closest to the subject.              the number of subjects and activities, the number of classes
+                                                                                                                                                                                        We experimentally prove this intuition by conﬁrming that the best
+                                                                                                                                                                                        accuracy is experienced when the CSI computed by the transceiver
+                                                                                                                                                                                                                                                                       to distinguish becomes nm . For example, 3 subjects and 10
+                                                                                                                                                                                        positioned closest to the subject is used for classiﬁcation. To ad-            activities correspond to more than 59,000 classes.
+                                                                                                                                                                                        dress the generalization issue, we develop a brand-new few-shot
+                                                                                                                                                                                        learning algorithm named Feature Reusable Embedding Learning                                                                              6XEMHFWL
+                                                                                                                                                                                        (FREL). Through an extensive data collection campaign in 3 dif-
+                                                                                                                                                                                                                                                                         &6,                                6L0:L6HQVH
+                                                                                                                                                                                        ferent environments and 3 subjects performing 20 different activ-               'DWDVHW                                                  $FWLYLW\M
+                                                                                                                                                                                        ities simultaneously, we demonstrate that SiMWiSense achieves                                                                              
+                                                                                                                                                                                        classiﬁcation accuracy of up to 97%, while FREL improves the
+                                                                                                                                                                                        accuracy by 85% in comparison to a traditional Convolutional
+                                                                                                                                                                                        Neural Network (CNN) and up to 20% when compared to the
+                                                                                                                                                                                        state-of-the-art few-shot embedding learning (FSEL), by using
+                                                                                                                                                                                        only 15 seconds of additional data for each class. For reproducibil-                                                        
+                                                                                                                                                                                        ity purposes, we share our 1TB dataset and code repository1 [1].
+
+                                                                                                                                                                                                                                                                            6XEMHFW                  6XEMHFW
+                                                                                                                                                                                                                                                                                                         EM                    6XEMHFW1
+                                                                                                                                                                                                                I. I NTRODUCTION                                            $FWLYLW\                 $FWLYLW\              $FWLYLW\0
+                                                                                                                                                                                           Wi-Fi is one of the most pervasive wireless technologies
+                                                                                                                                                                                        worldwide – it has been estimated that by 2025, the Wi-Fi
+                                                                                                                                                                                                                                                                                                            :L)L6LJQDO
+                                                                                                                                                                                        economy will reach a value of $4.9T [2]. Beyond ubiqui-
+                                                                                                                                                                                        tous indoor connectivity, Wi-Fi also allows to develop highly-                          Fig. 1: High-level overview of SiMWiSense.
+                                                                                                                                                                                        pervasive device-free sensing applications. The latter are based
+                                                                                                                                                                                        on the intuition that the received Wi-Fi signals – in particular,                 To address this critical issue, we utilize multiple Wi-Fi de-
+                                                                                                                                                                                        the Channel State Information (CSI) computed to perform                        vices as CSI collectors, where the closest to a given subject will
+                                                                                                                                                                                        channel estimation and equalization – are affected by changes                  classify the activities conducted by that subject. We experimen-
+                                                                                                                                                                                        in the physical environment caused by any entity in between                    tally prove in Section II that the device closest to the subject will
+                                                                                                                                                                                        the source and the receiver. Among other applications, Wi-Fi                   dominantly characterize the channel property between itself
+                                                                                                                                                                                        sensing can be used for ﬁne-grained indoor localization [3],                   and the source of the Wi-Fi signal. Finding the closest device to
+                                                                                                                                                                                        activity recognition [4], [5], and health monitoring [6]. For an               a given subject falls under the Wi-Fi indoor localization and/or
+                                                                                                                                                                                        excellent survey on the topic, we refer the reader to [7].                     ﬁngerprinting problem [14]–[16], which has been thoroughly
+                                                                                                                                                                                           Most of the relevant existing work – discussed in detail in                 investigated and thus considered out of our scope. Although
+                                                                                                                                                                                        Section V – focuses on performing classiﬁcation of a single                    assigning a device to a subject addresses the scalability issue –
+                                                                                                                                                                                        subject at a given time [8]–[11]. Even though achieving accept-                the classiﬁer output becomes m sized – the overall performance
+                                                                                                                                                                                        able sensing performance, a signiﬁcantly more relevant (and                    may signiﬁcantly degrade with new untrained environments and
+                                                                                                                                                                                                                                                                       subjects. Thus, we developed a novel Few-Shot Learning (FSL)
+                                                                                                                                                                                           1 https://github.com/kfoysalhaque/SiMWiSense                                architecture which can adapt to any new environment, change
+
+
+                                                                                                                                                                                        979-8-3503-3165-3/23/$31.00 ©2023 IEEE                                    46
+                                                                                                                                                                                        DOI 10.1109/WoWMoM57956.2023.00019
+                                                                                                                                                                                            Authorized licensed use limited to: Northeastern University. Downloaded on August 25,2023 at 21:47:49 UTC from IEEE Xplore. Restrictions apply.
+in environment or any new subject with up to 15 seconds of new                 in Figure 2. We deﬁne the subjects with the closest proximity
+data for each class.                                                           to the CSI Monitor 1, CSI Monitor 2 and CSI Monitor 3 as
+                                                                               Subject 1, Subject 2 and Subject 3, respectively. From each
+Summary of Novel Contributions
+                                                                               environment, CSI is collected in three separate rounds where
+   • We present SiMWiSense, the ﬁrst framework for multi-                      in every round a subject does 20 different activities and other
+subject simultaneous activity classiﬁcation using Wi-Fi (Sec-                  subjects perform random activities.
+tion III). Unlike existing approaches, SiMWiSense can dis-
+tinctly classify among different human subjects performing
+multiple activities simultaneously by utilizing multiple CSI                     &6,                               6XEMHFW                       $FFHVV
+                                                                               0RQLWRU                                           $FWLYLW\        3RLQW
+collectors, each associated to a given subject;
+   • To address the challenge of generalizing to new environ-
+ments and subjects, we propose a novel FSL-based architecture                                                          M
+                                                                                                                    6XEMHFW
+called Feature Reusable Embedding Learning (FREL). In stark                      &6,
+                                                                                                                                   $FWLYLW\
+                                                                               0RQLWRU
+contrast to existing approaches, FREL can adapt to any new                                                                         1RLVH
+environment and subject through two main steps, namely meta-                                                                                   6LJQDO3HUWXUEHG
+                                                                                                                                                  E\$FWLYLW\
+learning and ﬁne-tuning. Moreover, in contrast to the traditional                                                   6XEMHFW
+FSL, FREL combines both the embedding learning and meta-                         &6,                                              $FWLYLW\
+learning approaches to achieve better performance through ﬁne-                 0RQLWRU                                           1RLVH      6LJQDO3HUWXUEHG
+                                                                                                                                                    E\1RLVH
+tuning the classiﬁer with only a few additional samples (Section
+III);                                                                                                 Fig. 2: SiMWiSense proximity test.
+   • We extensively evaluate SiMWiSense through an ex-
+haustive data collection campaign in 3 different environments                     Figure 3 conﬁrms our intuition. For example, it shows that
+and with 3 subjects performing 20 different activities simul-                  in the classroom environment, the accuracy of Subject 1 is
+taneously. We demonstrate that SiMWiSense achieves clas-                       95% from the CSI data of Monitor 1 whereas, with the exact
+siﬁcation accuracy of up to 98%, while FREL improves the                       same setup and tests, the accuracy of Subject 2 and Subject 3
+accuracy by 85% in comparison to a traditional convolutional                   decreases by 30% on an average with Monitor 1. This is because
+neural network (CNN) and up to 30% when compared to the                        they are comparatively farther away from Subject 1 and more
+state of the art few-shot embedding learning (FSEL) [17], by                   prone to the noises created by the other subjects at that instant.
+only using 15 seconds of additional data for each class. For                   However, their performances improve drastically to 96% and
+reproducibility, we share our whole dataset, captured video                    97% when we consider CSI Monitor 2 and CSI Monitor 3 for
+streams of the activities as ground truth, and our code                        Subject 2 and Subject 3 respectively. The other two environ-
+repository [1].                                                                ments follow similar trends. This clearly demonstrates that
+                                                                               the CSI monitor closest to the subject performs better than
+                 II. S ENSING P ROXIMITY T EST                                 other CSI monitors.
+   Wi-Fi sensing leverages tiny changes in the CSI computed
+                                                                                                                  Environment: Classroom
+through pilot symbols included in the physical layer (PHY)
+
+                                                                                Accuracy (%)
+                                                                                                    Monitor 1          Monitor 2               Monitor 3
+preamble. Although the CSI may be captured by monitoring                                   100
+a transmission link between Access Point (AP) and the sta-                                     75
+tions (STAs) without any direct communication with the AP, a                                   50
+                                                                                                      Subject 1           Subject 2              Subject 3
+monitoring device captures the CSI of the propagation channel                                                       Environment: Office
+between itself and the AP. Thus, when the CSI monitors are
+
+                                                                                Accuracy (%)
+                                                                                                    Monitor 1          Monitor 2               Monitor 3
+spatially distant enough, they would monitor the independent                               100
+
+propagation path between the corresponding antenna pair of                                     75
+                                                                                               50
+the AP and itself [18]. Our key intuition is that the captured                                        Subject 1           Subject 2              Subject 3
+CSI is dominantly characterized by any physical change in the                                                       Environment: Kitchen
+
+
+
+                                                                                Accuracy (%)
+environment at spatially closer proximity.                                                          Monitor 1          Monitor 2               Monitor 3
+                                                                                           100
+   To evaluate this, we perform the following extensive prelim-
+                                                                                               75
+inary tests which demonstrate the viability of our key concept.
+                                                                                               50
+We have performed the sensing proximity test in 3 different                                           Subject 1           Subject 2              Subject 3
+environments with 3 different subjects and 20 activities. We                   Fig. 3: Classiﬁcation accuracy as function of sensing proximity.
+assign a CSI monitor to each of the subjects. The monitors are
+placed at a distance of 1.5m - 3.0m from each other, whereas
+                                                                                                       III. OVERVIEW OF S I MW I S E N S E
+one human subject performs activity at a distance of 1.5m
+- 2.0m from each of the sensing monitors for each of the                          We describe the SiMWiSense framework dividing it into
+environments. We considered three different environments as                    three main task blocks: (i) sensing block (ii) preprocessing
+explained in Section IV-A. The experimental setup is shown                     block and (iii) learning block as presented in Figure 4.
+
+
+
+
+                                                                          47
+
+    Authorized licensed use limited to: Northeastern University. Downloaded on August 25,2023 at 21:47:49 UTC from IEEE Xplore. Restrictions apply.
+                                                                               window Tp , and N = 2 is the complex CSI measurement. This
+                 &6,0RQLWRUL                   &6,                           processed data is then fed to the input of the learning block.
+                                            3UHSURFHVVLQJ
+                                                %ORFN                                       &6,&DSWXUHV
+                                                                                      &6,0RQLWRU;W 
+                                                                                                   
+   6XEMHFWL                                                                          &6,0RQLWRU;W 
+   $ WL
+    FWLYLW\M                                                                                                                    63[.[1 
+                                                                                      &6,0RQLWRU;W                      ,QSXW
+                           $FWLYLW\          6XEMHFWL                                                                            7HQVRU
+                           &ODVVLıHU         &ODVVLıHU
+                                                                                       &6,6DPSOHFROOHFWLRQ
+                                                                                                                         63VDPSOHVLQDZLQGRZ
+                               /HDUQLQJ%ORFN                                                                            .2)'0VXEFKDQQHOV
+                                                                                        6DPSOHV$OLJQPHQW
+ Fig. 4: Overview of SiMWiSense and Processing Blocks.                                  6DPSOHV:LQGRZLQJ
+                                                                                                                         1 FRPSOH[&6,YDOXH
+
+
+
+                                                                                        Fig. 5: CSI data processing in SiMWiSense
+A. SiMWiSense Sensing and Preprocessing Blocks
+   The sensing block of SiMWiSense collects the CSI of                         B. SiMWiSense Learning Block
+Wi-Fi transmissions. Modern Wi-Fi systems are based on the                        One of the challenges in multi-subject detection is scalability.
+Orthogonal Frequency Division Multiplexing (OFDM) modu-                        For P persons and Q activities, it has QP possible combi-
+lation which processes multiple data streams in parallel over                  nations, resulting in an exponential increase in the number
+multiple orthogonal subcarriers. Each spatially diverse CSI                    of classes. One centralized model to classify multi-subject
+monitor captures S samples during the time interval T = t − t                 activities becomes difﬁcult when P and Q are large. To tackle
+with K orthogonal parallel subcarriers. Thus, the extracted CSI                this problem, we propose a decentralized detection system for
+matrix of an M × N system is shown in Equation 1.                              each subject. Speciﬁcally, a learning model is assigned to each
+                  ⎡ m,n                               ⎤
+                    h1,1 . . . hm,n 1,s  . . . hm,n
+                                                 1,K
+                                                                               device to sense the subject which is closest to it. Therefore,
+                  ⎢ ..               ..            .. ⎥                        each subject only requires Q detection regions in hyperspace.
+                  ⎢ .
+                  ⎢ m,n               .             . ⎥
+                                                      ⎥                        For P subjects, the overall complexity reduces to P × Q. This
+         Hr = ⎢
+            m,n
+                    h       . . . h m,n
+                                         . . . h m,n
+                                                 s,K ⎥
+                                                      ⎥      (1)               sensing system has two assumptions: (i) there will be at least
+                  ⎢ s,1             s,s
+                  ⎢ .       .         .  .        .   ⎥                        the same number of CSI collectors as subjects; (ii) the subject
+                  ⎣ ..        ..      ..   ..     .. ⎦
+                                                                               closest to the device take the most signiﬁcant part in shaping the
+                    hm,n
+                      S,1   . . . h m,n
+                                    S,k  . . . h m,n
+                                                 S,K                           channel property between the device and AP. Assumption (i)
+   Here, Hrm,n denotes the CSI matrix at receiver r of the                     is reasonable since nowadays, almost everyone is inseparable
+transmit antenna m and receive antenna n where 1 ≤ n ≤ N                       from their smart devices, such as laptops or smartphones, in
+and 1 ≤ m ≤ M . The value hm,n       k,s denotes the CSI of the
+                                                                               their work and daily lives. For (ii), we developed an experiment
+S-th sample at K-th subcarrier from transmit antenna m to                      based on sensing proximity as shown in Section II.
+the receive antenna n. For example, during the time interval
+T = 0.2s, if any CSI monitor captures S = 600 samples
+with a channel of 80 MHz bandwidth, Hrm,n will have S × K                              ,QSXW                               ,Q
+components where K = 242. It is worthwhile mentioning
+that even though the total number of subcarriers in 80 MHz
+                                                                                     &RDUVH
+channel is 256, we only consider data-transmitting subcarriers                                             6               6L               63
+                                                                                    'HWHFWLRQ
+discarding the null and the guard ones.
+   After the collection of the CSI samples, we preprocess the                      )LQHJUDLQHG
+                                                                                                           $               $M               $4
+captured data, as presented in Figure 5, before it is fed to the                    GHWHFWLRQ
+learning block. After S samples are collected, we align the data
+by discarding the missing and/or corrupted CSI measurements.
+                                                                                                Fig. 6: Cascaded Learning Block.
+Moreover, any abrupt ampliﬁcation in the data is removed by
+normalizing with the mean CSI amplitude. Then, the captures                       To further decrease complexity, we propose a cascaded
+are segmented with a ﬁxed size non-overlapping window along                    model for two-stage detection. As shown in Figure 6, in the
+the time domain. If the total number of samples captured during                ﬁrst stage, a deep learning (DL) model is used to discriminate
+any time interval T is S, such that T = T1 +T2 +T3 +.......+Tn                 different subjects S coarsely. After the coarse detection, another
+where T is divided into n equal time windows, S = S1 + S2 +                    ﬁne-grained DL model is used to determine the activities A.
+S3 + ........ + Sn are the corresponding sample captures of the                Regardless of the output at the ﬁrst stage, all the subjects will
+n time segments. Thus, each window has the tensor dimension                    share the same ﬁne-grained model at the second stage. Thus,
+of Sp × K × N where Sp is the number of samples in p-th time                   the overall complexity becomes P + Q.
+
+
+
+
+                                                                          48
+
+    Authorized licensed use limited to: Northeastern University. Downloaded on August 25,2023 at 21:47:49 UTC from IEEE Xplore. Restrictions apply.
+   One challenging problem of the hierarchical detection model                    Formally, we consider the embedding network as a function
+is that even if different persons do the same activities, their                Eθ : X → Z, where Z denotes the latent vector. The classiﬁer
+movements will have personal patterns and gestures. Further-                   Cφ : Z → Y is to ﬁnd a mapping between encoded features Z
+more, subjects may join or leave the detection system. Thus, it                and labels Y . θ and φ are the trainable parameters of the em-
+is impractical to have a universal classiﬁer for activity detec-               bedding network and classiﬁer, respectively. Hence, The overall
+tion. In addition, the performance of data-driven algorithms in                system Fψ (X) = Y can be written as Cφ (Eθ (X)) = Y ,
+wireless sensing usually will be downgraded by time-varying                    where ψ = {θ, φ} is the total trainable parameters of the
+channel conditions. Thus, we need a model which can swiftly                    whole system. In FREL, models are trained on a set of mini-
+adapt to new subjects and channel features.                                    batches of data that only have N different classes (ways) and
+                                                                               K samples (shots) of each class. Each batch of few-shot data
+C. FREL Learning Algorithm                                                     can be considered as a new task τj = {(xji , yij )}|m
+                                                                                                                                   i=1 in meta-
+   We propose a novel FSL architecture named FREL, which                       learning. m = N × K denotes the total number of samples
+allows the DL model to adapt to new scenarios with only a                      in one batch. The objective of meta-learning is to ﬁnd a set of
+few data. We utilize this algorithm in both subject detection and              parameters ψ that minimize the expectation of the loss function
+activity detection stages. Next, we will discuss the algorithm in              L with respect to a group of meta-learning tasks T = {τj }|nj=1 ,
+detail. FSL aims at training models that can rapidly generalize                i.e.,
+to new tasks with only a limited number of labeled samples,                                            n          m
+is a strong candidate to tackle the data collection problem.                                       1 1 
+                                                                                         min            [      L(Cφ (Eθ (xji )) = yij )]              (2)
+One approach to FSL is to learn an embedding for multiple                                {θ,φ}     n j=1 m i=1
+tasks [19], [20]. Speciﬁcally, a deep neural network (DNN)
+is used to learn a clustered mapping from input to the latent                    We merge the task set T into a single dataset Dtrain to get a
+space. During the inference time, the embedding network does                   better embedding, which is given by
+not need to be ﬁne-tuned, and a few samples will be used as
+references to classify unobserved data. Another approach is                           Dtrain = τ1 ∪ · · · ∪ τj ∪ · · · ∪ τn
+meta-learning [21], [22] which involves two phases: (i) meta-                                                                                         (3)
+                                                                                                 = {(x1i , yi1 )}|m                n n       m
+                                                                                                                  i=1 ∪ · · · ∪ {(xi , yi )}|i=1
+training and (ii) ﬁne-tuning. Meta-learning aims to learn shared
+features between different tasks during the meta-learning phase                  We notice that by merging multiple tasks into single dataset,
+and quickly optimize the parameters with a few data points                     the optimization problem in Equation 2 can be reduced to a
+during the ﬁne-tuning stage.                                                   general DL problem, which can be solved by a gradient decent
+                                                                               optimizer iteratively,
+                                                                                                                  mn
+   ,QSXW         (PEHGGLQJ            &ODVVLıHU       &ODVVLıFDWLRQ                                          1 
+   7HQVRU                                                                        {θ, φ} = {θ, φ} − α               ∇{θ,φ} L(Cφ (Eθ (xi )), yi ) (4)
+                                                                                                         mn i=1
+ 6S䘡.䘡1
+                                                                               where mn is the total number of data points in Dtrain and α is
+                                                                               the learning rate. Once the optimal embedding θ∗ is obtained,
+   Fig. 7: Feature Reusable Embedding Learning (FREL).                         the classiﬁer is ﬁne-tuned on another small portion of data
+                                                                               Dtune . Unlike training on a combined set during the meta-
+   For the ﬁrst time, FREL combines embedding learning and                     learning, each iteration we randomly sample K shots from each
+meta-learning. Figure 7 demonstrates the structure of our FREL                 of N ways in Dtune to build a new task τ and update classiﬁer
+model. First, a DNN model is used to learn the embedding of                    by gradient decent,
+the input and another classiﬁer is used to decode the features in
+                                                                                                              m
+the latent space. Similar to meta-learning, the FREL consists of                                           1 
+                                                                                          φ=φ−β                  ∇φ L(Cφ (Eθ∗ (xi )), yi )            (5)
+meta-learning and ﬁne-tuning stages. We train the embedding                                                m i=1
+network and classiﬁer jointly with a mini-dataset during the
+meta-learning phase, which is the same as embedding learning.                  where β denotes the learning rate in the ﬁne-tuning phase.
+After obtaining the embedding, we further optimize the classi-                 Finally, performance is evaluated on the rest of unseen dataset
+ﬁer with a few samples while testing. In contrast to embedding                 Dtest .
+learning, we believe ﬁne-tuning can provide better ﬂexibility                     We summarize FREL in Algorithm 1. It is worth pointing out
+and granularity, which is more suitable for a dynamic sys-                     that although FREL is proposed for WiFi sensing initially, the
+tem. Different from meta-learning, we only retrain the simple                  architecture is presented generally since it can be used for other
+classiﬁer instead of the whole structure, which can reduce the                 FSL purposes. Next we discuss the speciﬁc setup that is used in
+computation, enabling a faster adaption to new tasks. This                     the SiMWiSense learning block.
+design is inspired by [23], which shows that the effectiveness of                 • Embedding network: Figure 8 shows the DNN architec-
+meta-learning is mainly due to feature reuse. It is a simpliﬁed                ture we use for embedding learning in FREL. It is composed
+version of MAML [21] that ﬁne-tunes the last few layers which                  of 4 convolutional layers followed by batch normalization and
+can achieve comparable performance as the original algorithm.                  Rectiﬁed Linear Unit (ReLU) activation. Each convolutional
+
+
+
+
+                                                                          49
+
+    Authorized licensed use limited to: Northeastern University. Downloaded on August 25,2023 at 21:47:49 UTC from IEEE Xplore. Restrictions apply.
+layer comprises 64 channels with a kernel size of 3 × 3. After                 every mini-batch data. We choose Adam as the optimizer in
+the ﬁrst three convolutional layers, 2 × 2 Max pooling layers                  both phases. The learning rate α and β are 0.01. Cross-entropy
+are used to down sample the previous layer’s output. After the                 loss is used during the pre-training and ﬁne-tuning stages
+fourth convolutional layer, a global average pooling strategy is               for simplicity. Other metrics such as deep k-means [25] and
+chosen to extract the feature to the latent space, resulting in a              prototypical loss [20] can be applied for different purpose.
+64-dimensional feature space.
+                                                                                                                ŵŪǑjóǘĞƛ
+ Algorithm 1: Feature Reusable Embedding Learning
+                                                                                                                &RQY'
+  Phase 1: FREL meta-learning
+                                                                                                                 %DWFK1RUP
+  Require: learning rate α, dataset Dtrain
+  Initialize: θ for embedding, φ for classiﬁer                                                                        5H/8
+  for iteration = 1, 2, ... do
+      update θ and φ with Dtrain by Equation 4                                                            (PEHGGLQJ1HWZRUN
+  end
+                                                                                                                      ,QSXW
+  Return: θ∗ for embedding
+                                                                                   &RQY/D\HU            &RQY/D\HU          &RQY/D\HU                  &RQY/D\HU
+  Phase 2: FREL ﬁne-tuning
+  Require: learning rate β, dataset Dtune                                            tóǗ¤ŵŵş              tóǗ¤ŵŵş              tóǗ¤ŵŵş                  GşŵďóşǑĹ
+  Initialize: φ for classiﬁer
+  for epoch = 1, 2, ... do                                                                                            /DWHQW
+      for episode = 1, 2, ... do
+           sample a task τ = {(xi , yi )|m
+                                         i=1 } from D
+                                                      tune                                     Fig. 8: CNN Embedding Network.
+           update φ with τ by Equation 5
+      end                                                                                    IV. E XPERIMENTAL E VALUATION
+  end                                                                          A. Experimental Setup
+  Return: φ∗ for classiﬁer
+                                                                                  We evaluate the multi-subject sensing capability of
+                                                                               SiMWiSense as well as the generalizing feature of FREL
+   • Classiﬁer: A fully-connected layer is used on top of                      through an extensive data collection campaign in 3 different
+the pre-trained embedding network as a linear decoder. Non-                    environments: classroom, ofﬁce and kitchen with 3 human
+linearity functions such as ReLU are not applied since we aim                  subjects performing 20 different activities in random order. We
+to study the efﬁcacy of the overall FREL’s design rather than                  used off-the-shelf Netgear Nighthawk X4S AC2600 routers to
+develop complicated DNN models. To investigate the effective-                  set up the network, whereas IEEE 802.11ac compliant Asus RT-
+ness of ﬁne-tuning in FREL, we also implement an untrainable                   AC86U routers with Nexmon tool are used as the CSI extractor
+K-Nearest Neighbor (K-NN) algorithm as a comparison after                      [26].
+the meta-learning phase following the same procedure as an-
+other state-of-the-art FSEL model [17]. During the inference
+time of K-NN, K samples from each class are transformed                                                                         0             0          0
+into embedding as supports, and the queries are classiﬁed by
+                                                                                                  0                           =RQH         =RQH       =RQH
+a plurality vote of the K nearest supports.                                           0                     0
+
+
+   • Mini-dataset: Usually in general FSL, the dataset such as                        =RQH
+                                                                                                 =RQH
+                                                                                                            =RQH
+
+Omniglot [24] and Mini-ImageNet [19] contains a large number
+of tasks and a few number of samples in each task. Algorithms
+are ﬁrst pre-trained on multiple tasks and then ﬁne-tuned and                          (QYLURQPHQW&ODVVURRP                      (QYLURQPHQW2IILFH
+
+tested on single speciﬁc task. However, it is never feasible to
+get a dataset with comprehensive tasks in wireless sensing since                                                                      0;         &6,0RQLWRU
+the changing environment can always generate new tasks that                                     0
+models have never seen before. Thus, one signiﬁcant difference                        0                       0
+                                                                                                                                      =RQH;      $FWLYLW\=RQH
+in our implementation is the mini-dataset. We only utilize                           =RQH
+                                                                                               =RQH
+                                                                                                             =RQH
+limited number of data collected in 15 seconds for Dtune .                                                                                        $FFHVV3RLQW
+The test set Dtest is never exposed to the model during pre-
+training and ﬁne-tuning. The mini-dataset makes the problem                              (QYLURQPHQW.LWFKHQ
+
+more challenging as models are learned from not only a few                               Fig. 9: Experimental Setup of SiMWiSense.
+samples but a few tasks.
+   • Learning strategy: We evaluate our model with 5-shot                        The AP and the STAs are conﬁgured with M = 3 antennas
+learning, which means we have 5 samples for each class in                      and Nss = 3 spatial streams, while the CSI monitors are
+
+
+
+
+                                                                          50
+
+    Authorized licensed use limited to: Northeastern University. Downloaded on August 25,2023 at 21:47:49 UTC from IEEE Xplore. Restrictions apply.
+conﬁgured with M = 1 antenna and Nss = 1 spatial streams                       performance of FREL with both baseline CNN and state-of-the-
+respectively. We send UDP packets from AP to the STAs to                       art FSEL [17] model. In the rest of IV-B, Monitor 1, Monitor
+trigger the CSI monitors. The CSI has been collected at center                 2 and Monitor 3 are denoted as M1, M2, and M3 respectively
+frequency fc = 5.21GHz (i.e., channel 42) with signals having                  whereas Subject 1, Subject 2 and Subject 3 are presented as
+80 MHz bandwidth. Three CSI monitors were placed in each of                    Sub1, Sub2 and Sub3 respectively.
+the environments at a distance of 1.5m - 2.0m from each other                     Baseline CNN: In the ﬁrst step of the two-stage
+as shown in Figure 9. Three different subjects performed all the               SiMWiSense detection, each CSI monitor classify Sub1,
+20 activities: push forward, rotate, hands up and down, waive,                 Sub2, Sub3 or ”no activity”. The subject identiﬁcation per-
+brush, clap, sit, eat, drink, kick, bend forward, wash hands, call,            formances of each of the monitors in three environments are
+browsing phone, check wrist, read, waive while sitting, writing,               presented in Figure 11.
+side bend, and standing at a distance of 1.5m -2.0m from the
+CSI monitors.
+   Three separate models are trained for each of the monitors                                       Classroom    Office             Kitchen
+
+with the data of each corresponding subject performing the                            100
+
+
+
+
+                                                                                Accuracy (%)
+activities while the other subjects do random activities. For
+                                                                                               95
+example, the model for Monitor 1 is trained with Subject
+1 performing each of the 20 activities for 5 minutes while                                     90
+Subject 2 and Subject 3 perform different random activities in
+random order. Similarly, the data from each of the monitors                                    85
+are collected at the mentioned three different environments and
+for each subject. To evaluate the simultaneous multi-subject                                   80
+                                                                                                         M1          M2                  M3
+sensing, testing data has been collected while different sub-
+                                                                               Fig. 11: Subject identiﬁcation in SiMWiSense with baseline
+jects perform randomly chosen activities simultaneously. The
+                                                                               CNN
+experimental setup and the activity zone of the subjects at the
+mentioned three experimental sites are presented in Figure 10.
+To create the ground truth, we captured the video streams of the                  The results show that with the baseline CNN, the average
+subjects performing different activities in synchronization with               accuracy of M1, M2 and M3 across all three environments
+the data collection.                                                           are 95.47%, 96.68% and 97.34% respectively, which shows
+                                                                               no signiﬁcant performance discrepancy. On the other hand,
+                                                                               the average performances in three different environments are
+           &ODVVURRP                              2IILFH
+                                                                               95.73%, 98.77% and 94.87% respectively which shows an
+                                                                               average of 3.51% performance boost in ofﬁce compared to
+                                                                               the other environments. It is caused by the Non-line-of-sight
+                                                                               propagation between the monitors and the distant subjects due
+                                                                               to the presence of desks and computers, causing less noise in
+                                                                               identifying the closest subject.
+                                                                                  The simultaneous multi-subject activity classiﬁcation perfor-
+            .LWFKHQ
+                                                                               mance of SiMWiSense with baseline CNN is presented in
+                                                                               Figure 12. The average accuracy in the environments: ofﬁce,
+                                                    &6,0RQLWRU
+                                                                               classroom and kitchen are 98.51%, 97.37% and 97.49% respec-
+                                                                               tively which follows the similar trend in performance depicting
+                                                                               the stability and robustness of SiMWiSense. Moreover, the
+                                                    $FWLYLW\=RQH              performance discrepancy of monitors M1, M2 and M3 are less
+                                                                               than 2% achieving an average accuracy of 98.0%, 96.84% and
+                                                                               98.54% respectively with M1, M2 and M3.
+                Fig. 10: Data collection locations.                               Performance as a function of subcarrier resolution: It is
+                                                                               known that Wi-Fi sensing performs worse with lower subcarrier
+                                                                               resolutions [6], [27]. To compensate the lower subcarrier res-
+B. Performance Evaluation of SiMWiSense                                        olution, one can adopt extensive feature extraction techniques
+   A time window size of 0.1s is considered for data segmen-                   or higher sampling frequency which would increase the com-
+tation, while each data window has 50 samples for all the tests                putation burden by intensifying the pre-processing steps and
+performed in IV-B. Firstly, we do the performance evaluation                   learning process dramatically. This stimulates us to study the
+of our two-stage detection system: (i) subject identiﬁcation (ii)              trade-off of the subcarrier resolution and the SiMWiSense
+activity classiﬁcation with baseline CNN as shown in Figure                    performance.
+8. Then, we demonstrate the generalization capability of FREL                     Figure 13 shows the performance of SiMWiSense as a
+in both of the stages of the detection system and compare the                  function of the number of subcarriers. The ﬁrst consecutive 20,
+
+
+
+
+                                                                          51
+
+    Authorized licensed use limited to: Northeastern University. Downloaded on August 25,2023 at 21:47:49 UTC from IEEE Xplore. Restrictions apply.
+                                                                                                                       comparatively better in other activities. The top three classes
+                            Classroom                 Office                               Kitchen
+                                                                                                                       which are hardest to distinguish at lower subcarrier resolutions
+            100
+                                                                                                                       are: wash hands (index 17), rotate (index 10), and brush (index
+
+
+ Accuracy (%)
+                                                                                                                       15). However, it is noticeable that when we switch to 20
+                   95
+                                                                                                                       subcarriers from 242, the input tensor dimension reduces by 12
+                   90
+                                                                                                                       times from 50×242×2 = 24200 to 50×20×2 = 2000 and still
+                                                                                                                       achieve around 64% accuracy on an average in the considered
+                   85                                                                                                  scenarios.
+                                                                                                                          SiMWiSense performance with FREL: Even though the
+                   80                                                                                                  performance of the traditional CNN is quite good, they fail to
+                                   M1                      M2                                      M3
+                                                                                                                       generalize the environments or subjects. In such instances for
+Fig. 12: Performance of SiMWiSense at three different envi-
+                                                                                                                       generalizing to new environments and subjects, FREL excels
+ronments with baseline CNN as presented in Figure 8
+                                                                                                                       in comparison to the traditional CNN. The performance of
+                                                                                                                       the FREL in new untrained environment are presented and
+                                     M1               M2                              M3                               compared with traditional CNN and FSEL [17] in Figure 15
+             100
+                                                                                                                       and Figure 16 respectively. The results show that the overall
+                                                                                                                       performance of SiMWiSense with FREL in new untrained
+
+
+  Accuracy (%)
+                   80                                                                                                  environments improves by 86.06%, 87.56% and 86.90% when
+                                                                                                                       the embedding network is trained in classroom, ofﬁce and
+                                                                                                                       kitchen respectively in comparison to the baseline CNN. The
+                   60                                                                                                  highest performance achieved by FREL in any new untrained
+                                                                                                                       environment is 97.24% in the kitchen with monitor M1 whereas
+                   40
+                                                                                                                       the lowest accuracy is 89.33% in the kitchen with monitor
+                              20             40         80           160                                242            M2. Thus, it demonstrates the robustness, reliability and strong
+                                               Number of Subcarriers
+                                                                                                                       adaptive capability of FREL to new environments. As shown
+Fig. 13: Performance of SiMWiSense with baseline CNN as
+                                                                                                                       in Figure 16, FREL surpasses the FSEL by 25.71%, 17.43%,
+a function of number of subcarriers (environment: classroom).
+                                                                                                                       and 15.56% respectively when the FREL is trained in the
+                                                                                                                       classroom, ofﬁce and kitchen and tested on other corresponding
+                                                                                                                       environments.
+40, 80 and 160 and 242 subcarriers are considered to emulate
+a sensing system with a lower bandwidth - thus, less number                                                                                       Training Environment: Classroom
+of consecutive subcarriers. The results show that the average
+
+
+                                                                                                                        Accuracy (%)
+                                                                                                                                                Office-FREL           Kitchen-FREL
+performance of monitors decrease to 84.92% when the number                                                                                       Office-CNN            Kitchen-CNN
+                                                                                                                                       100
+of subcarriers decrease from 242 to 80, and it goes down to                                                                             75
+                                                                                                                                        50
+62.76% with a percent decrease of 34.94 when we switch to                                                                               25
+only 20 subcarriers. Figure 14 presents the confusion matrices                                                                                 M1                M2                  M3
+of baseline CNN when trained with 242 and 20 subcarriers                                                                                             Training Environment: Office
+respectively where they achieved an accuracy of 98.66% and
+
+
+                                                                                                                        Accuracy (%)
+                                                                                                                                             Classroom-FREL             Kitchen-FREL
+64.37% respectively. It is evident that, with only 20 subcarriers,                                                                            Classroom-CNN              Kitchen-CNN
+                                                                                                                                       100
+the model gets confused with few activities whereas it performs                                                                         75
+                                                                                                                                        50
+                                                                                                                                        25
+                                                                                                                                               M1                M2                  M3
+                        0           0.5           1                               0          0.5              1
+                                                                                                                                                    Training Environment: Kitchen
+                   0                                                         0
+
+
+
+
+                                                                                                                        Accuracy (%)
+                                                                                                                                             Classroom-FREL               Office-FREL
+                                                                                                                                              Classroom-CNN                Office-CNN
+                                                                                                                                       100
+
+
+ Actual Activity                                           Actual Activity
+                   5                                                         5
+                                                                                                                                        75
+                                                                                                                                        50
+                   10                                                        10                                                         25
+                                                                                                                                               M1                M2                  M3
+                   15                                                        15
+                                                                                                                       Fig. 15: Performance of FREL in simultaneous activity sensing
+                        0     5      10      15                                   0    5      10        15             with new untrained environments.
+                             Predicted Activity                                       Predicted Activity
+                                                                                                                          Figure 17 presents the confusion matrices of FREL and
+(a) 242 sub-carriers, accuracy: (b) 20 sub-carriers, accuracy:
+98.66%                          64.37%                                                                                 FSEL when trained with monitor M1 in the classroom and
+                                                                                                                       tested with monitor M1 in the ofﬁce. It is evident from Figure
+Fig. 14: Confusion matrices of baseline CNN with 242 and 20                                                            17b that the accuracy drop of FSEL is caused by a few activities
+subcarriers respectively (in classroom, with monitor M2).                                                              which it ﬁnds difﬁcult to distinguish. The top three activities
+
+
+
+
+                                                                                                                  52
+
+                   Authorized licensed use limited to: Northeastern University. Downloaded on August 25,2023 at 21:47:49 UTC from IEEE Xplore. Restrictions apply.
+                                         Training Environment: Classroom                                                                          Training Environment: Classroom
+
+
+
+                                                                                                                        Accuracy (%)
+  Accuracy (%)
+                                    Office-FREL                                Kitchen-FREL                                                     Office-FREL           Kitchen-FREL
+                                    Office-FSEL                                Kitchen-FSEL                                                      Office-CNN            Kitchen-CNN
+                   100                                                                                                                 100
+                                                                                                                                        75
+                                                                                                                                        50
+                    75                                                                                                                  25
+                    50                                                                                                                         M1                M2                  M3
+                                 M1                    M2                                       M3
+                                                                                                                                                     Training Environment: Office
+                                           Training Environment: Office
+
+
+                                                                                                                        Accuracy (%)
+                                                                                                                                             Classroom-FREL             Kitchen-FREL
+
+
+
+  Accuracy (%)
+                              Classroom-FREL                                       Kitchen-FREL                                               Classroom-CNN              Kitchen-CNN
+                              Classroom-FSEL                                       Kitchen-FSEL                                        100
+                   100                                                                                                                  75
+                                                                                                                                        50
+                    75                                                                                                                  25
+
+                    50
+                                                                                                                                               M1                M2                  M3
+                                 M1                    M2                                       M3                                                  Training Environment: Kitchen
+                                          Training Environment: Kitchen
+
+                                                                                                                        Accuracy (%)
+                                                                                                                                             Classroom-FREL               Office-FREL
+                                                                                                                                              Classroom-CNN                Office-CNN
+
+
+
+  Accuracy (%)
+                              Classroom-FREL                                        Office-FREL                                        100
+                              Classroom-FSEL                                        Office-FSEL                                         75
+                   100                                                                                                                  50
+                                                                                                                                        25
+                    75                                                                                                                         M1                M2                  M3
+                    50
+                                 M1                    M2                                       M3                  Fig. 18: Performance of FREL as the subject identiﬁer in
+Fig. 16: Performance comparison of FREL with FSEL in new                                                            untrained environments
+untrained environments.
+                                                                                                                                                  Training Environment: Classroom
+
+
+
+                                                                                                                        Accuracy (%)
+                        0          0.5            1                            0             0.5           1
+                                                                                                                                                Office-FREL           Kitchen-FREL
+                                                                                                                                                Office-FSEL           Kitchen-FSEL
+                                                                                                                                       100
+                    0                                                     0
+                                                                                                                                       75
+                                                                                                                                       50
+
+
+
+ Actual Activity                                        Actual Activity
+                    5                                                     5
+                                                                                                                                               M1                M2                  M3
+                   10                                                     10                                                                         Training Environment: Office
+
+
+
+                                                                                                                        Accuracy (%)
+                                                                                                                                             Classroom-FREL             Kitchen-FREL
+                   15                                                     15                                                                 Classroom-FSEL             Kitchen-FSEL
+                                                                                                                                       100
+                                                                                                                                       75
+                        0    5      10      15                                 0       5      10      15
+                            Predicted Activity                                        Predicted Activity                               50
+                                                                                                                                               M1                M2                  M3
+        (a) FREL, accuracy: 95.96%                             (b) FSEL, accuracy: 78.24%                                                           Training Environment: Kitchen
+
+
+
+                                                                                                                        Accuracy (%)
+                                                                                                                                             Classroom-FREL               Office-FREL
+Fig. 17: Confusion matrices for FREL and FSEL when trained                                                                                   Classroom-FSEL               Office-FSEL
+                                                                                                                                       100
+in classroom, with monitor M1 and tested in ofﬁce, with moni-
+                                                                                                                                       75
+tor M1.
+                                                                                                                                       50
+                                                                                                                                               M1                M2                  M3
+which FSEL ﬁnds most difﬁcult to distinguish are waiving
+                                                                                                                    Fig. 19: Performance comparison of FREL and FSEL as the
+while sitting (index 18), rotating (index 10) and eating (index
+                                                                                                                    subject identiﬁer in untrained environments
+3). On the other hand, the top three distinct activities for FSEL
+are drinking (index 6), waiving (index 8) and phone call (index
+13).                                                                                                                in one monitor can adapt and generalize to other monitors,
+   FREL in generalizing subject identiﬁcation across envi-                                                          thus generalizing new subjects of the same environment. It
+ronments: FREL can also generalize the subject identiﬁcation                                                        would further lessen the training time and drastically reduce
+in new untrained environments, as presented in Figure 18. In                                                        the system deployment complexity. Figure 20 presents the
+fact, it can achieve up to an accuracy of 96.53% whereas                                                            performance of FREL with new untrained monitors across
+the traditional CNN only limits to 6.19% compared to the                                                            the three different environments. It can achieve an average
+93.53% for FREL on an average across the monitors and the                                                           accuracy of 91.71%, 94.51% and 94.78% in generalizing the
+environments.                                                                                                       other monitors while trained with Monitor 1, Monitor 2 and
+   As depicted in Figure 19, when compared to FSEL, proposed                                                        Monitor 3, respectively. Thus FREL enables any system to be
+FREL demonstrates an accuracy boost of 17.79%, 17.93%, and                                                          trained only on one monitor and deployed with n number of
+17.55% in classroom, ofﬁce and kitchen, respectively. Thus,                                                         monitors with only 15s new data samples from each monitor.
+FREL signiﬁes stable and reliable performances across the
+environments in generalizing the ’subject identiﬁcation’ phase                                                                                      V. R ELATED W ORK
+of the learning also.                                                                                                 A signiﬁcant amount of research in Wi-Fi sensing has been
+   FREL in generalizing the monitors across the environ-                                                            performed over the last few years. The reader may refer to
+ment: It would be interesting to see how a FREL model trained                                                       the following surveys for a good compendium of the state of
+
+
+
+
+                                                                                                               53
+
+                   Authorized licensed use limited to: Northeastern University. Downloaded on August 25,2023 at 21:47:49 UTC from IEEE Xplore. Restrictions apply.
+                                      Training Monitor: M 1                    Protonet. However, it is not evident how WiLISensing would
+
+
+    Accuracy (%)
+                   100               M2           M3                           adapt to a completely new scenario or new subject. Ding et al.
+                                                                               proposed RF-Net [49], a meta-learning framework to adapt to
+                   90
+                                                                               new environments with few labeled data samples. However, the
+                   80                                                          RF-Net’s CSI-based sensing performance ranges in (70-80)%.
+                         Classroom            Office          Kitchen
+
+                                      Training Monitor: M 2
+                                                                               In contrast to the DL-based systems, Abdelnasser et al. [8]
+                                                                               designed WiGest for gesture classiﬁcation based on mutually-
+
+    Accuracy (%)
+                   100               M1           M3
+                                                                               independent distinguishable application actions which does not
+                   90                                                          need any training. To the best of our knowledge, we are the
+                   80
+                                                                               ﬁrst to propose a framework for simultaneous multi-subject
+                         Classroom            Office          Kitchen          activity recognition with Wi-Fi sensing.
+                                      Training Monitor: M 3
+                                                                                                  VI. C ONCLUDING R EMARKS
+
+    Accuracy (%)
+                   100               M1           M2
+                                                                                  In this paper, we have proposed SiMWiSense, the ﬁrst
+                   90                                                          framework for simultaneous multi-subject sensing based on
+                   80                                                          Wi-Fi CSI sensing. In contrast to the existing approaches,
+                         Classroom            Office          Kitchen
+                                                                               SiMWiSense can classify the activities of multiple subjects
+                                                                               in the same environment independently and simultaneously. An
+ Fig. 20: Performance of FREL with new untrained monitors.
+                                                                               FSL-based algorithm: FREL is also proposed for fast adaptation
+the art [7], [28], [29]. There have been several approaches                    to changing data distributions, making the system robust for the
+to address the challenges of Wi-Fi sensing, which includes                     dynamic environment, which can generalize new environments,
+received signal strength indicator (RSSI) based approaches                     subjects with only a few new samples of data achieving an
+[30], [31], and passive Wi-Fi radar (PWR) [32], [33]. Wi-Fi                    accuracy up to 98.94%. We have evaluated the efﬁcacy of the
+sensing leveraging beamforming feedback information (BFI)                      overall design using extensive data collected in three different
+which can be captured from any Wi-Fi network is the state-                     scenarios: classroom, ofﬁce and kitchen, with three subjects
+of-the-art approach [34]. However, CSI-based Wi-Fi sensing is                  performing 20 activities simultaneously. We demonstrate that
+by far the most popular approach.                                              SiMWiSense surpasses the traditional CNN-based approach
+   DL has already been proven to be effective in various CSI-                  and a state-of-the-art FSL model by 85% and 20% on average.
+based Wi-Fi sensing applications, including human activity                                        VII. ACKNOWLEDGEMENTS
+classiﬁcation [35]–[37], gesture recognition [38], [39], health-
+monitoring [40]–[42], human counting [43], [44], indoor local-                    This material is based upon work supported in part by the
+ization [15]. To explore other DL-based CSI sensing applica-                   National Science Foundation (NSF) under Grant No. CNS-
+tions, we refer the readers to [7], [45]. A few of the interesting             2134973 and CNS-2120447. The views and opinions expressed
+works on human activity classiﬁcation are brieﬂy discussed                     in this work are those of the authors and do not necessarily
+below. Shalaby et al. [35] proposed four different DL models,                  reﬂect those of the NSF.
+namely CNN with Gated Recurrent Unit (GRU), glscnn with                                                     R EFERENCES
+GRU and attention, CNN with a GRU and a second CNN, and                         [1] K. F. Haque, M. Zhang, and F. Restuccia, “SiMWiSense Dataset and
+CNN with Long Short-Term Memory (LSTM) and a second                                 Code,” https://github.com/kfoysalhaque/SiMWiSense, 2023.
+CNN, achieved accuracy up to 99.46%. However, these models                      [2] Wi-Fi Alliance, “The Economic Value of Wi-Fi: A Global View (2018
+                                                                                    and 2023),” https://tinyurl.com/EconWiFi, 2021.
+only consider a single subject performing six activities and can                [3] M. Abbas, M. Elhamshary, H. Rizk, M. Torki, and M. Youssef, “WiDeep:
+not generalize to new untrained environments. MCBCAR by                             WiFi-based Accurate and Robust Indoor Localization System using Deep
+Wang et al. [46] used generative adversarial network (GAN)                          Learning,” in 2019 IEEE International Conference on Pervasive Comput-
+                                                                                    ing and Communications (PerCom, 2019, pp. 1–10.
+and semi-supervised learning to address the challenge of the                    [4] R. Presotto, G. Civitarese, and C. Bettini, “FedCLAR: Federated Cluster-
+non-uniformly distributed data due to environmental dynamics.                       ing for Personalized Sensor-Based Human Activity Recognition,” in 2022
+Even though this work considers the dynamic change in the                           IEEE International Conference on Pervasive Computing and Communi-
+                                                                                    cations (PerCom), 2022, pp. 227–236.
+environment, the framework is not designed to adapt to new                      [5] B. Khaertdinov, E. Ghaleb, and S. Asteriadis, “Deep Triplet Networks
+untrained environments and simultaneous multi-subject sens-                         with Attention for Sensor-based Human Activity Recognition,” in 2021
+ing. AFSL-HAR framework by Wang et al. [47] achieves a                              IEEE International Conference on Pervasive Computing and Communi-
+                                                                                    cations (PerCom), 2021, pp. 1–10.
+performance gain in recognizing the new activities with a few                   [6] Y. Zeng, D. Wu, J. Xiong, J. Liu, Z. Liu, and D. Zhang, “MultiSense:
+samples of new data through few-shot learning.                                      Enabling Multi-person Respiration Sensing with Commodity Wiﬁ,” Pro-
+                                                                                    ceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous
+   Even though this work addressed the challenges of new                            Technologies, vol. 4, no. 3, pp. 1–29, 2020.
+scenario, activity or subject by fast adaptation with few new                   [7] Y. Ma, G. Zhou, and S. Wang, “WiFi Sensing with Channel State
+samples, the framework classify only one subject at a time                          Information: A Survey,” ACM Computing Surveys (CSUR), vol. 52, no. 3,
+                                                                                    pp. 1–36, 2019.
+in any environment. Ding et al. proposed WiLISensing [48]                       [8] H. Abdelnasser, K. Harras, and M. Youssef, “A Ubiquitous WiFi-based
+to address the challenge of variations in activity locations in                     Fine-Grained Gesture Recognition System,” IEEE Transactions on Mo-
+the same environment with few new data samples through                              bile Computing, vol. 18, no. 11, pp. 2474–2487, 2018.
+
+
+
+
+                                                                          54
+
+    Authorized licensed use limited to: Northeastern University. Downloaded on August 25,2023 at 21:47:49 UTC from IEEE Xplore. Restrictions apply.
+ [9] K. Qian, C. Wu, Z. Yang, Y. Liu, and K. Jamieson, “Widar: Decimeter-               [30] P. Ssekidde, O. Steven Eyobu, D. S. Han, and T. J. Oyana, “Augmented
+     level Passive Tracking via Velocity Monitoring with Commodity Wi-Fi,”                   CWT Features for Deep Learning-based Indoor Localization using WiFi
+     in Proc. of ACM MobiCom, 2017.                                                          RSSI Data,” Applied Sciences, vol. 11, no. 4, p. 1806, 2021.
+[10] F. Meneghello, D. Garlisi, N. Dal Fabbro, I. Tinnirello, and M. Rossi,             [31] A. Dubey, P. Sood, J. Santos, D. Ma, C.-Y. Chiu, and R. Murch, “An
+     “SHARP: Environment and Person Independent Activity Recognition                         Enhanced Approach to Imaging the Indoor Environment using WiFi RSSI
+     with Commodity IEEE 802.11 Access Points,” IEEE Transactions on                         Measurements,” IEEE Transactions on Vehicular Technology, vol. 70,
+     Mobile Computing, pp. 1–16, 2022.                                                       no. 9, pp. 8415–8430, 2021.
+[11] X. Wang, C. Yang, and S. Mao, “PhaseBeat: Exploiting CSI Phase Data                [32] H. C. Yildirim, L. Storrer, P. De Doncker, J. Louveaux, and F. Hor-
+     for Vital Sign Monitoring with Commodity WiFi Devices,” in Proceed-                     lin, “A Multi-antenna Super-resolution Passive Wi-Fi Radar Algorithm:
+     ings of IEEE ICDCS, 2017.                                                               Combined Model Order Selection and Parameter Estimation,” IET Radar,
+[12] Y. Ma, S. Arshad, S. Muniraju, E. Torkildson, E. Rantala, K. Doppler,                   Sonar & Navigation, vol. 16, no. 8, pp. 1376–1387, 2022.
+     and G. Zhou, “Location- and Person-Independent Activity Recognition                [33] W. Li, R. J. Piechocki, K. Woodbridge, C. Tang, and K. Chetty, “Passive
+     with WiFi, Deep Neural Networks, and Reinforcement Learning,” ACM                       wiﬁ radar for human sensing using a stand-alone access point,” IEEE
+     Transactions on the Internet of Things, vol. 2, no. 1, Jan. 2021. [Online].             Transactions on Geoscience and Remote Sensing, vol. 59, no. 3, pp.
+     Available: https://doi-org.ezproxy.neu.edu/10.1145/3424739                              1986–1998, 2020.
+                                                                                        [34] K. F. Haque, M. Zhang, F. Meneghello, and F. Restuccia, “BeamSense:
+[13] N. Bahadori, J. Ashdown, and F. Restuccia, “ReWiS: Reliable Wi-Fi
+                                                                                             Rethinking Wireless Sensing with MU-MIMO Wi-Fi Beamforming Feed-
+     Sensing Through Few-Shot Multi-Antenna Multi-Receiver CSI Learn-
+                                                                                             back,” arXiv preprint arXiv:2303.09687, 2023.
+     ing,” in 2022 IEEE 23rd International Symposium on a World of Wireless,
+                                                                                        [35] E. Shalaby, N. ElShennawy, and A. Sarhan, “Utilizing Deep Learning
+     Mobile and Multimedia Networks (WoWMoM), 2022, pp. 50–59.
+                                                                                             Models in CSI-based Human Activity Recognition,” Neural Computing
+[14] A. Shokry, M. Elhamshary, and M. Youssef, “The Tale of Two Lo-                          and Applications, vol. 34, no. 8, pp. 5993–6010, 2022.
+     calization Technologies: Enabling Accurate Low-Overhead WiFi-based                 [36] H. Yan, Y. Zhang, Y. Wang, and K. Xu, “WiAct: A Passive WiFi-based
+     Localization for Low-End Phones,” in Proceedings of the ACM SIGSPA-                     Human Activity Recognition System,” IEEE Sensors Journal, vol. 20,
+     TIAL International Conference on Advances in Geographic Information                     no. 1, pp. 296–305, 2019.
+     Systems, 2017, pp. 1–10.                                                           [37] H. Ambalkar, X. Wang, and S. Mao, “Adversarial Human Activity
+[15] M. Abbas, M. Elhamshary, H. Rizk, M. Torki, and M. Youssef, “WiDeep:                    Recognition Using Wi-Fi CSI,” in 2021 IEEE Canadian Conference on
+     WiFi-based Accurate and Robust Indoor Localization System using Deep                    Electrical and Computer Engineering (CCECE). IEEE, 2021, pp. 1–5.
+     Learning,” in Proceedings of IEEE International Conference on Pervasive            [38] M. T. Islam and S. Nirjon, “Wi-Fringe: Leveraging Text Semantics in
+     Computing and Communications (PerCom). IEEE, 2019, pp. 1–10.                            WiFi CSI-Based Device-free Named Gesture Recognition,” in 2020 16th
+[16] F. Wang, J. Feng, Y. Zhao, X. Zhang, S. Zhang, and J. Han, “Joint                       International Conference on Distributed Computing in Sensor Systems
+     Activity Recognition and Indoor Localization with WiFi Fingerprints,”                   (DCOSS). IEEE, 2020, pp. 35–42.
+     IEEE Access, vol. 7, pp. 80 058–80 068, 2019.                                      [39] R. Gao, M. Zhang, J. Zhang, Y. Li, E. Yi, D. Wu, L. Wang, and D. Zhang,
+[17] Y. Tian, Y. Wang, D. Krishnan, J. B. Tenenbaum, and P. Isola, “Rethinking               “Towards Position-independent Sensing for Gesture Recognition with
+     Few-Shot Image Classiﬁcation: A Good Embedding is All You Need?”                        Wi-Fi,” Proceedings of the ACM on Interactive, Mobile, Wearable and
+     in Proceedings of European Conference on Computer Vision (ECCV).                        Ubiquitous Technologies, vol. 5, no. 2, pp. 1–28, 2021.
+     Springer, 2020, pp. 266–282.                                                       [40] A. Pandey, M. Zeeshan, and S. Kumar, “Csi-based joint location and
+[18] D. Tse and P. Viswanath, Fundamentals of Wireless Communication.                        activity monitoring for covid-19 quarantine environments,” IEEE Sensors
+     Cambridge university press, 2005.                                                       Journal, vol. 23, no. 2, pp. 969–976, 2023.
+[19] O. Vinyals, C. Blundell, T. Lillicrap, D. Wierstra et al., “Matching               [41] A. Kumar, S. Singh, V. Rawal, S. Garg, A. Agrawal, and S. Yadav,
+     Networks for One Shot Learning,” Advances in neural information pro-                    “CNN-based Device-free Health Monitoring and Prediction System using
+     cessing systems, vol. 29, 2016.                                                         WiFi Signals,” International Journal of Information Technology, pp. 1–
+[20] J. Snell, K. Swersky, and R. Zemel, “Prototypical Networks for Few-shot                 13, 2022.
+     Learning,” Advances in neural information processing systems, vol. 30,             [42] A. Sharma, J. Li, D. Mishra, G. Batista, and A. Seneviratne, “Passive
+     2017.                                                                                   WiFi CSI Sensing Based Machine Learning Framework for COVID-
+[21] C. Finn, P. Abbeel, and S. Levine, “Model-agnostic Meta-learning for Fast               Safe Occupancy Monitoring,” in 2021 IEEE International Conference on
+     Adaptation of Deep Networks,” in International conference on machine                    Communications Workshops (ICC Workshops). IEEE, 2021, pp. 1–6.
+     learning. PMLR, 2017, pp. 1126–1135.                                               [43] O. T. Ibrahim, W. Gomaa, and M. Youssef, “CrossCount: A Deep Learn-
+                                                                                             ing System for Device-free Human Counting using WiFi,” IEEE Sensors
+[22] A. Nichol, J. Achiam, and J. Schulman, “On First-order Meta-learning
+                                                                                             Journal, vol. 19, no. 21, pp. 9921–9928, 2019.
+     Algorithms,” arXiv preprint arXiv:1803.02999, 2018.
+                                                                                        [44] S. Depatla and Y. Mostoﬁ, “Crowd Counting Through Walls Using WiFi,”
+[23] A. Raghu, M. Raghu, S. Bengio, and O. Vinyals, “Rapid Learning or                       in 2018 IEEE international conference on pervasive computing and
+     Feature Reuse? Towards Understanding the Effectiveness of MAML,”                        communications (PerCom). IEEE, 2018, pp. 1–10.
+     arXiv preprint arXiv:1909.09157, 2019.                                             [45] J. Yang, X. Chen, D. Wang, H. Zou, C. X. Lu, S. Sun, and L. Xie, “Deep
+[24] B. Lake, R. Salakhutdinov, J. Gross, and J. Tenenbaum, “One Shot                        Learning and its Applications to WiFi Human Sensing: A Benchmark and
+     Learning of Simple Visual Concepts,” in Proceedings of the annual                       a Tutorial,” arXiv preprint arXiv:2207.07859, 2022.
+     meeting of the cognitive science society, vol. 33, no. 33, 2011.                   [46] D. Wang, J. Yang, W. Cui, L. Xie, and S. Sun, “Multimodal CSI-based
+[25] M. M. Fard, T. Thonet, and E. Gaussier, “Deep k-means: Jointly clustering               Human Activity Recognition Using GANs,” IEEE Internet of Things
+     with k-means and learning representations,” Pattern Recognition Letters,                Journal, vol. 8, no. 24, pp. 17 345–17 355, 2021.
+     vol. 138, pp. 185–192, 2020.                                                       [47] Y. Wang, L. Yao, Y. Wang, and Y. Zhang, “Robust CSI-based Human
+[26] F. Gringoli, M. Schulz, J. Link, and M. Hollick, “Free Your CSI: A Chan-                Activity Recognition with Augment Few Shot Learning,” IEEE Sensors
+     nel State Information Extraction Platform For Modern Wi-Fi Chipsets,”                   Journal, vol. 21, no. 21, pp. 24 297–24 308, 2021.
+     in Proceedings of the 13th International Workshop on Wireless Network              [48] X. Ding, T. Jiang, Y. Zhong, J. Yang, Y. Huang, and Z. Li, “Device-free
+     Testbeds, Experimental Evaluation & Characterization. New York, NY,                     Location-independent Human Activity Recognition via Few-shot Learn-
+     USA: Association for Computing Machinery, 2019, p. 21–28.                               ing,” in 2021 IEEE/CIC International Conference on Communications in
+[27] S. Shi, Y. Xie, M. Li, A. X. Liu, and J. Zhao, “Synthesizing Wider WiFi                 China (ICCC Workshops). IEEE, 2021, pp. 106–111.
+     Bandwidth for Respiration Rate Monitoring in Dynamic Environments,”                [49] S. Ding, Z. Chen, T. Zheng, and J. Luo, “RF-net: A Uniﬁed Meta-learning
+     in IEEE INFOCOM 2019-IEEE Conference on Computer Communica-                             Framework for RF-enabled One-shot human Activity Recognition,” in
+     tions. IEEE, 2019, pp. 181–189.                                                         Proceedings of the 18th Conference on Embedded Networked Sensor
+[28] S. Tan, Y. Ren, J. Yang, and Y. Chen, “Commodity WiFi Sensing in 10                     Systems, 2020, pp. 517–530.
+     Years: Status, Challenges, and Opportunities,” IEEE Internet of Things
+     Journal, 2022.
+[29] S. M. Hernandez and E. Bulut, “WiFi Sensing on the Edge: Signal
+     Processing Techniques and Challenges for Real-World Systems,” IEEE
+     Communications Surveys & Tutorials, 2022.
+
+
+
+
+                                                                                   55
+
+    Authorized licensed use limited to: Northeastern University. Downloaded on August 25,2023 at 21:47:49 UTC from IEEE Xplore. Restrictions apply.
+

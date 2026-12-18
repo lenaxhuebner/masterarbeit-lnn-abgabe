@@ -1,0 +1,70 @@
+2026-10-21 11:08:59.970757: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-10-21 11:08:59.970791: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-10-21 11:08:59.971332: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+Annotated file: /home/lena/Projects/lnn_har/data/raw/wisdom/human_activity_recognition/indoors/lab/lab_empty_1685504223.572277.txt
+Annotated file: /home/lena/Projects/lnn_har/data/raw/wisdom/human_activity_recognition/outdoors/parking/parking_empty_1685740580.4567273.txt
+Annotated file: /home/lena/Projects/lnn_har/data/raw/wisdom/human_activity_recognition/indoors/corridor/corridor_empty_1685749485.6155138.txt
+Annotated all files for annotation: 0
+Annotated file: /home/lena/Projects/lnn_har/data/raw/wisdom/human_activity_recognition/indoors/lab/lab_standing_1685504666.5088024.txt
+Annotated file: /home/lena/Projects/lnn_har/data/raw/wisdom/human_activity_recognition/outdoors/parking/parking_standing_1685741178.8062696.txt
+Annotated file: /home/lena/Projects/lnn_har/data/raw/wisdom/human_activity_recognition/indoors/corridor/corridor_standing_1685750223.3215554.txt
+Annotated all files for annotation: 1
+Annotated file: /home/lena/Projects/lnn_har/data/raw/wisdom/human_activity_recognition/indoors/lab/lab_sitting_1685505160.02395.txt
+Annotated file: /home/lena/Projects/lnn_har/data/raw/wisdom/human_activity_recognition/outdoors/parking/parking_sitting_1685741578.0545967.txt
+Annotated file: /home/lena/Projects/lnn_har/data/raw/wisdom/human_activity_recognition/indoors/corridor/corridor_sitting_1685751375.4694774.txt
+Annotated all files for annotation: 2
+Annotated file: /home/lena/Projects/lnn_har/data/raw/wisdom/human_activity_recognition/indoors/lab/lab_sittingupdown_1685506366.902033.txt
+Annotated file: /home/lena/Projects/lnn_har/data/raw/wisdom/human_activity_recognition/outdoors/parking/parking_sittingupdown_1685741945.5226183.txt
+Annotated file: /home/lena/Projects/lnn_har/data/raw/wisdom/human_activity_recognition/indoors/corridor/corridor_sittingupdown_1685751017.898958.txt
+Annotated all files for annotation: 3
+Annotated file: /home/lena/Projects/lnn_har/data/raw/wisdom/human_activity_recognition/indoors/lab/lab_jumping_1685508067.7758608.txt
+Annotated file: /home/lena/Projects/lnn_har/data/raw/wisdom/human_activity_recognition/outdoors/parking/parking_jumping_1685743199.2157178.txt
+Annotated file: /home/lena/Projects/lnn_har/data/raw/wisdom/human_activity_recognition/indoors/corridor/corridor_jumping_1685751761.0926085.txt
+Annotated all files for annotation: 4
+Annotated file: /home/lena/Projects/lnn_har/data/raw/wisdom/human_activity_recognition/indoors/lab/lab_walking_1685507226.876064.txt
+Annotated file: /home/lena/Projects/lnn_har/data/raw/wisdom/human_activity_recognition/outdoors/parking/parking_walking_1685742761.396288.txt
+Annotated file: /home/lena/Projects/lnn_har/data/raw/wisdom/human_activity_recognition/indoors/corridor/corridor_walking_1685750603.6436868.txt
+Annotated all files for annotation: 5
+Shape of Training Data:
+X=(12285, 50, 50), Y=(12285, 6)
+
+Shape of Validation Data:
+X=(1365, 50, 50), Y=(1365, 6)
+
+Shape of Test Data:
+X=(1517, 50, 50), Y=(1517, 6)
+{
+  "train": {
+    "windows": 12285,
+    "class_counts": [
+      2063,
+      2098,
+      2020,
+      2034,
+      2053,
+      2017
+    ]
+  },
+  "validation": {
+    "windows": 1365,
+    "class_counts": [
+      203,
+      207,
+      254,
+      232,
+      223,
+      246
+    ]
+  },
+  "test": {
+    "windows": 1517,
+    "class_counts": [
+      273,
+      250,
+      215,
+      250,
+      272,
+      257
+    ]
+  }
+}

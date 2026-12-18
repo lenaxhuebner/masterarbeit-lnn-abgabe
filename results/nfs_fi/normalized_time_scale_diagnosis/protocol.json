@@ -1,0 +1,68 @@
+{
+  "target": 1,
+  "seeds": [
+    10,
+    11,
+    12
+  ],
+  "training_runs": 10,
+  "search_runs": 6,
+  "repeat_runs": 4,
+  "features": "117 amplitude channels, own valid recording/subcarrier population zscore, epsilon1e-8; no RSSI/phase/time embedding",
+  "timing": {
+    "real_scaled": "no_embedding_train_mean",
+    "constant_one": "no_embedding_constant_one"
+  },
+  "scale_source": "Mean positive native interval in source_train only; first/padding zero",
+  "search_seed": 10,
+  "factors": [
+    0.3,
+    1.0,
+    3.0
+  ],
+  "search": [
+    {
+      "mode": "real_scaled",
+      "factor": 0.3
+    },
+    {
+      "mode": "real_scaled",
+      "factor": 1.0
+    },
+    {
+      "mode": "real_scaled",
+      "factor": 3.0
+    },
+    {
+      "mode": "constant_one",
+      "factor": 0.3
+    },
+    {
+      "mode": "constant_one",
+      "factor": 1.0
+    },
+    {
+      "mode": "constant_one",
+      "factor": 3.0
+    }
+  ],
+  "learning_rates": "Multiply PT .0001, FT MLP .003 and FT recurrent .0009 by the same factor; same three factors for both time modes",
+  "fixed": {
+    "pt_epochs": 50,
+    "ft_epochs": 200,
+    "pt_weight_decay": 0.001,
+    "ft_weight_decay": 0.001,
+    "readout": "mean",
+    "hidden": 64,
+    "backbone": 128
+  },
+  "selection": "Per mode: minimum target-validation loss after best source-validation PT; exact ties choose lower learning-rate factor. No test loader during search.",
+  "final": "Lock both choices before any new test evaluation. Evaluate chosen seed10 checkpoints, then train chosen settings on seeds11/12. No seed-specific retuning.",
+  "baseline": "Existing normalized GRU and unscaled CfC real/constant results are references, not part of LR selection",
+  "limitations": "Known exploratory target1 split, target_val only60, selecting seed10 and reporting it with repeats is not independent confirmation. Other seeds receive fixed choices.",
+  "sha256": {
+    "scripts/queue_nfsfi_normalized_time_scale.py": "4095a02c9f690d07a62385b8626cf6a218fe3a9f19d1c9d25103ff6bfd68309e",
+    "scripts/run_nfsfi_validation_comparison.py": "5becd9c50ae6be4224351a8665aed883771b5432448f7560c0181c4cd43e10a8",
+    "results/nfs_fi/overnight_mean_time/target_01/splits.json": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa"
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "jobs": [
+    {
+      "seed": 2,
+      "subject": 3,
+      "config": "/home/lena/Projects/lnn_har/results/gjwifi/no_time_confirmation/e1_pilot_three_seeds/configs/seed_2_subject_03.json"
+    },
+    {
+      "seed": 2,
+      "subject": 4,
+      "config": "/home/lena/Projects/lnn_har/results/gjwifi/no_time_confirmation/e1_pilot_three_seeds/configs/seed_2_subject_04.json"
+    },
+    {
+      "seed": 2,
+      "subject": 10,
+      "config": "/home/lena/Projects/lnn_har/results/gjwifi/no_time_confirmation/e1_pilot_three_seeds/configs/seed_2_subject_10.json"
+    },
+    {
+      "seed": 3,
+      "subject": 3,
+      "config": "/home/lena/Projects/lnn_har/results/gjwifi/no_time_confirmation/e1_pilot_three_seeds/configs/seed_3_subject_03.json"
+    },
+    {
+      "seed": 3,
+      "subject": 4,
+      "config": "/home/lena/Projects/lnn_har/results/gjwifi/no_time_confirmation/e1_pilot_three_seeds/configs/seed_3_subject_04.json"
+    },
+    {
+      "seed": 3,
+      "subject": 10,
+      "config": "/home/lena/Projects/lnn_har/results/gjwifi/no_time_confirmation/e1_pilot_three_seeds/configs/seed_3_subject_10.json"
+    }
+  ],
+  "new_trainings": 6,
+  "subjects": [
+    3,
+    4,
+    10
+  ],
+  "training_seeds": [
+    1,
+    2,
+    3
+  ],
+  "references": [
+    {
+      "kind": "cfc128",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/cfc128/seed_1/subject_03.json",
+      "sha256": "f5b59bdca4587c63e7e09c3e2799f8422fd3be322910bfda46b90e51661741b2"
+    },
+    {
+      "kind": "cfc128",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/cfc128/seed_1/subject_04.json",
+      "sha256": "b1caf49df5956f4771e76994091d25b61d2be8d713c123ea78ee309da948523c"
+    },
+    {
+      "kind": "cfc128",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/cfc128/seed_1/subject_10.json",
+      "sha256": "b90ec49b5d887ff55ea1e4eb21830e45345a4cb66c65bbe98ce5318b73a7c79d"
+    },
+    {
+      "kind": "lstm128",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm128/seed_1/subject_03.json",
+      "sha256": "c2072df52d772e74a95eeaffc1082475e725ad879cbc39f0eb927ecbcb3951e8"
+    },
+    {
+      "kind": "lstm128",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm128/seed_1/subject_04.json",
+      "sha256": "138a1bec9917b57052e99b6095326ce7b4647203d922bcf613aa00cdb59a632f"
+    },
+    {
+      "kind": "lstm128",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm128/seed_1/subject_10.json",
+      "sha256": "6326baf6d80b0935c4a137baa3921850acbeeeade3b0c1d6b0203e7070a6e20e"
+    },
+    {
+      "kind": "lstm63",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm63/seed_1/subject_03.json",
+      "sha256": "b909f6eb45daa7ddc41640671b0e243365f1924fa9465741ec1f830527f89066"
+    },
+    {
+      "kind": "lstm63",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm63/seed_1/subject_04.json",
+      "sha256": "ff3a08e7ba5d44c9d8ed6ed74e27c2bfc8a1cca7c6e5cd2107aa12fa36c99912"
+    },
+    {
+      "kind": "lstm63",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm63/seed_1/subject_10.json",
+      "sha256": "0806c9fa6cef33365c8d28f97f9af190940b68e91a8e87185531be243d821b36"
+    },
+    {
+      "kind": "cfc128",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/cfc128/seed_2/subject_03.json",
+      "sha256": "37b48e9976565cb0796b16102cdb21d90c6f504b3af355b016e1b9ce38ed6e55"
+    },
+    {
+      "kind": "cfc128",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/cfc128/seed_2/subject_04.json",
+      "sha256": "41d4f927151edaae3e913453bf0440bd7353c28a9b4c51b34148c484d3892175"
+    },
+    {
+      "kind": "cfc128",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/cfc128/seed_2/subject_10.json",
+      "sha256": "212daf3ec4d67da4c3dd082dcc8983dfb2cf9608ef3d5fb12238f81f15ad42b6"
+    },
+    {
+      "kind": "lstm128",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm128/seed_2/subject_03.json",
+      "sha256": "bc72b65ca27ec59350be3d353feffecb2ed9073faf8396368a659c8a8263af4a"
+    },
+    {
+      "kind": "lstm128",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm128/seed_2/subject_04.json",
+      "sha256": "5ad997ac71732e43b92e916d6f156222ea6558adc83ef56b925b7ddac7e1ee91"
+    },
+    {
+      "kind": "lstm128",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm128/seed_2/subject_10.json",
+      "sha256": "4b17c5cffd5af6a45a1a3ed12addb562a9cc010cb543114eae65f070bb046cf1"
+    },
+    {
+      "kind": "lstm63",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm63/seed_2/subject_03.json",
+      "sha256": "05b87ea5a87a1cf4204800444ba33c2671711ba6a6466243ed1946b76e40d537"
+    },
+    {
+      "kind": "lstm63",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm63/seed_2/subject_04.json",
+      "sha256": "9d2678a25993326b6fbc401de3d64c1eb0282eeff0ecc46cea7411af7dcc36bf"
+    },
+    {
+      "kind": "lstm63",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm63/seed_2/subject_10.json",
+      "sha256": "cb1ed74504eb878aaca42d17f115fc77c48d02ed7df2e6b28a1a85d2ca3a971d"
+    },
+    {
+      "kind": "cfc128",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/cfc128/seed_3/subject_03.json",
+      "sha256": "605fa63ffbce80e2130774d179783760920ef0d14658393489cf2495a2ca40ea"
+    },
+    {
+      "kind": "cfc128",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/cfc128/seed_3/subject_04.json",
+      "sha256": "94441c226a23e00c54164e69b214ff90b4c73801ab5d8828d18b7ebbfc257eeb"
+    },
+    {
+      "kind": "cfc128",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/cfc128/seed_3/subject_10.json",
+      "sha256": "c8f93fc9686260c51bb074acf4c7e64f0374911ad697def50c610248c672bac3"
+    },
+    {
+      "kind": "lstm128",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm128/seed_3/subject_03.json",
+      "sha256": "2e2dac384af085d4ae7baa13904fb9504a9f8812478f877bd8478f10bd6dda6b"
+    },
+    {
+      "kind": "lstm128",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm128/seed_3/subject_04.json",
+      "sha256": "c1cec5ee4baccef9b3e03414e9278dfa254727d146dd78aa56f8dc3a2f89b43e"
+    },
+    {
+      "kind": "lstm128",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm128/seed_3/subject_10.json",
+      "sha256": "f5fe8d92731150176b0d3a9a4d9fe3ddf5afaff1f7c0475a4a01c6b97f2ee748"
+    },
+    {
+      "kind": "lstm63",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm63/seed_3/subject_03.json",
+      "sha256": "da9fefcb97b97c7db48746dc48a15c48d3be3eab57457410d90bcb7ae5ea5520"
+    },
+    {
+      "kind": "lstm63",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm63/seed_3/subject_04.json",
+      "sha256": "f5037b4411c480f65eb7b9b6be517fcad9f7e41edc01ab9d09ac3139da5aa233"
+    },
+    {
+      "kind": "lstm63",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm63/seed_3/subject_10.json",
+      "sha256": "6ffaab57beeeb32f9ecbae76710a8adff8c84a9412955fc91cd4cd6e96150342"
+    },
+    {
+      "kind": "no_time",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/gate_controls/e1_pilot_seed1/evaluation/no_time/subject_03.json",
+      "sha256": "4259b03ff27e21a9b0c36925d19cf930a75765042d916d9c0e50ca114762e34f"
+    },
+    {
+      "kind": "no_time",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/gate_controls/e1_pilot_seed1/evaluation/no_time/subject_04.json",
+      "sha256": "e1b45d4a28ce281051fa6b7dce26bddb2084e2b0d9348c950ee258b523657bcc"
+    },
+    {
+      "kind": "no_time",
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/gate_controls/e1_pilot_seed1/evaluation/no_time/subject_10.json",
+      "sha256": "be57a656d5a8dcd1a9a350e39e42e17370ec976dd53b4759acf97b822184f853"
+    }
+  ],
+  "preflight": {
+    "no_time": {
+      "parameters": 29991,
+      "common_initial_parameters_identical": true,
+      "formulas_time_independence_padding_and_gradients": "passed"
+    },
+    "fixed_half": {
+      "parameters": 25767,
+      "common_initial_parameters_identical": true,
+      "formulas_time_independence_padding_and_gradients": "passed"
+    },
+    "single": {
+      "parameters": 21543,
+      "common_initial_parameters_identical": true,
+      "formulas_time_independence_padding_and_gradients": "passed"
+    }
+  },
+  "protocol": "Fixed LR0.0015, AdamW weight_decay0, batch64, <=100epochs, early stopping15 by validation loss. H128/backbone32x2; remove time_a only. Native data, no loss augmentation. Same encoder and masked readout, original splits. No LR search.",
+  "evaluation": "Clean +50percent iid/burst8, masks1..5, true elapsed gaps. Compare paired training seeds and persons; seed1 no-time reused, complete CfC/LSTM references reused.",
+  "limitations": "Three chosen pilot persons; removing time_a changes parameter count34215->29991. No capacity or LR controls yet. Test set already explored. Seed repeats are not independent subject populations.",
+  "source_sha256": {
+    "scripts/queue_gjwifi_no_time_confirmation.py": "258989f7b9de26f5c80e537d80c669ab6b0a6c5fd469325de7bc9d6535cc983c",
+    "scripts/queue_gjwifi_gate_controls.py": "9851ad87db2d85d935e6cc42ce4a27f6278667206f35a4d5fcfd66816f6fb714",
+    "scripts/nfsfi_cfc_gate_ablation.py": "1062dfc4c98ebabf64b0a7eeec646b37a5496f8926dc231760fab8f2c6e252d1",
+    "scripts/evaluate_gjwifi_packet_loss.py": "5afcaefc19e7c3bf195f09ebccf7ab0af1ed93dcc9285439902b687614abc66a",
+    "src/models/cfc.py": "d2789c09e7beac2e6a9f961062031082e240505210d4714c154b04221648a802",
+    "src/experiments/runner.py": "44d83c124f8c45c1207b9a6fd4d9c9a7e8692489855f3aa81aa3f200e5974021",
+    "src/experiments/gjwifi/run.py": "56383e072049971ec4bac073e2b6a3a4f5d6e64e34e88bba4bddef73b649c034",
+    "data/manifests/gjwifi/paper_6class/losocv/environment_1/fold_test_subject_03.csv": "38e3f7082c4bfbb3888625199c28cd2a882b3e7b0d85e85b35d1877c26cfa28b",
+    "data/manifests/gjwifi/paper_6class/losocv/environment_1/fold_test_subject_04.csv": "b473768588666dfb066acc20f2b310130f0258af84805d93101ca2d5478a47bc",
+    "data/manifests/gjwifi/paper_6class/losocv/environment_1/fold_test_subject_10.csv": "4cc9ca926f5b64e4011c7ab69300aae8fb1b809af79e8034d56fa8f7f02c4769"
+  }
+}

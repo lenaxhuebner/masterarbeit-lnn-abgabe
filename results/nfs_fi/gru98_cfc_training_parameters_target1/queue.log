@@ -1,0 +1,23 @@
+/home/lena/Projects/lnn_har/data/processed/wimans/env/lib/python3.9/site-packages/torch/nn/modules/rnn.py:71: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.1 and num_layers=1
+  warnings.warn("dropout option adds dropout after all but last "
+Traceback (most recent call last):
+  File "/home/lena/Projects/lnn_har/scripts/queue_nfsfi_gru_cfc_training_parameters.py", line 133, in <module>
+    else:main(args.prepare_only)
+  File "/home/lena/Projects/lnn_har/scripts/queue_nfsfi_gru_cfc_training_parameters.py", line 111, in main
+    free=int(subprocess.check_output(['nvidia-smi','--query-gpu=memory.free','--format=csv,noheader,nounits'],text=True).splitlines()[0])
+  File "/home/lena/Projects/lnn_har/data/processed/wimans/env/lib/python3.9/subprocess.py", line 424, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+  File "/home/lena/Projects/lnn_har/data/processed/wimans/env/lib/python3.9/subprocess.py", line 528, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['nvidia-smi', '--query-gpu=memory.free', '--format=csv,noheader,nounits']' returned non-zero exit status 18.
+/home/lena/Projects/lnn_har/data/processed/wimans/env/lib/python3.9/site-packages/torch/nn/modules/rnn.py:71: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.1 and num_layers=1
+  warnings.warn("dropout option adds dropout after all but last "
+{"event": "gpu_memory_check", "method": "CUDA fallback; NVML unavailable"}
+{"event": "started", "seed": 10}
+{"event": "completed", "seed": 10, "completed": 1}
+{"event": "gpu_memory_check", "method": "CUDA fallback; NVML unavailable"}
+{"event": "started", "seed": 11}
+{"event": "completed", "seed": 11, "completed": 2}
+{"event": "gpu_memory_check", "method": "CUDA fallback; NVML unavailable"}
+{"event": "started", "seed": 12}
+{"event": "completed", "seed": 12, "completed": 3}

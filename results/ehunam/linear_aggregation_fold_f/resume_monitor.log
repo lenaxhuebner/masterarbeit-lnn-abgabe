@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/home/lena/Projects/lnn_har/scripts/resume_ehunam_linear_after_deleted_reports.py", line 19, in <module>
+    raise RuntimeError(f'Unexpected queue failure: {status}')
+RuntimeError: Unexpected queue failure: {'state': 'failed', 'error': "FileNotFoundError(2, 'No such file or directory')", 'updated': 1796046614.776596}

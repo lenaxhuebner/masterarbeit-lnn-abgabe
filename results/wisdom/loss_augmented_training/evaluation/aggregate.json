@@ -1,0 +1,1787 @@
+{
+  "rows": [
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "constant",
+      "pattern": "block",
+      "loss_rate": 0.1,
+      "seeds": 3,
+      "accuracy_mean": 0.9244607244607245,
+      "accuracy_std": 0.009089149272906999,
+      "macro_f1_mean": 0.9245914348993768,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9233211233211233,
+          "macro_f1": 0.9234600490262168,
+          "changed_fraction": 0.0002442002442002442
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.915995115995116,
+          "macro_f1": 0.9156884457110155,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.934065934065934,
+          "macro_f1": 0.934625809960898,
+          "changed_fraction": 0.0004884004884004884
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "constant",
+      "pattern": "block",
+      "loss_rate": 0.3,
+      "seeds": 3,
+      "accuracy_mean": 0.9216117216117216,
+      "accuracy_std": 0.004340998494415413,
+      "macro_f1_mean": 0.9218453665086832,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9201465201465201,
+          "macro_f1": 0.9204234210818744,
+          "changed_fraction": 0.0002442002442002442
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9181929181929182,
+          "macro_f1": 0.9179289108732783,
+          "changed_fraction": 0.0007326007326007326
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9264957264957264,
+          "macro_f1": 0.9271837675708969,
+          "changed_fraction": 0.001221001221001221
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "constant",
+      "pattern": "block",
+      "loss_rate": 0.5,
+      "seeds": 3,
+      "accuracy_mean": 0.9145299145299145,
+      "accuracy_std": 0.0035972942277548675,
+      "macro_f1_mean": 0.9146604963488555,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9123321123321123,
+          "macro_f1": 0.9126154320056742,
+          "changed_fraction": 0.003418803418803419
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9125763125763126,
+          "macro_f1": 0.912232390179859,
+          "changed_fraction": 0.0007326007326007326
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9186813186813186,
+          "macro_f1": 0.9191336668610336,
+          "changed_fraction": 0.0029304029304029304
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "constant",
+      "pattern": "block",
+      "loss_rate": 0.7,
+      "seeds": 3,
+      "accuracy_mean": 0.8954822954822955,
+      "accuracy_std": 0.001292186232510174,
+      "macro_f1_mean": 0.8953676856613111,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.896947496947497,
+          "macro_f1": 0.8968341380794884,
+          "changed_fraction": 0.00634920634920635
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.8945054945054945,
+          "macro_f1": 0.8938779793454228,
+          "changed_fraction": 0.005616605616605617
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.894993894993895,
+          "macro_f1": 0.8953909395590222,
+          "changed_fraction": 0.007326007326007325
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "constant",
+      "pattern": "iid",
+      "loss_rate": 0.1,
+      "seeds": 3,
+      "accuracy_mean": 0.9237281237281237,
+      "accuracy_std": 0.006742462642207162,
+      "macro_f1_mean": 0.9241248001210313,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.922100122100122,
+          "macro_f1": 0.9225528906062657,
+          "changed_fraction": 0.0017094017094017094
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9179487179487179,
+          "macro_f1": 0.9178648968767278,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.931135531135531,
+          "macro_f1": 0.9319566128801006,
+          "changed_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "constant",
+      "pattern": "iid",
+      "loss_rate": 0.3,
+      "seeds": 3,
+      "accuracy_mean": 0.9264143264143264,
+      "accuracy_std": 0.006599433474549199,
+      "macro_f1_mean": 0.9268045464417373,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9267399267399267,
+          "macro_f1": 0.9274149594352056,
+          "changed_fraction": 0.001221001221001221
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9196581196581196,
+          "macro_f1": 0.9195013800736492,
+          "changed_fraction": 0.0002442002442002442
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9328449328449328,
+          "macro_f1": 0.9334972998163567,
+          "changed_fraction": 0.0009768009768009768
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "constant",
+      "pattern": "iid",
+      "loss_rate": 0.5,
+      "seeds": 3,
+      "accuracy_mean": 0.9251933251933252,
+      "accuracy_std": 0.0033154923653913276,
+      "macro_f1_mean": 0.9254900392023703,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9272283272283272,
+          "macro_f1": 0.9278263243773678,
+          "changed_fraction": 0.001221001221001221
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9213675213675213,
+          "macro_f1": 0.9213491058955214,
+          "changed_fraction": 0.001221001221001221
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9269841269841269,
+          "macro_f1": 0.9272946873342218,
+          "changed_fraction": 0.002442002442002442
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "constant",
+      "pattern": "iid",
+      "loss_rate": 0.7,
+      "seeds": 3,
+      "accuracy_mean": 0.9088319088319089,
+      "accuracy_std": 0.0002819781534503657,
+      "macro_f1_mean": 0.9089086773887091,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9086691086691087,
+          "macro_f1": 0.9087348100407143,
+          "changed_fraction": 0.00463980463980464
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9091575091575091,
+          "macro_f1": 0.909317922821321,
+          "changed_fraction": 0.003174603174603175
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9086691086691087,
+          "macro_f1": 0.908673299304092,
+          "changed_fraction": 0.0029304029304029304
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "constant",
+      "pattern": "none",
+      "loss_rate": 0.0,
+      "seeds": 3,
+      "accuracy_mean": 0.9216117216117216,
+      "accuracy_std": 0.007613410143159938,
+      "macro_f1_mean": 0.9219125267135183,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 1,
+          "accuracy": 0.9172161172161172,
+          "macro_f1": 0.9173642950826718,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 2,
+          "masks": 1,
+          "accuracy": 0.9172161172161172,
+          "macro_f1": 0.9170777856156761,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 1,
+          "accuracy": 0.9304029304029304,
+          "macro_f1": 0.931295499442207,
+          "changed_fraction": 0.0014652014652014652
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "gap_aware_nominal",
+      "pattern": "block",
+      "loss_rate": 0.1,
+      "seeds": 3,
+      "accuracy_mean": 0.9246235246235246,
+      "accuracy_std": 0.009203250299733614,
+      "macro_f1_mean": 0.9247649933744878,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9235653235653235,
+          "macro_f1": 0.9237360555826245,
+          "changed_fraction": 0.0004884004884004884
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.915995115995116,
+          "macro_f1": 0.9156884457110155,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9343101343101342,
+          "macro_f1": 0.9348704788298234,
+          "changed_fraction": 0.0002442002442002442
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "gap_aware_nominal",
+      "pattern": "block",
+      "loss_rate": 0.3,
+      "seeds": 3,
+      "accuracy_mean": 0.9219373219373219,
+      "accuracy_std": 0.0044784842339369545,
+      "macro_f1_mean": 0.9221943753680271,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9203907203907203,
+          "macro_f1": 0.9206662364979432,
+          "changed_fraction": 0.0004884004884004884
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9184371184371184,
+          "macro_f1": 0.9182076344910706,
+          "changed_fraction": 0.0004884004884004884
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9269841269841269,
+          "macro_f1": 0.9277092551150673,
+          "changed_fraction": 0.0009768009768009768
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "gap_aware_nominal",
+      "pattern": "block",
+      "loss_rate": 0.5,
+      "seeds": 3,
+      "accuracy_mean": 0.9150997150997151,
+      "accuracy_std": 0.002470328189742526,
+      "macro_f1_mean": 0.9152669940832192,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9137973137973138,
+          "macro_f1": 0.9140662593145176,
+          "changed_fraction": 0.0002442002442002442
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9135531135531135,
+          "macro_f1": 0.9132579355371807,
+          "changed_fraction": 0.0007326007326007326
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9179487179487179,
+          "macro_f1": 0.9184767873979595,
+          "changed_fraction": 0.0004884004884004884
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "gap_aware_nominal",
+      "pattern": "block",
+      "loss_rate": 0.7,
+      "seeds": 3,
+      "accuracy_mean": 0.8962148962148963,
+      "accuracy_std": 0.0015250300362389198,
+      "macro_f1_mean": 0.8962567868770233,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.897924297924298,
+          "macro_f1": 0.8980774827422301,
+          "changed_fraction": 0.0009768009768009768
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.894993894993895,
+          "macro_f1": 0.8945554814611368,
+          "changed_fraction": 0.0007326007326007326
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.8957264957264958,
+          "macro_f1": 0.8961373964277031,
+          "changed_fraction": 0.002442002442002442
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "gap_aware_nominal",
+      "pattern": "iid",
+      "loss_rate": 0.1,
+      "seeds": 3,
+      "accuracy_mean": 0.9237281237281237,
+      "accuracy_std": 0.006908464759533959,
+      "macro_f1_mean": 0.9241272560207073,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9218559218559218,
+          "macro_f1": 0.9223157052632417,
+          "changed_fraction": 0.0019536019536019536
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9179487179487179,
+          "macro_f1": 0.9178648968767278,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9313797313797313,
+          "macro_f1": 0.9322011659221525,
+          "changed_fraction": 0.0002442002442002442
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "gap_aware_nominal",
+      "pattern": "iid",
+      "loss_rate": 0.3,
+      "seeds": 3,
+      "accuracy_mean": 0.9265771265771265,
+      "accuracy_std": 0.006839060256017874,
+      "macro_f1_mean": 0.9269742508257993,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9267399267399267,
+          "macro_f1": 0.9274244841721181,
+          "changed_fraction": 0.0009768009768009768
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9196581196581196,
+          "macro_f1": 0.9195013800736492,
+          "changed_fraction": 0.0002442002442002442
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9333333333333332,
+          "macro_f1": 0.9339968882316305,
+          "changed_fraction": 0.0002442002442002442
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "gap_aware_nominal",
+      "pattern": "iid",
+      "loss_rate": 0.5,
+      "seeds": 3,
+      "accuracy_mean": 0.9253561253561253,
+      "accuracy_std": 0.003251930704996029,
+      "macro_f1_mean": 0.9256415090299949,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9274725274725274,
+          "macro_f1": 0.9280698069530544,
+          "changed_fraction": 0.0004884004884004884
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9216117216117216,
+          "macro_f1": 0.9215806997520651,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9269841269841269,
+          "macro_f1": 0.9272740203848651,
+          "changed_fraction": 0.0002442002442002442
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "gap_aware_nominal",
+      "pattern": "iid",
+      "loss_rate": 0.7,
+      "seeds": 3,
+      "accuracy_mean": 0.908994708994709,
+      "accuracy_std": 0.0017152061461705658,
+      "macro_f1_mean": 0.9091261871416624,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9091575091575091,
+          "macro_f1": 0.909318946133611,
+          "changed_fraction": 0.0009768009768009768
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9106227106227106,
+          "macro_f1": 0.9108175689077359,
+          "changed_fraction": 0.001221001221001221
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9072039072039072,
+          "macro_f1": 0.9072420463836401,
+          "changed_fraction": 0.0004884004884004884
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "gap_aware_nominal",
+      "pattern": "none",
+      "loss_rate": 0.0,
+      "seeds": 3,
+      "accuracy_mean": 0.9216117216117216,
+      "accuracy_std": 0.007613410143159938,
+      "macro_f1_mean": 0.9219125267135183,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 1,
+          "accuracy": 0.9172161172161172,
+          "macro_f1": 0.9173642950826718,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 2,
+          "masks": 1,
+          "accuracy": 0.9172161172161172,
+          "macro_f1": 0.9170777856156761,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 1,
+          "accuracy": 0.9304029304029304,
+          "macro_f1": 0.931295499442207,
+          "changed_fraction": 0.0014652014652014652
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "measured",
+      "pattern": "block",
+      "loss_rate": 0.1,
+      "seeds": 3,
+      "accuracy_mean": 0.9246235246235246,
+      "accuracy_std": 0.009203250299733614,
+      "macro_f1_mean": 0.9247677370927683,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9235653235653235,
+          "macro_f1": 0.9237350219714727,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.915995115995116,
+          "macro_f1": 0.9156884457110155,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9343101343101342,
+          "macro_f1": 0.9348797435958164,
+          "changed_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "measured",
+      "pattern": "block",
+      "loss_rate": 0.3,
+      "seeds": 3,
+      "accuracy_mean": 0.9219373219373219,
+      "accuracy_std": 0.004246089167519717,
+      "macro_f1_mean": 0.9221854603785339,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9203907203907203,
+          "macro_f1": 0.9206680027635509,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9186813186813186,
+          "macro_f1": 0.9184549140028887,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9267399267399267,
+          "macro_f1": 0.9274334643691621,
+          "changed_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "measured",
+      "pattern": "block",
+      "loss_rate": 0.5,
+      "seeds": 3,
+      "accuracy_mean": 0.9150997150997151,
+      "accuracy_std": 0.002892853991683646,
+      "macro_f1_mean": 0.9152560800529482,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9135531135531135,
+          "macro_f1": 0.9138239384372762,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9133089133089133,
+          "macro_f1": 0.9129903985724014,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9184371184371184,
+          "macro_f1": 0.9189539031491671,
+          "changed_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "measured",
+      "pattern": "block",
+      "loss_rate": 0.7,
+      "seeds": 3,
+      "accuracy_mean": 0.8956450956450958,
+      "accuracy_std": 0.0019888956813790106,
+      "macro_f1_mean": 0.8957558923018841,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.897924297924298,
+          "macro_f1": 0.8980897933553645,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.8947496947496948,
+          "macro_f1": 0.894347834883564,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.8942612942612943,
+          "macro_f1": 0.8948300486667239,
+          "changed_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "measured",
+      "pattern": "iid",
+      "loss_rate": 0.1,
+      "seeds": 3,
+      "accuracy_mean": 0.9236467236467236,
+      "accuracy_std": 0.006773347680167569,
+      "macro_f1_mean": 0.9240392794264572,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9218559218559218,
+          "macro_f1": 0.9222963285225437,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9179487179487179,
+          "macro_f1": 0.9178648968767278,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.931135531135531,
+          "macro_f1": 0.9319566128801006,
+          "changed_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "measured",
+      "pattern": "iid",
+      "loss_rate": 0.3,
+      "seeds": 3,
+      "accuracy_mean": 0.9265771265771265,
+      "accuracy_std": 0.006715876705684406,
+      "macro_f1_mean": 0.926980897659757,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9264957264957264,
+          "macro_f1": 0.9271940804606005,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9199023199023199,
+          "macro_f1": 0.9197615085054424,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9333333333333332,
+          "macro_f1": 0.9339871040132278,
+          "changed_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "measured",
+      "pattern": "iid",
+      "loss_rate": 0.5,
+      "seeds": 3,
+      "accuracy_mean": 0.9251933251933252,
+      "accuracy_std": 0.0031113577295264674,
+      "macro_f1_mean": 0.9254770359894001,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9272283272283272,
+          "macro_f1": 0.9278184737496106,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9216117216117216,
+          "macro_f1": 0.9215806997520651,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9267399267399267,
+          "macro_f1": 0.9270319344665247,
+          "changed_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "measured",
+      "pattern": "iid",
+      "loss_rate": 0.7,
+      "seeds": 3,
+      "accuracy_mean": 0.9093203093203094,
+      "accuracy_std": 0.001849054406446969,
+      "macro_f1_mean": 0.9094675632886687,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9101343101343101,
+          "macro_f1": 0.9102961411748991,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9106227106227106,
+          "macro_f1": 0.9108643612517319,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9072039072039072,
+          "macro_f1": 0.9072421874393753,
+          "changed_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "training_condition": "constant_seconds",
+      "inference_policy": "measured",
+      "pattern": "none",
+      "loss_rate": 0.0,
+      "seeds": 3,
+      "accuracy_mean": 0.9216117216117216,
+      "accuracy_std": 0.007613410143159938,
+      "macro_f1_mean": 0.9219125267135183,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 1,
+          "accuracy": 0.9172161172161172,
+          "macro_f1": 0.9173642950826718,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 2,
+          "masks": 1,
+          "accuracy": 0.9172161172161172,
+          "macro_f1": 0.9170777856156761,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 1,
+          "accuracy": 0.9304029304029304,
+          "macro_f1": 0.931295499442207,
+          "changed_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "constant",
+      "pattern": "block",
+      "loss_rate": 0.1,
+      "seeds": 3,
+      "accuracy_mean": 0.9321937321937321,
+      "accuracy_std": 0.014189554228611118,
+      "macro_f1_mean": 0.9324326375787239,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9450549450549449,
+          "macro_f1": 0.9454741502758638,
+          "changed_fraction": 0.001221001221001221
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9169719169719169,
+          "macro_f1": 0.9167957745771202,
+          "changed_fraction": 0.0004884004884004884
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9345543345543345,
+          "macro_f1": 0.9350279878831874,
+          "changed_fraction": 0.0007326007326007326
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "constant",
+      "pattern": "block",
+      "loss_rate": 0.3,
+      "seeds": 3,
+      "accuracy_mean": 0.9304029304029303,
+      "accuracy_std": 0.011830487437156808,
+      "macro_f1_mean": 0.9306496708587012,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9433455433455432,
+          "macro_f1": 0.9435625070190531,
+          "changed_fraction": 0.004395604395604396
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9201465201465201,
+          "macro_f1": 0.9199500697570467,
+          "changed_fraction": 0.0019536019536019536
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9277167277167276,
+          "macro_f1": 0.9284364358000037,
+          "changed_fraction": 0.003907203907203907
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "constant",
+      "pattern": "block",
+      "loss_rate": 0.5,
+      "seeds": 3,
+      "accuracy_mean": 0.9215303215303216,
+      "accuracy_std": 0.007327363868436482,
+      "macro_f1_mean": 0.9216036011403256,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9289377289377289,
+          "macro_f1": 0.9292138214434829,
+          "changed_fraction": 0.012942612942612943
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9142857142857143,
+          "macro_f1": 0.9138132204346188,
+          "changed_fraction": 0.004151404151404151
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9213675213675213,
+          "macro_f1": 0.9217837615428751,
+          "changed_fraction": 0.007326007326007327
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "constant",
+      "pattern": "block",
+      "loss_rate": 0.7,
+      "seeds": 3,
+      "accuracy_mean": 0.8992266992266993,
+      "accuracy_std": 0.003917365703057687,
+      "macro_f1_mean": 0.8991992839259245,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9032967032967033,
+          "macro_f1": 0.9034690490984186,
+          "changed_fraction": 0.020024420024420026
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.8954822954822955,
+          "macro_f1": 0.8949634082020365,
+          "changed_fraction": 0.0105006105006105
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.8989010989010989,
+          "macro_f1": 0.8991653944773185,
+          "changed_fraction": 0.01562881562881563
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "constant",
+      "pattern": "iid",
+      "loss_rate": 0.1,
+      "seeds": 3,
+      "accuracy_mean": 0.9348799348799348,
+      "accuracy_std": 0.013819087346643333,
+      "macro_f1_mean": 0.9352648264060175,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9482295482295481,
+          "macro_f1": 0.948649653989266,
+          "changed_fraction": 0.0009768009768009768
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9206349206349206,
+          "macro_f1": 0.9206014498442373,
+          "changed_fraction": 0.0004884004884004884
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9357753357753357,
+          "macro_f1": 0.9365433753845492,
+          "changed_fraction": 0.0017094017094017094
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "constant",
+      "pattern": "iid",
+      "loss_rate": 0.3,
+      "seeds": 3,
+      "accuracy_mean": 0.9344729344729344,
+      "accuracy_std": 0.014092561735908504,
+      "macro_f1_mean": 0.934646678355486,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.949206349206349,
+          "macro_f1": 0.9496091659087015,
+          "changed_fraction": 0.003907203907203907
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9211233211233211,
+          "macro_f1": 0.9209321371266196,
+          "changed_fraction": 0.001221001221001221
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.933089133089133,
+          "macro_f1": 0.9333987320311369,
+          "changed_fraction": 0.003418803418803419
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "constant",
+      "pattern": "iid",
+      "loss_rate": 0.5,
+      "seeds": 3,
+      "accuracy_mean": 0.931054131054131,
+      "accuracy_std": 0.00881942741931253,
+      "macro_f1_mean": 0.9312678887447192,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9406593406593405,
+          "macro_f1": 0.9411048451667146,
+          "changed_fraction": 0.010256410256410256
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9233211233211233,
+          "macro_f1": 0.9233221471150924,
+          "changed_fraction": 0.003907203907203907
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9291819291819291,
+          "macro_f1": 0.9293766739523507,
+          "changed_fraction": 0.007814407814407816
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "constant",
+      "pattern": "iid",
+      "loss_rate": 0.7,
+      "seeds": 3,
+      "accuracy_mean": 0.9106227106227106,
+      "accuracy_std": 0.00439560439560438,
+      "macro_f1_mean": 0.9109711282546139,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.915018315018315,
+          "macro_f1": 0.9157682068672258,
+          "changed_fraction": 0.02442002442002442
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9106227106227106,
+          "macro_f1": 0.9108842627368064,
+          "changed_fraction": 0.008791208791208791
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9062271062271062,
+          "macro_f1": 0.9062609151598093,
+          "changed_fraction": 0.017582417582417586
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "constant",
+      "pattern": "none",
+      "loss_rate": 0.0,
+      "seeds": 3,
+      "accuracy_mean": 0.9333333333333332,
+      "accuracy_std": 0.013686111129867706,
+      "macro_f1_mean": 0.9336865317377293,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 1,
+          "accuracy": 0.9457875457875458,
+          "macro_f1": 0.9460427912130341,
+          "changed_fraction": 0.0014652014652014652
+        },
+        {
+          "seed": 2,
+          "masks": 1,
+          "accuracy": 0.9186813186813186,
+          "macro_f1": 0.918565850175887,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 1,
+          "accuracy": 0.9355311355311355,
+          "macro_f1": 0.936450953824267,
+          "changed_fraction": 0.003663003663003663
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "gap_aware_nominal",
+      "pattern": "block",
+      "loss_rate": 0.1,
+      "seeds": 3,
+      "accuracy_mean": 0.9318681318681318,
+      "accuracy_std": 0.014232915380608304,
+      "macro_f1_mean": 0.9321165523940906,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9445665445665444,
+          "macro_f1": 0.9449738960183574,
+          "changed_fraction": 0.0007326007326007326
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9164835164835164,
+          "macro_f1": 0.9163113002583986,
+          "changed_fraction": 0.0004884004884004884
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9345543345543345,
+          "macro_f1": 0.9350644609055162,
+          "changed_fraction": 0.001221001221001221
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "gap_aware_nominal",
+      "pattern": "block",
+      "loss_rate": 0.3,
+      "seeds": 3,
+      "accuracy_mean": 0.9296703296703296,
+      "accuracy_std": 0.012032903535780097,
+      "macro_f1_mean": 0.9299002536797504,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9423687423687422,
+          "macro_f1": 0.9425680717995357,
+          "changed_fraction": 0.0019536019536019536
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9184371184371184,
+          "macro_f1": 0.918211509758487,
+          "changed_fraction": 0.0002442002442002442
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9282051282051281,
+          "macro_f1": 0.9289211794812284,
+          "changed_fraction": 0.002197802197802198
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "gap_aware_nominal",
+      "pattern": "block",
+      "loss_rate": 0.5,
+      "seeds": 3,
+      "accuracy_mean": 0.9190883190883191,
+      "accuracy_std": 0.00696862669135512,
+      "macro_f1_mean": 0.9190188067641117,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9262515262515262,
+          "macro_f1": 0.9263562405323397,
+          "changed_fraction": 0.0029304029304029304
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9123321123321123,
+          "macro_f1": 0.91174761708613,
+          "changed_fraction": 0.0002442002442002442
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9186813186813186,
+          "macro_f1": 0.9189525626738656,
+          "changed_fraction": 0.002442002442002442
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "gap_aware_nominal",
+      "pattern": "block",
+      "loss_rate": 0.7,
+      "seeds": 3,
+      "accuracy_mean": 0.8975172975172976,
+      "accuracy_std": 0.0035584034178908126,
+      "macro_f1_mean": 0.897278920948776,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9015873015873016,
+          "macro_f1": 0.9012755268504614,
+          "changed_fraction": 0.006593406593406593
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.895970695970696,
+          "macro_f1": 0.8954782978811551,
+          "changed_fraction": 0.0009768009768009768
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.894993894993895,
+          "macro_f1": 0.8950829381147117,
+          "changed_fraction": 0.0026862026862026858
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "gap_aware_nominal",
+      "pattern": "iid",
+      "loss_rate": 0.1,
+      "seeds": 3,
+      "accuracy_mean": 0.9342287342287342,
+      "accuracy_std": 0.013806135322332356,
+      "macro_f1_mean": 0.934609610396874,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9477411477411476,
+          "macro_f1": 0.9481699681461614,
+          "changed_fraction": 0.0009768009768009768
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9201465201465201,
+          "macro_f1": 0.9200808551205207,
+          "changed_fraction": 0.0004884004884004884
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9347985347985347,
+          "macro_f1": 0.9355780079239397,
+          "changed_fraction": 0.0014652014652014652
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "gap_aware_nominal",
+      "pattern": "iid",
+      "loss_rate": 0.3,
+      "seeds": 3,
+      "accuracy_mean": 0.9334961334961335,
+      "accuracy_std": 0.013686837318345055,
+      "macro_f1_mean": 0.9336847782209056,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9474969474969474,
+          "macro_f1": 0.9478581448755184,
+          "changed_fraction": 0.0007326007326007326
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9201465201465201,
+          "macro_f1": 0.9199782185917843,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9328449328449328,
+          "macro_f1": 0.9332179711954142,
+          "changed_fraction": 0.0019536019536019536
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "gap_aware_nominal",
+      "pattern": "iid",
+      "loss_rate": 0.5,
+      "seeds": 3,
+      "accuracy_mean": 0.9295075295075295,
+      "accuracy_std": 0.007116806835781625,
+      "macro_f1_mean": 0.9295765365742437,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9369963369963369,
+          "macro_f1": 0.937206570635818,
+          "changed_fraction": 0.0019536019536019536
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9228327228327228,
+          "macro_f1": 0.9227934572038445,
+          "changed_fraction": 0.0007326007326007326
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9286935286935286,
+          "macro_f1": 0.9287295818830686,
+          "changed_fraction": 0.001221001221001221
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "gap_aware_nominal",
+      "pattern": "iid",
+      "loss_rate": 0.7,
+      "seeds": 3,
+      "accuracy_mean": 0.9111925111925112,
+      "accuracy_std": 0.004189534955623191,
+      "macro_f1_mean": 0.9112443431494804,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.915018315018315,
+          "macro_f1": 0.9152030059686802,
+          "changed_fraction": 0.0029304029304029304
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9118437118437118,
+          "macro_f1": 0.9119069566691208,
+          "changed_fraction": 0.0009768009768009768
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9067155067155067,
+          "macro_f1": 0.9066230668106402,
+          "changed_fraction": 0.0036630036630036626
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "gap_aware_nominal",
+      "pattern": "none",
+      "loss_rate": 0.0,
+      "seeds": 3,
+      "accuracy_mean": 0.9333333333333332,
+      "accuracy_std": 0.013686111129867706,
+      "macro_f1_mean": 0.9336865317377293,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 1,
+          "accuracy": 0.9457875457875458,
+          "macro_f1": 0.9460427912130341,
+          "changed_fraction": 0.0014652014652014652
+        },
+        {
+          "seed": 2,
+          "masks": 1,
+          "accuracy": 0.9186813186813186,
+          "macro_f1": 0.918565850175887,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 1,
+          "accuracy": 0.9355311355311355,
+          "macro_f1": 0.936450953824267,
+          "changed_fraction": 0.003663003663003663
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "measured",
+      "pattern": "block",
+      "loss_rate": 0.1,
+      "seeds": 3,
+      "accuracy_mean": 0.932030932030932,
+      "accuracy_std": 0.013883666225899469,
+      "macro_f1_mean": 0.9322775862638961,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9443223443223442,
+          "macro_f1": 0.944728309785647,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9169719169719169,
+          "macro_f1": 0.916820384122242,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9347985347985347,
+          "macro_f1": 0.9352840648837994,
+          "changed_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "measured",
+      "pattern": "block",
+      "loss_rate": 0.3,
+      "seeds": 3,
+      "accuracy_mean": 0.9291819291819291,
+      "accuracy_std": 0.012236844753472533,
+      "macro_f1_mean": 0.929409650834565,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9423687423687422,
+          "macro_f1": 0.9424987159334006,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9181929181929182,
+          "macro_f1": 0.9179620789001591,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9269841269841269,
+          "macro_f1": 0.9277681576701352,
+          "changed_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "measured",
+      "pattern": "block",
+      "loss_rate": 0.5,
+      "seeds": 3,
+      "accuracy_mean": 0.91998371998372,
+      "accuracy_std": 0.007989242788646267,
+      "macro_f1_mean": 0.919936928525866,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9284493284493284,
+          "macro_f1": 0.9285476811851104,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9125763125763126,
+          "macro_f1": 0.9120154439714128,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9189255189255189,
+          "macro_f1": 0.9192476604210746,
+          "changed_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "measured",
+      "pattern": "block",
+      "loss_rate": 0.7,
+      "seeds": 3,
+      "accuracy_mean": 0.8980056980056981,
+      "accuracy_std": 0.0042037448379895195,
+      "macro_f1_mean": 0.8977887424588952,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9028083028083028,
+          "macro_f1": 0.9025741168231827,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.8962148962148963,
+          "macro_f1": 0.8957143745077097,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.894993894993895,
+          "macro_f1": 0.8950777360457934,
+          "changed_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "measured",
+      "pattern": "iid",
+      "loss_rate": 0.1,
+      "seeds": 3,
+      "accuracy_mean": 0.9343915343915343,
+      "accuracy_std": 0.013819087346643333,
+      "macro_f1_mean": 0.9347806476013606,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9477411477411476,
+          "macro_f1": 0.9481899584655421,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9201465201465201,
+          "macro_f1": 0.920105391189713,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9352869352869352,
+          "macro_f1": 0.9360465931488268,
+          "changed_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "measured",
+      "pattern": "iid",
+      "loss_rate": 0.3,
+      "seeds": 3,
+      "accuracy_mean": 0.9331705331705331,
+      "accuracy_std": 0.01358406158309334,
+      "macro_f1_mean": 0.9333150014526029,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9472527472527471,
+          "macro_f1": 0.9475663001445053,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9201465201465201,
+          "macro_f1": 0.9199782185917843,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.932112332112332,
+          "macro_f1": 0.9324004856215194,
+          "changed_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "measured",
+      "pattern": "iid",
+      "loss_rate": 0.5,
+      "seeds": 3,
+      "accuracy_mean": 0.9293447293447293,
+      "accuracy_std": 0.00696862669135512,
+      "macro_f1_mean": 0.9294164717440259,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9365079365079364,
+          "macro_f1": 0.9366855069609646,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9225885225885225,
+          "macro_f1": 0.9225560694182916,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9289377289377289,
+          "macro_f1": 0.9290078388528215,
+          "changed_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "measured",
+      "pattern": "iid",
+      "loss_rate": 0.7,
+      "seeds": 3,
+      "accuracy_mean": 0.9114367114367115,
+      "accuracy_std": 0.005130142859288132,
+      "macro_f1_mean": 0.9114836191667939,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 3,
+          "accuracy": 0.9164835164835164,
+          "macro_f1": 0.9166183224108257,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 2,
+          "masks": 3,
+          "accuracy": 0.9115995115995116,
+          "macro_f1": 0.9116802168941178,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 3,
+          "accuracy": 0.9062271062271062,
+          "macro_f1": 0.906152318195438,
+          "changed_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "training_condition": "measured_seconds",
+      "inference_policy": "measured",
+      "pattern": "none",
+      "loss_rate": 0.0,
+      "seeds": 3,
+      "accuracy_mean": 0.9335775335775335,
+      "accuracy_std": 0.013751314505788618,
+      "macro_f1_mean": 0.9339015280201592,
+      "per_seed": [
+        {
+          "seed": 1,
+          "masks": 1,
+          "accuracy": 0.9457875457875458,
+          "macro_f1": 0.9461136117623624,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 2,
+          "masks": 1,
+          "accuracy": 0.9186813186813186,
+          "macro_f1": 0.918565850175887,
+          "changed_fraction": 0.0
+        },
+        {
+          "seed": 3,
+          "masks": 1,
+          "accuracy": 0.9362637362637363,
+          "macro_f1": 0.9370251221222284,
+          "changed_fraction": 0.0
+        }
+      ]
+    }
+  ],
+  "standard_deviation": "Across training seeds after averaging mask replicates, ddof=1"
+}

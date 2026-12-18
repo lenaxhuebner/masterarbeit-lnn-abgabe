@@ -1,0 +1,127 @@
+   A RTIFACT: On-Device Deep Learning for IoT-based Wireless Sensing
+                            Applications
+                                       Manoj Lenka and Ayon Chakraborty
+                          SENSE Lab, Indian Institute of Technology Madras, Chennai, India
+                                       Email: {cs22s008, ayon}@iitm.ac.in
+
+
+   Abstract—This artifact covers the dataset, models and code      A. CSI Traces for various Human Activities
+used in our work, On-Device Deep Learning for IoT-based Wireless
+Sensing Applications [1], to appear in the WiSense workshop held
+in conjunction with IEEE PerCom 2024. The artifact is also
+available publicly on: https://github.com/senselab-iitm/wisdom.
+For further details regarding the project, please visit https:                             Transmitter
+//cse.iitm.ac.in/%7Esense/wisdom.                                                                                       Transmitter
+                                                                                                                                      Receiver
+                      I. I NTRODUCTION
+                                                                                            Receiver
+
+   The artifact primarily consists of measurement traces ob-
+tained from various wireless sensing experiments. As dis-
+cussed in our paper, we record the Wi-Fi Channel State
+Information (CSI) corresponding to various human activities.
+Subsequently, we build neural network models for such Hu-
+man Activity Recognition (HAR) tasks, which we extensively
+benchmark.                                                                       (a) Lab                          (b) Corridor
+   Overall, our artifact consists of three directories: data,        Fig. 1: Shows the indoor locations where CSI was collected for HAR
+models and scripts. The scripts are available in GitHub,
+while data and models are available in public Google
+Drive folders, link to which is available in GitHub and project                                                        Receiver                  Transmitter
+                                                                      Receiver                           Transmitter
+website.
+   • The data directory contains the raw CSI collected for
+                                                                                 3m
+     various HAR tasks. Second, it contains current measure-                          6m
+
+     ment logs obtained by running different inferencing tasks
+     on the E SP 32 C3 M INI [2] microcontroller. The current                  (a) Parking                         (b) Yard
+     measurements are obtained using the Power Profiler Kit         Fig. 2: Shows the outdoor locations where CSI was collected for HAR
+     II (P PK 2) [3] (more on this in Sec. II).                       The     human_activity_recognition                directory
+   • Various baseline models that are trained using the CSI
+                                                                   contains the CSI traces. They are ordered by the
+     HAR data are kept in the models directory. It also            location where they were collected in the respective
+     contains the compressed TF-L ITE [4] models (more on          sub-directories (indoors/lab, indoors/corridor,
+     this in Sec. III).                                            outdoors/parking, outdoors/yard, refer to Fig. 1
+   • The scripts mainly have three parts. First, to pre-
+                                                                   and 2). Please note the position of the transmitter (Tx) and
+     process and visualize the HAR CSI data. Second, to            the receiver (Rx) placed on tripod stands. In the Rx, the
+     generate and train models with different architecture and     E SP 32 pushes the collected CSI to a Raspberry-Pi (Model
+     parameters. Third, to compress and test the models (more      3B) device via a serial interface. For each location, CSI
+     on this in Sec. IV).                                          traces for six different activities are recorded (empty –
+   Further, the above dataset/scripts can be used to create and    denoting absence of a person; static activities – standing,
+train any new Tensorflow [5] model (beyond the shared              sitting; and dynamic activities – sittingupdown,
+ones), as well as compressing them. The current measurement        jumping, walking). The naming format of each data
+data can be used to look into the energy characteristics of        file is <location>_<activity>_<timestamp>.txt.
+running such deep learning models on E SP 32.                      Each row in the file denotes a recorded sample, which has
+                         II. DATASET                               several entries including the received signal strength (RSS),
+                                                                   IQ samples and so on (see esp_col_desp.md for details).
+   The dataset directory consists of two sub-
+directories, viz., human_activity_recognition and                  B. Current Measurements
+current_measurements whose contents are described                    The Power Profiler Kit II (P PK II) is used to obtain
+below:                                                             the live current measurements on E SP 32, while the mod-
+els are run to make relevant inferences. It is a time-series     ordered by the architecture type. The TF-L ITE models have
+data with timestamp in milliseconds at one column and            same format as K ERAS models.
+current drawn in micro-amperes at the other. Traces are             There     is      further    a      sub-directory     called
+recorded for non_compressed as well as for quantized             change_hyperparameters               in    models/tflite.
+models and stored in folders of the same name. In each           The models here deal with changing hyperparameters like the
+folder there are further sub-folders denoting the architec-      number of clusters in weight clustering algorithm and sparsity
+tures of the models (i.e., cnn, fcn, rnn). Inside each           level for pruning. This folder has further sub-directories,
+sub-folder, there are nine files, each having current mea-       whose names indicates the number of cluster or sparsity
+surements for models with increasing number of parame-           percentage for all models.
+ters. The naming format of current measurement files are            For more details on the compression techniques used, please
+<q/na>_<architecture>_<parameters>.txt, here                     refer to our work [1]. To initialize the centroids of the
+<q> denotes quantized models, while <na> denote non-             clustering algorithm we have used K-Means++ algorithm.
+compressed models.                                               For pruning, we have used a constant sparsity throughout
+                       III. M ODELS                              training.
+                                                                                         IV. C ODEBASE
+  We have two kinds of models in our artifacts as discussed         We divide the codebase into three parts as described below:
+below:
+                                                                 A. Data Prepossessing and Visualization
+A. K ERAS Models [6]                                               Here we have scripts that are used to read the E SP 32
+   The regular K ERAS models cannot be used for                  log files in the data directory (see Sec. II) and compute
+inferencing on microcontroller class devices. They are           the CSI amplitude spectrograms that are used for train-
+not compatible with the TF-L ITE M ICRO APIs used in the         ing the models. We have also provided a sample iPython
+C++ application programs that run on the microcontrollers        notebook, data_viz.ipynb, that can be used to plot
+like E SP 32. However, it can run on general purpose             and visualize the spectrograms. All code for this is in the
+computers with enough resources. Such models are saved           scripts/data_related folder.
+in the models/keras directory and is ordered by                  B. Building and Training Models
+architecture type. The saved model has the naming format as,
+                                                                     These contains code that we use to generate models with
+har_<architecture>_<config>_<compression>.
+                                                                 different architecture and parameter size (see Sec. III). It also
+Here, <architecture> can be either CNN (Convolutional
+                                                                 trains the model on the data given in data folder and tests
+Neural Network), FCN (Fully Connected Network) or RNN
+                                                                 it, giving us a accuracy measure. The scripts related to it are
+(Recurrent Neural Network). The <config> denotes the
+                                                                 in folder scripts/train_models
+configuration of the neural network that determines its size
+and parameter count.                                             C. Compressing Models
+   The <config> for CNN models consists a series of                 These contains code that are used to compress the saved
+numbers. Each number indicates the count of residual             K ERAS models and also converts them to TF-L ITE MODEL.
+blocks, following which we double the number of filter,          The scripts are stored at scripts/compress_models.
+while decreasing the size of input by half. For example,         The main file is tf_lite_convert.py which
+har_resnet_222_qat has 8 residual blocks where we                uses T INY ML optimization functions defined in file
+double the filter size and decrease the size of input of by      tinyml_opt.py, along with some utility functions defined
+half every alternate block.                                      in tf_lite_convert_utils.py. It also contains script
+   The <config> for FCN models consists a series                 in file convert_tflite_to_cc.py to convert all
+of numbers separated by underscore, denoting the                 tflite models in a folder to C++ files.
+number of layers and their sizes. For example,
+har_fc_50_100_100_50_cqat has 4 layers (excluding                                             R EFERENCES
+the softmax output), where each layer has 50, 100, 100, 50       [1] M. Lenka and A. Chakraborty, “On-Device Deep Learning for IoT-based
+                                                                     Wireless Sensing Applications,” in 2024 IEEE International Conference
+neurons respectively. RNNs have a similar <config> to                on Pervasive Computing and Communications Workshops and other
+that of FCN.                                                         Affiliated Events (PerCom Workshops).
+                                                                 [2] “ESP32         C3     MINI,”       Expressif    Systems.        [Online].
+B. TF-L ITE Models                                                   Available: https://www.espressif.com/sites/default/files/documentation/
+                                                                     esp32-c3-mini-1 datasheet en.pdf
+   Such models are obtained from the saved K ERAS models         [3] “Power Profiler Kit II,” Nordic Semiconductor. [Online].
+                                                                     Available: https://www.nordicsemi.com/Products/Development-hardware/
+and used for inferencing tasks on the microcontroller. The           Power-Profiler-Kit-2
+TF-L ITE models are further converted to C++ files using         [4] R. David et al., “Tensorflow lite micro: Embedded machine learning on
+the script in scripts/compress_models directory (see                 tinyml systems,” arXiv, 2020.
+                                                                 [5] M. Abadi et al., “TensorFlow: Large-scale machine learning on hetero-
+Sec. IV). These files are included and refereed to in the C++        geneous systems,” 2015.
+application that runs on E SP 32 and performs the inferencing.   [6] F. Chollet et al. (2015) Keras. [Online]. Available: https://github.com/
+These models are stored in tflite directory and is also              fchollet/keras
+

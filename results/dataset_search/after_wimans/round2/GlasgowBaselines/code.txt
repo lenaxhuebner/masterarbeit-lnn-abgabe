@@ -1,0 +1,976 @@
+
+import os
+import time
+import random
+import tempfile
+import warnings
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+from sklearn.preprocessing import StandardScaler, LabelEncoder
+from sklearn.utils.class_weight import compute_class_weight
+from sklearn.metrics import (
+    accuracy_score,
+    precision_score,
+    recall_score,
+    f1_score,
+    confusion_matrix,
+    classification_report
+)
+
+import tensorflow as tf
+from tensorflow.keras import Sequential
+from tensorflow.keras.layers import (
+    Input,
+    Dense,
+    Dropout,
+    BatchNormalization,
+    Conv1D,
+    MaxPooling1D,
+    GlobalAveragePooling1D,
+    GRU
+)
+from tensorflow.keras.optimizers import Adam
+from tensorflow.keras.callbacks import EarlyStopping
+from tensorflow.keras.regularizers import l2
+
+warnings.filterwarnings("ignore")
+
+
+SEED = 42
+random.seed(SEED)
+np.random.seed(SEED)
+tf.random.set_seed(SEED)
+
+plt.rcParams["font.family"] = "Times New Roman"
+
+print("Libraries imported successfully.")
+print(f"Random seed fixed at: {SEED}")
+
+dataset_name = "UT_HAR"
+
+root_path = Path(r"D:\datasets\Wi-Fi")
+
+data_dir = root_path / "data"
+label_dir = root_path / "label"
+
+print("Dataset:", dataset_name)
+print("Root path:", root_path)
+print("Data folder exists:", data_dir.exists())
+print("Label folder exists:", label_dir.exists())
+
+print("\nFiles inside data folder:")
+if data_dir.exists():
+    for f in sorted(data_dir.iterdir()):
+        print(" -", f.name)
+
+print("\nFiles inside label folder:")
+if label_dir.exists():
+    for f in sorted(label_dir.iterdir()):
+        print(" -", f.name)
+
+
+def is_npy_file(file_path):
+    """
+    Checks whether a file is actually a NumPy binary file,
+    even if its extension is .csv or something else.
+    """
+    file_path = Path(file_path)
+    with open(file_path, "rb") as f:
+        magic = f.read(6)
+    return magic == b"\x93NUMPY"
+
+
+def load_any_table(file_path):
+    """
+    Universal loader for:
+    - NumPy binary arrays
+    - CSV files
+    - Excel files
+    """
+    file_path = Path(file_path)
+
+    if not file_path.exists():
+        raise FileNotFoundError(f"File not found: {file_path}")
+
+    # Case 1: NumPy binary file
+    if is_npy_file(file_path):
+        arr = np.load(file_path, allow_pickle=True)
+        arr = np.asarray(arr)
+        print(f"Loaded {file_path.name} as NumPy array | shape={arr.shape} | dtype={arr.dtype}")
+        return arr
+
+    # Case 2: Excel file
+    suffix = file_path.suffix.lower()
+    if suffix in [".xls", ".xlsx"]:
+        df = pd.read_excel(file_path, header=None)
+        arr = df.to_numpy()
+        print(f"Loaded {file_path.name} as Excel | shape={arr.shape} | dtype={arr.dtype}")
+        return arr
+
+    # Case 3: CSV/text file
+    encodings_to_try = ["utf-8", "utf-8-sig", "latin1", "cp1252", "utf-16"]
+    last_error = None
+
+    for enc in encodings_to_try:
+        try:
+            df = pd.read_csv(file_path, header=None, encoding=enc)
+            arr = df.to_numpy()
+            print(f"Loaded {file_path.name} as CSV using {enc} | shape={arr.shape} | dtype={arr.dtype}")
+            return arr
+        except Exception as e:
+            last_error = e
+
+    raise ValueError(f"Could not load file: {file_path}\nLast error: {last_error}")
+
+
+X_train_raw = load_any_table(data_dir / "X_train.csv")
+X_val_raw   = load_any_table(data_dir / "X_val.csv")
+X_test_raw  = load_any_table(data_dir / "X_test.csv")
+
+y_train_raw = load_any_table(label_dir / "y_train.csv")
+y_val_raw   = load_any_table(label_dir / "y_val.csv")
+y_test_raw  = load_any_table(label_dir / "y_test.csv")
+
+print("\nAll dataset files loaded successfully.")
+
+print("\nRaw shapes:")
+print("X_train_raw:", X_train_raw.shape)
+print("X_val_raw:  ", X_val_raw.shape)
+print("X_test_raw: ", X_test_raw.shape)
+print("y_train_raw:", y_train_raw.shape)
+print("y_val_raw:  ", y_val_raw.shape)
+print("y_test_raw: ", y_test_raw.shape)
+
+print("===== Dataset Diagnosis =====\n")
+
+print("X_train shape:", X_train_raw.shape)
+print("X_val shape:  ", X_val_raw.shape)
+print("X_test shape: ", X_test_raw.shape)
+
+print("\ny_train shape:", y_train_raw.shape)
+print("y_val shape:  ", y_val_raw.shape)
+print("y_test shape: ", y_test_raw.shape)
+
+print("\nData types:")
+print("X_train dtype:", X_train_raw.dtype)
+print("X_val dtype:  ", X_val_raw.dtype)
+print("X_test dtype: ", X_test_raw.dtype)
+print("y_train dtype:", y_train_raw.dtype)
+print("y_val dtype:  ", y_val_raw.dtype)
+print("y_test dtype: ", y_test_raw.dtype)
+
+print("\nFirst sample information:")
+print("One training sample shape:", np.asarray(X_train_raw[0]).shape)
+print("First training label:", np.asarray(y_train_raw).squeeze()[0])
+
+print("\nFeature summary from training data:")
+print("Min value:", np.min(X_train_raw))
+print("Max value:", np.max(X_train_raw))
+print("Mean value:", np.mean(X_train_raw))
+print("Std value:", np.std(X_train_raw))
+
+y_train_raw = np.asarray(y_train_raw).squeeze()
+y_val_raw   = np.asarray(y_val_raw).squeeze()
+y_test_raw  = np.asarray(y_test_raw).squeeze()
+
+# LabelEncoder must be fit ONLY on training labels to avoid leakage.
+label_encoder = LabelEncoder()
+y_train = label_encoder.fit_transform(y_train_raw)
+y_val   = label_encoder.transform(y_val_raw)
+y_test  = label_encoder.transform(y_test_raw)
+
+num_classes = len(np.unique(y_train))
+
+print("Classes found:", label_encoder.classes_)
+print("Encoded labels:", np.unique(y_train))
+print("Number of classes:", num_classes)
+
+train_labels, train_counts = np.unique(y_train, return_counts=True)
+val_labels, val_counts = np.unique(y_val, return_counts=True)
+test_labels, test_counts = np.unique(y_test, return_counts=True)
+
+class_dist_train = pd.DataFrame({
+    "label": train_labels,
+    "train_count": train_counts
+})
+
+class_dist_val = pd.DataFrame({
+    "label": val_labels,
+    "val_count": val_counts
+})
+
+class_dist_test = pd.DataFrame({
+    "label": test_labels,
+    "test_count": test_counts
+})
+
+class_distribution_df = (
+    class_dist_train
+    .merge(class_dist_val, on="label", how="outer")
+    .merge(class_dist_test, on="label", how="outer")
+    .fillna(0)
+)
+
+class_distribution_df["class_name"] = class_distribution_df["label"].apply(
+    lambda x: str(label_encoder.inverse_transform([int(x)])[0])
+)
+
+class_distribution_df = class_distribution_df[
+    ["label", "class_name", "train_count", "val_count", "test_count"]
+]
+
+display(class_distribution_df)
+
+imbalance_ratio = train_counts.max() / train_counts.min()
+print(f"\nTraining imbalance ratio (max/min): {imbalance_ratio:.2f}")
+
+if imbalance_ratio <= 1.5:
+    print("Class imbalance status: roughly balanced")
+elif imbalance_ratio <= 3.0:
+    print("Class imbalance status: moderately imbalanced")
+else:
+    print("Class imbalance status: highly imbalanced")
+
+def validate_numpy_split(X, y, split_name):
+    """
+    Checks dataset split quality:
+    - X/y sample matching
+    - NaN values
+    - Inf values
+    - duplicate samples
+    """
+    print(f"\nChecking {split_name} split...")
+
+    assert len(X) == len(y), f"{split_name}: X and y sample counts do not match."
+
+    X_flat = X.reshape(X.shape[0], -1)
+
+    nan_count_X = np.isnan(X_flat).sum()
+    inf_count_X = np.isinf(X_flat).sum()
+
+    if np.issubdtype(y.dtype, np.floating):
+        nan_count_y = np.isnan(y).sum()
+    else:
+        nan_count_y = 0
+
+    duplicate_count = pd.DataFrame(X_flat).duplicated().sum()
+
+    print(f"{split_name} samples:", len(X))
+    print(f"{split_name} NaNs in X:", nan_count_X)
+    print(f"{split_name} NaNs in y:", nan_count_y)
+    print(f"{split_name} Inf values in X:", inf_count_X)
+    print(f"{split_name} duplicate samples:", duplicate_count)
+
+    return {
+        "split": split_name,
+        "samples": int(len(X)),
+        "nan_X": int(nan_count_X),
+        "nan_y": int(nan_count_y),
+        "inf_X": int(inf_count_X),
+        "duplicates": int(duplicate_count)
+    }
+
+
+validation_results = []
+
+validation_results.append(validate_numpy_split(X_train_raw, y_train, "train"))
+validation_results.append(validate_numpy_split(X_val_raw, y_val, "validation"))
+validation_results.append(validate_numpy_split(X_test_raw, y_test, "test"))
+
+validation_df = pd.DataFrame(validation_results)
+display(validation_df)
+
+def clean_numpy_split(X, y):
+    """
+    Removes samples containing NaN or Inf values.
+    """
+    X_flat = X.reshape(X.shape[0], -1)
+    valid_mask = np.isfinite(X_flat).all(axis=1)
+
+    X_clean = X[valid_mask]
+    y_clean = y[valid_mask]
+
+    removed = len(X) - len(X_clean)
+
+    return X_clean, y_clean, removed
+
+
+X_train, y_train, removed_train = clean_numpy_split(X_train_raw, y_train)
+X_val,   y_val,   removed_val   = clean_numpy_split(X_val_raw, y_val)
+X_test,  y_test,  removed_test  = clean_numpy_split(X_test_raw, y_test)
+
+print("Removed invalid samples:")
+print("Train:", removed_train)
+print("Val:  ", removed_val)
+print("Test: ", removed_test)
+
+print("\nFinal cleaned shapes:")
+print("X_train:", X_train.shape, "y_train:", y_train.shape)
+print("X_val:  ", X_val.shape, "y_val:  ", y_val.shape)
+print("X_test: ", X_test.shape, "y_test:", y_test.shape)
+
+n_train, time_steps, num_features = X_train.shape
+n_val = X_val.shape[0]
+n_test = X_test.shape[0]
+
+print("Sequential input information:")
+print("Train samples:", n_train)
+print("Validation samples:", n_val)
+print("Test samples:", n_test)
+print("Time steps:", time_steps)
+print("Features/Subcarriers:", num_features)
+
+scaler = StandardScaler()
+
+# Reshape to 2D for feature-wise scaling
+X_train_2d = X_train.reshape(-1, num_features)
+X_val_2d   = X_val.reshape(-1, num_features)
+X_test_2d  = X_test.reshape(-1, num_features)
+
+# Fit only on training data
+X_train_scaled = scaler.fit_transform(X_train_2d).reshape(n_train, time_steps, num_features)
+
+# Transform validation and test data
+X_val_scaled = scaler.transform(X_val_2d).reshape(n_val, time_steps, num_features)
+X_test_scaled = scaler.transform(X_test_2d).reshape(n_test, time_steps, num_features)
+
+print("\nScaling completed without data leakage.")
+print("X_train_scaled:", X_train_scaled.shape)
+print("X_val_scaled:  ", X_val_scaled.shape)
+print("X_test_scaled: ", X_test_scaled.shape)
+
+print("\nScaled training summary:")
+print("Mean:", np.mean(X_train_scaled))
+print("Std: ", np.std(X_train_scaled))
+
+
+# MLP uses flattened CSI input
+X_train_mlp = X_train_scaled.reshape(X_train_scaled.shape[0], -1)
+X_val_mlp   = X_val_scaled.reshape(X_val_scaled.shape[0], -1)
+X_test_mlp  = X_test_scaled.reshape(X_test_scaled.shape[0], -1)
+
+# CNN and GRU use sequential CSI input
+X_train_cnn = X_train_scaled
+X_val_cnn   = X_val_scaled
+X_test_cnn  = X_test_scaled
+
+X_train_gru = X_train_scaled
+X_val_gru   = X_val_scaled
+X_test_gru  = X_test_scaled
+
+# Hybrid CNN+GRU also uses sequential CSI input
+X_train_hybrid = X_train_scaled
+X_val_hybrid   = X_val_scaled
+X_test_hybrid  = X_test_scaled
+
+print("Input shapes prepared:")
+
+print("\nMLP:")
+print("X_train_mlp:", X_train_mlp.shape)
+print("X_val_mlp:  ", X_val_mlp.shape)
+print("X_test_mlp: ", X_test_mlp.shape)
+
+print("\nCNN:")
+print("X_train_cnn:", X_train_cnn.shape)
+print("X_val_cnn:  ", X_val_cnn.shape)
+print("X_test_cnn: ", X_test_cnn.shape)
+
+print("\nGRU:")
+print("X_train_gru:", X_train_gru.shape)
+print("X_val_gru:  ", X_val_gru.shape)
+print("X_test_gru: ", X_test_gru.shape)
+
+print("\nHybrid CNN+GRU:")
+print("X_train_hybrid:", X_train_hybrid.shape)
+print("X_val_hybrid:  ", X_val_hybrid.shape)
+print("X_test_hybrid: ", X_test_hybrid.shape)
+
+classes = np.unique(y_train)
+
+class_weights = compute_class_weight(
+    class_weight="balanced",
+    classes=classes,
+    y=y_train
+)
+
+class_weight_dict = {int(c): float(w) for c, w in zip(classes, class_weights)}
+
+print("Computed class weights from training set only:")
+for cls, weight in class_weight_dict.items():
+    class_name = label_encoder.inverse_transform([cls])[0]
+    print(f"Class {cls} ({class_name}): {weight:.4f}")
+
+
+LEARNING_RATE = 1e-4
+BATCH_SIZE = 32
+EPOCHS = 80
+PATIENCE = 10
+L2_REG = 1e-4
+RANDOM_SEED = 42
+
+# MLP dropout
+MLP_DROPOUT_1 = 0.5
+MLP_DROPOUT_2 = 0.4
+MLP_DROPOUT_3 = 0.3
+
+# CNN dropout
+CNN_DROPOUT_1 = 0.4
+CNN_DROPOUT_2 = 0.3
+CNN_DROPOUT_3 = 0.3
+
+# GRU dropout
+GRU_DROPOUT_1 = 0.3
+GRU_DROPOUT_2 = 0.2
+GRU_RECURRENT_DROPOUT = 0.1
+GRU_FINAL_DROPOUT = 0.3
+
+# Hybrid CNN+GRU dropout
+HYBRID_CNN_DROPOUT = 0.3
+HYBRID_GRU_DROPOUT = 0.2
+HYBRID_RECURRENT_DROPOUT = 0.1
+HYBRID_FINAL_DROPOUT = 0.3
+
+print("Locked hyperparameters:")
+print("Learning rate:", LEARNING_RATE)
+print("Batch size:", BATCH_SIZE)
+print("Epochs:", EPOCHS)
+print("Early stopping patience:", PATIENCE)
+print("L2 regularization:", L2_REG)
+print("Random seed:", RANDOM_SEED)
+
+print("\nMLP dropout:", MLP_DROPOUT_1, MLP_DROPOUT_2, MLP_DROPOUT_3)
+print("CNN dropout:", CNN_DROPOUT_1, CNN_DROPOUT_2, CNN_DROPOUT_3)
+print("GRU dropout:", GRU_DROPOUT_1, GRU_DROPOUT_2)
+print("GRU recurrent dropout:", GRU_RECURRENT_DROPOUT)
+print("GRU final dropout:", GRU_FINAL_DROPOUT)
+
+
+print("Hybrid dropout:", HYBRID_CNN_DROPOUT, HYBRID_GRU_DROPOUT)
+print("Hybrid recurrent dropout:", HYBRID_RECURRENT_DROPOUT)
+print("Hybrid final dropout:", HYBRID_FINAL_DROPOUT)
+
+performance_results = []
+complexity_results = []
+trained_models = {}
+training_histories = {}
+confusion_matrices = {}
+
+
+def compute_ci(metric_value, n):
+    """
+    Computes 95% confidence interval using:
+    CI = P ± 1.96 * sqrt(P(1-P)/n)
+
+    metric_value must be in proportion form, e.g., 0.92.
+    Returned value is CI width in percentage.
+    """
+    p = np.clip(metric_value, 0, 1)
+    ci = 1.96 * np.sqrt((p * (1 - p)) / n)
+    return ci * 100
+
+
+def format_metric_with_ci(metric_percent, ci_percent):
+    """
+    Formats metric as: xx.xx ± yy.yy
+    """
+    return f"{metric_percent:.2f} ± {ci_percent:.2f}"
+
+
+def get_model_size_mb(model):
+    """
+    Saves model temporarily and returns its size in MB.
+    """
+    with tempfile.NamedTemporaryFile(suffix=".keras", delete=False) as tmp:
+        temp_model_path = tmp.name
+
+    model.save(temp_model_path)
+    model_size_mb = os.path.getsize(temp_model_path) / (1024 * 1024)
+    os.remove(temp_model_path)
+
+    return model_size_mb
+
+
+def get_class_names():
+    """
+    Returns readable class names.
+    For UT-HAR, this manually maps the known activity names.
+    For future datasets, this can be replaced by label_encoder.classes_.
+    """
+    default_names = [str(x) for x in label_encoder.classes_]
+
+    # If UT-HAR has 7 classes, use the commonly used activity names.
+    if num_classes == 7:
+        return ["Walking", "Sitting", "Standing", "Lying", "Bending", "Falling", "PickingUp"]
+
+    return default_names
+
+
+class_names = get_class_names()
+
+print("Class names used for plots/reports:")
+print(class_names)
+def train_evaluate_model(
+    model,
+    model_name,
+    X_train_input,
+    y_train_input,
+    X_val_input,
+    y_val_input,
+    X_test_input,
+    y_test_input,
+    dataset_name,
+    class_weight_dict=None
+):
+    """
+    Universal training and evaluation function for MLP, CNN, and GRU.
+
+    Performance metrics:
+    - Accuracy
+    - F1-score
+    - Precision
+    - Sensitivity
+
+    Complexity metrics:
+    - Number of parameters
+    - Training time
+    - Inference time per sample
+    - Model size
+    """
+
+    print(f"\n{'='*80}")
+    print(f"Training {model_name} on {dataset_name}")
+    print(f"{'='*80}")
+
+    early_stopping = EarlyStopping(
+        monitor="val_loss",
+        patience=PATIENCE,
+        restore_best_weights=True,
+        verbose=1
+    )
+
+    start_train = time.time()
+
+    history = model.fit(
+        X_train_input,
+        y_train_input,
+        validation_data=(X_val_input, y_val_input),
+        epochs=EPOCHS,
+        batch_size=BATCH_SIZE,
+        callbacks=[early_stopping],
+        class_weight=class_weight_dict,
+        verbose=1
+    )
+
+    end_train = time.time()
+    training_time = end_train - start_train
+
+    start_infer = time.time()
+    y_pred_prob = model.predict(X_test_input, verbose=0)
+    end_infer = time.time()
+
+    inference_time_total = end_infer - start_infer
+    inference_time_ms_sample = (inference_time_total / len(X_test_input)) * 1000
+
+    y_pred = np.argmax(y_pred_prob, axis=1)
+
+    n_test_samples = len(y_test_input)
+
+    accuracy = accuracy_score(y_test_input, y_pred)
+    precision = precision_score(
+        y_test_input,
+        y_pred,
+        average="weighted",
+        zero_division=0
+    )
+    sensitivity = recall_score(
+        y_test_input,
+        y_pred,
+        average="weighted",
+        zero_division=0
+    )
+    f1 = f1_score(
+        y_test_input,
+        y_pred,
+        average="weighted",
+        zero_division=0
+    )
+
+    accuracy_pct = accuracy * 100
+    precision_pct = precision * 100
+    sensitivity_pct = sensitivity * 100
+    f1_pct = f1 * 100
+
+    accuracy_ci = compute_ci(accuracy, n_test_samples)
+    precision_ci = compute_ci(precision, n_test_samples)
+    sensitivity_ci = compute_ci(sensitivity, n_test_samples)
+    f1_ci = compute_ci(f1, n_test_samples)
+
+
+    num_params = model.count_params()
+    model_size_mb = get_model_size_mb(model)
+
+
+    cm = confusion_matrix(y_test_input, y_pred)
+    confusion_matrices[model_name] = cm
+
+  
+    performance_results.append({
+        "Dataset": dataset_name,
+        "Model": model_name,
+
+        "Accuracy (%)": round(accuracy_pct, 2),
+        "Accuracy CI": round(accuracy_ci, 2),
+        "Accuracy ± CI": format_metric_with_ci(accuracy_pct, accuracy_ci),
+
+        "F1-score (%)": round(f1_pct, 2),
+        "F1-score CI": round(f1_ci, 2),
+        "F1-score ± CI": format_metric_with_ci(f1_pct, f1_ci),
+
+        "Precision (%)": round(precision_pct, 2),
+        "Precision CI": round(precision_ci, 2),
+        "Precision ± CI": format_metric_with_ci(precision_pct, precision_ci),
+
+        "Sensitivity (%)": round(sensitivity_pct, 2),
+        "Sensitivity CI": round(sensitivity_ci, 2),
+        "Sensitivity ± CI": format_metric_with_ci(sensitivity_pct, sensitivity_ci)
+    })
+
+    complexity_results.append({
+        "Dataset": dataset_name,
+        "Model": model_name,
+        "Number of Parameters": int(num_params),
+        "Training Time (s)": round(training_time, 4),
+        "Inference Time (ms/sample)": round(inference_time_ms_sample, 4),
+        "Model Size (MB)": round(model_size_mb, 4)
+    })
+
+    trained_models[model_name] = model
+    training_histories[model_name] = history.history
+
+    print(f"\n{model_name} Performance:")
+    print(f"Accuracy    : {accuracy_pct:.2f} ± {accuracy_ci:.2f}")
+    print(f"F1-score    : {f1_pct:.2f} ± {f1_ci:.2f}")
+    print(f"Precision   : {precision_pct:.2f} ± {precision_ci:.2f}")
+    print(f"Sensitivity : {sensitivity_pct:.2f} ± {sensitivity_ci:.2f}")
+
+    print(f"\n{model_name} Complexity:")
+    print("Parameters:", num_params)
+    print(f"Training time: {training_time:.4f} s")
+    print(f"Inference time: {inference_time_ms_sample:.4f} ms/sample")
+    print(f"Model size: {model_size_mb:.4f} MB")
+
+    print("\nClassification Report:")
+    print(classification_report(
+        y_test_input,
+        y_pred,
+        target_names=class_names,
+        zero_division=0
+    ))
+
+    return history
+
+def build_mlp(input_dim, num_classes):
+    model = Sequential([
+        Input(shape=(input_dim,)),
+
+        Dense(256, kernel_regularizer=l2(L2_REG)),
+        BatchNormalization(),
+        tf.keras.layers.ReLU(),
+        Dropout(MLP_DROPOUT_1),
+
+        Dense(128, kernel_regularizer=l2(L2_REG)),
+        BatchNormalization(),
+        tf.keras.layers.ReLU(),
+        Dropout(MLP_DROPOUT_2),
+
+        Dense(64, kernel_regularizer=l2(L2_REG)),
+        BatchNormalization(),
+        tf.keras.layers.ReLU(),
+        Dropout(MLP_DROPOUT_3),
+
+        Dense(num_classes, activation="softmax")
+    ])
+
+    model.compile(
+        optimizer=Adam(learning_rate=LEARNING_RATE),
+        loss="sparse_categorical_crossentropy",
+        metrics=["accuracy"]
+    )
+
+    return model
+
+
+mlp_model = build_mlp(
+    input_dim=X_train_mlp.shape[1],
+    num_classes=num_classes
+)
+
+print("MLP model summary:")
+mlp_model.summary()
+
+mlp_history = train_evaluate_model(
+    model=mlp_model,
+    model_name="MLP",
+    X_train_input=X_train_mlp,
+    y_train_input=y_train,
+    X_val_input=X_val_mlp,
+    y_val_input=y_val,
+    X_test_input=X_test_mlp,
+    y_test_input=y_test,
+    dataset_name=dataset_name,
+    class_weight_dict=class_weight_dict
+)
+
+def build_cnn(input_shape, num_classes):
+    model = Sequential([
+        Input(shape=input_shape),
+
+        Conv1D(
+            filters=64,
+            kernel_size=5,
+            padding="same",
+            activation="relu",
+            kernel_regularizer=l2(L2_REG)
+        ),
+        BatchNormalization(),
+        MaxPooling1D(pool_size=2),
+        Dropout(CNN_DROPOUT_1),
+
+        Conv1D(
+            filters=128,
+            kernel_size=3,
+            padding="same",
+            activation="relu",
+            kernel_regularizer=l2(L2_REG)
+        ),
+        BatchNormalization(),
+        MaxPooling1D(pool_size=2),
+        Dropout(CNN_DROPOUT_2),
+
+        Conv1D(
+            filters=256,
+            kernel_size=3,
+            padding="same",
+            activation="relu",
+            kernel_regularizer=l2(L2_REG)
+        ),
+        BatchNormalization(),
+        GlobalAveragePooling1D(),
+        Dropout(CNN_DROPOUT_3),
+
+        Dense(128, activation="relu", kernel_regularizer=l2(L2_REG)),
+        BatchNormalization(),
+        Dropout(CNN_DROPOUT_3),
+
+        Dense(num_classes, activation="softmax")
+    ])
+
+    model.compile(
+        optimizer=Adam(learning_rate=LEARNING_RATE),
+        loss="sparse_categorical_crossentropy",
+        metrics=["accuracy"]
+    )
+
+    return model
+
+
+cnn_model = build_cnn(
+    input_shape=(X_train_cnn.shape[1], X_train_cnn.shape[2]),
+    num_classes=num_classes
+)
+
+print("CNN model summary:")
+cnn_model.summary()
+
+cnn_history = train_evaluate_model(
+    model=cnn_model,
+    model_name="CNN",
+    X_train_input=X_train_cnn,
+    y_train_input=y_train,
+    X_val_input=X_val_cnn,
+    y_val_input=y_val,
+    X_test_input=X_test_cnn,
+    y_test_input=y_test,
+    dataset_name=dataset_name,
+    class_weight_dict=class_weight_dict
+)
+
+def build_gru(input_shape, num_classes):
+    model = Sequential([
+        Input(shape=input_shape),
+
+        GRU(
+            128,
+            return_sequences=True,
+            dropout=GRU_DROPOUT_1,
+            recurrent_dropout=GRU_RECURRENT_DROPOUT,
+            kernel_regularizer=l2(L2_REG),
+            recurrent_regularizer=l2(L2_REG)
+        ),
+        BatchNormalization(),
+
+        GRU(
+            64,
+            return_sequences=False,
+            dropout=GRU_DROPOUT_2,
+            recurrent_dropout=GRU_RECURRENT_DROPOUT,
+            kernel_regularizer=l2(L2_REG),
+            recurrent_regularizer=l2(L2_REG)
+        ),
+        BatchNormalization(),
+
+        Dense(64, activation="relu", kernel_regularizer=l2(L2_REG)),
+        BatchNormalization(),
+        Dropout(GRU_FINAL_DROPOUT),
+
+        Dense(num_classes, activation="softmax")
+    ])
+
+    model.compile(
+        optimizer=Adam(learning_rate=LEARNING_RATE),
+        loss="sparse_categorical_crossentropy",
+        metrics=["accuracy"]
+    )
+
+    return model
+
+
+gru_model = build_gru(
+    input_shape=(X_train_gru.shape[1], X_train_gru.shape[2]),
+    num_classes=num_classes
+)
+
+print("GRU model summary:")
+gru_model.summary()
+
+gru_history = train_evaluate_model(
+    model=gru_model,
+    model_name="GRU",
+    X_train_input=X_train_gru,
+    y_train_input=y_train,
+    X_val_input=X_val_gru,
+    y_val_input=y_val,
+    X_test_input=X_test_gru,
+    y_test_input=y_test,
+    dataset_name=dataset_name,
+    class_weight_dict=class_weight_dict
+)
+
+def build_cnn_gru(input_shape, num_classes):
+    model = Sequential([
+        Input(shape=input_shape),
+
+        Conv1D(
+            filters=64,
+            kernel_size=5,
+            padding="same",
+            activation="relu",
+            kernel_regularizer=l2(L2_REG)
+        ),
+        BatchNormalization(),
+        MaxPooling1D(pool_size=2),
+        Dropout(HYBRID_CNN_DROPOUT),
+
+        Conv1D(
+            filters=128,
+            kernel_size=3,
+            padding="same",
+            activation="relu",
+            kernel_regularizer=l2(L2_REG)
+        ),
+        BatchNormalization(),
+        MaxPooling1D(pool_size=2),
+        Dropout(HYBRID_CNN_DROPOUT),
+
+        GRU(
+            64,
+            return_sequences=False,
+            dropout=HYBRID_GRU_DROPOUT,
+            recurrent_dropout=HYBRID_RECURRENT_DROPOUT,
+            kernel_regularizer=l2(L2_REG),
+            recurrent_regularizer=l2(L2_REG)
+        ),
+        BatchNormalization(),
+
+        Dense(64, activation="relu", kernel_regularizer=l2(L2_REG)),
+        BatchNormalization(),
+        Dropout(HYBRID_FINAL_DROPOUT),
+
+        Dense(num_classes, activation="softmax")
+    ])
+
+    model.compile(
+        optimizer=Adam(learning_rate=LEARNING_RATE),
+        loss="sparse_categorical_crossentropy",
+        metrics=["accuracy"]
+    )
+
+    return model
+
+
+hybrid_model = build_cnn_gru(
+    input_shape=(X_train_hybrid.shape[1], X_train_hybrid.shape[2]),
+    num_classes=num_classes
+)
+
+print("CNN+GRU Hybrid model summary:")
+hybrid_model.summary()
+
+hybrid_history = train_evaluate_model(
+    model=hybrid_model,
+    model_name="CNN-GRU",
+    X_train_input=X_train_hybrid,
+    y_train_input=y_train,
+    X_val_input=X_val_hybrid,
+    y_val_input=y_val,
+    X_test_input=X_test_hybrid,
+    y_test_input=y_test,
+    dataset_name=dataset_name,
+    class_weight_dict=class_weight_dict
+)
+
+performance_df_full = pd.DataFrame(performance_results)
+
+performance_df = performance_df_full[
+    [
+        "Dataset",
+        "Model",
+        "Accuracy ± CI",
+        "F1-score ± CI",
+        "Precision ± CI",
+        "Sensitivity ± CI"
+    ]
+]
+
+print("Final Performance Table with 95% Confidence Intervals:")
+display(performance_df)
+
+# Numeric table for later analysis
+performance_numeric_df = performance_df_full[
+    [
+        "Dataset",
+        "Model",
+        "Accuracy (%)",
+        "Accuracy CI",
+        "F1-score (%)",
+        "F1-score CI",
+        "Precision (%)",
+        "Precision CI",
+        "Sensitivity (%)",
+        "Sensitivity CI"
+    ]
+]
+
+print("Numeric Performance Table:")
+display(performance_numeric_df)
+
+complexity_df = pd.DataFrame(complexity_results)
+
+print("Final Complexity Table:")
+display(complexity_df)

@@ -1,0 +1,35 @@
+{
+  "model_name": "cfc_autoncp",
+  "dataset_path": "data/processed/toy/toy_dataset.npz",
+  "dataset_variant": "irregular",
+  "hidden_size": 64,
+  "num_layers": 1,
+  "activation": "autoncp_wiring",
+  "learning_rate": 0.0007,
+  "batch_size": 32,
+  "epochs": 20,
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "selection_source": "results\\runs\\shared_hparams_relu_lr0p0007\\cfc_autoncp_sparsity0p2\\cfc_autoncp_seeds_20260720_163208_summary.json",
+  "test_accuracy_mean": 0.9925925925925926,
+  "test_accuracy_std": 0.006415002990995819,
+  "test_f1_macro_mean": 0.993108608434279,
+  "test_f1_macro_std": 0.005985863278405547,
+  "test_loss_mean": 0.7594703731713471,
+  "test_loss_std": 0.0984323450530166,
+  "best_val_accuracy_mean": 0.9740740740740742,
+  "best_val_accuracy_std": 0.044905020936970866,
+  "best_val_f1_macro_mean": 0.9777015001271295,
+  "best_val_f1_macro_std": 0.038622134712379935,
+  "wiring": {
+    "type": "AutoNCP",
+    "units": 64,
+    "output_size": 6,
+    "sparsity_level": 0.2,
+    "seed": 22222
+  },
+  "note": "CfC with AutoNCP wiring. The 64 units are split internally into inter, command and motor neurons; num_layers is kept at 1 because the wiring already has an internal NCP structure. The sparsity level was reduced to 0.2 to make the wiring less restrictive."
+}

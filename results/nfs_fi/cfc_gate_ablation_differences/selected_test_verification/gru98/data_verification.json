@@ -1,0 +1,51 @@
+{
+  "samples": 6610,
+  "domains": [
+    {
+      "domain": 1,
+      "samples": 1357,
+      "max_time_embedding_error": 1.0887946375673363e-06,
+      "long_sequences": 0,
+      "source_sha256": "51ad0d6df0a33c5b6b57a54669d007e18c82553fedaaba899f4d76c53c4d301b",
+      "time_cache_sha256": "76df7544bcce55dd50ac331f4b2a1b832af880a2e4dfe1781ba1ca0c812a9bc2",
+      "time_manifest_sha256": "81281fd4f1134174474c19634782ff4921fe07f91c7480a6bfc5cdbb47fc5cb9"
+    },
+    {
+      "domain": 2,
+      "samples": 1681,
+      "max_time_embedding_error": 1.0895967591708494e-06,
+      "long_sequences": 0,
+      "source_sha256": "0c1922025a0e694003cd4d0d90cc6eda45e7e38bf20743aca660ba5812018f11",
+      "time_cache_sha256": "8e4003e22f2687764d5fd001e87fa2c8b05e91b7af43ba680bc56748cb9a8566",
+      "time_manifest_sha256": "d925e1e6ab72511bbbc10d6c9e52f8895bba2fa775acaaad2e17f2c4a5007318"
+    },
+    {
+      "domain": 3,
+      "samples": 1477,
+      "max_time_embedding_error": 1.088296306260561e-06,
+      "long_sequences": 0,
+      "source_sha256": "2719b848a07f154fe5925f1e8dd2bc92f108217ecb21175fe26b176ccae8e145",
+      "time_cache_sha256": "fe2b7deceb74a28c14259d5dff3ef2701c5c851c1a191ddc0be9cd5b9790eaca",
+      "time_manifest_sha256": "2f5d43e3b622e68caed0eb7f5650a5130fe42bc3212dc94ecc3525561ed35646"
+    },
+    {
+      "domain": 4,
+      "samples": 707,
+      "max_time_embedding_error": 1.0879586513634631e-06,
+      "long_sequences": 0,
+      "source_sha256": "07f8a02560748ce960c919af53f8f97a62f9d8cfc8a48854211b96fffb02d77a",
+      "time_cache_sha256": "2b445eec826fb26361d2be9f3fd11a6563dd7f908893cb7985472f67b972c387",
+      "time_manifest_sha256": "27ee4a4919065a3834a1c92a36f87085df233ddefbadabd16ce907d8aed66d2c"
+    },
+    {
+      "domain": 5,
+      "samples": 1388,
+      "max_time_embedding_error": 1.0918495187738422e-06,
+      "long_sequences": 0,
+      "source_sha256": "8c953e34b4572466afc90853af22e05d5022b674218df8e8ed736463a83e7d5c",
+      "time_cache_sha256": "bbf26606296f8ae996477e6a7544d5dcbf26beb815706dbd21e603d90c54b846",
+      "time_manifest_sha256": "99f45d39984e0e2b25fb251a54c91e9cafb37d3fce2411547a27265e8985a7c7"
+    }
+  ],
+  "note": "Official inputs unchanged. Extra native deltas from existing float32 relative-time cache, verified against all official time-embedding rows."
+}

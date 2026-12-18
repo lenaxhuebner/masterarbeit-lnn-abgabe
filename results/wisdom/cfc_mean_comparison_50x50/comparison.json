@@ -1,0 +1,33 @@
+{
+  "verified": true,
+  "test_windows": 1517,
+  "models": [
+    {
+      "model": "LSTM 50\u00d750",
+      "accuracy": 0.9400131839156229,
+      "macro_f1": 0.9393348069001034,
+      "epochs": 38,
+      "parameters": 49136,
+      "best_epoch": 28,
+      "weights_match_best": true
+    },
+    {
+      "model": "CfC letzter Zustand",
+      "accuracy": 0.7185234014502307,
+      "macro_f1": 0.712992650625648,
+      "epochs": 22,
+      "parameters": 42244,
+      "best_epoch": 12,
+      "weights_match_best": true
+    },
+    {
+      "model": "CfC Mittelwert aller Zust\u00e4nde",
+      "accuracy": 0.8905735003295979,
+      "macro_f1": 0.8856517885589756,
+      "epochs": 31,
+      "parameters": 42244,
+      "best_epoch": 21,
+      "weights_match_best": true
+    }
+  ]
+}

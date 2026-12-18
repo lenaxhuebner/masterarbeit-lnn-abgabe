@@ -1,0 +1,212 @@
+{
+  "passed": true,
+  "initializations": {
+    "1/amplitude": {
+      "gru64": {
+        "parameters": 43078,
+        "initial_sha256": "dbab2d3eda291dd4cc537f46f435e2a1b3cc219fb2385aae93f690728cb13179",
+        "common_initial_sha256": "b42e7030cbbf1f50d6822264bbc7e0bfce2e70250931a00747119bec41fac0fe"
+      },
+      "gru98": {
+        "parameters": 67422,
+        "initial_sha256": "aced85120988b7e55ff1ddbcf62b9ca2c9faf9e4e1ab76c188c0ef7216e30dfa",
+        "common_initial_sha256": "b42e7030cbbf1f50d6822264bbc7e0bfce2e70250931a00747119bec41fac0fe"
+      },
+      "cfc_real": {
+        "parameters": 67654,
+        "initial_sha256": "f33157cd85db2f7236f25d93da86c449c4e18bb8892ae5d341b6d384a695e831",
+        "common_initial_sha256": "b42e7030cbbf1f50d6822264bbc7e0bfce2e70250931a00747119bec41fac0fe"
+      },
+      "cfc_constant": {
+        "parameters": 67654,
+        "initial_sha256": "f33157cd85db2f7236f25d93da86c449c4e18bb8892ae5d341b6d384a695e831",
+        "common_initial_sha256": "b42e7030cbbf1f50d6822264bbc7e0bfce2e70250931a00747119bec41fac0fe"
+      }
+    },
+    "1/zscore": {
+      "gru64": {
+        "parameters": 43078,
+        "initial_sha256": "dbab2d3eda291dd4cc537f46f435e2a1b3cc219fb2385aae93f690728cb13179",
+        "common_initial_sha256": "b42e7030cbbf1f50d6822264bbc7e0bfce2e70250931a00747119bec41fac0fe"
+      },
+      "gru98": {
+        "parameters": 67422,
+        "initial_sha256": "aced85120988b7e55ff1ddbcf62b9ca2c9faf9e4e1ab76c188c0ef7216e30dfa",
+        "common_initial_sha256": "b42e7030cbbf1f50d6822264bbc7e0bfce2e70250931a00747119bec41fac0fe"
+      },
+      "cfc_real": {
+        "parameters": 67654,
+        "initial_sha256": "f33157cd85db2f7236f25d93da86c449c4e18bb8892ae5d341b6d384a695e831",
+        "common_initial_sha256": "b42e7030cbbf1f50d6822264bbc7e0bfce2e70250931a00747119bec41fac0fe"
+      },
+      "cfc_constant": {
+        "parameters": 67654,
+        "initial_sha256": "f33157cd85db2f7236f25d93da86c449c4e18bb8892ae5d341b6d384a695e831",
+        "common_initial_sha256": "b42e7030cbbf1f50d6822264bbc7e0bfce2e70250931a00747119bec41fac0fe"
+      }
+    },
+    "1/differences": {
+      "gru64": {
+        "parameters": 43078,
+        "initial_sha256": "dbab2d3eda291dd4cc537f46f435e2a1b3cc219fb2385aae93f690728cb13179",
+        "common_initial_sha256": "b42e7030cbbf1f50d6822264bbc7e0bfce2e70250931a00747119bec41fac0fe"
+      },
+      "gru98": {
+        "parameters": 67422,
+        "initial_sha256": "aced85120988b7e55ff1ddbcf62b9ca2c9faf9e4e1ab76c188c0ef7216e30dfa",
+        "common_initial_sha256": "b42e7030cbbf1f50d6822264bbc7e0bfce2e70250931a00747119bec41fac0fe"
+      },
+      "cfc_real": {
+        "parameters": 67654,
+        "initial_sha256": "f33157cd85db2f7236f25d93da86c449c4e18bb8892ae5d341b6d384a695e831",
+        "common_initial_sha256": "b42e7030cbbf1f50d6822264bbc7e0bfce2e70250931a00747119bec41fac0fe"
+      },
+      "cfc_constant": {
+        "parameters": 67654,
+        "initial_sha256": "f33157cd85db2f7236f25d93da86c449c4e18bb8892ae5d341b6d384a695e831",
+        "common_initial_sha256": "b42e7030cbbf1f50d6822264bbc7e0bfce2e70250931a00747119bec41fac0fe"
+      }
+    },
+    "2/amplitude": {
+      "gru64": {
+        "parameters": 43078,
+        "initial_sha256": "47aeeeb979a66236a7209822c7fdf647077181f5b4213000a311fcc139b79cac",
+        "common_initial_sha256": "0a5039ec594e024a9bbf826d7856ff572921085ceb0573b9ddd5ab9280882631"
+      },
+      "gru98": {
+        "parameters": 67422,
+        "initial_sha256": "a53107c92a563dd97f715ca93a422de17314dba62cc14e78133db7975093c140",
+        "common_initial_sha256": "0a5039ec594e024a9bbf826d7856ff572921085ceb0573b9ddd5ab9280882631"
+      },
+      "cfc_real": {
+        "parameters": 67654,
+        "initial_sha256": "5b7411b0d7e8317d2e589871889403c2ae3b014766c00c66b70fcaca28f39999",
+        "common_initial_sha256": "0a5039ec594e024a9bbf826d7856ff572921085ceb0573b9ddd5ab9280882631"
+      },
+      "cfc_constant": {
+        "parameters": 67654,
+        "initial_sha256": "5b7411b0d7e8317d2e589871889403c2ae3b014766c00c66b70fcaca28f39999",
+        "common_initial_sha256": "0a5039ec594e024a9bbf826d7856ff572921085ceb0573b9ddd5ab9280882631"
+      }
+    },
+    "2/zscore": {
+      "gru64": {
+        "parameters": 43078,
+        "initial_sha256": "47aeeeb979a66236a7209822c7fdf647077181f5b4213000a311fcc139b79cac",
+        "common_initial_sha256": "0a5039ec594e024a9bbf826d7856ff572921085ceb0573b9ddd5ab9280882631"
+      },
+      "gru98": {
+        "parameters": 67422,
+        "initial_sha256": "a53107c92a563dd97f715ca93a422de17314dba62cc14e78133db7975093c140",
+        "common_initial_sha256": "0a5039ec594e024a9bbf826d7856ff572921085ceb0573b9ddd5ab9280882631"
+      },
+      "cfc_real": {
+        "parameters": 67654,
+        "initial_sha256": "5b7411b0d7e8317d2e589871889403c2ae3b014766c00c66b70fcaca28f39999",
+        "common_initial_sha256": "0a5039ec594e024a9bbf826d7856ff572921085ceb0573b9ddd5ab9280882631"
+      },
+      "cfc_constant": {
+        "parameters": 67654,
+        "initial_sha256": "5b7411b0d7e8317d2e589871889403c2ae3b014766c00c66b70fcaca28f39999",
+        "common_initial_sha256": "0a5039ec594e024a9bbf826d7856ff572921085ceb0573b9ddd5ab9280882631"
+      }
+    },
+    "2/differences": {
+      "gru64": {
+        "parameters": 43078,
+        "initial_sha256": "47aeeeb979a66236a7209822c7fdf647077181f5b4213000a311fcc139b79cac",
+        "common_initial_sha256": "0a5039ec594e024a9bbf826d7856ff572921085ceb0573b9ddd5ab9280882631"
+      },
+      "gru98": {
+        "parameters": 67422,
+        "initial_sha256": "a53107c92a563dd97f715ca93a422de17314dba62cc14e78133db7975093c140",
+        "common_initial_sha256": "0a5039ec594e024a9bbf826d7856ff572921085ceb0573b9ddd5ab9280882631"
+      },
+      "cfc_real": {
+        "parameters": 67654,
+        "initial_sha256": "5b7411b0d7e8317d2e589871889403c2ae3b014766c00c66b70fcaca28f39999",
+        "common_initial_sha256": "0a5039ec594e024a9bbf826d7856ff572921085ceb0573b9ddd5ab9280882631"
+      },
+      "cfc_constant": {
+        "parameters": 67654,
+        "initial_sha256": "5b7411b0d7e8317d2e589871889403c2ae3b014766c00c66b70fcaca28f39999",
+        "common_initial_sha256": "0a5039ec594e024a9bbf826d7856ff572921085ceb0573b9ddd5ab9280882631"
+      }
+    },
+    "3/amplitude": {
+      "gru64": {
+        "parameters": 43078,
+        "initial_sha256": "59ab74f05fec496e3b9abf6c39b8ac9762b355a1f262564a9808c7dafbc3df67",
+        "common_initial_sha256": "a1357856f35839ec19a8d143fba80dfd30d0f0fa6cb612214886118666a7ee66"
+      },
+      "gru98": {
+        "parameters": 67422,
+        "initial_sha256": "22e36832216233509e6c4481370ba7ead9adc37aed357f46d67feb84d07d8279",
+        "common_initial_sha256": "a1357856f35839ec19a8d143fba80dfd30d0f0fa6cb612214886118666a7ee66"
+      },
+      "cfc_real": {
+        "parameters": 67654,
+        "initial_sha256": "cfbad22fdb6d8ee1431311142a983ced06ddf6c496d3598f74805b7676b65c95",
+        "common_initial_sha256": "a1357856f35839ec19a8d143fba80dfd30d0f0fa6cb612214886118666a7ee66"
+      },
+      "cfc_constant": {
+        "parameters": 67654,
+        "initial_sha256": "cfbad22fdb6d8ee1431311142a983ced06ddf6c496d3598f74805b7676b65c95",
+        "common_initial_sha256": "a1357856f35839ec19a8d143fba80dfd30d0f0fa6cb612214886118666a7ee66"
+      }
+    },
+    "3/zscore": {
+      "gru64": {
+        "parameters": 43078,
+        "initial_sha256": "59ab74f05fec496e3b9abf6c39b8ac9762b355a1f262564a9808c7dafbc3df67",
+        "common_initial_sha256": "a1357856f35839ec19a8d143fba80dfd30d0f0fa6cb612214886118666a7ee66"
+      },
+      "gru98": {
+        "parameters": 67422,
+        "initial_sha256": "22e36832216233509e6c4481370ba7ead9adc37aed357f46d67feb84d07d8279",
+        "common_initial_sha256": "a1357856f35839ec19a8d143fba80dfd30d0f0fa6cb612214886118666a7ee66"
+      },
+      "cfc_real": {
+        "parameters": 67654,
+        "initial_sha256": "cfbad22fdb6d8ee1431311142a983ced06ddf6c496d3598f74805b7676b65c95",
+        "common_initial_sha256": "a1357856f35839ec19a8d143fba80dfd30d0f0fa6cb612214886118666a7ee66"
+      },
+      "cfc_constant": {
+        "parameters": 67654,
+        "initial_sha256": "cfbad22fdb6d8ee1431311142a983ced06ddf6c496d3598f74805b7676b65c95",
+        "common_initial_sha256": "a1357856f35839ec19a8d143fba80dfd30d0f0fa6cb612214886118666a7ee66"
+      }
+    },
+    "3/differences": {
+      "gru64": {
+        "parameters": 43078,
+        "initial_sha256": "59ab74f05fec496e3b9abf6c39b8ac9762b355a1f262564a9808c7dafbc3df67",
+        "common_initial_sha256": "a1357856f35839ec19a8d143fba80dfd30d0f0fa6cb612214886118666a7ee66"
+      },
+      "gru98": {
+        "parameters": 67422,
+        "initial_sha256": "22e36832216233509e6c4481370ba7ead9adc37aed357f46d67feb84d07d8279",
+        "common_initial_sha256": "a1357856f35839ec19a8d143fba80dfd30d0f0fa6cb612214886118666a7ee66"
+      },
+      "cfc_real": {
+        "parameters": 67654,
+        "initial_sha256": "cfbad22fdb6d8ee1431311142a983ced06ddf6c496d3598f74805b7676b65c95",
+        "common_initial_sha256": "a1357856f35839ec19a8d143fba80dfd30d0f0fa6cb612214886118666a7ee66"
+      },
+      "cfc_constant": {
+        "parameters": 67654,
+        "initial_sha256": "cfbad22fdb6d8ee1431311142a983ced06ddf6c496d3598f74805b7676b65c95",
+        "common_initial_sha256": "a1357856f35839ec19a8d143fba80dfd30d0f0fa6cb612214886118666a7ee66"
+      }
+    }
+  },
+  "epoch1_train_order_sha256": {
+    "1": "007bedbbbe48b33d4df9a737f75b687334d0835fbe9048fde156ac4981d1a5f9",
+    "2": "27c2010bf7604c9f3d4ec85ec2a9189bfbf5c631e16835dc6c7a472f0fa1b56c",
+    "3": "2944f46f2a82b0904d1a623132c1d3633ddd9d24a05069412d427355c0d787ff"
+  },
+  "same_data_labels_timestamps": true,
+  "paired_within_seed": true,
+  "different_initializations_and_orders_across_seeds": true,
+  "test_evaluated": false
+}

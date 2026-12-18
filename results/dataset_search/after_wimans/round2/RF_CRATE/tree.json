@@ -1,0 +1,946 @@
+{
+  "sha": "a7fdcbeab45819bff941c184280f44efc0674d98",
+  "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/trees/a7fdcbeab45819bff941c184280f44efc0674d98",
+  "tree": [
+    {
+      "path": "Configurations",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ecdf7b62487d9b633dccfa387b06c9233e695d84",
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/trees/ecdf7b62487d9b633dccfa387b06c9233e695d84"
+    },
+    {
+      "path": "Configurations/HuPR",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d6ecef280403134f0d2b7542b3ae5b6448408835",
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/trees/d6ecef280403134f0d2b7542b3ae5b6448408835"
+    },
+    {
+      "path": "Configurations/HuPR/HuPR_CRATEsmall.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "69c16701bc828f5516626db88ba5337a8dbe0c18",
+      "size": 3600,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/69c16701bc828f5516626db88ba5337a8dbe0c18"
+    },
+    {
+      "path": "Configurations/HuPR/HuPR_Units.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14fc174056e5143d30e305388c27a9757eedb08f",
+      "size": 2847,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/14fc174056e5143d30e305388c27a9757eedb08f"
+    },
+    {
+      "path": "Configurations/HuPR/HuPR_densenet121.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "784a9a5d8c079c342989bcf8c0291f15d3fb025c",
+      "size": 2933,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/784a9a5d8c079c342989bcf8c0291f15d3fb025c"
+    },
+    {
+      "path": "Configurations/HuPR/HuPR_resnet18.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "77f3dff4c14538e2eb3fca8bad2bcad380c2b4a9",
+      "size": 2924,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/77f3dff4c14538e2eb3fca8bad2bcad380c2b4a9"
+    },
+    {
+      "path": "Configurations/HuPR/HuPR_rfcrate_small.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8eb3e35f70cff5402187e2385b39236edceb47b7",
+      "size": 3464,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/8eb3e35f70cff5402187e2385b39236edceb47b7"
+    },
+    {
+      "path": "Configurations/HuPR/HuPR_rfnet.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae61244e5ba627ee0e2dc83305f5ce5f012444dd",
+      "size": 2838,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/ae61244e5ba627ee0e2dc83305f5ce5f012444dd"
+    },
+    {
+      "path": "Configurations/HuPR/HuPR_slnet.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f91f31b13d0c1fad05146fedaf1d93bc0234c6b",
+      "size": 3031,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/6f91f31b13d0c1fad05146fedaf1d93bc0234c6b"
+    },
+    {
+      "path": "Configurations/HuPR/HuPR_stfnet.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81b4d4dfa707be2514780bbb6b2f6ab20da0d8ae",
+      "size": 3196,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/81b4d4dfa707be2514780bbb6b2f6ab20da0d8ae"
+    },
+    {
+      "path": "Configurations/HuPR/HuPR_swin_V2_t.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0af7586370fc4218fd068c7ec153ef196bad3772",
+      "size": 2929,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/0af7586370fc4218fd068c7ec153ef196bad3772"
+    },
+    {
+      "path": "Configurations/HuPR/HuPR_swin_t.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c918a731dd5f097f077aff547f10948f76fee085",
+      "size": 2925,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/c918a731dd5f097f077aff547f10948f76fee085"
+    },
+    {
+      "path": "Configurations/HuPR/HuPR_widar3.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56c44cea800620e2542a0811f0a1d156fa64443d",
+      "size": 3291,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/56c44cea800620e2542a0811f0a1d156fa64443d"
+    },
+    {
+      "path": "Configurations/OctonetMini",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "79f71d9adf83e4f9e9b7cf21b11e04dbae2d48bb",
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/trees/79f71d9adf83e4f9e9b7cf21b11e04dbae2d48bb"
+    },
+    {
+      "path": "Configurations/OctonetMini/OctonetMini_CRATEsmall.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2ec16b399b1ee2e96e84b9e2256432aff9d20d82",
+      "size": 2414,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/2ec16b399b1ee2e96e84b9e2256432aff9d20d82"
+    },
+    {
+      "path": "Configurations/OctonetMini/OctonetMini_Units.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e3778d44b911c8eda59ba567bdf21446aa87c94d",
+      "size": 2131,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/e3778d44b911c8eda59ba567bdf21446aa87c94d"
+    },
+    {
+      "path": "Configurations/OctonetMini/OctonetMini_densenet121.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd9120ed19a38c48ab29d44f450a67f819d840d9",
+      "size": 2177,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/fd9120ed19a38c48ab29d44f450a67f819d840d9"
+    },
+    {
+      "path": "Configurations/OctonetMini/OctonetMini_rfcrate_small.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d94acb56ed2041d77a9978bf155736e8a27fa6a",
+      "size": 3107,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/4d94acb56ed2041d77a9978bf155736e8a27fa6a"
+    },
+    {
+      "path": "Configurations/OctonetMini/OctonetMini_rfnet.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8769ea455d24f7f5e49da4a74b64ba96fa1052d7",
+      "size": 2122,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/8769ea455d24f7f5e49da4a74b64ba96fa1052d7"
+    },
+    {
+      "path": "Configurations/OctonetMini/OctonetMini_slnet.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8159d7d0e6ca1ced7092924bea57552bbec1330",
+      "size": 2378,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/d8159d7d0e6ca1ced7092924bea57552bbec1330"
+    },
+    {
+      "path": "Configurations/OctonetMini/OctonetMini_stfnet.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "10837b5aa456dd230286c85df9c8e78574a0a31f",
+      "size": 2421,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/10837b5aa456dd230286c85df9c8e78574a0a31f"
+    },
+    {
+      "path": "Configurations/OctonetMini/OctonetMini_swin_V2_t.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ab5584a491c4753fe55e8e4e16d678129342d89",
+      "size": 2336,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/3ab5584a491c4753fe55e8e4e16d678129342d89"
+    },
+    {
+      "path": "Configurations/OctonetMini/OctonetMini_swin_t.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "917eb000b6f6e98984b61052702b768466b28397",
+      "size": 2124,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/917eb000b6f6e98984b61052702b768466b28397"
+    },
+    {
+      "path": "Configurations/OctonetMini/OctonetMini_widar3.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c42951ce436f4dd25aeea5929949d06628afb41e",
+      "size": 2392,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/c42951ce436f4dd25aeea5929949d06628afb41e"
+    },
+    {
+      "path": "Configurations/OperaNet",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "26ea71c4b0b0749ad325dbe1375d9b80e7474ba5",
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/trees/26ea71c4b0b0749ad325dbe1375d9b80e7474ba5"
+    },
+    {
+      "path": "Configurations/OperaNet/UWB1",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4bc0c08f6609c6545ed8b6696aac8a1cf93b1385",
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/trees/4bc0c08f6609c6545ed8b6696aac8a1cf93b1385"
+    },
+    {
+      "path": "Configurations/OperaNet/UWB1/OPERAnet_UWB1_CRATEsmall.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "87483be7f7931fc5be4a07475ea95a13a8a4459f",
+      "size": 2537,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/87483be7f7931fc5be4a07475ea95a13a8a4459f"
+    },
+    {
+      "path": "Configurations/OperaNet/UWB1/OPERAnet_UWB1_Units.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "92542be3f9c75dc1c5ec3ebd64a8d16c793ef7b0",
+      "size": 2316,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/92542be3f9c75dc1c5ec3ebd64a8d16c793ef7b0"
+    },
+    {
+      "path": "Configurations/OperaNet/UWB1/OPERAnet_UWB1_densenet121.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a29fac869c3eea6bb0db4d40d2fc0c7d5824cdaa",
+      "size": 2603,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/a29fac869c3eea6bb0db4d40d2fc0c7d5824cdaa"
+    },
+    {
+      "path": "Configurations/OperaNet/UWB1/OPERAnet_UWB1_resnet18.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ff2914f0fb703353173c68e7f8d764b73438fe22",
+      "size": 2595,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/ff2914f0fb703353173c68e7f8d764b73438fe22"
+    },
+    {
+      "path": "Configurations/OperaNet/UWB1/OPERAnet_UWB1_rfcrate_small.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "66ad763d42d62738efb05bd3d34cdebf2250c848",
+      "size": 3435,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/66ad763d42d62738efb05bd3d34cdebf2250c848"
+    },
+    {
+      "path": "Configurations/OperaNet/UWB1/OPERAnet_UWB1_rfnet.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1dd1267cb9bac26a84fabf1232980fb8fc83d30a",
+      "size": 2307,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/1dd1267cb9bac26a84fabf1232980fb8fc83d30a"
+    },
+    {
+      "path": "Configurations/OperaNet/UWB1/OPERAnet_UWB1_stfnet.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "263d253f7d7f1df894401d421d36780c6f867c56",
+      "size": 2400,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/263d253f7d7f1df894401d421d36780c6f867c56"
+    },
+    {
+      "path": "Configurations/OperaNet/UWB1/OPERAnet_UWB1_swin_V2_t.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2a66d7b1497999354cf072d0fdc4bbd54a5832f8",
+      "size": 2597,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/2a66d7b1497999354cf072d0fdc4bbd54a5832f8"
+    },
+    {
+      "path": "Configurations/OperaNet/UWB1/OPERAnet_UWB1_swin_t.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46fcb51491c61209badd757afd6a66bf3d09644b",
+      "size": 2401,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/46fcb51491c61209badd757afd6a66bf3d09644b"
+    },
+    {
+      "path": "Configurations/OperaNet/UWB2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a4a5ea521dd4c8d7c0a650ce28077bd18b76070e",
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/trees/a4a5ea521dd4c8d7c0a650ce28077bd18b76070e"
+    },
+    {
+      "path": "Configurations/OperaNet/UWB2/OPERAnet_UWB2_CRATEsmall.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "deb1fa2b90e582e2a1523a0c9f129bbc04bd38a7",
+      "size": 2713,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/deb1fa2b90e582e2a1523a0c9f129bbc04bd38a7"
+    },
+    {
+      "path": "Configurations/OperaNet/UWB2/OPERAnet_UWB2_Units.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bc2fa7fa651abaadc2d50566f89c49a8df8dae2b",
+      "size": 2297,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/bc2fa7fa651abaadc2d50566f89c49a8df8dae2b"
+    },
+    {
+      "path": "Configurations/OperaNet/UWB2/OPERAnet_UWB2_densenet121.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3169b516360e162362d351d88a21fe3647e324de",
+      "size": 2585,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/3169b516360e162362d351d88a21fe3647e324de"
+    },
+    {
+      "path": "Configurations/OperaNet/UWB2/OPERAnet_UWB2_resnet18.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1f8c3542d2422ffa9202e3a7666f9778e4f9a1f",
+      "size": 2577,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/e1f8c3542d2422ffa9202e3a7666f9778e4f9a1f"
+    },
+    {
+      "path": "Configurations/OperaNet/UWB2/OPERAnet_UWB2_rfcrate_small.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9498044ab31ffa2d15a074e20ae41420ced3c4e6",
+      "size": 3624,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/9498044ab31ffa2d15a074e20ae41420ced3c4e6"
+    },
+    {
+      "path": "Configurations/OperaNet/UWB2/OPERAnet_UWB2_stfnet.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5aeb3f6f869a32353497fc4f64b05140c2275c3",
+      "size": 2400,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/b5aeb3f6f869a32353497fc4f64b05140c2275c3"
+    },
+    {
+      "path": "Configurations/OperaNet/UWB2/OPERAnet_UWB2_swin_V2_t.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dda9f19453440da218127ad6cbc6faa466c1c55b",
+      "size": 2574,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/dda9f19453440da218127ad6cbc6faa466c1c55b"
+    },
+    {
+      "path": "Configurations/OperaNet/UWB2/OPERAnet_UWB2_swin_t.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95053cbc866823ffbb84043f8bfb90145e2c17e3",
+      "size": 2570,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/95053cbc866823ffbb84043f8bfb90145e2c17e3"
+    },
+    {
+      "path": "Configurations/RPI",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d3b27ea15a4778ef3e18441fa91c1875e571e234",
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/trees/d3b27ea15a4778ef3e18441fa91c1875e571e234"
+    },
+    {
+      "path": "Configurations/RPI/RPI_CRATEsmall.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "90b5a4b1ccd4954a9c30a92848d9cc59496f41a5",
+      "size": 2397,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/90b5a4b1ccd4954a9c30a92848d9cc59496f41a5"
+    },
+    {
+      "path": "Configurations/RPI/RPI_Units.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2b77173ff53d7e17db87ea361f1b07ecf611114e",
+      "size": 2174,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/2b77173ff53d7e17db87ea361f1b07ecf611114e"
+    },
+    {
+      "path": "Configurations/RPI/RPI_densenet121.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b780d245bfe60fafce058794b7e3e8f39ec3a3b2",
+      "size": 2087,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/b780d245bfe60fafce058794b7e3e8f39ec3a3b2"
+    },
+    {
+      "path": "Configurations/RPI/RPI_resnet18.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5ed0e2a40627ff24a1be1fe1e16d42ed0719c58",
+      "size": 2197,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/c5ed0e2a40627ff24a1be1fe1e16d42ed0719c58"
+    },
+    {
+      "path": "Configurations/RPI/RPI_rfcrate_small.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4f206eb2faa2afabcbe3c05c9ff73a634f343f2b",
+      "size": 2881,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/4f206eb2faa2afabcbe3c05c9ff73a634f343f2b"
+    },
+    {
+      "path": "Configurations/RPI/RPI_rfnet.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6bac4a9cb773f7dd7e5ec4419f649671af22556c",
+      "size": 2165,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/6bac4a9cb773f7dd7e5ec4419f649671af22556c"
+    },
+    {
+      "path": "Configurations/RPI/RPI_stfnet.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e52b862613bf9830b58baeaf4d5ab4ca717b332",
+      "size": 2465,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/0e52b862613bf9830b58baeaf4d5ab4ca717b332"
+    },
+    {
+      "path": "Configurations/RPI/RPI_swin_V2_t.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "982d3729fccd2b6960b3bccd5bfe23711416b380",
+      "size": 2314,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/982d3729fccd2b6960b3bccd5bfe23711416b380"
+    },
+    {
+      "path": "Configurations/RPI/RPI_swin_t.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49ec81c100b5bf063a101aa3b903b1c4aae99523",
+      "size": 2102,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/49ec81c100b5bf063a101aa3b903b1c4aae99523"
+    },
+    {
+      "path": "Configurations/widar3G16",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "273432824003787b8c3263da5fd610ce44e075e5",
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/trees/273432824003787b8c3263da5fd610ce44e075e5"
+    },
+    {
+      "path": "Configurations/widar3G16/widar3G16_CRATEsmall.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b79a8b7ed26c30983fec26cbb9fdb7978a8d130e",
+      "size": 2367,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/b79a8b7ed26c30983fec26cbb9fdb7978a8d130e"
+    },
+    {
+      "path": "Configurations/widar3G16/widar3G16_Units.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "45fcb1ee8322cf788659bb24698eeb5687d34883",
+      "size": 1858,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/45fcb1ee8322cf788659bb24698eeb5687d34883"
+    },
+    {
+      "path": "Configurations/widar3G16/widar3G16_densenet121.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6d02b9b9b545d0f0dd26615f7e7474a8a321440",
+      "size": 2023,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/a6d02b9b9b545d0f0dd26615f7e7474a8a321440"
+    },
+    {
+      "path": "Configurations/widar3G16/widar3G16_resnet18.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46b1e8b38d79e91a359a0669b2c748d9475f23ce",
+      "size": 2001,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/46b1e8b38d79e91a359a0669b2c748d9475f23ce"
+    },
+    {
+      "path": "Configurations/widar3G16/widar3G16_rfcrate_small.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7d85aa5276c7b4132465c15bc73f65987d3157b5",
+      "size": 2840,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/7d85aa5276c7b4132465c15bc73f65987d3157b5"
+    },
+    {
+      "path": "Configurations/widar3G16/widar3G16_rfnet.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "578aabe4ae532b63ca8f0f7ae4f3ce8e8d9da108",
+      "size": 1862,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/578aabe4ae532b63ca8f0f7ae4f3ce8e8d9da108"
+    },
+    {
+      "path": "Configurations/widar3G16/widar3G16_slnet.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "63cb908556430bf683b9e884a766d1533b933d67",
+      "size": 2293,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/63cb908556430bf683b9e884a766d1533b933d67"
+    },
+    {
+      "path": "Configurations/widar3G16/widar3G16_stfnet.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "360fd428563ec52cf00e7dd1e399fadc311915c7",
+      "size": 2334,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/360fd428563ec52cf00e7dd1e399fadc311915c7"
+    },
+    {
+      "path": "Configurations/widar3G16/widar3G16_swin_V2_t.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cd7462235ba6b48727bab5e3dc0264d25c78179f",
+      "size": 2188,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/cd7462235ba6b48727bab5e3dc0264d25c78179f"
+    },
+    {
+      "path": "Configurations/widar3G16/widar3G16_swin_t.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "74c459901b69fd772df7e8225072a0bd43c54ecb",
+      "size": 2186,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/74c459901b69fd772df7e8225072a0bd43c54ecb"
+    },
+    {
+      "path": "Configurations/widar3G16/widar3G16_widar3.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6d1ca99fa826c1b9c1e5e69b22aba84ff691c9d",
+      "size": 2295,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/f6d1ca99fa826c1b9c1e5e69b22aba84ff691c9d"
+    },
+    {
+      "path": "Configurations/widar3G6",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "13701fea7c556170fd9365a991c2331e5bf53053",
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/trees/13701fea7c556170fd9365a991c2331e5bf53053"
+    },
+    {
+      "path": "Configurations/widar3G6/widar3G6_CRATEsmall.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "288017ad9cca11590ebeea3c32bcb7cb2bfd4ecf",
+      "size": 3274,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/288017ad9cca11590ebeea3c32bcb7cb2bfd4ecf"
+    },
+    {
+      "path": "Configurations/widar3G6/widar3G6_Units.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "beff888822ca4537544fdc2155aa38deda795ef0",
+      "size": 2769,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/beff888822ca4537544fdc2155aa38deda795ef0"
+    },
+    {
+      "path": "Configurations/widar3G6/widar3G6_densenet121.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "968d40fdea6fcce67e2885a7c13d419ecf787bff",
+      "size": 2817,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/968d40fdea6fcce67e2885a7c13d419ecf787bff"
+    },
+    {
+      "path": "Configurations/widar3G6/widar3G6_resnet18.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56f461ccdd3ecd66341c5da9e5a7437bbc8be807",
+      "size": 2794,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/56f461ccdd3ecd66341c5da9e5a7437bbc8be807"
+    },
+    {
+      "path": "Configurations/widar3G6/widar3G6_rfcrate_small.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3b42781371103abb14169382b92aa36144d48135",
+      "size": 3749,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/3b42781371103abb14169382b92aa36144d48135"
+    },
+    {
+      "path": "Configurations/widar3G6/widar3G6_rfnet.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd0137af0a8c8bcf0ed428fb685d2c91cf7b208a",
+      "size": 2776,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/fd0137af0a8c8bcf0ed428fb685d2c91cf7b208a"
+    },
+    {
+      "path": "Configurations/widar3G6/widar3G6_slnet.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "523fd3cec2d0c95b0912f575f0c308e6a16f3008",
+      "size": 3203,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/523fd3cec2d0c95b0912f575f0c308e6a16f3008"
+    },
+    {
+      "path": "Configurations/widar3G6/widar3G6_stfnet.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8f2323bce05bbf0e92d37c7a44903844e5ad7c9",
+      "size": 3247,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/c8f2323bce05bbf0e92d37c7a44903844e5ad7c9"
+    },
+    {
+      "path": "Configurations/widar3G6/widar3G6_swin_V2_t.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "11183f34833d75b6ebc9c925f4d48ae8846d03c3",
+      "size": 2965,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/11183f34833d75b6ebc9c925f4d48ae8846d03c3"
+    },
+    {
+      "path": "Configurations/widar3G6/widar3G6_swin_t.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ae5de5e0542e2ebdfdb21bffd5284f4be8cc4dd",
+      "size": 2953,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/9ae5de5e0542e2ebdfdb21bffd5284f4be8cc4dd"
+    },
+    {
+      "path": "Configurations/widar3G6/widar3G6_widar3.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c9f6e42ed8566292bbc90f145319185dd892592",
+      "size": 3878,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/9c9f6e42ed8566292bbc90f145319185dd892592"
+    },
+    {
+      "path": "Configurations/widargait",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "eb59520fe925d1b84d7f43be077a8820aa068a1c",
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/trees/eb59520fe925d1b84d7f43be077a8820aa068a1c"
+    },
+    {
+      "path": "Configurations/widargait/widarGait_CRATEsmall.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0fd0dcb7cb3f6800c8b792cb01973978f379737d",
+      "size": 2658,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/0fd0dcb7cb3f6800c8b792cb01973978f379737d"
+    },
+    {
+      "path": "Configurations/widargait/widarGait_Units.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a45aa0e11b60731d9c197b35ba96720217b08e5",
+      "size": 2344,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/3a45aa0e11b60731d9c197b35ba96720217b08e5"
+    },
+    {
+      "path": "Configurations/widargait/widarGait_densenet121.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "86cce3b87754f5193c6d030d141e22f603e5bf9a",
+      "size": 2466,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/86cce3b87754f5193c6d030d141e22f603e5bf9a"
+    },
+    {
+      "path": "Configurations/widargait/widarGait_resnet18.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efc2d8e1e87eed4c45d1f2e3511db56bc2b03bf5",
+      "size": 2443,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/efc2d8e1e87eed4c45d1f2e3511db56bc2b03bf5"
+    },
+    {
+      "path": "Configurations/widargait/widarGait_rfcrate_small.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "70b52b872242d7c0d2a07d6ff2662ec2e587ae0f",
+      "size": 3317,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/70b52b872242d7c0d2a07d6ff2662ec2e587ae0f"
+    },
+    {
+      "path": "Configurations/widargait/widarGait_rfnet.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "065f3433dd0346d31398eccfec191bdfcdb6ea8a",
+      "size": 2336,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/065f3433dd0346d31398eccfec191bdfcdb6ea8a"
+    },
+    {
+      "path": "Configurations/widargait/widarGait_slnet.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "73515b8de2efd5ac0b60c213fcf3e2498e4549e2",
+      "size": 2591,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/73515b8de2efd5ac0b60c213fcf3e2498e4549e2"
+    },
+    {
+      "path": "Configurations/widargait/widarGait_stfnet.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d8013beeaebd52cab3ca258b154a005a156b48fb",
+      "size": 2635,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/d8013beeaebd52cab3ca258b154a005a156b48fb"
+    },
+    {
+      "path": "Configurations/widargait/widarGait_swin_V2_t.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "46056d4a689d714761f39bfa5306a73341b1b07b",
+      "size": 2888,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/46056d4a689d714761f39bfa5306a73341b1b07b"
+    },
+    {
+      "path": "Configurations/widargait/widarGait_swin_t.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b595522e25691396ab83122000c3049872ddc84",
+      "size": 2673,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/5b595522e25691396ab83122000c3049872ddc84"
+    },
+    {
+      "path": "Configurations/widargait/widarGait_widar3.yaml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d13b7c6fa843dffdb645ebf1c7c4c6efb13c2188",
+      "size": 2620,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/d13b7c6fa843dffdb645ebf1c7c4c6efb13c2188"
+    },
+    {
+      "path": "Datasets",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1e30ca206313b24751bbb344f4a3510fbd037730",
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/trees/1e30ca206313b24751bbb344f4a3510fbd037730"
+    },
+    {
+      "path": "Datasets/HuPR.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6dcc406e392533966afd3f37a07acb47a0a3c0ed",
+      "size": 10436,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/6dcc406e392533966afd3f37a07acb47a0a3c0ed"
+    },
+    {
+      "path": "Datasets/OPERAnet_uwb.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "06bcff12cdefb45c2d3b31ad8db2ca557918f1d2",
+      "size": 7288,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/06bcff12cdefb45c2d3b31ad8db2ca557918f1d2"
+    },
+    {
+      "path": "Datasets/OctoNetMini.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4c99ac4f9f6ecdf9991ef213e82011c58a94e38a",
+      "size": 22530,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/4c99ac4f9f6ecdf9991ef213e82011c58a94e38a"
+    },
+    {
+      "path": "Datasets/RPI.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c637959265d23fa3f23ae634aae6045dd9a4f629",
+      "size": 11295,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/c637959265d23fa3f23ae634aae6045dd9a4f629"
+    },
+    {
+      "path": "Datasets/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f66ed07fd666ecba10da23634071e1af0d2be57f",
+      "size": 603,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/f66ed07fd666ecba10da23634071e1af0d2be57f"
+    },
+    {
+      "path": "Datasets/utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f3d2e0b58e43178b573728e624f0122f0454cca1",
+      "size": 11507,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/f3d2e0b58e43178b573728e624f0122f0454cca1"
+    },
+    {
+      "path": "Datasets/widar3.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5dafc46d615500b839aad30f9c82e167656ef438",
+      "size": 58006,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/5dafc46d615500b839aad30f9c82e167656ef438"
+    },
+    {
+      "path": "Datasets/widar_gait.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81f406967ed85c063efb9fe8a81fa663ed3c86de",
+      "size": 35883,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/81f406967ed85c063efb9fe8a81fa663ed3c86de"
+    },
+    {
+      "path": "Models",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5178c88cd0c4c0341086dc45720b5e60e3fbf1f0",
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/trees/5178c88cd0c4c0341086dc45720b5e60e3fbf1f0"
+    },
+    {
+      "path": "Models/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "01d0efddac124d9d7c0408b41a64d7adb2cd50c3",
+      "size": 6731,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/01d0efddac124d9d7c0408b41a64d7adb2cd50c3"
+    },
+    {
+      "path": "Models/crate.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6c4542e4e08c805bb2b43f08daa6ba77ba9837f",
+      "size": 7917,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/d6c4542e4e08c805bb2b43f08daa6ba77ba9837f"
+    },
+    {
+      "path": "Models/rf_crate.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fbf109f743d992d3f3a167edb617a9760cf6b67b",
+      "size": 42248,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/fbf109f743d992d3f3a167edb617a9760cf6b67b"
+    },
+    {
+      "path": "Models/rf_crate_recon.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7101b5d1a2203b38266c8f89e6dde5522c816b0a",
+      "size": 15407,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/7101b5d1a2203b38266c8f89e6dde5522c816b0a"
+    },
+    {
+      "path": "Models/rfnet.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89ed4d0bbde412c63d6a5f5705dcfbd802de894c",
+      "size": 9640,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/89ed4d0bbde412c63d6a5f5705dcfbd802de894c"
+    },
+    {
+      "path": "Models/slnet.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9568bb5920e1e36e9ad7dfe59add484dd53cc24e",
+      "size": 12021,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/9568bb5920e1e36e9ad7dfe59add484dd53cc24e"
+    },
+    {
+      "path": "Models/stfnet.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8310e5fac1caafc0dc0fde1fea493be13725af9c",
+      "size": 19037,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/8310e5fac1caafc0dc0fde1fea493be13725af9c"
+    },
+    {
+      "path": "Models/swin_transformer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d41f4c2fddd4f28774f73558c561a1d862410f2b",
+      "size": 30124,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/d41f4c2fddd4f28774f73558c561a1d862410f2b"
+    },
+    {
+      "path": "Models/widar3.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fde6e5cbee6e26f0996cddbebfeab80e946018e5",
+      "size": 2437,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/fde6e5cbee6e26f0996cddbebfeab80e946018e5"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4853f12144ce01acd117cb6f070697b0baa1d01a",
+      "size": 16177,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/4853f12144ce01acd117cb6f070697b0baa1d01a"
+    },
+    {
+      "path": "figures",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3f0e8c72d74dbd014f71533bb4bd38b4136824c6",
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/trees/3f0e8c72d74dbd014f71533bb4bd38b4136824c6"
+    },
+    {
+      "path": "figures/DWHS.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d0283cc675163ae5f880ca0d57f6a16fb70cafd",
+      "size": 305768,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/9d0283cc675163ae5f880ca0d57f6a16fb70cafd"
+    },
+    {
+      "path": "figures/RF_CRATE_overview3.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dab6886cff86ef6687cdf31fadb5338916386546",
+      "size": 387668,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/dab6886cff86ef6687cdf31fadb5338916386546"
+    },
+    {
+      "path": "figures/RF_CRATE_overview3.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eaf5399012335f1f738530181da7cec4165af665",
+      "size": 826132,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/eaf5399012335f1f738530181da7cec4165af665"
+    },
+    {
+      "path": "figures/black_box_vs_white_box.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea6774e438bc44fb9c274bf6b50375b7302d8b40",
+      "size": 1048055,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/ea6774e438bc44fb9c274bf6b50375b7302d8b40"
+    },
+    {
+      "path": "figures/overall_results_table.jpg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f495b9fb42f1dd7765d147959671a6b9e720ce10",
+      "size": 205574,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/f495b9fb42f1dd7765d147959671a6b9e720ce10"
+    },
+    {
+      "path": "func_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be66612b0c34830b3d401095bce06da55515fc5c",
+      "size": 38146,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/be66612b0c34830b3d401095bce06da55515fc5c"
+    },
+    {
+      "path": "main.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f93241034188493c487cafb4dc33ba5a9e2fa38",
+      "size": 19532,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/1f93241034188493c487cafb4dc33ba5a9e2fa38"
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec92ff6352464fa8bb5c26252a94a19604e3492a",
+      "size": 223,
+      "url": "https://api.github.com/repos/rfcrate/RF_CRATE/git/blobs/ec92ff6352464fa8bb5c26252a94a19604e3492a"
+    }
+  ],
+  "truncated": false
+}

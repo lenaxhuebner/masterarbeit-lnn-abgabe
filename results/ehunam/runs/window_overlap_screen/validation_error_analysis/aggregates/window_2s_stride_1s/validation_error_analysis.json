@@ -1,0 +1,83 @@
+{
+  "title": "window_2s_stride_1s \u2013 aggregierte innere Validierung",
+  "group": "window_2s_stride_1s",
+  "runs": [
+    "lstm_seed1_20260929_202109",
+    "lstm_seed1_20260929_204912",
+    "lstm_seed1_20260929_215108"
+  ],
+  "checkpoint_kind": "best_f1",
+  "split": "validation",
+  "outer_test_evaluated": false,
+  "validation_loss": 1.3128055291400422,
+  "class_names": [
+    "W",
+    "S",
+    "J",
+    "T",
+    "G",
+    "F"
+  ],
+  "accuracy": 0.570640694672612,
+  "macro_precision": 0.5652038103503881,
+  "macro_recall": 0.5648841720496914,
+  "macro_f1": 0.564062471573262,
+  "weighted_f1": 0.5700776526380887,
+  "samples": 8522,
+  "per_class": [
+    {
+      "class_index": 0,
+      "activity": "W",
+      "precision": 0.3355219960604071,
+      "recall": 0.385369532428356,
+      "f1": 0.35872235872235875,
+      "support": 1326,
+      "predicted_count": 1523
+    },
+    {
+      "class_index": 1,
+      "activity": "S",
+      "precision": 0.697503671071953,
+      "recall": 0.6766381766381766,
+      "f1": 0.6869125090383226,
+      "support": 1404,
+      "predicted_count": 1362
+    },
+    {
+      "class_index": 2,
+      "activity": "J",
+      "precision": 0.4634146341463415,
+      "recall": 0.4194260485651214,
+      "f1": 0.440324449594438,
+      "support": 1359,
+      "predicted_count": 1230
+    },
+    {
+      "class_index": 3,
+      "activity": "T",
+      "precision": 0.7230169050715215,
+      "recall": 0.7931526390870185,
+      "f1": 0.7564625850340134,
+      "support": 1402,
+      "predicted_count": 1538
+    },
+    {
+      "class_index": 4,
+      "activity": "G",
+      "precision": 0.6960297766749379,
+      "recall": 0.6866585067319462,
+      "f1": 0.6913123844731978,
+      "support": 1634,
+      "predicted_count": 1612
+    },
+    {
+      "class_index": 5,
+      "activity": "F",
+      "precision": 0.47573587907716786,
+      "recall": 0.4280601288475304,
+      "f1": 0.4506405425772419,
+      "support": 1397,
+      "predicted_count": 1257
+    }
+  ]
+}

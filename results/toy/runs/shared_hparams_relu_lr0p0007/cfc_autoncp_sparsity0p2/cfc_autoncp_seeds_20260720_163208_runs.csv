@@ -1,0 +1,4 @@
+run_id,seed,num_layers,activation,best_epoch,best_val_accuracy,best_val_f1_macro,best_val_loss,test_accuracy,test_f1_macro,test_loss,checkpoint_path
+cfc_autoncp_seed1_20260720_163208,1,1,autoncp_wiring,19,0.9222222222222223,0.9331045003813884,0.7242896874745687,1.0,1.0,0.6809761047363281,results\runs\shared_hparams_relu_lr0p0007\cfc_autoncp_sparsity0p2\cfc_autoncp_seed1_20260720_163208_best_model.pt
+cfc_autoncp_seed2_20260720_163312,2,1,autoncp_wiring,16,1.0,1.0,0.7936168842845492,0.9888888888888889,0.9901234567901235,0.7275282250510322,results\runs\shared_hparams_relu_lr0p0007\cfc_autoncp_sparsity0p2\cfc_autoncp_seed2_20260720_163312_best_model.pt
+cfc_autoncp_seed3_20260720_163415,3,1,autoncp_wiring,10,1.0,1.0,0.8442802177535162,0.9888888888888889,0.9892023685127134,0.8699067897266812,results\runs\shared_hparams_relu_lr0p0007\cfc_autoncp_sparsity0p2\cfc_autoncp_seed3_20260720_163415_best_model.pt

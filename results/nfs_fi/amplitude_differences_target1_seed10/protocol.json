@@ -1,0 +1,45 @@
+{
+  "target": 1,
+  "seed": 10,
+  "cases": [
+    [
+      "gru_no_time",
+      "gru",
+      "amplitude_difference"
+    ],
+    [
+      "gru_with_time",
+      "gru",
+      "amplitude_difference_dt"
+    ],
+    [
+      "cfc_real",
+      "cfc",
+      "amplitude_difference"
+    ]
+  ],
+  "pt_epochs": 50,
+  "ft_epochs": 200,
+  "features": "117 adjacent amplitude differences, first valid vector zero, plus matched118th channel",
+  "time_channel": "GRU without time and CfC: zero; GRU with time: native delta seconds",
+  "cfc_direct_time": "Native original deltas in seconds, first0, padding0",
+  "unchanged": "Activity labels, original sample IDs, packet counts, timestamp values, fixed split",
+  "input_exclusions": "No RSSI, phase, or16-time-embedding; no zscore, no division by delta, no loss augmentation",
+  "initialization": "Same seed and input dimension for every variant; shared nonrecurrent initial hash checked",
+  "selection": "Minimum respective validation loss; test once after FT checkpoint selection",
+  "pt_gru": {
+    "lr": 0.001,
+    "weight_decay": 0.01
+  },
+  "pt_cfc": {
+    "lr": 0.0001,
+    "weight_decay": 0.001
+  },
+  "ft": {
+    "mlp_lr": 0.003,
+    "temporal_lr": 0.0009,
+    "weight_decay": 0.001,
+    "replay_per_class": 60
+  },
+  "limitations": "One target/seed, known exploratory test, official domain scaling retained; GRU/CfC differ in recurrent architecture and PT hyperparameters"
+}

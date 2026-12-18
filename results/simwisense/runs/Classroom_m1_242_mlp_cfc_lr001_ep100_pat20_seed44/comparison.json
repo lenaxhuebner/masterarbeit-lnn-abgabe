@@ -1,0 +1,11 @@
+{
+  "model_name": "cfc",
+  "cnn_test_accuracy": 0.9775770902633667,
+  "model_test_accuracy": 0.7880478896103896,
+  "accuracy_difference_percentage_points": -18.952920065297707,
+  "cnn_macro_f1": 0.9724928561746493,
+  "model_macro_f1": 0.7782935457114327,
+  "exact_same_test_rows_verified": true,
+  "exact_same_source_file_hashes_verified": true,
+  "limitation": "One seed, one target person/monitor/room. Own model replaces original CNN; frameworks differ."
+}

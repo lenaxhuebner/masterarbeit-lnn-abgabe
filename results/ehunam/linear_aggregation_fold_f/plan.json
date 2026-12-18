@@ -1,0 +1,57 @@
+{
+  "test_subject": "f",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "jobs": [
+    {
+      "name": "attention_seed1",
+      "aggregation": "attention",
+      "seed": 1,
+      "settings": "/home/lena/Projects/lnn_har/configs/ehunam/linear_aggregation_fold_f/attention_seed1.json",
+      "result": "/home/lena/Projects/lnn_har/results/ehunam/linear_aggregation_fold_f/jobs/attention_seed1.json"
+    },
+    {
+      "name": "attention_seed2",
+      "aggregation": "attention",
+      "seed": 2,
+      "settings": "/home/lena/Projects/lnn_har/configs/ehunam/linear_aggregation_fold_f/attention_seed2.json",
+      "result": "/home/lena/Projects/lnn_har/results/ehunam/linear_aggregation_fold_f/jobs/attention_seed2.json"
+    },
+    {
+      "name": "attention_seed3",
+      "aggregation": "attention",
+      "seed": 3,
+      "settings": "/home/lena/Projects/lnn_har/configs/ehunam/linear_aggregation_fold_f/attention_seed3.json",
+      "result": "/home/lena/Projects/lnn_har/results/ehunam/linear_aggregation_fold_f/jobs/attention_seed3.json"
+    },
+    {
+      "name": "last_attention_seed1",
+      "aggregation": "last_attention",
+      "seed": 1,
+      "settings": "/home/lena/Projects/lnn_har/configs/ehunam/linear_aggregation_fold_f/last_attention_seed1.json",
+      "result": "/home/lena/Projects/lnn_har/results/ehunam/linear_aggregation_fold_f/jobs/last_attention_seed1.json"
+    },
+    {
+      "name": "last_attention_seed2",
+      "aggregation": "last_attention",
+      "seed": 2,
+      "settings": "/home/lena/Projects/lnn_har/configs/ehunam/linear_aggregation_fold_f/last_attention_seed2.json",
+      "result": "/home/lena/Projects/lnn_har/results/ehunam/linear_aggregation_fold_f/jobs/last_attention_seed2.json"
+    },
+    {
+      "name": "last_attention_seed3",
+      "aggregation": "last_attention",
+      "seed": 3,
+      "settings": "/home/lena/Projects/lnn_har/configs/ehunam/linear_aggregation_fold_f/last_attention_seed3.json",
+      "result": "/home/lena/Projects/lnn_har/results/ehunam/linear_aggregation_fold_f/jobs/last_attention_seed3.json"
+    }
+  ],
+  "source_settings": "/home/lena/Projects/lnn_har/results/ehunam/runs/weekend_lstm_aggregation_search/settings/02_classifier_size__hidden_linear.json",
+  "manifest_sha256": "6f2f4024f5dddd9df27cbbdd74372fa40b3f1204424331dc3654336c2e6fe78a",
+  "checkpoint_selection": "minimum validation loss",
+  "training": "Full Fold-F training split; 100 epochs maximum, patience15; batch8; Adam lr0.001, weight decay0; LSTM39x2; linear classifier; unchanged encoder and length bucketing",
+  "baseline_note": "Previous posthoc baseline evaluations were deleted at user request; no dependency on those files"
+}

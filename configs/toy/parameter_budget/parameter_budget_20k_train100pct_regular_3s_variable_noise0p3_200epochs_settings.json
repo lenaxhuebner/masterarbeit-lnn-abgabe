@@ -1,0 +1,53 @@
+{
+  "target_parameters": 20000,
+  "tolerance_fraction": 0.05,
+  "training_data_fraction": 1.0,
+  "dataset_path": "data/processed/toy/toy_dataset_regular_3s_variable_noise0p3.npz",
+  "results_dir": "results/toy/runs/regular_3s_variable_noise0p3_parameter_budget_20k_train100pct_200epochs",
+  "batch_size": 32,
+  "epochs": 200,
+  "early_stopping_patience": 40,
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "models": [
+    {
+      "model_name": "cfc",
+      "hidden_size": 27,
+      "num_layers": 2,
+      "activation": "relu",
+      "learning_rate": 0.0007,
+      "cfc_backbone_units": 64,
+      "cfc_backbone_layers": 1,
+      "trainable_parameters": 19904
+    },
+    {
+      "model_name": "cfc_autoncp",
+      "hidden_size": 82,
+      "num_layers": 1,
+      "activation": "autoncp_wiring",
+      "learning_rate": 0.0007,
+      "wiring_sparsity_level": 0.2,
+      "trainable_parameters": 19880
+    },
+    {
+      "model_name": "lstm",
+      "hidden_size": 39,
+      "num_layers": 2,
+      "activation": "lstm_internal",
+      "learning_rate": 0.0007,
+      "trainable_parameters": 20052
+    },
+    {
+      "model_name": "ltc",
+      "hidden_size": 39,
+      "num_layers": 2,
+      "activation": "ltc_internal",
+      "learning_rate": 0.0007,
+      "ode_unfolds": 6,
+      "trainable_parameters": 19908
+    }
+  ]
+}

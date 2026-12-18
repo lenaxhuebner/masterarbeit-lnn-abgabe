@@ -1,0 +1,72 @@
+{
+  "gru_initial": {
+    "loss": 2.4178404808044434,
+    "local_sensitivity_note": "Absolute input-gradient mass on a fixed balanced20-sample source-validation subset; not proof of recurrent memory.",
+    "gradient_norms": {
+      "mlp": 4.598018169403076,
+      "gru": 1.1156117916107178,
+      "fc": 1.0944383144378662,
+      "classifier": 0.5390564203262329
+    },
+    "last10_packet_gradient_fraction": 0.9830097240993865,
+    "last_quarter_gradient_fraction": 0.9983491088714201,
+    "padding_and_individual_sequence_checks": "passed"
+  },
+  "gru_best_pretraining": {
+    "loss": 0.2689421772956848,
+    "local_sensitivity_note": "Absolute input-gradient mass on a fixed balanced20-sample source-validation subset; not proof of recurrent memory.",
+    "gradient_norms": {
+      "mlp": 8.404810905456543,
+      "gru": 3.4719855785369873,
+      "fc": 1.5514194965362549,
+      "classifier": 0.7351266145706177
+    },
+    "last10_packet_gradient_fraction": 0.2482664416866874,
+    "last_quarter_gradient_fraction": 0.38303439008866547,
+    "padding_and_individual_sequence_checks": "passed"
+  },
+  "cfc_initial": {
+    "loss": 2.4129996299743652,
+    "local_sensitivity_note": "Absolute input-gradient mass on a fixed balanced20-sample source-validation subset; not proof of recurrent memory.",
+    "gradient_norms": {
+      "mlp": 7.755143165588379,
+      "gru": 1.8871861696243286,
+      "fc": 1.4934755563735962,
+      "classifier": 0.719340443611145
+    },
+    "last10_packet_gradient_fraction": 0.9996265915264868,
+    "last_quarter_gradient_fraction": 0.9999788527358568,
+    "time_gradient_abs_mean": 5.0273851229576394e-05,
+    "gate": {
+      "mean": 0.4941902756690979,
+      "minimum": 0.04297899454832077,
+      "maximum": 0.9588168263435364,
+      "saturation_fraction": 0.0,
+      "mean_abs_time_contribution": 0.014484145678579807,
+      "mean_abs_offset": 0.7280452251434326
+    },
+    "padding_and_individual_sequence_checks": "passed"
+  },
+  "cfc_best_pretraining": {
+    "loss": 1.06914222240448,
+    "local_sensitivity_note": "Absolute input-gradient mass on a fixed balanced20-sample source-validation subset; not proof of recurrent memory.",
+    "gradient_norms": {
+      "mlp": 3.2305612564086914,
+      "gru": 1.274271845817566,
+      "fc": 0.8571757674217224,
+      "classifier": 0.978791356086731
+    },
+    "last10_packet_gradient_fraction": 0.9995371737079116,
+    "last_quarter_gradient_fraction": 0.9999755341059968,
+    "time_gradient_abs_mean": 7.769466901663691e-05,
+    "gate": {
+      "mean": 0.5001816153526306,
+      "minimum": 4.5566634071292356e-05,
+      "maximum": 0.9999665021896362,
+      "saturation_fraction": 0.13494396314631463,
+      "mean_abs_time_contribution": 0.048508573323488235,
+      "mean_abs_offset": 2.600517749786377
+    },
+    "padding_and_individual_sequence_checks": "passed"
+  }
+}

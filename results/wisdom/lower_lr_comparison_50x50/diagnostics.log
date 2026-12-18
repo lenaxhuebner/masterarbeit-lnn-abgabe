@@ -1,0 +1,4 @@
+lstm {"train": {"accuracy": 0.9723239723239723, "crossentropy": 0.08750151842832565}, "validation": {"accuracy": 0.9575091575091575, "crossentropy": 0.12715265154838562}}
+lstm {'1': 0.0014409747072371536, '5': 0.023566185336777193, '10': 0.08317855799376761, '25': 0.37185514981987466, '50': 1.0}
+cfc {"train": {"accuracy": 0.9495319495319495, "crossentropy": 0.1756022572517395}, "validation": {"accuracy": 0.9413919413919414, "crossentropy": 0.19763469696044922}, "validation_constant_time_inference_only": {"constant_seconds": 0.006834087427705526, "accuracy": 0.9399267399267399, "changed_predictions": 2, "windows": 1365, "mean_absolute_probability_change": 0.0005749168922193348, "note": "Inference-only diagnostic on same trained checkpoint; not a separately trained constant-time ablation"}}
+cfc {'1': 0.007213533001090935, '5': 0.06032073821452988, '10': 0.14859467637288493, '25': 0.43874835935882683, '50': 1.0}

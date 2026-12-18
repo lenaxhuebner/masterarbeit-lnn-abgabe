@@ -1,0 +1,146 @@
+{
+  "stage": "completed",
+  "pid": 2725778,
+  "completed": [
+    {
+      "folder": "night_cfc_ncp_50x50_mean_lr0003_seed1",
+      "model": "cfc_ncp",
+      "seed": 1,
+      "returncode": 0,
+      "verified": true
+    },
+    {
+      "folder": "night_ltc_50x50_mean_lr0003_seed1",
+      "model": "ltc",
+      "seed": 1,
+      "returncode": 0,
+      "verified": true
+    },
+    {
+      "folder": "night_cfc_time_constant_seconds_seed1",
+      "model": "cfc",
+      "seed": 1,
+      "returncode": 0,
+      "verified": true
+    },
+    {
+      "folder": "night_cfc_time_measured_train_mean_seed1",
+      "model": "cfc",
+      "seed": 1,
+      "returncode": 0,
+      "verified": true
+    },
+    {
+      "folder": "night_cfc_time_constant_train_mean_seed1",
+      "model": "cfc",
+      "seed": 1,
+      "returncode": 0,
+      "verified": true
+    },
+    {
+      "folder": "har_rnn_70_35_original50x50_mean_lr3e4_seed4",
+      "model": "lstm",
+      "seed": 4,
+      "returncode": 0,
+      "verified": true
+    },
+    {
+      "folder": "cfc_70_35_original50x50_mean_seconds_lr3e4_seed4",
+      "model": "cfc",
+      "seed": 4,
+      "returncode": 0,
+      "verified": true
+    },
+    {
+      "folder": "har_rnn_70_35_original50x50_mean_lr3e4_seed5",
+      "model": "lstm",
+      "seed": 5,
+      "returncode": 0,
+      "verified": true
+    },
+    {
+      "folder": "cfc_70_35_original50x50_mean_seconds_lr3e4_seed5",
+      "model": "cfc",
+      "seed": 5,
+      "returncode": 0,
+      "verified": true
+    },
+    {
+      "folder": "night_cfc_ncp_50x50_mean_lr0003_seed2",
+      "model": "cfc_ncp",
+      "seed": 2,
+      "returncode": 0,
+      "verified": true
+    },
+    {
+      "folder": "night_ltc_50x50_mean_lr0003_seed2",
+      "model": "ltc",
+      "seed": 2,
+      "returncode": 0,
+      "verified": true
+    },
+    {
+      "folder": "night_cfc_ncp_50x50_mean_lr0003_seed3",
+      "model": "cfc_ncp",
+      "seed": 3,
+      "returncode": 0,
+      "verified": true
+    },
+    {
+      "folder": "night_ltc_50x50_mean_lr0003_seed3",
+      "model": "ltc",
+      "seed": 3,
+      "returncode": 0,
+      "verified": true
+    },
+    {
+      "folder": "night_cfc_time_constant_seconds_seed2",
+      "model": "cfc",
+      "seed": 2,
+      "returncode": 0,
+      "verified": true
+    },
+    {
+      "folder": "night_cfc_time_measured_train_mean_seed2",
+      "model": "cfc",
+      "seed": 2,
+      "returncode": 0,
+      "verified": true
+    },
+    {
+      "folder": "night_cfc_time_constant_train_mean_seed2",
+      "model": "cfc",
+      "seed": 2,
+      "returncode": 0,
+      "verified": true
+    },
+    {
+      "folder": "night_cfc_time_constant_seconds_seed3",
+      "model": "cfc",
+      "seed": 3,
+      "returncode": 0,
+      "verified": true
+    },
+    {
+      "folder": "night_cfc_time_measured_train_mean_seed3",
+      "model": "cfc",
+      "seed": 3,
+      "returncode": 0,
+      "verified": true
+    },
+    {
+      "folder": "night_cfc_time_constant_train_mean_seed3",
+      "model": "cfc",
+      "seed": 3,
+      "returncode": 0,
+      "verified": true
+    }
+  ],
+  "evaluation_returncode": 0,
+  "packet_loss_status": {
+    "stage": "completed",
+    "completed_cases": 313,
+    "errors": []
+  },
+  "report": "/home/lena/Projects/lnn_har/results/wisdom/overnight_50x50/RESULTS.md"
+}

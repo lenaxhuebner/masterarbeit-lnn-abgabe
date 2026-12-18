@@ -1,0 +1,779 @@
+{
+  "sha": "747f8261a11fa87e368ed793acfc617b65a7b58e",
+  "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/trees/747f8261a11fa87e368ed793acfc617b65a7b58e",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1faf46a65bc3ec9e972b1e4c3e330a355d4fc62",
+      "size": 3053,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/e1faf46a65bc3ec9e972b1e4c3e330a355d4fc62"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f361b6e94cdbbfc6da06746335a2c1814eb4fd2",
+      "size": 938,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/3f361b6e94cdbbfc6da06746335a2c1814eb4fd2"
+    },
+    {
+      "path": "LICENSE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d60c31a97a544b53039088d14fe9114583c0efc3",
+      "size": 17992,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/d60c31a97a544b53039088d14fe9114583c0efc3"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1281de22e376dc2a324308972ab2787a902b4b27",
+      "size": 3130,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/1281de22e376dc2a324308972ab2787a902b4b27"
+    },
+    {
+      "path": "data_retrieval",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "944e35f0a1b7db3bebe0a64ce4a5ef70c8ea2f13",
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/trees/944e35f0a1b7db3bebe0a64ce4a5ef70c8ea2f13"
+    },
+    {
+      "path": "data_retrieval/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "842accf46a74a3df8cb99d62519c74c20fa86c29",
+      "size": 1305,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/842accf46a74a3df8cb99d62519c74c20fa86c29"
+    },
+    {
+      "path": "data_retrieval/csi_extraction",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6627ade17f6ed0be65b2a6d2fca62554569bc595",
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/trees/6627ade17f6ed0be65b2a6d2fca62554569bc595"
+    },
+    {
+      "path": "data_retrieval/csi_extraction/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db8a47461066ff7b9fe8bfc28bce150296126850",
+      "size": 84,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/db8a47461066ff7b9fe8bfc28bce150296126850"
+    },
+    {
+      "path": "data_retrieval/csi_extraction/csi_calibration.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "561c483c59e53adf6fdf007e0a047929e8d2b09d",
+      "size": 1172,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/561c483c59e53adf6fdf007e0a047929e8d2b09d"
+    },
+    {
+      "path": "data_retrieval/csi_extraction/read_csi.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "2578a604a632dd4239389306ba5210ef26a35ce2",
+      "size": 4629,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/2578a604a632dd4239389306ba5210ef26a35ce2"
+    },
+    {
+      "path": "data_retrieval/csi_extraction/read_log_file.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "747babb1d2576ce51644bf708403342e50e65467",
+      "size": 1314,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/747babb1d2576ce51644bf708403342e50e65467"
+    },
+    {
+      "path": "data_retrieval/data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "589e39d20b56757ed9ad32123eb2544a2beba1ea",
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/trees/589e39d20b56757ed9ad32123eb2544a2beba1ea"
+    },
+    {
+      "path": "data_retrieval/data/sample_csi_packet_big_endian.dat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1e7204014c748343cfc0ece4372760cb840a362d",
+      "size": 16835,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/1e7204014c748343cfc0ece4372760cb840a362d"
+    },
+    {
+      "path": "data_retrieval/images",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1a5719216dde0007a053c6053dc19a99c27a16aa",
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/trees/1a5719216dde0007a053c6053dc19a99c27a16aa"
+    },
+    {
+      "path": "data_retrieval/images/screenshot.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9f368ea4cf7603c4a620c45a7fa9d3f26e6cda4",
+      "size": 157960,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/f9f368ea4cf7603c4a620c45a7fa9d3f26e6cda4"
+    },
+    {
+      "path": "data_retrieval/run_test_client.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e4cbbfd8f451452c997e8d6bf90237a4edd7d5d0",
+      "size": 1946,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/e4cbbfd8f451452c997e8d6bf90237a4edd7d5d0"
+    },
+    {
+      "path": "data_retrieval/run_visualization_server.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "d97476c5f281fdcb54f6d566e248274dd7a93b1e",
+      "size": 9194,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/d97476c5f281fdcb54f6d566e248274dd7a93b1e"
+    },
+    {
+      "path": "data_retrieval/window.ui",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f4f88e93d9659fd707a360d6ea08b8fa855ff708",
+      "size": 1210,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/f4f88e93d9659fd707a360d6ea08b8fa855ff708"
+    },
+    {
+      "path": "model",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "211133061e164a0c892e56639a5fa6f30d10bb2a",
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/trees/211133061e164a0c892e56639a5fa6f30d10bb2a"
+    },
+    {
+      "path": "model/.gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "962b58760c5ad916aeb68d85ce5450626a28c6cb",
+      "size": 1026,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/962b58760c5ad916aeb68d85ce5450626a28c6cb"
+    },
+    {
+      "path": "model/data_calibration.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3df791f83686ec7dd20eb4783cd4afee0257cf19",
+      "size": 3401,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/3df791f83686ec7dd20eb4783cd4afee0257cf19"
+    },
+    {
+      "path": "model/dataset.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6224f39b813b5bd5e2284daff78cf2fac84bea1",
+      "size": 6654,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/d6224f39b813b5bd5e2284daff78cf2fac84bea1"
+    },
+    {
+      "path": "model/experiments",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a062dbdd707e6e187d0a5c983c169165fb2f4b36",
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/trees/a062dbdd707e6e187d0a5c983c169165fb2f4b36"
+    },
+    {
+      "path": "model/experiments/1x1_vs_2x2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e01753baa739b22ef911d220f975182dfeefc9a6",
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/trees/e01753baa739b22ef911d220f975182dfeefc9a6"
+    },
+    {
+      "path": "model/experiments/1x1_vs_2x2/1tx_2rx_5g.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "15b787198c761c8c847d3ede22576378a43a30f2",
+      "size": 149690,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/15b787198c761c8c847d3ede22576378a43a30f2"
+    },
+    {
+      "path": "model/experiments/1x1_vs_2x2/2tx_1rx_5g.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7591c8096c5aeb7cc549277389e8e31d5e48989",
+      "size": 126124,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/a7591c8096c5aeb7cc549277389e8e31d5e48989"
+    },
+    {
+      "path": "model/experiments/1x1_vs_2x2/3tx_2rx_5g.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e69bd651c6b62c8824f51f927de1bfedc536639",
+      "size": 66109,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/0e69bd651c6b62c8824f51f927de1bfedc536639"
+    },
+    {
+      "path": "model/experiments/1x1_vs_2x2/5gz_2x2_anttenna_no_actions.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37ea4dc3cc7990a726e35bcf07bcbf97a6a8dfe7",
+      "size": 147538,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/37ea4dc3cc7990a726e35bcf07bcbf97a6a8dfe7"
+    },
+    {
+      "path": "model/label_activities.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f41fea97a0c1887cdbd6713c7836481c05640fb",
+      "size": 1139,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/1f41fea97a0c1887cdbd6713c7836481c05640fb"
+    },
+    {
+      "path": "model/label_human_boxes.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c561720b2111cda0ad1fc955aafe8d2cfbcade5",
+      "size": 4803,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/3c561720b2111cda0ad1fc955aafe8d2cfbcade5"
+    },
+    {
+      "path": "model/main.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "model/metrics.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f9e128edf8862e1cae87f57758b5b293f0feb896",
+      "size": 1073,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/f9e128edf8862e1cae87f57758b5b293f0feb896"
+    },
+    {
+      "path": "model/models",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fc088a0ffb65df7d4639aedb827948bd5d3d710d",
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/trees/fc088a0ffb65df7d4639aedb827948bd5d3d710d"
+    },
+    {
+      "path": "model/models/FCNBaseline.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78ff88c17928353ee481e55fc80cbed9cc03fd20",
+      "size": 1181,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/78ff88c17928353ee481e55fc80cbed9cc03fd20"
+    },
+    {
+      "path": "model/models/InceptionTime.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8f3ddcd35a721b41175c504fa54c031edb3ff540",
+      "size": 7225,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/8f3ddcd35a721b41175c504fa54c031edb3ff540"
+    },
+    {
+      "path": "model/models/LSTMClassifier.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b26503eabdcc7f68f6b60c37cf3d3622ac2c1bba",
+      "size": 2021,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/b26503eabdcc7f68f6b60c37cf3d3622ac2c1bba"
+    },
+    {
+      "path": "model/models/SimpleLSTMClassifier.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39a1059dbc7fb4e131c7ff70c4ae4ab0f18a8cbe",
+      "size": 1630,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/39a1059dbc7fb4e131c7ff70c4ae4ab0f18a8cbe"
+    },
+    {
+      "path": "model/models/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d1aae1be7fb242bccb2b56a89ef56cdeab80a2f0",
+      "size": 177,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/d1aae1be7fb242bccb2b56a89ef56cdeab80a2f0"
+    },
+    {
+      "path": "model/models/utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09bbf698dfdf87362be61aaaf47574dd15f7fab1",
+      "size": 1645,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/09bbf698dfdf87362be61aaaf47574dd15f7fab1"
+    },
+    {
+      "path": "model/notebooks",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "171817b0655fb2061e6c193d6b972f1427493518",
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/trees/171817b0655fb2061e6c193d6b972f1427493518"
+    },
+    {
+      "path": "model/notebooks/DataFilteringAndFeatureEngineering.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9fae4a9ea08767f22d937c86993674cf1d93d4b8",
+      "size": 555,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/9fae4a9ea08767f22d937c86993674cf1d93d4b8"
+    },
+    {
+      "path": "model/notebooks/DetectPersonBoxes.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ce2814c7ce86ca485257951ec998aa3afadcc4d",
+      "size": 13668,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/4ce2814c7ce86ca485257951ec998aa3afadcc4d"
+    },
+    {
+      "path": "model/notebooks/ExperimentsVisualization.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa592ba64e7ac5bd5c8b39907c34ea27c399f6c8",
+      "size": 7758456,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/fa592ba64e7ac5bd5c8b39907c34ea27c399f6c8"
+    },
+    {
+      "path": "model/notebooks/HARSimpleLSTM.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14a5e9cb9f09085e3f1e54917c5cb9f13a59cf82",
+      "size": 82588,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/14a5e9cb9f09085e3f1e54917c5cb9f13a59cf82"
+    },
+    {
+      "path": "model/notebooks/Inception.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "15a988e3da165c5f44503604ac36b03be6d229e0",
+      "size": 56068,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/15a988e3da165c5f44503604ac36b03be6d229e0"
+    },
+    {
+      "path": "model/notebooks/VisualizeCSI.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2341404400274ec57ab9ddbba3b42d1ba615d9c",
+      "size": 148678,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/a2341404400274ec57ab9ddbba3b42d1ba615d9c"
+    },
+    {
+      "path": "model/notebooks/fastai_timeseries",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "85766682f67aaac50206c864337fc9ba92fb319a",
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/trees/85766682f67aaac50206c864337fc9ba92fb319a"
+    },
+    {
+      "path": "model/notebooks/fastai_timeseries/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b29f3b81ca2a64241ad7fd43246b48d7f0c39223",
+      "size": 18,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/b29f3b81ca2a64241ad7fd43246b48d7f0c39223"
+    },
+    {
+      "path": "model/notebooks/fastai_timeseries/exp",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7a43d68e8c9aed51f47fcefd24e5e6dc7ecf40e7",
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/trees/7a43d68e8c9aed51f47fcefd24e5e6dc7ecf40e7"
+    },
+    {
+      "path": "model/notebooks/fastai_timeseries/exp/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "12f0de643081aea90a9d81f7f301952cf6a414df",
+      "size": 442,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/12f0de643081aea90a9d81f7f301952cf6a414df"
+    },
+    {
+      "path": "model/notebooks/fastai_timeseries/exp/nb_ColorfulDim.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bed8bf6c305ae31388570ebc0b48e12279e90647",
+      "size": 10800,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/bed8bf6c305ae31388570ebc0b48e12279e90647"
+    },
+    {
+      "path": "model/notebooks/fastai_timeseries/exp/nb_ImageDataAugmentation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1aa934152e3f95c6c3e6fd79384a6d3ea4de7eb3",
+      "size": 6284,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/1aa934152e3f95c6c3e6fd79384a6d3ea4de7eb3"
+    },
+    {
+      "path": "model/notebooks/fastai_timeseries/exp/nb_Initialization.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5db76a296741e3e2b8105e9cb2afdf7050d0767",
+      "size": 10435,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/e5db76a296741e3e2b8105e9cb2afdf7050d0767"
+    },
+    {
+      "path": "model/notebooks/fastai_timeseries/exp/nb_NewDataAugmentation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f414a9a78e1ed4caf21bcbd5eba69e26b00dbb6",
+      "size": 24925,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/6f414a9a78e1ed4caf21bcbd5eba69e26b00dbb6"
+    },
+    {
+      "path": "model/notebooks/fastai_timeseries/exp/nb_Optimizers.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "729aee631e3016464174b77f4bee4c700a6d3bd7",
+      "size": 39677,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/729aee631e3016464174b77f4bee4c700a6d3bd7"
+    },
+    {
+      "path": "model/notebooks/fastai_timeseries/exp/nb_TSBasicData.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca3049b083a57e11ad474b2b03d2811aa7043f04",
+      "size": 15264,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/ca3049b083a57e11ad474b2b03d2811aa7043f04"
+    },
+    {
+      "path": "model/notebooks/fastai_timeseries/exp/nb_TSCallbacks.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30b7887174624592e571788a9f9d5a917460328d",
+      "size": 21630,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/30b7887174624592e571788a9f9d5a917460328d"
+    },
+    {
+      "path": "model/notebooks/fastai_timeseries/exp/nb_TSCharts.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4cff31ca41d645c8927d15420641348156e1a5a2",
+      "size": 8690,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/4cff31ca41d645c8927d15420641348156e1a5a2"
+    },
+    {
+      "path": "model/notebooks/fastai_timeseries/exp/nb_TSDataAugmentation.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b87d4d9a4677232af76284b216341ad49bd869e0",
+      "size": 16858,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/b87d4d9a4677232af76284b216341ad49bd869e0"
+    },
+    {
+      "path": "model/notebooks/fastai_timeseries/exp/nb_TSDatasets.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "395c2d6cd27a949c112d3ad6001d7485cc0914cf",
+      "size": 11520,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/395c2d6cd27a949c112d3ad6001d7485cc0914cf"
+    },
+    {
+      "path": "model/notebooks/fastai_timeseries/exp/nb_TSImageData.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3483cf3d3101c7ce7e6b30579e339281b771003",
+      "size": 17218,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/b3483cf3d3101c7ce7e6b30579e339281b771003"
+    },
+    {
+      "path": "model/notebooks/fastai_timeseries/exp/nb_TSTrain.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b008516de0b3b8c77f9429e9c821f2507b8aba72",
+      "size": 4268,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/b008516de0b3b8c77f9429e9c821f2507b8aba72"
+    },
+    {
+      "path": "model/notebooks/fastai_timeseries/exp/nb_TSUtilities.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b9e68004ffde2844e209766f996b3b26b468f4d",
+      "size": 24051,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/7b9e68004ffde2844e209766f996b3b26b468f4d"
+    },
+    {
+      "path": "model/notebooks/fastai_timeseries/exp/rocket_functions.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "39a6f80ff7dd13240ac9ee167df6cc7e9809297f",
+      "size": 2759,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/39a6f80ff7dd13240ac9ee167df6cc7e9809297f"
+    },
+    {
+      "path": "model/notebooks/torchtimeseries",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8d8c5f43c9cbded79fc627ce0f6984de9fdc0122",
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/trees/8d8c5f43c9cbded79fc627ce0f6984de9fdc0122"
+    },
+    {
+      "path": "model/notebooks/torchtimeseries/models",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "506a4675e1c01e18233fd690fa1155d4b7b68a9b",
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/trees/506a4675e1c01e18233fd690fa1155d4b7b68a9b"
+    },
+    {
+      "path": "model/notebooks/torchtimeseries/models/FCN.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4b3dfcb693cb23db8ddb905352c31957123d5ba",
+      "size": 1272,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/c4b3dfcb693cb23db8ddb905352c31957123d5ba"
+    },
+    {
+      "path": "model/notebooks/torchtimeseries/models/InceptionTime.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0d13a00f565b45bb5440cd6831c7c02b0f2d20eb",
+      "size": 3652,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/0d13a00f565b45bb5440cd6831c7c02b0f2d20eb"
+    },
+    {
+      "path": "model/notebooks/torchtimeseries/models/ROCKET.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c9d51d61b4b5049b6cd4eff418d36a03d268fff",
+      "size": 2219,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/3c9d51d61b4b5049b6cd4eff418d36a03d268fff"
+    },
+    {
+      "path": "model/notebooks/torchtimeseries/models/ResCNN.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "468d6e592a0165ad32099595553a5cc2b8a87fd5",
+      "size": 1808,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/468d6e592a0165ad32099595553a5cc2b8a87fd5"
+    },
+    {
+      "path": "model/notebooks/torchtimeseries/models/ResNet.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2105901f0b8519efd8a8ad2df70e9ba61621b3bd",
+      "size": 2017,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/2105901f0b8519efd8a8ad2df70e9ba61621b3bd"
+    },
+    {
+      "path": "model/notebooks/torchtimeseries/models/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "004cf2c1bd9ec0b6d58b5e5c874c0a429ef12d42",
+      "size": 135,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/004cf2c1bd9ec0b6d58b5e5c874c0a429ef12d42"
+    },
+    {
+      "path": "model/notebooks/torchtimeseries/models/layers.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4cf51b50031e8bc228ace06330faee6808c33776",
+      "size": 6704,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/4cf51b50031e8bc228ace06330faee6808c33776"
+    },
+    {
+      "path": "model/schedulers",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7557b1f5d92c992b7b899765750e23b9746d7a25",
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/trees/7557b1f5d92c992b7b899765750e23b9746d7a25"
+    },
+    {
+      "path": "model/schedulers/CycleLR.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a3a53344830732253482db5128a67506917d2e9",
+      "size": 575,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/5a3a53344830732253482db5128a67506917d2e9"
+    },
+    {
+      "path": "model/schedulers/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0619bc3ed95682f13782a7cff27ba3d5385bd030",
+      "size": 37,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/0619bc3ed95682f13782a7cff27ba3d5385bd030"
+    },
+    {
+      "path": "model/test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0603f7440b2b823000d3615e91e75852c996f950",
+      "size": 1560,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/0603f7440b2b823000d3615e91e75852c996f950"
+    },
+    {
+      "path": "model/train_lstm.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "034ad7e675257364ad56d4739096122c3a57f8b7",
+      "size": 4756,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/034ad7e675257364ad56d4739096122c3a57f8b7"
+    },
+    {
+      "path": "model/yolo_data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d23fa27072994a3fc608afba3e98e8dad92c359e",
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/trees/d23fa27072994a3fc608afba3e98e8dad92c359e"
+    },
+    {
+      "path": "model/yolo_data/coco.names",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4351d3e211d1c5a6b3ad9a690f718cc67fbc8e01",
+      "size": 626,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/4351d3e211d1c5a6b3ad9a690f718cc67fbc8e01"
+    },
+    {
+      "path": "model/yolo_data/yolov3.cfg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ffcd1a606edb0beac82b967187255f948f776a35",
+      "size": 8343,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/ffcd1a606edb0beac82b967187255f948f776a35"
+    },
+    {
+      "path": "paper.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98cbdee7efde32876fea0e04e714a4ccda452be6",
+      "size": 946601,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/98cbdee7efde32876fea0e04e714a4ccda452be6"
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d17bea2b91b47e3ef0c739591ebda3d124e2de33",
+      "size": 141,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/d17bea2b91b47e3ef0c739591ebda3d124e2de33"
+    },
+    {
+      "path": "router",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d50047f8bd845a770c6bc58cbca4844f94ba5f73",
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/trees/d50047f8bd845a770c6bc58cbca4844f94ba5f73"
+    },
+    {
+      "path": "router/recvCSI",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7f983b3d999b55c154c9b31d45f89bce134996fe",
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/trees/7f983b3d999b55c154c9b31d45f89bce134996fe"
+    },
+    {
+      "path": "router/recvCSI/Makefile",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3114383d2a05d49e5d75ca9740f956275b085c5",
+      "size": 251,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/b3114383d2a05d49e5d75ca9740f956275b085c5"
+    },
+    {
+      "path": "router/recvCSI/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3f0c4b4f957e17f97b3e5a4054e7aac58bc0f81a",
+      "size": 117,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/3f0c4b4f957e17f97b3e5a4054e7aac58bc0f81a"
+    },
+    {
+      "path": "router/recvCSI/bin",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "router/recvCSI/bin/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "router/recvCSI/csi_fun.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c8cfe9d3aecc626ab0f5b53597101fcf47ddd09f",
+      "size": 7512,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/c8cfe9d3aecc626ab0f5b53597101fcf47ddd09f"
+    },
+    {
+      "path": "router/recvCSI/csi_fun.h",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6f154bf1ab59e5249f805681116c3f482872d61",
+      "size": 2432,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/c6f154bf1ab59e5249f805681116c3f482872d61"
+    },
+    {
+      "path": "router/recvCSI/main.c",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "22d5fe750a0816236fd56c3e8ea5c33b41567e9d",
+      "size": 6665,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/22d5fe750a0816236fd56c3e8ea5c33b41567e9d"
+    },
+    {
+      "path": "router/sendData",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2a91a5b9e0303d65c839434ddce3f3c5e8cfcecc",
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/trees/2a91a5b9e0303d65c839434ddce3f3c5e8cfcecc"
+    },
+    {
+      "path": "router/sendData/Makefile",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "f74d75b90d79010b363b4c05c59b6cea4c9a5895",
+      "size": 170,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/f74d75b90d79010b363b4c05c59b6cea4c9a5895"
+    },
+    {
+      "path": "router/sendData/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e826f6a79835f58e3ecd0730fea7f59354d8a30",
+      "size": 210,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/0e826f6a79835f58e3ecd0730fea7f59354d8a30"
+    },
+    {
+      "path": "router/sendData/bin",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d564d0bc3dd917926892c55e3706cc116d5b165e",
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/trees/d564d0bc3dd917926892c55e3706cc116d5b165e"
+    },
+    {
+      "path": "router/sendData/bin/.gitkeep",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "router/sendData/sendData.c",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "94b4d6f85700b735c8089b927c00e545b24426c6",
+      "size": 6134,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/94b4d6f85700b735c8089b927c00e545b24426c6"
+    },
+    {
+      "path": "router/sendData/sendData_con.c",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "d0dd15a078641703cbdb39bfa69dfcbf8078deb7",
+      "size": 6116,
+      "url": "https://api.github.com/repos/Retsediv/WIFI_CSI_based_HAR/git/blobs/d0dd15a078641703cbdb39bfa69dfcbf8078deb7"
+    }
+  ],
+  "truncated": false
+}

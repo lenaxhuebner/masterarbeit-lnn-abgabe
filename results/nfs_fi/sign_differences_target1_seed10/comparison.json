@@ -1,0 +1,300 @@
+{
+  "results": {
+    "cfc_real": {
+      "test": {
+        "test_accuracy": 0.7653736991485336,
+        "test_macro_f1": 0.7560952145237831,
+        "test_loss": 0.7182198576241478,
+        "test_samples": 1057,
+        "best_pt_epoch": 45,
+        "best_ft_epoch": 32,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            48,
+            6,
+            3,
+            3,
+            3,
+            5,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            4,
+            56,
+            11,
+            10,
+            0,
+            3,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            5,
+            6,
+            52,
+            15,
+            2,
+            2,
+            1,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            16,
+            74,
+            0,
+            0,
+            2,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            2,
+            109,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            5,
+            7,
+            0,
+            118,
+            1,
+            3,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            3,
+            87,
+            14,
+            2,
+            14
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            0,
+            2,
+            3,
+            105,
+            16,
+            5
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            18,
+            77,
+            2
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            20,
+            1,
+            7,
+            83
+          ]
+        ],
+        "seconds": 480.35899753600825
+      },
+      "pretraining": {
+        "phase": "pretraining",
+        "epoch": 45,
+        "loss": 0.2499837531468924,
+        "accuracy": 0.9210191082802548,
+        "val_loss": 0.523303434444835,
+        "val_accuracy": 0.8305709023941068,
+        "seconds": 6.710895811964292
+      }
+    },
+    "cfc_constant": {
+      "test": {
+        "test_accuracy": 0.7947019867549668,
+        "test_macro_f1": 0.7860757778575473,
+        "test_loss": 0.6725441371368257,
+        "test_samples": 1057,
+        "best_pt_epoch": 42,
+        "best_ft_epoch": 182,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            53,
+            4,
+            2,
+            1,
+            1,
+            2,
+            0,
+            1,
+            4,
+            2
+          ],
+          [
+            6,
+            61,
+            5,
+            4,
+            0,
+            4,
+            0,
+            0,
+            4,
+            1
+          ],
+          [
+            4,
+            6,
+            53,
+            10,
+            2,
+            4,
+            2,
+            2,
+            2,
+            0
+          ],
+          [
+            1,
+            3,
+            10,
+            70,
+            1,
+            5,
+            3,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            112,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            3,
+            0,
+            1,
+            125,
+            3,
+            1,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            2,
+            88,
+            11,
+            4,
+            16
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            100,
+            19,
+            5
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            4,
+            7,
+            84,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            16,
+            0,
+            2,
+            94
+          ]
+        ],
+        "seconds": 483.25059326697374
+      },
+      "pretraining": {
+        "phase": "pretraining",
+        "epoch": 42,
+        "loss": 0.2742290130972609,
+        "accuracy": 0.9125265392781317,
+        "val_loss": 0.5508661653784758,
+        "val_accuracy": 0.8250460405156538,
+        "seconds": 6.871590363967698
+      }
+    }
+  },
+  "completed": 2,
+  "planned": 2,
+  "scope": "Sign-only amplitude changes; target1/seed10; identical initialized CfC models; fixed50/200 budgets",
+  "caveat": "Exploratory, previously inspected test, one target/seed. Sign changes retain ordering/channel patterns, may amplify measurement noise; no guaranteed time advantage.",
+  "real_minus_constant": {
+    "test_accuracy": -0.029328287606433245,
+    "test_macro_f1": -0.0299805633337642
+  }
+}

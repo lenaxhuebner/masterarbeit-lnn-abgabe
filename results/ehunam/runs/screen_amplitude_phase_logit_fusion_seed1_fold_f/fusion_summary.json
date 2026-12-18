@@ -1,0 +1,154 @@
+{
+  "selection_split": "validation",
+  "selection_metric": "f1_macro",
+  "selected_amplitude_weight": 1.0,
+  "selected_phase_weight": 0.0,
+  "validation_candidates": [
+    {
+      "amplitude_weight": 0.0,
+      "loss": 1.588224172592163,
+      "accuracy": 0.34721216559410095,
+      "f1_macro": 0.33682912944804944
+    },
+    {
+      "amplitude_weight": 0.05,
+      "loss": 1.5315194129943848,
+      "accuracy": 0.3580738604068756,
+      "f1_macro": 0.3469751003631056
+    },
+    {
+      "amplitude_weight": 0.1,
+      "loss": 1.4804381132125854,
+      "accuracy": 0.3743664026260376,
+      "f1_macro": 0.36578906523119437
+    },
+    {
+      "amplitude_weight": 0.15,
+      "loss": 1.4349592924118042,
+      "accuracy": 0.39427950978279114,
+      "f1_macro": 0.38867524335471315
+    },
+    {
+      "amplitude_weight": 0.2,
+      "loss": 1.3950291872024536,
+      "accuracy": 0.40622738003730774,
+      "f1_macro": 0.40133403958505176
+    },
+    {
+      "amplitude_weight": 0.25,
+      "loss": 1.360559344291687,
+      "accuracy": 0.4239681363105774,
+      "f1_macro": 0.4198476944477443
+    },
+    {
+      "amplitude_weight": 0.3,
+      "loss": 1.3314279317855835,
+      "accuracy": 0.442795068025589,
+      "f1_macro": 0.43894238945435066
+    },
+    {
+      "amplitude_weight": 0.35,
+      "loss": 1.3074777126312256,
+      "accuracy": 0.46125996112823486,
+      "f1_macro": 0.45707554105376413
+    },
+    {
+      "amplitude_weight": 0.4,
+      "loss": 1.2885172367095947,
+      "accuracy": 0.4735698699951172,
+      "f1_macro": 0.46912631337209415
+    },
+    {
+      "amplitude_weight": 0.45,
+      "loss": 1.2743213176727295,
+      "accuracy": 0.4833453893661499,
+      "f1_macro": 0.4789154108607237
+    },
+    {
+      "amplitude_weight": 0.5,
+      "loss": 1.2646335363388062,
+      "accuracy": 0.4808109998703003,
+      "f1_macro": 0.476640161968303
+    },
+    {
+      "amplitude_weight": 0.55,
+      "loss": 1.259172797203064,
+      "accuracy": 0.4855177402496338,
+      "f1_macro": 0.4814693435532558
+    },
+    {
+      "amplitude_weight": 0.6,
+      "loss": 1.2576451301574707,
+      "accuracy": 0.48660391569137573,
+      "f1_macro": 0.4823864857860561
+    },
+    {
+      "amplitude_weight": 0.65,
+      "loss": 1.2597564458847046,
+      "accuracy": 0.48660391569137573,
+      "f1_macro": 0.48188185961143004
+    },
+    {
+      "amplitude_weight": 0.7,
+      "loss": 1.265222191810608,
+      "accuracy": 0.4851556718349457,
+      "f1_macro": 0.48024033447894277
+    },
+    {
+      "amplitude_weight": 0.75,
+      "loss": 1.2737743854522705,
+      "accuracy": 0.4858798086643219,
+      "f1_macro": 0.4803197225519722
+    },
+    {
+      "amplitude_weight": 0.8,
+      "loss": 1.2851639986038208,
+      "accuracy": 0.4876900911331177,
+      "f1_macro": 0.48218273832902764
+    },
+    {
+      "amplitude_weight": 0.85,
+      "loss": 1.2991636991500854,
+      "accuracy": 0.48913830518722534,
+      "f1_macro": 0.4835114526899058
+    },
+    {
+      "amplitude_weight": 0.9,
+      "loss": 1.315566897392273,
+      "accuracy": 0.4880521297454834,
+      "f1_macro": 0.48212996747426384
+    },
+    {
+      "amplitude_weight": 0.95,
+      "loss": 1.334187388420105,
+      "accuracy": 0.4884141981601715,
+      "f1_macro": 0.4828255229270282
+    },
+    {
+      "amplitude_weight": 1.0,
+      "loss": 1.3548575639724731,
+      "accuracy": 0.48950037360191345,
+      "f1_macro": 0.4836355197980153
+    }
+  ],
+  "test": {
+    "amplitude": {
+      "loss": 1.1184293031692505,
+      "accuracy": 0.5953048467636108,
+      "f1_macro": 0.597392314419058
+    },
+    "phase": {
+      "loss": 1.3810391426086426,
+      "accuracy": 0.42221444845199585,
+      "f1_macro": 0.42066287044949685
+    },
+    "fused": {
+      "loss": 1.1184293031692505,
+      "accuracy": 0.5953048467636108,
+      "f1_macro": 0.597392314419058
+    }
+  },
+  "device": "cuda",
+  "amplitude_checkpoint": "results/ehunam/runs/longrun_6d/lstm_bucketed_seeds123/fold_test_f/lstm_seed1_20260918_044434_best_model.pt",
+  "phase_checkpoint": "results/ehunam/runs/screen_mlp_lstm_phase_lrt_seed1_fold_f/fold_test_f/lstm_seed1_20260924_160807_best_model.pt"
+}

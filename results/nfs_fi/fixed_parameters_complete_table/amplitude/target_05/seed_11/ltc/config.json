@@ -1,0 +1,97 @@
+{
+  "model": "ltc",
+  "seed": 11,
+  "split_seed": 20261027,
+  "source_train": 4682,
+  "source_val": 540,
+  "replay": 600,
+  "target_train": 240,
+  "target_val": 60,
+  "target_test": 1088,
+  "batch_size": 64,
+  "pt_epochs": 50,
+  "ft_epochs": 200,
+  "pt_lr": 0.0001,
+  "ft_mlp_lr": 0.003,
+  "ft_temporal_lr": 0.0009,
+  "pt_weight_decay": 0.001,
+  "ft_weight_decay": 0.001,
+  "readout": "mean",
+  "readout_features": 64,
+  "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+  "timing_control": {
+    "mode": "no_embedding",
+    "constant_seconds": 0.023423285091137606,
+    "estimated_from": "Positive intervals of source_train only",
+    "first_delta": 0,
+    "padding_delta": 0,
+    "embedding": "All16 channels zero at valid packets; padding -1"
+  },
+  "feature_control": {
+    "mode": "amplitude",
+    "input_size": 117,
+    "source_columns": [
+      19,
+      136
+    ],
+    "epsilon": 1e-08,
+    "constant_channels_zeroed": 0,
+    "max_abs_normalized_mean": 0.0,
+    "max_abs_normalized_std_minus_one": 0.0,
+    "statistics": "Own valid sequence packets per subcarrier, population std; no labels or other samples",
+    "exclusions": "No RSSI, phase, time embedding. Padding -1 excluded from normalization.",
+    "causality": "Offline full-window classification; statistics unavailable before window completion"
+  },
+  "packet_loss_augmentation": {
+    "enabled": false,
+    "rates": [
+      0,
+      0.2,
+      0.5,
+      0.7
+    ],
+    "patterns": [
+      "iid",
+      "block"
+    ],
+    "scope": "source_train,target_train,replay only",
+    "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+    "validation": "Uncorrupted",
+    "time": "Real intervals accumulated after deletion",
+    "retain_endpoints": true
+  },
+  "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+  "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+  "test": "Only after selection; previously inspected target split, exploratory comparison",
+  "time_input": "Native positive gaps in seconds; first0; LTC internally clamps to1e-6 seconds",
+  "architecture": "Packet MLP 117->128->64, ltc, motor/state64 masked mean, projection64->32->32->10",
+  "parameter_count": 68106,
+  "common_initial_sha256": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+  "full_initial_sha256": "bb574d1f575f95117236bdc4dc56bd62ee388ded42af8366bffb9a3d35df12d9",
+  "splits_sha256": "f06d57da9086ec3ecc7378101f2a7ecc56b6f0271a93f7237076768fc293bec4",
+  "torch": "2.0.1+cu117",
+  "gpu": "NVIDIA GeForce RTX 3070 Ti",
+  "gpu_memory_fraction": 0.28,
+  "recurrent_configuration": {
+    "cell": "ncps.torch.LTCCell",
+    "state_size": 64,
+    "output_size": 64,
+    "wiring": "FullyConnected",
+    "ode_unfolds": 6,
+    "implicit_param_constraints": true,
+    "input_mapping": "affine",
+    "output_mapping": null,
+    "time_unit": "native seconds",
+    "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+    "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+    "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+  },
+  "parameter_audit": {
+    "registered_parameters": 68106,
+    "trainable_parameters": 59914,
+    "fixed_parameters": 8192,
+    "masked_trainable_coefficients": 0,
+    "structurally_unmasked_trainable_parameters": 59914,
+    "note": "Masked ff weights are excluded from the unmasked count. Input-dependent zero gradients or an always-zero input channel are not subtracted. Not parameter-matched to dense CfC/GRU."
+  }
+}

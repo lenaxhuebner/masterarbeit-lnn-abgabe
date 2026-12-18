@@ -1,0 +1,175 @@
+{
+  "subjects": [
+    3,
+    4,
+    10
+  ],
+  "training_seed": 1,
+  "models": [
+    "lstm128",
+    "lstm63",
+    "cfc128"
+  ],
+  "controls": [
+    "identity",
+    "repeat_split",
+    "repeat_zero",
+    "shuffle8",
+    "shuffle32"
+  ],
+  "conditions": [
+    {
+      "loss_model": "iid",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    {
+      "loss_model": "iid",
+      "rate": 0.5,
+      "mask_seed": 1
+    },
+    {
+      "loss_model": "iid",
+      "rate": 0.5,
+      "mask_seed": 2
+    },
+    {
+      "loss_model": "iid",
+      "rate": 0.5,
+      "mask_seed": 3
+    },
+    {
+      "loss_model": "iid",
+      "rate": 0.5,
+      "mask_seed": 4
+    },
+    {
+      "loss_model": "iid",
+      "rate": 0.5,
+      "mask_seed": 5
+    },
+    {
+      "loss_model": "burst",
+      "rate": 0.5,
+      "mask_seed": 1
+    },
+    {
+      "loss_model": "burst",
+      "rate": 0.5,
+      "mask_seed": 2
+    },
+    {
+      "loss_model": "burst",
+      "rate": 0.5,
+      "mask_seed": 3
+    },
+    {
+      "loss_model": "burst",
+      "rate": 0.5,
+      "mask_seed": 4
+    },
+    {
+      "loss_model": "burst",
+      "rate": 0.5,
+      "mask_seed": 5
+    }
+  ],
+  "expected_metric_rows": 495,
+  "permutation_seed": 101,
+  "references": [
+    {
+      "subject": 3,
+      "mode": "lstm128",
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/search/lstm128/factor_1p0/subject_03/lstm_seed1_20261015_093931_summary.json",
+      "summary_sha256": "3cfda4b1b841a582d06db506fb09dd7fb821559c7f2f7d330b6bd9395889b14c",
+      "checkpoint_sha256": "3d34b76f4fc41b9579ebd18570c46865892ab1950b8b9f5d5cc878d9fc3d19b8",
+      "reference_metrics": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm128/seed_1/subject_03.json",
+      "reference_metrics_sha256": "c2072df52d772e74a95eeaffc1082475e725ad879cbc39f0eb927ecbcb3951e8"
+    },
+    {
+      "subject": 3,
+      "mode": "lstm63",
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/search/lstm63/factor_1p0/subject_03/lstm_seed1_20261106_175801_summary.json",
+      "summary_sha256": "b8e7e71a0e85cc83ce76b34ac270c9bda8fb387a7c8a5e462e186dba03be5208",
+      "checkpoint_sha256": "92731d9790941c469e9026b82aa17e4cdb5bd9c5e44ff55e2e7ad67e94acc122",
+      "reference_metrics": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm63/seed_1/subject_03.json",
+      "reference_metrics_sha256": "b909f6eb45daa7ddc41640671b0e243365f1924fa9465741ec1f830527f89066"
+    },
+    {
+      "subject": 3,
+      "mode": "cfc128",
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/search/cfc128/factor_1p0/subject_03/cfc_seed1_20261015_103808_summary.json",
+      "summary_sha256": "7f5dd45aeb2c75d2451a11c94bdd32f18a0313d9e6b71045bae6eddf7aa40495",
+      "checkpoint_sha256": "f6589bcf11d597978f289b25e2f0e184b75305c12271fc4db5514a89fd902ae5",
+      "reference_metrics": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/cfc128/seed_1/subject_03.json",
+      "reference_metrics_sha256": "f5b59bdca4587c63e7e09c3e2799f8422fd3be322910bfda46b90e51661741b2"
+    },
+    {
+      "subject": 4,
+      "mode": "lstm128",
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/search/lstm128/factor_1p0/subject_04/lstm_seed1_20261015_094132_summary.json",
+      "summary_sha256": "bc7d6e2e1ecba13ab0971bcd7a10a164611b180871c43808abb8fe2804558c65",
+      "checkpoint_sha256": "7272e65b2a31c563de23a6296270ea03b46c95b9264b32f9716d70a8df34d5a3",
+      "reference_metrics": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm128/seed_1/subject_04.json",
+      "reference_metrics_sha256": "138a1bec9917b57052e99b6095326ce7b4647203d922bcf613aa00cdb59a632f"
+    },
+    {
+      "subject": 4,
+      "mode": "lstm63",
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/search/lstm63/factor_1p0/subject_04/lstm_seed1_20261106_180149_summary.json",
+      "summary_sha256": "d704f1c737d024da0bcef487abc4a113984a477023642a246182d55262fe8d22",
+      "checkpoint_sha256": "491ecfad5a07b9c0a6fbf8bc795058464aa250077460924b7b9e720f1178a07f",
+      "reference_metrics": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm63/seed_1/subject_04.json",
+      "reference_metrics_sha256": "ff3a08e7ba5d44c9d8ed6ed74e27c2bfc8a1cca7c6e5cd2107aa12fa36c99912"
+    },
+    {
+      "subject": 4,
+      "mode": "cfc128",
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/search/cfc128/factor_1p0/subject_04/cfc_seed1_20261015_105844_summary.json",
+      "summary_sha256": "e8044629d2555c937445702050a52757b5c8175b0951fa384b3dac0958b4b080",
+      "checkpoint_sha256": "85b1843e9678e172443550273151bb170fbebadf2b9ec83a8956f95a3b31231f",
+      "reference_metrics": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/cfc128/seed_1/subject_04.json",
+      "reference_metrics_sha256": "b1caf49df5956f4771e76994091d25b61d2be8d713c123ea78ee309da948523c"
+    },
+    {
+      "subject": 10,
+      "mode": "lstm128",
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/search/lstm128/factor_1p0/subject_10/lstm_seed1_20261015_095419_summary.json",
+      "summary_sha256": "ae5304be1f9031432dbe4dcf710861c98585c39230cbfcc8be78a7459aab2329",
+      "checkpoint_sha256": "1f0185adf287689c6c1953bfde1b913ef2ff4fef39bcd40a24a95e1db41e9172",
+      "reference_metrics": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm128/seed_1/subject_10.json",
+      "reference_metrics_sha256": "6326baf6d80b0935c4a137baa3921850acbeeeade3b0c1d6b0203e7070a6e20e"
+    },
+    {
+      "subject": 10,
+      "mode": "lstm63",
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/search/lstm63/factor_1p0/subject_10/lstm_seed1_20261106_180536_summary.json",
+      "summary_sha256": "f56854695ca22da0bc3cb51adcbf0229e9e49a4678274aa750882d5ddb8bc56b",
+      "checkpoint_sha256": "4dbe542937a2e2fb57df46f2eec9441c7a90904bd9f4967544c41e6b053e6b0e",
+      "reference_metrics": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm63/seed_1/subject_10.json",
+      "reference_metrics_sha256": "0806c9fa6cef33365c8d28f97f9af190940b68e91a8e87185531be243d821b36"
+    },
+    {
+      "subject": 10,
+      "mode": "cfc128",
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/search/cfc128/factor_1p0/subject_10/cfc_seed1_20261015_131128_summary.json",
+      "summary_sha256": "6b382779135bfaa0cace6aa1fe860a5ec259018e350ce29b2dc1d4964d325bf6",
+      "checkpoint_sha256": "584aff0c5e6fa14dbef62fc68343c7d93bec2747b4a3ebc3891dd47a2a3f512d",
+      "reference_metrics": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/cfc128/seed_1/subject_10.json",
+      "reference_metrics_sha256": "b90ec49b5d887ff55ea1e4eb21830e45345a4cb66c65bbe98ce5318b73a7c79d"
+    }
+  ],
+  "preflight": "Repetition counts, value identity/order, duration/arrival anchors, fixed endpoints, permutations and deterministic seeds passed",
+  "protocol": "Frozen weights. Loss masks1..5, 50percent iid/burst8, native timing. Shared transformed batches across models; first/last values fixed. Repeat to original count after loss, double count on clean data. Original checkpoints, no optimization.",
+  "limitations": "One permutation per sample/block size, one training seed, three selected persons. Repeat_split places copies of the arriving amplitude earlier inside its preceding gap; an acausal diagnostic, not recovered measurements. Repeat_zero adds zero-time updates at existing arrival times. Neither is interpolation of missing measured values. Shuffling amplitudes fixes timestamps but changes their association; blocks count packets, not seconds.",
+  "source_sha256": {
+    "scripts/evaluate_gjwifi_update_order_controls.py": "cde4819aa4d45e21090b777f1c563fd0b01f197122e9991ec073f6443acb4a40",
+    "scripts/evaluate_gjwifi_packet_loss.py": "5afcaefc19e7c3bf195f09ebccf7ab0af1ed93dcc9285439902b687614abc66a",
+    "src/data/gjwifi/dataset.py": "34a3b43c0adf0f9c4e298aa3c27619ffa52dff9ca51fab35d948da6659a9c80e",
+    "src/models/cfc.py": "d2789c09e7beac2e6a9f961062031082e240505210d4714c154b04221648a802",
+    "src/models/lstm.py": "c53c78662c77f0347cfdfa04767be9a282dfc6a41f3c6bd0e1a0733af4eadf18",
+    "data/manifests/gjwifi/paper_6class/losocv/environment_1/fold_test_subject_03.csv": "38e3f7082c4bfbb3888625199c28cd2a882b3e7b0d85e85b35d1877c26cfa28b",
+    "data/manifests/gjwifi/paper_6class/losocv/environment_1/fold_test_subject_04.csv": "b473768588666dfb066acc20f2b310130f0258af84805d93101ca2d5478a47bc",
+    "data/manifests/gjwifi/paper_6class/losocv/environment_1/fold_test_subject_10.csv": "4cc9ca926f5b64e4011c7ab69300aae8fb1b809af79e8034d56fa8f7f02c4769"
+  }
+}

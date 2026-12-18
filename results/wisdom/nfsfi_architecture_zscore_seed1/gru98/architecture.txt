@@ -1,0 +1,23 @@
+Model(
+  (model): GRUClassifier(
+    (mlp): Sequential(
+      (0): Linear(in_features=50, out_features=128, bias=True)
+      (1): ReLU()
+      (2): InstanceNorm1d(128, eps=1e-05, momentum=0.1, affine=False, track_running_stats=False)
+      (3): Dropout(p=0.1, inplace=False)
+      (4): Linear(in_features=128, out_features=64, bias=True)
+      (5): ReLU()
+      (6): InstanceNorm1d(64, eps=1e-05, momentum=0.1, affine=False, track_running_stats=False)
+      (7): Dropout(p=0.1, inplace=False)
+    )
+    (gru): GRU(64, 98, batch_first=True)
+    (fc): Sequential(
+      (0): Linear(in_features=98, out_features=32, bias=True)
+      (1): ReLU()
+      (2): InstanceNorm1d(32, eps=1e-05, momentum=0.1, affine=False, track_running_stats=False)
+      (3): Dropout(p=0.1, inplace=False)
+      (4): Linear(in_features=32, out_features=32, bias=True)
+    )
+    (classifier): Linear(in_features=32, out_features=6, bias=True)
+  )
+)

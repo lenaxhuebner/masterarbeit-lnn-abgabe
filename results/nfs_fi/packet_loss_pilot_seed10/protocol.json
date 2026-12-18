@@ -1,0 +1,39 @@
+{
+  "targets": [
+    1,
+    2,
+    3
+  ],
+  "training_seed": 10,
+  "additional_training": false,
+  "readout": "mean",
+  "embedding": "All16 channels zero",
+  "requested_loss_rates": [
+    0,
+    0.2,
+    0.5,
+    0.7,
+    0.9
+  ],
+  "patterns": [
+    "iid",
+    "single_contiguous_block"
+  ],
+  "mask_seeds": [
+    101,
+    102,
+    103
+  ],
+  "deletion": "Remove round(rate*N) packets, capped to retain first and last. No interpolation. iid exact-size random subset, not Bernoulli.",
+  "masks": "Same retained sample indices for every variant; deterministic per ID/mask seed; nested across loss rates",
+  "variants": {
+    "gru": "Existing GRU without embedding",
+    "cfc_real": "Existing CfC without embedding; real accumulated retained gaps",
+    "cfc_constant_input": "Same weights as cfc_real; source-training mean delta regardless of gaps",
+    "cfc_constant_trained": "CfC trained without embedding and constant delta; same constant at inference"
+  },
+  "budget_seconds": 1740,
+  "budget": "Stop between inference batches before30min; only fully completed paired conditions enter summary",
+  "checkpoint_selection": "Existing minimum-target-validation-loss FT checkpoints; no test-based reselection",
+  "limitations": "Seed10 and targets1-3 only, previously inspected tests, original normalization before split. Retained endpoints preserve duration. Additional loss is synthetic; no claim about native loss rate."
+}

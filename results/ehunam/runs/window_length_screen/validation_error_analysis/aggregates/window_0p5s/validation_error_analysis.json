@@ -1,0 +1,83 @@
+{
+  "title": "window_0p5s \u2013 aggregierte innere Validierung",
+  "group": "window_0p5s",
+  "runs": [
+    "lstm_seed1_20260929_143157",
+    "lstm_seed1_20260929_150033",
+    "lstm_seed1_20260929_153522"
+  ],
+  "checkpoint_kind": "best_f1",
+  "split": "validation",
+  "outer_test_evaluated": false,
+  "validation_loss": 1.611801899260722,
+  "class_names": [
+    "W",
+    "S",
+    "J",
+    "T",
+    "G",
+    "F"
+  ],
+  "accuracy": 0.49033718298415646,
+  "macro_precision": 0.4946653170537017,
+  "macro_recall": 0.48506777996883593,
+  "macro_f1": 0.4893666865389334,
+  "weighted_f1": 0.49512053248952453,
+  "samples": 17231,
+  "per_class": [
+    {
+      "class_index": 0,
+      "activity": "W",
+      "precision": 0.2173501577287066,
+      "recall": 0.25632440476190477,
+      "f1": 0.23523386821440764,
+      "support": 2688,
+      "predicted_count": 3170
+    },
+    {
+      "class_index": 1,
+      "activity": "S",
+      "precision": 0.706432311144353,
+      "recall": 0.6607205316544246,
+      "f1": 0.68281221760347,
+      "support": 2859,
+      "predicted_count": 2674
+    },
+    {
+      "class_index": 2,
+      "activity": "J",
+      "precision": 0.37633996937212866,
+      "recall": 0.3607339449541284,
+      "f1": 0.3683717444257073,
+      "support": 2725,
+      "predicted_count": 2612
+    },
+    {
+      "class_index": 3,
+      "activity": "T",
+      "precision": 0.7629551820728291,
+      "recall": 0.7605584642233857,
+      "f1": 0.7617549379479113,
+      "support": 2865,
+      "predicted_count": 2856
+    },
+    {
+      "class_index": 4,
+      "activity": "G",
+      "precision": 0.6047043449852989,
+      "recall": 0.5716491661519456,
+      "f1": 0.5877123352913161,
+      "support": 3238,
+      "predicted_count": 3061
+    },
+    {
+      "class_index": 5,
+      "activity": "F",
+      "precision": 0.3002099370188943,
+      "recall": 0.3004201680672269,
+      "f1": 0.30031501575078756,
+      "support": 2856,
+      "predicted_count": 2858
+    }
+  ]
+}

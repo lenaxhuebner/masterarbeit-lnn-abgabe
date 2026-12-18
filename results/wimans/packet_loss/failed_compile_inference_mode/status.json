@@ -1,0 +1,5 @@
+{
+  "stage": "failed",
+  "pid": 3062547,
+  "error": "BackendCompilerFailed('debug_wrapper raised RuntimeError: Inference tensors do not track version counter.\\n\\nWhile executing %self_backbone_0 : [#users=1] = call_module[target=self_backbone_0](args = (%cat,), kwargs = {})\\nOriginal traceback:\\n  File \"/home/lena/Projects/lnn_har/data/processed/wimans/env/lib/python3.9/site-packages/ncps/torch/cfc_cell.py\", line 139, in forward\\n    x = self.backbone(x)\\n\\n\\nSet torch._dynamo.config.verbose=True for more information\\n\\n\\nYou can suppress this exception and fall back to eager by setting:\\n    torch._dynamo.config.suppress_errors = True\\n')"
+}

@@ -1,0 +1,22 @@
+{
+  "run_id": "gru_seed1_20260715_105125",
+  "model_name": "gru",
+  "dataset_path": "data/generated/toy_dataset.npz",
+  "device": "cpu",
+  "seed": 1,
+  "batch_size": 32,
+  "epochs": 20,
+  "learning_rate": 0.0001,
+  "n_samples": 600,
+  "split_sizes": {
+    "train": 420,
+    "val": 90,
+    "test": 90
+  },
+  "best_epoch": 14,
+  "best_val_loss": 1.5810121483272976,
+  "best_val_accuracy": 0.5444444444444444,
+  "test_loss": 1.5293112383948433,
+  "test_accuracy": 0.5444444444444444,
+  "checkpoint_path": "results\\gru_seed1_20260715_105125_best_model.pt"
+}

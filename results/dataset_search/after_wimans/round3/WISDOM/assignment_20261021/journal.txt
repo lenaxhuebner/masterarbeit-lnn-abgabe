@@ -1,0 +1,849 @@
+                                                                   Ad Hoc Networks 178 (2025) 103915
+
+
+                                                               Contents lists available at ScienceDirect
+
+
+                                                                      Ad Hoc Networks
+                                                       journal homepage: www.elsevier.com/locate/adhoc
+
+
+
+
+WISDOM: A framework for scaling on-device Wi-Fi sensing solutionsI
+                                                                     ∗
+Manoj Kumar Lenka , Ayon Chakraborty
+Sensing and Networks Systems Engineering (SeNSE) Lab, Department of CSE, IIT Madras, Chennai 600036, India
+
+
+
+ARTICLE                 INFO                           ABSTRACT
+
+Keywords:                                              Recent innovations in Wi-Fi sensing capitalizes on a host of powerful deep neural network architectures that
+Wireless sensing                                       make inferences based on minute spatio-temporal dynamics in the wireless channel. Many of such inference
+Wi-Fi                                                  techniques being resource intensive, conventional wisdom recommends offloading them to the network Edge
+IoT
+                                                       for further processing. In this paper, we argue that edge based sensing is often not a viable option for many
+On-device inferencing
+                                                       applications (due to cost, bandwidth, latency etc.). Rather, we explore the paradigm of on-device Wi-Fi sensing
+Model compression
+TinyML
+                                                       where inference is carried out locally on resource constrained IoT platforms. We present extensive benchmark
+Utility maximization                                   results characterizing the resource consumption (memory, energy) and the performance (accuracy, inference
+                                                       rate) of some typical sensing tasks. We propose WISDOM, a framework that, depending on capabilities of the
+                                                       hardware platform and application’s requirements, can compress the inference model. Such context aware
+                                                       compression aims to improve the overall utility of the system — maximal inference performance at minimal
+                                                       resource costs. We demonstrate that models obtained using the WISDOM framework achieve higher utility
+                                                       compared to baseline models that are just quantized for 83% of the cases. While for non-compressed models
+                                                       it has higher utility 99% of the time.
+
+
+
+1. Introduction                                                                           State Information (CSI) estimated on a Wi-Fi receiver captures such
+                                                                                          multipath effects and provides a reasonable signature to learn specific
+    Wi-Fi sensing has gained significant traction from the research                       dynamics of a physical environment (more on this later). In this paper,
+community due to its versatility and ability to leverage existing wireless                we consider a generic Wi-Fi network setting, where a number of
+infrastructure itself as a sensing modality. In fact, the recent IEEE                     IoT devices act as receivers and have access to their individual CSI
+802.11bf [1–3] amendment (2024) outlines sensing specific proce-                          estimates. Such CSI data is typically used to pre-train sensing models
+dures and protocols in a WLAN setting, advocating for large scale                         relevant to specific applications of interest [1,4] as well for inference
+adoption, standardization and interoperability among Wi-Fi devices                        tasks. These tasks are often resource intensive and the conventional folk
+doubling as ‘wireless sensors’. This opens up new opportunities for IoT
+                                                                                          wisdom conveniently recommends offloading them off the device —
+platforms to perform large scale wireless sensing, specifically leverag-
+                                                                                          for instance, to the network edge [8–10]. A detailed background on
+ing Wi-Fi networks. Recent literature in this area have majorly focused
+                                                                                          wireless sensing is presented in Section 2.
+on designing sophisticated inferencing models (e.g., utilizing deep neu-
+ral networks) [4–7] to make Wi-Fi sensing robust and accurate, across
+a variety of application scenarios ranging from human sensing, activity                   1.1. Deploying wireless sensing models: Local vs. edge-based inference
+recognition to healthcare monitoring. While such efforts have lead
+to several pioneering contributions disrupting the Wi-Fi sensing land-                        As wireless sensing applications evolve to tackle increasingly com-
+scape, a prominent research gap exists in realizing the systemic bottlenecks              plex tasks – such as human activity recognition, gesture detection,
+involved in translating such solutions to an IoT based ecosystem. In this                 or environmental monitoring – they often rely on computationally
+paper, we highlight the key challenges associated with Wi-Fi sensing
+                                                                                          intensive inference models, including transformer architectures and
+on resource constrained IoT devices and perform extensive benchmark
+                                                                                          attention-based networks. These models offer higher accuracy and
+experiments to understand the various system bottlenecks [8].
+                                                                                          richer semantic interpretation but come with substantial memory and
+    In a nutshell, Wi-Fi sensing leverages the multipath characteristics
+                                                                                          processing requirements that exceed the capabilities of typical IoT
+of the underlying wireless channel as a sensing metric. The Channel
+
+
+ I This document is an extension of the preliminary results published in: Manoj Lenka and Ayon Chakraborty, ‘‘On-Device Deep Learning for IoT-based Wireless
+Sensing Applications’’, WiSense Workshop, IEEE PerCom 2024, DOI: https://doi.org/10.1109/PerComWorkshops59983.2024.10502448.
+  ∗ Corresponding author.
+     E-mail address: ayon@cse.iitm.ac.in (A. Chakraborty).
+
+https://doi.org/10.1016/j.adhoc.2025.103915
+Received 31 January 2025; Received in revised form 28 April 2025; Accepted 14 May 2025
+Available online 2 June 2025
+1570-8705/© 2025 Elsevier B.V. All rights are reserved, including those for text and data mining, AI training, and similar technologies.
+M.K. Lenka and A. Chakraborty                                                                                              Ad Hoc Networks 178 (2025) 103915
+
+
+devices. Consequently, local deployment of such models becomes in-             Finally, other factors including privacy implications of the sensory
+feasible, shifting the computational burden to more capable edge or            data or availability of the last-mile link itself, particularly in pervasive
+cloud platforms. In the following sections, we examine both deploy-            environments are critical in deciding off-device deployments.
+ment alternatives and argue that while edge-based inference has its            ■ Local or On-device Inference. Fig. 1(a) presents a diverse set of
+own merits, local on-device processing often emerges as a practi-              twenty commercially available, microcontroller-based (MCU) platforms
+cal and context-aware solution for a wide range of wireless sensing            that are representative of the compute and memory capabilities of
+applications.                                                                  commercial-off-the-shelf (COTS) IoT devices deployed in real-world
+■ Edge-Based Inference. Inference on edge-based platforms offers               settings. While edge or cloud-based inference offers scalability and
+significant advantages in many contexts. It enables the use of more            model flexibility, it comes with network, latency, and operational cost
+sophisticated models than those feasible on-device, while avoiding             trade-offs, as discussed earlier. In contrast, on-device inference enables
+the high latencies and privacy risks associated with cloud offloading.         immediate decision-making, preserves privacy, and eliminates network
+Edge platforms also support rapid model updates and coordination               dependency. However, this approach is far from trivial due to inherent
+across multiple devices, which are valuable for large-scale deploy-            hardware constraints.
+ments. In well-connected environments with sufficient bandwidth and                Recent research in Wi-Fi-based wireless sensing has proposed a
+power resources-such as smart buildings or factory floors — edge
+                                                                               variety of deep neural network architectures for tasks such as activity
+inference can strike an effective balance between computational ca-
+                                                                               recognition, gesture classification, and occupancy estimation [13–15].
+pability and responsiveness. Although suitable for certain contexts,
+                                                                               These models are typically evaluated under assumptions of abundant
+we argue that edge-based inferencing is often not a viable option
+                                                                               compute and memory resources. However, when attempting to deploy
+for many real-world wireless sensing applications, particularly those
+                                                                               them directly on resource-constrained MCUs, a clear gap emerges.
+requiring low-latency, reliable decision-making in dynamic or resource-
+                                                                               There is no one-size-fits-all solution for on-device inference in such
+constrained environments. We highlight two representative scenarios
+                                                                               settings. To illustrate this, we trained a state-of-the-art convolutional
+where such limitations become especially evident.
+    First, consider an unmanned aerial vehicle (UAV) tasked with               neural network (CNN) model [16] on CSI data for human activity
+sensing-driven exploration, such as structural inspection or search-           classification and observed robust performance in simulation (accuracy
+and-rescue operations [11]. These missions often occur in remote               ≥95%). Yet, deployment trials on our device set revealed that 75% (15
+or infrastructure-poor environments—deep indoors, hilly terrains, or           out of 20) of these platforms failed to even host the model due to insuf-
+disaster-struck zones, where network connectivity is intermittent or           ficient memory — both in terms of runtime RAM and available flash for
+unavailable. In such cases, continuous streaming of CSI or other sensory       storing weights. This is unsurprising given that many of these devices
+data to a remote edge server is infeasible. Even when a connection is          are powered by 8-bit or 16-bit MCUs operating at clock frequencies in
+available, the latency introduced by round-trip transmission to the edge       the tens of MHz range. Such platforms are fundamentally limited in
+can undermine real-time responsiveness, especially for control-loop            their ability to support high-throughput inference or store models with
+tasks like obstacle avoidance or path replanning. Relying on edge infer-       millions of parameters, especially when represented in double-precision
+ence in such scenarios jeopardizes the mission success and compromises         floating-point format. These limitations are exacerbated when trying to
+autonomy. As a second example, in intelligent transportation systems,          achieve real-time or near-real-time inference.
+edge-based inferencing may not meet the latency demands of safety-                 Is vanilla model compression sufficient? To mitigate these constraints,
+critical applications. For example, drowsiness detection or real-time          model compression techniques — such as quantization, pruning, and
+distraction monitoring in driver-assist systems must trigger alerts or         weight clustering — have been proposed in literature [17,18]. We
+control overrides within milliseconds to prevent accidents [12]. Rout-         experimented with forced compression of our baseline model to en-
+ing such inference through the edge introduces unpredictable delays,           able deployment on constrained platforms. As shown in Fig. 1(b),
+and a missed inference window could lead to catastrophic outcomes.             moderately compressed models could be deployed on approximately
+Here, even a marginal increase in accuracy afforded by larger models at        50%–75% of the devices. However, this came at a significant cost to
+the edge cannot justify the risk introduced by delayed decision-making.        classification accuracy, often degrading performance by 10–20 percent-
+Overall, the following concerns challenge the practicality of edge-based       age points. Beyond model size and inference latency, energy consump-
+sensing:                                                                       tion remains a critical factor. IoT devices are typically battery-powered,
+                                                                               and even a few additional millijoules per inference can impact device
+    • Network usage. Streaming sensory data off-device consumes
+                                                                               lifetime in always-on sensing scenarios. Further, the achievable infer-
+      significant bandwidth and stresses shared wireless networks. In
+                                                                               ence rate – i.e., how frequently the device can process incoming CSI
+      our testbed, with just five IoT nodes streaming CSI data at ap-
+                                                                               streams without stalling or missing data – is tightly coupled with both
+      proximately 120 samples/s per node, we observe a 2× increase in
+                                                                               the model complexity and the microcontroller’s processing budget [17,
+      average ping latency and a 1.5–2× reduction in average through-
+      put across the network (see Fig. 1(c)). This impact becomes              19,20].
+      more pronounced with dense deployments or shared network                     Summarizing the above arguments, if wireless data communication
+      infrastructure, where Quality of Experience (QoE) of network             and sensing need to co-exist, improving sensing at the cost of commu-
+      applications are impacted.                                               nication is clearly not a proposition that scales well. For instance, the
+    • Inference latency. The round-trip time incurred by transmitting          wireless sensory data footprint takes a toll on the network performance,
+      data to the edge and awaiting inference results adds non-trivial         degrading QoS/QoE. Similarly, deploying models for on-device infer-
+      delay, which is detrimental for time-sensitive applications such         encing tasks needs tailor made solutions that do not scale well, often
+      as emergency braking, fall detection, or intrusion response. These       affecting applications running locally. We present extensive benchmark
+      delays may range from 50–150 ms under ideal conditions, which            results to showcase the performance of three popular neural network
+      can be unacceptable depending on the sensing task.                       architectures (commonly used in wireless sensing) and how specific
+    • Operational expenditures (OpEx). Continuous use of commer-               parameterization or compression of the models impact the overall
+      cial edge computing services incurs both energy and monetary             system performance. Namely, we look at architectures based on Con-
+      costs. Surveying five globally prominent edge platforms, we find         volutional Neural Network (CNN), Recurrent Neural Network (RNN)
+      that running continuous inference workloads — such as human              and Fully Connected Network (FCN) and explore various compression
+      activity recognition from CSI streams — can cost upwards of              strategies including quantization, pruning, clustering or their specific
+      $50–$60 per month per node, assuming minimal pricing tiers.              combinations. We highlight how specific strategies for compression
+      These recurring costs scale poorly for large sensor deployments          impact various key performance metrics including inferencing accu-
+      and diminish the cost–benefit appeal of edge solutions.                  racy, inferencing rate, energy consumption per inference and memory
+
+                                                                           2
+M.K. Lenka and A. Chakraborty                                                                                                                Ad Hoc Networks 178 (2025) 103915
+
+
+
+
+Fig. 1. Fig. 1(a) shows how increase in resources i.e., compute and memory leads to increase in energy consumption. Fig. 1(b) shows a specific sensing model tested on a
+collection of 20 test devices (shown in Fig. 1(a)). Only 25% of the test devices are able to host the original model. Although model compression improves the deployability or
+coverage, the model’s accuracy takes a drastic hit, from 95% in the original model to ≈50% in the highly compressed version. Fig. 1(c) shows the decrease in download throughput
+and increase in ping latency as we increase the number of devices that are sending CSI data to access point. The percentage decrease/increase is w.r.t to the scenario when no
+devices are sending CSI data.
+
+
+usage. We propose WISDOM, a framework that can cater to specific                           2.1. Wi-Fi sensing and the CSI metric
+requirements/constraints of a deployment and finetune sensing mod-
+els accordingly. WISDOM internally implements a decision tree based                            Wi-Fi sensing leverages from the phenomenon of multipath reflec-
+structure that recommends best effort compression strategies to meet                       tions within the wireless channel. When a modulated RF signal is
+such constraints. Our framework recommended models outperform                              transmitted, it not only reaches the receiver device along a direct or
+vanilla compression strategies like weight quantization (often a de                        shortest path, but also gets reflected and scattered around by reflectors
+facto choice) in 85%–95% of the cases. We make the following key                           present in the environment before finally reaching the receiver at
+contributions:                                                                             delayed intervals. Such delays in the time domain typically introduce
+                                                                                           distortions that can be perceived in the corresponding frequency re-
+    • System Deployment Perspective. We present one of the first                           sponse. To improve communication efficiency, these distortions need
+      comprehensive studies that approach Wi-Fi sensing from a system                      to be estimated and corrected - a process known as channel equaliza-
+      deployment perspective. Rather than optimizing solely for classifi-                  tion which is fundamental to a wireless receiver. For instance, Wi-Fi
+      cation accuracy using large-scale, over-parameterized models, we                     receivers estimate the Channel State Information (CSI) that represents
+      focus on deployability — identifying models that can operate on                      the signal attenuation at the granularity of individual OFDM subcarrier
+      resource-constrained hardware while still achieving reasonably                       frequencies present within its modulation bandwidth (e.g., 52 or 108
+      high accuracy (e.g., ≥95%) for real-world tasks such as activity                     subcarriers for 20 MHz or 40 MHz bandwidths). While CSI helps a
+      recognition and occupancy estimation.                                                wireless device to adapt and modulate its communication parame-
+    • Dataset Contribution and Reproducibility. We conduct exten-                          ters based on dynamic channel conditions, it also provides signatures
+      sive benchmarking across 20 commercially available IoT plat-                         capturing characteristics of the ambient environment or the dynamics
+      forms, encompassing a range of microcontroller architectures and                     of reflectors in its vicinity. The CSI is estimated from the preamble
+      memory footprints. We observe that most wireless sensing models                      symbols each time the receiver receives a new data packet. Note that,
+      proposed in recent literature are infeasible to be deployed without                  such information is environmentally superimposed on the signal itself and
+      modification, due to memory or execution-time constraints. Even                      is not affected by the actual data bits being communicated.
+      after applying compression techniques, we observe a trade-off in                     CSI Toolkits. Today, a host of hardware–software solutions make CSI
+      model accuracy, highlighting the lack of a one-size-fits-all solution                available from Wi-Fi chipsets. One of the foremost solutions was based
+      for heterogeneous deployment context. All our datasets, traces,                      on the Intel-5300 chipset and the Linux 802.11n CSI toolkit [22]. This
+      scripts and models are open-sourced at https://sense.cse.iitm.ac.                    was followed by toolkits for the Qualcomm Atheros chipsets [23].
+      in/wisdom/ [21].                                                                     Solutions based on software defined radio continued to be developed
+    • Optimal Inference Model Selection. We design and implement                           that led to extensive frameworks like OpenWiFi [24] or Picoscenes [25].
+      an automated model optimization framework, WISDOM, that as-                          Note that majority of the research on Wi-Fi sensing in the past decade
+      sists practitioners in selecting and customizing inference models                    was based on one of such tools that mandated heavy compute ma-
+      based on user-defined constraints such as maximum model size,                        chinery to capture or process such data. Recently, the community have
+      inference latency, or minimum accuracy targets. Given a set of                       explored portable options like the Nexmon toolkit [26] that can extract
+      deployment requirements, WISDOM returns a compressed and                             CSI from some Broadcom chipsets (Raspberry Pi, Google Nexus smart-
+      quantized model tailored to the target platform, achieving up                        phones). The Esp-8266 Wi-Fi chipset from Espressif Systems provide
+      to 20%–25% reduction in model size and 70%–80% reduction                             direct register access to read CSI through its platform native APIs. Such
+      in inference latency, with bounded degradation in performance                        recent developments have made it possible to experiment with CSI data
+      (accuracy degradation is ≤5%).                                                       available from low cost, microcontroller based systems resembling IoT
+                                                                                           devices.
+2. Wi-Fi sensing primer and related works                                                  Sensing with CSI Spectrograms. CSI captures the instantaneous state of
+                                                                                           the channel (coherence time), however, often the phenomena we want
+   In the following we provide some preliminary background on the                          to sense span a duration of time that is several orders of magnitude
+wireless sensory data, i.e., the above mentioned CSI metric. Second,                       more than the coherence time. Naturally, instead of analyzing such CSI
+we introduce state-of-the-art compression techniques that we use to                        vectors individually, a common practice is to look at an aggregation of
+optimize our inferencing models used for sensing. Third, we showcase                       such vectors obtained within a specific time window (e.g., 1 s). Such
+the state-of-the-art literature on Wi-Fi sensing and demonstrate the                       time ordered and aggregated vectors represent a CSI spectrogram (see
+research gaps that motivate our current direction of work.                                 Fig. 4).
+
+                                                                                       3
+M.K. Lenka and A. Chakraborty                                                                                                                  Ad Hoc Networks 178 (2025) 103915
+
+
+
+
+Fig. 2. Schematic of various model compression techniques. For weight clustering, only two clusters (colored red and blue) are used. The solid lines (top row) denote non-quantized
+weights while the dashed lines (bottom row) denote quantized weights.
+
+
+2.2. IoT-izing models - compression of neural networks for edge or local                     DeepSeg [29], BiLSTM [14,30], DeepSense [31], Wisdar [32] for HAR;
+inference                                                                                    Widar 3.0 [5], WiHF [33], WiGRUNT [15], WiGR [34] for gesture
+                                                                                             recognition, and WiCount [6] for people counting. However, the above
+    CSI spectrograms are typically used to train neural network models                       works prioritizes solely on the model’s classification accuracy. Second,
+for various inferencing tasks. A key observation from the above line                         such works present results primarily from trace-based analysis and not
+of works is that a majority of them have a single dimensional focus                          much insights regarding the deployment of the proposed solutions in
+on improving the (classification) accuracy that result in heavy, over-                       the upcoming IoT landscape are highlighted. Third, many such works
+parameterized models. In the following, we mention the state-of-the-art                      use the CSI data of highest fidelity. For instance, SDR based toolkits
+strategies [17,19,20] for compressing such models (see Fig. 2).                              (e.g., Picoscenes) or wireless NIC driver patches for Intel-5300 can
+Pruning. [27] Pruning is a technique used to reduce the size and com-                        provide CSI data even at 1000 samples/s, one order of magnitude more
+putational complexity of a neural network by identifying and removing                        than what IoT class devices (e.g., ≤100) can barely support. Such high
+irrelevant or low-magnitude weights, thus inducing sparsity in the                           data rates are favorable for implementing efficient noise filter algo-
+model.                                                                                       rithms. Also, estimating Doppler shifts on CSI data becomes relatively
+Weight Clustering [18]. Weight clustering involves grouping similar                          straightforward in such cases. Our goal is primarily to cope with low
+weights together into clusters and then representing all the weights in a                    fidelity CSI data being processed on barely provisioned devices.
+cluster with a single centroid value. This reduces the number of unique                      Systems Considerations. With the growing interest in IoT based wireless
+weight values in a layer to a maximum of 𝐶, where 𝐶 is the number of                         sensing, some recent works [35,36] have indeed highlighted the ne-
+clusters. The centroids can be learned through various methods, such                         cessity of on-device sensing both from a computation as well from a
+as K-means clustering. Note that both Pruning and Weight Clustering                          security/privacy viewpoint. Some initial works on model compression
+                                                                                             are reported in the work by Hernandez [35,37] focuses on only model
+can be simultaneously applied to a network architecture.
+                                                                                             quantization aspects. EfficientFi [36] demonstrates an actual system
+Weight Quantization [28]. Quantization reduces the precision of the
+                                                                                             deployment for Wi-Fi sensing but restricted to the edge/cloud sensing
+weights, for instance from single precision (4 byte float) to a single
+                                                                                             paradigms.
+byte. This is achieved by creating a mapping between the real valued
+                                                                                             Embedded Machine Learning. We resort to some recent works and plat-
+weights (𝑟) and the quantized weight values (𝑞). The discretization is
+                                                                                             forms that enable performing neural network compute on embedded
+done at a desired scale (𝑆) with an origin or zero-point at 𝑍. The
+                                                                                             devices. A lot of efforts went in creating frameworks (e.g., TinyML)
+mapping can be expressed as 𝑟 = 𝑆(𝑞 − 𝑍).
+                                                                                             that implement ML stacks for resource constrained devices [18,27,28,
+    Note that quantization can occur (a) post training, i.e., the model
+                                                                                             38–40], particularly introducing techniques for model compression.
+is trained using floating point weights and the trained weights are
+                                                                                             Frameworks like Google’s TensorFlow (TF) [41] along with tools like
+henceforth quantized, or, (b) the training can itself be quantization
+                                                                                             TFLite or TFLite-Micro [42] provides hooks to make models optimized
+aware, i.e., quantized weights are introduced during forward propaga-
+                                                                                             and lightweight for various target microcontroller architectures [19,
+tion and is used to calculate the loss. Although for back propagation,                       20]. Motivated by the existing research gap and equipped with the
+floating point weights are used as usual. This keeps the function (neural                    recent advances in embedded ML/DL frameworks, we move forward
+network) continuous and allows us to calculate gradients for updat-                          to investigate on-device inferencing for Wi-Fi sensing tasks.
+ing the weights. Model compression leads to several key advantages,                          Data Compression. Recent works have recognized the complexity associ-
+including reducing the memory footprint of the model, speeding up                            ated with processing wireless sensing data and have proposed methods
+inference time, and potentially improving the model’s generalization                         to compress such data — such as CSI spectrograms — prior to offload-
+ability. However, it is essential to strike a balance between choosing                       ing it to Edge computing services [9,10,43]. While these techniques aim
+the right hyperparameters (e.g., pruning sparsity or number of clusters                      to reduce network transmission loads, many introduce their own signif-
+or the level of quantization etc.) and maintaining model performance.                        icant computational overheads, making real-time application challeng-
+                                                                                             ing on resource-constrained IoT devices. For instance, approaches based
+2.3. Existing research gaps in related literature                                            on AutoEncoder-driven compression [9,36] require non-trivial compute
+                                                                                             and memory resources, which are often unavailable on low-power
+   As mentioned earlier, a host of existing literature on Wi-Fi sensing                      embedded platforms. Simpler strategies such as spectrogram quanti-
+exclusively focus on building better deep learning models for the infer-                     zation are more feasible, however, deep neural compression, despite
+encing tasks. Some of the recent examples include El [7], DeepMV [13],                       its effectiveness in minimizing data size, remains largely impractical
+
+                                                                                         4
+M.K. Lenka and A. Chakraborty                                                                                                                Ad Hoc Networks 178 (2025) 103915
+
+                                Table 1
+                                Comparison of existing Wi-Fi sensing works highlighting system-level considerations.
+                                  Work                    Model complexity        Compression      Power analysis    Deployment     Scalability
+                                                              (High/Low)         (Data/Model)         (Yes/No)        (Yes/No)       (Yes/No)
+                                  El [7]                         High                None                No              No             No
+                                  Deepsense [31]                 High                None                No              No             No
+                                  Wisdar [32]                    High                None                No              No             No
+                                  Widar 3.0 [5]                  High                None                No              No             No
+                                  WiHF [33]                      High                None                No              No             No
+                                  WiGRUNT [15]                   High                None                No              No             No
+                                  WiGR [34]                      High                None                No              No             No
+                                  WiCount [6]                   Medium               None                No              No             No
+                                  CFNet [10]                    Medium             Data (CSI)            No              No             No
+                                  RScNet [9]                    Medium             Data (CSI)            No              No             No
+                                  CSI compression [43]           High              Data (CSI)            Yes             Yes            No
+                                  EfficientFi [36]              Medium             Data (CSI)            No              Yes            Yes
+                                  Edge sensing [35]             Medium               Model               No              Yes            Yes
+                                                                     a
+                                  WiSDOM (Ours)                  Low            Data + Model            Yes             Yes            Yes
+                                a
+                                  WISDOM chooses the model with the least complexity while preserving sensing accuracy and respecting available
+                                hardware resources.
+
+
+at the IoT scale (see, Section 4.1). In fact, the computational cost of                    Energy Measurement. Instead of reporting raw power consumption dur-
+applying deep compression on-device can, in some cases, approach                           ing inferencing, we advocate reporting the total energy consumption
+that of running the full inference model locally—undermining the very                      per inference. This helps us make a fair comparison across various
+purpose of offloading to the edge.                                                         models and compression techniques. We use a Nordic Semiconductor
+    Overall, the existing body of work on Wi-Fi sensing predominantly                      Power Profiler Kit II (Ppk2) [44] for such measurements. The Ppk2
+focuses on maximizing inference accuracy through complex neural                            supplies a constant voltage of 5 V to the device, and measures the
+network models, often evaluated using ideal, high-fidelity CSI data                        current drawn in milliamperes scale with a nanoampere precision. For
+collected with specialized hardware. Such studies, however, offer lim-                     relative comparison across inferencing models 𝑀𝐴 and 𝑀𝐵 , we take the
+ited insights into the practical feasibility of deploying these solutions                                 𝑖2 𝑇𝐴
+                                                                                           ratio, 𝑅𝐴𝐵 = 2𝐴        , where 𝑖𝐴 , 𝑖𝐵 are the current draws and 𝑇𝐴 , 𝑇𝐵 are the
+on constrained IoT devices in realistic scenarios. Additionally, prior                                    𝑖𝐵 𝑇𝐵
+                                                                                           inferencing times for the respective models. We use energy consumed
+work on embedded machine learning has demonstrated the potential
+                                                                                           per inference as one of our benchmark metrics.
+for model compression and optimization, yet a systematic evaluation
+                                                                                           Memory Usage. Memory availability is restrictive in low end microcon-
+and deployment-focused analysis specifically targeting Wi-Fi sensing
+                                                                                           troller devices that directly modulates the size of the inferencing model
+tasks remains largely unexplored. Table 1 summarizes a range of recent
+                                                                                           that can be possibly hosted. The device flash (typically, few MBs) is
+representative works. The top (blue-shaded) block lists efforts that
+                                                                                           a non-volatile memory that holds such models as well as application
+primarily focus on improving sensing accuracy, while offering little to
+                                                                                           programs. The RAM (typically, few hundred KBs) holds the runtime
+no consideration of practical deployment challenges such as device-level
+                                                                                           parameters such as inputs, outputs and the values of the intermediate
+resource constraints, power consumption for battery-operated nodes, or
+                                                                                           layers. Esp-32 used for benchmarking has 4 MB worth of flash and
+overall system scalability. In contrast, the lower (green-shaded) block
+highlights more recent studies that begin to acknowledge systems-level                     ≈250 KB worth of RAM remaining for running the application.
+bottlenecks in real-time wireless sensing deployments. [35] does not                       On-Device Deployment. We attempt to create various optimized versions
+look into power consumption and uses a fixed sensing model. Our                            of a given inferencing model by applying the respective compression
+primary contribution goes beyond recognizing resource limitations: We                      techniques or their combination as discussed earlier. In order to deploy
+actively optimize the sensing models themselves based on the hardware and                  such models on a microcontroller based device (Esp-32), we use the
+energy constraints of the target IoT platforms.                                            Tensorflow [41] Model Optimization Toolkit, TFLite-Miro [42] that
+                                                                                           provides necessary hooks to achieve the same. Additionally, TFLite-
+3. Wireless sensing testbed                                                                Miro helps to preserve sparsity of the model as well as weight clusters
+                                                                                           when performing quantization aware training. It also preserves sparsity
+    To perform system benchmark experiments we create an exten-                            when performing weight clustering.
+sive measurement setup that enables us to estimate various system
+parameters related to the inferencing tasks.                                               3.2. Target application and models
+
+3.1. Measurement setup                                                                     Dataset. We build an extensive dataset to test the performance of our
+                                                                                           models. The target wireless sensing application we choose is Human
+Device Choice. A few key factors modulate our choice for the test device.                  Activity Recognition (HAR), where the literature have effectively demon-
+As shown in Fig. 1, we performed preliminary experiments on a host of                      strated its feasibility with a high degree of accuracy. The number of
+twenty test devices. While single board computers like Raspberry Pi or                     activities considered in HAR varies across works – roughly 4–6. For
+Beagle Boards (various models) prove to be overprovisioned in some                         our dataset, we consider six activity classes – two static: standing and
+cases, 8-bit microcontrollers (e.g., Atmega328P used in some Arduino                       sitting, three dynamic: sitting up/down, jumping, walking, and a class
+devices) have insufficient resources to demonstrate any interesting cost-                  indicating human absence. To make the dataset robust, we collect data
+performance tradeoff. For the various micro-benchmarks, we choose                          at four different locations – two indoors and two outdoors – using
+Esp32-C3-Mini that features a 160 MHz single core RISC-V processor                         five different human volunteers. For each location, every volunteer
+with a 400 KB main memory (RAM) and a 4 MB onchip flash memory.                            performs five different activities (sixth indicates human absence) for
+This device allows us a sweetspot to experiment with various cost-                         a period of 30 s while the CSI was simultaneously recorded, roughly
+performance configurations and make observations representative of                         at 90–100 samples/s. The experiments were repeated ten times, at
+IoT class devices. Most importantly, Esp-32 has an integrated Wi-Fi chip                   different times of the day to reduce any bias whatsoever. Overall,
+that exports CSI making it convenient to build a complete on-device                        we record a rich dataset of ≈300K CSI samples spanning all the six
+sensing application.                                                                       classes, more or less uniformly. Each CSI sample contains 52 complex
+
+                                                                                       5
+M.K. Lenka and A. Chakraborty                                                                                                              Ad Hoc Networks 178 (2025) 103915
+
+
+
+
+     Fig. 3. The Ppk2-based measurement setup shows a couple of sample current draw profiles for two different inference models. Note the difference in inference times.
+
+
+
+
+                 Fig. 4. Sample CSI spectrograms for the six activity classes in our dataset. Each spectrogram is a 100 × 48 dimensional real valued matrix.
+
+
+IQ components (inphase-byte and quadrature-byte) along the 52 OFDM                        However, CNNs are at least two orders of magnitude slower than their
+subcarriers at 20 MHz bandwidth. Out of 52, we only consider 48 data                      FCN counterparts. For instance, in Fig. 5 (lower left) for the model
+subcarriers leaving out the four pilot subcarriers. Our CSI spectrograms                  with 12𝐾 parameters, FCN has an inferencing rate of ≈150, i.e., about
+consist of 100 CSI samples, i.e., each spectrogram has a dimension of                     7 ms per prediction while a CNN takes close to a second. Being on
+100 × 48 amplitude values (norm of the complex IQ component).                             the slower side, the energy consumed per inference is also relatively
+Neural Network Architectures. Existing literature on Wi-Fi sensing based                  high for CNNs and RNNs. Another interesting observation is how CNN’s
+HAR majorly looks at variations of three different architectures - Con-                   runtime memory consumption (reserved RAM) is always much higher
+volutional Neural Networks (CNN), Recurrent Neural Networks (RNN)                         compared to the RNN and FCN counterparts. Note that this is different
+and Fully Convolutional Networks (FCN). For each such architecture,                       from the model’s actual size which is generally stored in the system’s
+we create nine models with increasing number of parameters starting                       flash memory. Fig. 5 implicitly indicates a room for trade-off with
+from 250 for the simplest base model. The other eight versions have                       prioritizing one performance metric over the other. For instance, if
+1500, 3𝐾, 6𝐾, 12𝐾, 24𝐾, 50𝐾, 90𝐾 and 180𝐾 parameters. Each model                          accuracy is of the highest priority, CNNs are the way to go, while if
+takes the 100 × 48 dimensional CSI spectrogram as input and predicts                      it is higher inference rates or low energy consumption FCNs can be a
+one of the six HAR classes.                                                               good choice.
+    For the CNN, we use a ResNet-like [16] structure where the number
+of residual blocks are increased to capture higher number of parame-                      4. Compression benchmarks
+ters. For FCN, we simply increase the number of layers in the network,
+as well as the number of neurons in each layer. We use a specific variant
+                                                                                              In Section 3.3, we present how various system performance met-
+of RNN called Long Short Term Memory (LSTM) [45], that helps in
+                                                                                          rics are impacted by the architecture chosen for the neural network
+preserving long distance relationship within the samples. To increase
+                                                                                          model as well as its parameter count. It is evident that although over-
+the number of parameters we increase size of the weight matrix for
+                                                                                          parameterized models may boost accuracy, however, considering the
+the different gates in an LSTM cell, later we also stack multiple LSTM
+                                                                                          cost to run them (energy, memory usage etc.) may lead to diminishing
+cells on top of each other, which further increases the number of
+                                                                                          returns. In this section, we explore possible ways to compress our
+parameters. To avoid over-fitting, we use standard techniques like
+                                                                                          inference models and draw insights about the performance benefits (or
+batch normalization [46] and drop-out [47] at each layer.
+                                                                                          losses) such compression entails.
+3.3. Relative performance benchmarks
+                                                                                          4.1. Data compression or model compression?
+    Before we delve deeper into model compression and how perfor-
+mance is impacted by such strategies in the next section, here we                             Before attempting to move forward with model compression tech-
+showcase some macro performance results and discuss their implica-                        niques, we discuss a popular alternative, i.e., compressing the sensory
+tions. Fig. 5 demonstrates a comparison among the RNN, CNN and the                        data itself. Note that the entries in our CSI spectrogram are real valued
+FCN derived models for all their parameterized versions. We focus on                      (32-bit floats). It is intuitive to think that compressing these entries
+four key performance indicators — the accuracy obtained by the model,                     itself may lead to lightweight models and also be less taxing on the CPU
+energy consumed to do a single inference computation, inferencing rate                    or memory consumption. We argue that this is always not the case.
+and the amount of runtime memory (RAM) consumed when the model                            Data Quantization: This method is quite trivial that truncates the given
+actively runs the inferencing tasks. For CNN as well as RNN, their                        entries to a desired bit resolution, for instance to a single byte. Although
+accuracy saturates to about 95%, beyond 12𝐾 parameters. FCN can                           this improves the data intake rate (up to 4×) or the runtime memory
+only yield 80% accuracy even with judicious over-parameterization.                        consumption (2–4×), it affects the classification accuracy non-trivially.
+
+                                                                                      6
+M.K. Lenka and A. Chakraborty                                                                                                            Ad Hoc Networks 178 (2025) 103915
+
+
+
+
+Fig. 5. Compares the change in accuracy, energy per inference, inference rate, and RAM reserved for the different architectures as we increase the number of parameters. The
+models are non-compressed.
+
+
+Across various models, our consistent observation is that a brute-force                      For our experiments we tried different cluster sizes and sparsity
+bit truncation strategy is detrimental to the model’s performance. For a                 levels (percentage of weights that are set to 0). Increase in cluster size
+byte-sized truncation the average accuracy across the models dropped                     or decrease in sparsity level improves accuracy of the models, but at the
+by 15%–20%.                                                                              cost of higher resource consumption (memory and energy). Therefore,
+Low Rank Approximation of CSI Spectrograms: Instead of naively getting                   for all the benchmarks discussed below we chose a cluster size and
+rid of the least significant bits as in the previous case, a more effective              sparsity level that provides the best cost-performance trade off, and
+way is to quantize while preserving the general structure of the data.                   avoids diminishing returns. We chose a cluster size of 8 and a sparsity
+This is done using the Singular Value Decomposition (Svd) algorithm [48]                 level of 50%.
+that gives us a tuning knob to compress data according to a desired                      Sensing Performance. Typically, the general notion is to characterize
+                                                                                         such performance with accuracy, however, we feel that analyzing the
+rank. Svd generates a list of singular values that encode the full-rank
+                                                                                         inference rate (or the prediction latency) is crucial for a real-time
+representation of our 100 × 48 dimensional spectrogram image [43].
+                                                                                         sensing system.
+Truncating the top-𝐾 singular values generates a rank-𝐾 approximation
+                                                                                         Accuracy. Fig. 6 (left column) shows the impact of pruning, clustering
+of the CSI spectrogram image, thereby intelligently compressing it.
+                                                                                         and both combined on the classification accuracy when compared to
+Although we found the inference models to work well even for 𝐾 as
+                                                                                         an uncompressed version of the same model. Even after compression,
+low as 8–10, we found the accuracy being sensitive to the value of                       CNNs continue to provide higher accuracy and FCNs continue to pro-
+𝐾. This is due to the changing nature of the spectrogram structure.                      vide quicker inference times or lower resource usage (albeit at the
+However, running SvD has a few limitations. First, we require a set                      cost of accuracy). Another interesting observation is on RNNs. Though
+(e.g., tens or hundreds) of CSI spectrograms to find its ‘eigen structure’.              uncompressed RNNs provided a reasonable middle ground between
+This process is extremely memory intensive. Second, the computational                    CNNs and FCNs, its accuracy is quite sensitive to model compression, in
+time complexity of Svd is in the order of (𝑚𝑖𝑛(𝑚𝑛2 , 𝑚2 𝑛)), where 𝑚 is                 particular pruning and clustering (see Fig. 6 (top-left)). On quantizing
+the cardinality of the set and 𝑛 is the dimension of the CSI spectrogram                 the models Fig. 7 (left column) shows the impact on accuracy. Initially,
+(i.e., 𝑛 = 100 × 48). Clearly, running Svd at frequent intervals is                      for smaller models, the drop is not much as the absolute accuracy
+prohibitive and defeats the purpose of saving systems resources.                         itself is poor. For moderate-sized models it impacts accuracy, before the
+    It is apparent that we vouch for model compression compared to                       models become over-parameterized and robust against quantization.
+data compression for IoT-based wireless sensing tasks. In the remaining                  Inference Rate. Pruning and clustering have minimal effects on the
+part of this section, we primarily concentrate on the choice of the model                execution time of the inference task, primarily because of the floating
+architecture and relevant compression strategies that can make such                      point operations. However, quantization bumps up the inference rate
+models lightweight while retaining sensing accuracy.                                     to as high as 30×, see Fig. 8 (left). Quantization optimizes the model
+                                                                                         for integer arithmetic, hence offers a substantial benefit.
+                                                                                         Cost Measures. We benchmark the system resource consumption and
+4.2. Effects of model compression
+                                                                                         observe how it is impacted by various compression strategies.
+                                                                                         Energy Consumption. Energy consumption is heavily affected by the
+    In the previous section, we discuss general performance trends and                   arithmetic type — integer vs. floating point operations. Hence, in
+the way it is affected by a model’s architecture and parameter count.                    this case also (like inference rate), quantization provides the expected
+In the following, we reexamine these trends in the premise of model                      benefits. Fig. 8 (right) shows how the energy consumed per infer-
+compression. In particular, we analyze, (i) sensing performance related                  ence improves with quantization, particularly for models with high
+measures, viz., accuracy and inference rate, (ii) cost measures, i.e., met-              parameter count.
+rics related to resource consumption, viz., energy, runtime and flash                    Flash Memory Consumption. As the parameter count increases, the accu-
+memory consumption. We perform extensive benchmark experiments                           racy figures remain robust in the face of compression. This is accompa-
+with the results presented in Figs. 6, 7, 8, 9.                                          nied by a significant savings in the flash memory consumption, so much
+
+                                                                                     7
+M.K. Lenka and A. Chakraborty                                                                                                            Ad Hoc Networks 178 (2025) 103915
+
+
+
+
+Fig. 6. Percentage decrease in accuracy and flash consumption due to Clustering (C), Pruning (P) and both (P&C) when compared to a uncompressed model. The left column shows
+decrease in accuracy, while the right one shows decrease in flash consumption.
+
+
+so that the flash consumption figures become equivalent to models with                       • It is recommended to use a compressed version of a larger model
+lower parameter count (with lower accuracy). Hence, a best practice                            (higher number of parameters) than an uncompressed version
+will be to choose a compressed model with a higher parameter count                             of a smaller model itself. Although both have similar energy
+than an uncompressed model with a lower parameter count. See Figs.                             and memory footprint, the compressed model generally shows a
+6 and 7 (right columns). Note, that quantizing models that are already                         higher accuracy (≈20%–40%) in our studies.
+weight-clustered provides minimal improvements in saving flash (see                          • RNNs are worst affected by compression. For instance, we observe
+Fig. 7 (right)). This is because clustering, in effect, has an approach                        an accuracy loss of up to 30% even for a large RNN model when
+that is similar to quantization in representing the weights. For instance,                     compared with only 5% for larger CNNs/FCNs.
+using 𝐾-means to cluster weights will result in 𝐾 clusters, where 𝐾 is                       • Many low-end processors typical of IoT class devices are re-
+much lesser than the total number of weights (although the weights                             stricted to integer operations. In such scenarios, model quantiza-
+themselves are still floats).                                                                  tion significantly affects critical performance metrics like runtime
+RAM Usage. We show the impact on runtime memory consumption in                                 memory, inference rate and energy footprints. Energy per infer-
+Fig. 9. For a CNN, although the RAM consumption does not change                                ence decreases while inference rate increases by 15–30×, wheres
+appreciably with the size of the model, i.e., parameter count, quantiza-                       runtime memory consumption decreases by up to 70%.
+tion can improve this by up to 72%. For, RNNs, quantized models do                           • Clustering (and P&C) provides the most significant decrease in
+free up the RAM, but note that it affects accuracy non-trivially. Overall                      flash consumption (≈80% for large models). Though quantization
+RAM usage for FCNs are much lower compared to CNNs/RNNs. Further,
+                                                                                               on top of clustering does not further decrease flash consumption
+post-training-quantization (PTQ) is slightly better that quantization-
+                                                                                               by much. Drop in flash consumption <5% for CNNs/RNNs and
+aware-training (QAT). This is not the case for CNNs/RNNs.
+                                                                                               <20% for FCNs when a clustered model is further quantized. For
+                                                                                               other cases the drop in flash consumption after quantization goes
+4.3. Insights from empirical results
+                                                                                               up to 70%.
+   In the following, we make some general observations from the
+                                                                                         5. WISDOM framework
+above illustrated benchmark results.
+
+    • Although FCNs are generally less accurate when compared to                             The results above demonstrate a complicated interplay among vari-
+      CNNs/RNNs (≈10%–15% in our studies), however the trade-off                         ous system parameters and its impact on the overall performance. This
+      is justified when factors like inference rate, runtime memory                      necessitates a unified framework that draws intelligent conclusions on
+      usage or energy footprint per inference is considered. For such                    such performance data and recommends a suitable model optimization
+      factors, there is at least an order of magnitude improvement that                  strategy. We define WISDOM, a framework that can automate the
+      is observed.                                                                       process of picking the best compression strategy based on specific
+
+                                                                                     8
+M.K. Lenka and A. Chakraborty                                                                                                                Ad Hoc Networks 178 (2025) 103915
+
+
+
+
+Fig. 7. Percentage decrease due to quantization when compared to their non-quantized counterparts. The left columns shows decrease in accuracy, while the right one shows
+decrease in flash consumption.
+
+
+
+
+Fig. 8. Percentage decrease in inference throughput and energy per inference of quantized models compared to their non-quantized counterparts for different model architectures.
+
+
+
+
+Fig. 9. Comparing RAM reserved for different architectures when quantized or otherwise. For CNN and RNN, quantization-aware-training (QAT) and post-training-quantization (PTQ)
+reserve the same amount of RAM, while for FCN they are different.
+
+
+
+                                                                                       9
+M.K. Lenka and A. Chakraborty                                                                                                         Ad Hoc Networks 178 (2025) 103915
+
+
+
+
+Fig. 10. Schematic diagram of the WISDOM framework, implemented as a complete end-to-end system in our testbed. Target devices span from highly resource-constrained IoT
+platforms to moderately powered edge-class nodes. Operating within a serverless ecosystem, each compute node requires an optimized model to function efficiently.
+
+
+contexts, for instance, accuracy requirements, hardware constraints,                    respective weights are denoted by 𝑤𝑒𝑛𝑔 , 𝑤𝑟𝑎𝑚 and 𝑤𝑓 𝑙ℎ respectively.
+latency constraints, energy goals etc. Fig. 10 presents a schematic                     Such weights directly determine the priority a user assigns to various
+overview of the WISDOM framework. In brief, once the target device is                   system resources.
+selected, essential system parameters are evaluated, including available                          (𝒊) = 𝑤𝑒𝑛𝑔 (𝒊) + 𝑤𝑟𝑎𝑚 (𝒊) + 𝑤𝑓 𝑙ℎ  (𝒊)
+runtime memory (RAM), flash storage capacity for the model, CPU                                                                                                     (4)
+clock speed, and power consumption characteristics (e.g., see Fig. 3).                  𝑤ℎ𝑒𝑟𝑒       ≤ 𝐸𝑚𝑎𝑥        ≤ 𝑅𝑚𝑎𝑥         ≤ 𝐹𝑚𝑎𝑥
+Additionally, the user specifies two key performance constraints: the                       Henceforth, we use a weight vector 𝒘 to denote all the different
+desired model accuracy and the acceptable inference latency.                            weights [𝑤𝑎𝑐𝑐 , 𝑤𝑖𝑛𝑓 , 𝑤𝑒𝑛𝑔 , 𝑤𝑟𝑎𝑚 , 𝑤𝑓 𝑙ℎ ]. Also all the metrics are subject
+    Given that complex models often achieve higher accuracy at the cost                 to constrains as defined in Eqs. (3) and (4). For performance metrics
+of increased latency, energy consumption, and memory footprint, we                       and , we define 𝐴𝑚𝑖𝑛 and 𝐼𝑚𝑖𝑛 as respective lower bounds. For
+define a utility metric (Section 5.1) that balances performance goals                   cost metrics ,  and  , we define 𝐸𝑚𝑎𝑥 , 𝑅𝑚𝑎𝑥 , and 𝐹𝑚𝑎𝑥 as upper
+against system constraints. To optimize this trade-off, WISDOM employs                  bounds. 𝒄 denotes the vector [𝐴𝑚𝑖𝑛 , 𝐼𝑚𝑖𝑛 , 𝐸𝑚𝑎𝑥 , 𝑅𝑚𝑎𝑥 , 𝐹𝑚𝑎𝑥 ] for all the
+a decision-tree based search (Section 5.3) to select the best-suited                    constraints. Note that the metrics , , ,  and  are normalized in
+model architecture that maximizes the utility. Importantly, this model                  the range [0,1] using min–max feature scaling. Similarly, the weight
+selection occurs offline during the deployment phase. By enabling                       vector 𝒘 ∈ [0, 1]5 . We also ensure that 𝑤𝑎𝑐𝑐 + 𝑤𝑖𝑛𝑓 = 1 for performance
+users to specify system priorities and by automatically adapting model                  , and 𝑤𝑟𝑎𝑚 + 𝑤𝑓 𝑙ℎ + 𝑤𝑒𝑛𝑔 = 1 for cost . This leads both  and  to be
+choices to device capabilities, WISDOM facilitates scalable wireless                    in the range [0,1] and the utility metric  in the range [−1, 1].
+sensing across a heterogeneous landscape of IoT and edge platforms.
+                                                                                        5.2. Representative scenarios
+5.1. The utility metric
+                                                                                           We present a few representative scenarios to demonstrate the im-
+                                                                                        pact of weight vector (𝒘) on the  and  metrics and how it modulates
+    A system with more resources (higher cost) naturally offers a better
+                                                                                        the choice of the model configuration.
+performance, similarly system with less resources (low cost) perform
+worse. The challenge is to find suitable a middle ground where neither                      • Scenario-1 (S1): In this scenario, we assign a higher weight to
+the performance is critically affected due to lower costs, nor does                           accuracy (𝑤𝑎𝑐𝑐 = 0.9) compared to the inference rate (𝑤𝑖𝑛𝑓 =
+increasing the cost result in diminishing returns. To capture this trade-                     0.1). The weights related to the cost metrics are assigned uni-
+off between cost and performance, we define a utility function  (Eq.                         formly (𝑤𝑒𝑛𝑔 , 𝑤𝑟𝑎𝑚 and 𝑤𝑓 𝑙ℎ are all assigned 0.33). From Fig.
+(1)) that we intend to maximize.                                                              11(a) we observe that CNNs and RNNs (both quantized and
+                                                                                              non-quantized) exhibit better performance — higher accuracy
+ (𝒊) = (𝒊) − (𝒊)                                                          (1)
+                                                                                              with lower inference rate. However, FCNs are significantly cost
+   In the above equation, we use 𝒊 to encode details of the underlying                        efficient compared to CNNs/RNNs with a minor compromise
+model architecture (𝑡) along with its parameter count (𝑛) and compres-                        in performance. CNNs/RNNs are typically energy hungry and
+sion technique (𝑜) being used. The various choices for 𝑡, 𝑛 and 𝑜, that                       memory intensive compared to FCNs.
+we use in this work, are provided in Eq. (2).                                               • Scenario-2 (S2): In contrast to S1, in this case, we assign equal
+                                                                                              weights to accuracy and inference rate (𝑤𝑎𝑐𝑐 = 𝑤𝑖𝑛𝑓 = 0.5).
+𝒊 ∈ 𝐈 = {[𝑡, 𝑛, 𝑜]|𝑡 ∈ 𝐓, 𝑛 ∈ 𝐍, 𝑜 ∈ 𝐎} 𝑤ℎ𝑒𝑟𝑒
+                                                                                              Weights related to the cost metrics remain the same, as in S1.
+                𝐓 = {𝐹 𝐶𝑁, 𝐶𝑁𝑁, 𝐿𝑆𝑇 𝑀}                                                        FCNs perform significantly better providing reasonable accuracy
+                                                                             (2)
+        𝐍 = {250, 1.5𝐾, 3𝐾, 6𝐾, … , 180𝐾}                                                     (≈70%–80%) and higher inference rate (by up to two orders of
+                                                                                              magnitude) (see Fig. 11(b)).
+ 𝐎 = {𝑛𝑜𝑛𝑒, 𝑝𝑟𝑢𝑛𝑒, 𝑐𝑙𝑢𝑠𝑡𝑒𝑟, 𝑞𝑎𝑡, … , 𝑝𝑐𝑝𝑡𝑞}
+                                                                                            • Scenario-3 (S3): In this case, we prioritize accuracy moderately
+   (𝒊) denotes performance and (𝒊) denotes the cost of running                              higher than inference rate (𝑤𝑎𝑐𝑐 = 0.7 and 𝑤𝑖𝑛𝑓 = 0.3). Regarding
+an inference model with configuration 𝒊. We define  (Eq. (3)) as a                           the cost metrics, primary importance is given to lower the flash
+weighted sum of accuracy () and inference throughput (), where the                          memory consumption (𝑤𝑓 𝑙ℎ = 0.8). Energy and runtime mem-
+respective weights 𝑤𝑎𝑐𝑐 and 𝑤𝑖𝑛𝑓 can be tuned by the user adhering to                         ory related metrics are assigned equal weights of 0.1. Although
+application requirements.                                                                     CNNs/RNNs are energy intensive and showcase a higher runtime
+        (𝒊) = 𝑤𝑎𝑐𝑐 (𝒊) + 𝑤𝑖𝑛𝑓 (𝒊)                                                          memory footprint compared to FCNs, it has negligible effect on
+                                                                             (3)              the cost due to the minimal weights assigned to such factors. It
+𝑤ℎ𝑒𝑟𝑒        ≥ 𝐴𝑚𝑖𝑛        ≥ 𝐼𝑚𝑖𝑛
+                                                                                              is important to note that the flash memory footprint for all the
+   Similarly, we define the cost (𝒊) (Eq. (4)) as the weighted sum                           three architectures are roughly similar (depends on the number
+of the energy per inference (), runtime memory requirements ()                              of parameters). We do not observe a prominent cost-performance
+and flash memory ( ) consumed by the model configuration 𝒊. The                              trade-off in such scenarios.
+
+                                                                                   10
+M.K. Lenka and A. Chakraborty                                                                                                                 Ad Hoc Networks 178 (2025) 103915
+
+
+
+
+Fig. 11. The cost-performance trade-off as exhibited by various model architectures in the four representative scenarios. For each scenario, a specific combination of weights are
+assigned to the vector, [𝑤𝑎𝑐𝑐 , 𝑤𝑖𝑛𝑓 , 𝑤𝑒𝑛𝑔 , 𝑤𝑟𝑎𝑚 , 𝑤𝑓 𝑙ℎ ].
+
+
+    • Scenario-4 (S4): In contrast to S3, we assign higher weights to                        constraints 𝒄. 𝒊∗ serves as our ground truth for a given weight vector
+      runtime memory consumption and energy per inference (𝑤𝑒𝑛𝑔,                             𝒘. We handcraft 126 unique test cases covering different scenarios like
+      𝑤𝑟𝑎𝑚 = 0.45 and 𝑤𝑓 𝑙ℎ = 0.1). The performance related metrics are                      the ones described in Section 5.2, and ensure that these are not part
+      the same as in S3. Fig. 11(d) shows a clear trade-off in terms of                      of training set. The trained decision tree has an accuracy of 97.61%,
+      model selection — the FCN exhibits the maximal performance at                          where accuracy denotes the fraction of cases the optimal model 𝒊∗ is
+      minimal cost.                                                                          chosen.
+
+    The constrains used for all the above scenarios are as follows: 𝐴𝑚𝑖𝑛 =                   5.4. Comparison with baseline models
+0.70, 𝐼𝑚𝑖𝑛 = 0.03 Hz, 𝑅𝑚𝑎𝑥 = 200 KB, 𝐹𝑚𝑎𝑥 = 2048 KB and 𝐸𝑚𝑎𝑥 = 50 mA
+(please note that these absolute values are normalized when actually                             We demonstrate the effectiveness of WISDOM in choosing the opti-
+applied for filtering). All the points in Fig. 11 are of valid models that                   mal model 𝒊∗ by comparing utilities of the chosen model over a host of
+satisfy these constraints.                                                                   baselines.
+                                                                                                 Baseline Models. The baseline models span three architecture types
+5.3. Model selection using decision trees                                                    (FCN, CNN and RNN). For each type, we consider three different pa-
+                                                                                             rameter counts (≈1500, ≈6 K and ≈24 K) regulating the overall size of
+   The goal of WISDOM framework is to choose a model 𝒊 that max-                             the model — small, moderate and large. This yields nine uncompressed
+imizes the utility metric  , given weight vector 𝒘 and a constraint                         model configurations (NQ). We also create a quantized counterpart of
+vector 𝒄. Overall we can summarize our objective as finding the optimal                      these nine models referred as Q. The baseline models are indicative of
+model 𝒊∗ as defined below:                                                                   a naive (non-informed) choice.
+𝒊∗ = argmax  (𝚆𝙸𝚂𝙳𝙾𝙼(𝒘, 𝒄))                                                                     As shown in Fig. 12(a), for scenario S1, increasing the cost increases
+         𝑖                                                                        (5)        the utility till a certain point after which it starts decreasing (diminish-
+  𝑤ℎ𝑒𝑟𝑒 𝚆𝙸𝚂𝙳𝙾𝙼 ∶ {𝒘, 𝒄} → 𝐈                                                                  ing returns). 𝒊∗ is the model whose  corresponds to the peak of the
+    WISDOM uses a decision tree that takes as input 𝒘, 𝒄 and outputs                         plot i.e., maximum utility. The three dashed vertical lines correspond to
+𝒊. As the length of 𝒊 is 3, denoting the model architecture 𝑡, number                        the best quantized (Q), non-quantized (NQ) and WISDOM recommended
+of parameters 𝑛 and compression technique 𝑜 as defined in Eq. (2), it                        models. Observe that, compared to the WISDOM recommended model,
+therefore performs three classification tasks simultaneously. We decide                      the best non-quantized model (FCN) has lower cost as well as lower
+to use a single decision tree with three outputs instead of three inde-                      accuracy. Similarly, the best quantized model (CNN/RNN) has greater
+pendent decision trees, because the outputs 𝑡, 𝑛 and 𝑜 are correlated                        cost but lower utility.
+to each other, e.g., certain compression techniques work better with                             Fig. 12(b) presents the (average) relative utility of the quantized,
+certain architectures (refer Section 4).                                                     non-quantized and WISDOM recommended models. The relative utility
+    In order to train the decision tree we create a dataset with ≈27𝐾                        is measured as (𝒊(𝒊)∗ ) . First, the WISDOM recommended models achieve
+different 𝒘 and 𝒄 configurations. For each 𝒘, we calculate  for all                         a relative utility close to one. Second, in terms of relative utility, such
+the models we have trained (i.e., 3 architectures, 9 different parameter                     models outperform the Q and NQ counterparts by 0.5 or more. In
+counts, and 12 compression techniques yielding a total of 324 models).                       Fig. 12(c), we plot the empirical CDF for the difference in relative
+We choose the one (𝒊∗ ) that has maximum utility while satisfying the                        utility values between the WISDOM recommended models and the
+
+                                                                                        11
+M.K. Lenka and A. Chakraborty                                                                                                                  Ad Hoc Networks 178 (2025) 103915
+
+
+
+
+Fig. 12. Fig. 12(a) shows the diminishing return of utility with increase in cost for a particular configuration of 𝒘. Fig. 12(b) compares the utility of all NQ baseline model and
+all Q baseline model, and the model recommended by WISDOM. The utility is relative to the model with highest utility for that scenario i.e., 𝒊∗ . Here S1, S2, S3 and S4 denote
+different scenarios with different weights 𝒘, as defined in Section 5.2. Fig. 12(c) shows CDF of the utility difference between WISDOM recommended model and utility values of
+all the Q and NQ baseline models for all test cases. Fig. 12(d) shows the percentage decrease in various cost/performance metrics of models chosen by WISDOM and compare it
+with Q baseline models. The percentage decrease is w.r.t NQ models.
+
+
+Q/NQ models respectively. For both cases, the median stands at ≈0.5                          it also improves inference rate. Therefore, clustering and quantization
+while the 75th percentile is at ≈0.7. Overall, the WISDOM recommended                        were often used together in models suggested by WISDOM.
+model achieves a higher utility over the Q and NQ baseline models for                            The above discussion reflects the similarities between the models
+85% and 99% of the test cases respectively. Further, we observe that                         suggested by WISDOM and our key observations from the benchmarking
+models recommended by WISDOM on average consumes similar amount                              experiments. This further solidifies the effectiveness of our framework.
+of resources compared to Q models, but have negligible decrease in                               In this work we primarily focus on on-device computation in con-
+accuracy. However, if the models are simply quantized, we observe a                          trast to edge based computation for CSI based sensing applications.
+≈15% drop in accuracy on an average (see Fig. 12(d)).                                        There may be a middle ground where we split the deep learning
+                                                                                             model [49], and run it on different operators in the computing contin-
+6. Discussion and insights                                                                   uum i.e., on-device, access point, gateways, micro-datacenters, cloud
+                                                                                             servers, etc. Depending on the user requirements (accuracy, latency,
+    In this section we discuss some key takeaway points based on the                         etc.) and budget (Opex, energy, etc.) how much should the learning
+performance of WISDOM. First, majority of the models suggested by                            model be split, and on which operators it should run on changes.
+WISDOM are large (more number of parameters) with some form of                               This creates a very general and interesting optimization problem. We
+compression rather than smaller (less number of parameters) models.                          believe a lot more benchmarking is required in order to understand
+This is in agreement with our benchmark results where larger mod-                            such systems. This would enable us to make intelligent deployment
+els that are compressed have better accuracy than smaller models,                            decisions, which would increase the adaptation of Wi-Fi sensing in the
+while having a similar resource footprint. Second, almost all models                         real world.
+suggested by WISDOM perform quantization. This follows from our
+benchmark results where quantization leads to a significant decrease in
+runtime memory and energy consumption, while increasing inference                            7. Conclusion
+rate. Third, RNNs are rarely suggested by WISDOM, and also when
+RNNs are chosen, they are not compressed. We observe that RNNs                                  In this work, we address these challenges through the design of
+are very susceptible to compression that causes a significant drop in                        WISDOM, a framework that systematically recommends an optimized
+accuracy. Fourth, CNNs are often suggested by WISDOM when 𝑤𝑎𝑐𝑐 is                            inference model — defined by its architecture, parameter count, and
+high (more priority is given to model accuracy), while in other cases                        compression techniques — based on specific deployment requirements
+FCNs are suggested. This follows from our benchmark results, where we                        and device constraints. To this end, we make the following key contri-
+observe that CNNs have higher accuracy than FCNs, though it also con-                        butions. First, we present one of the first comprehensive studies that
+sumes more resources. Finally, since clustering and pruning combined                         approach Wi-Fi sensing from a system deployment perspective. Rather
+with clustering (P&C) show a significant decrease in flash consumption                       than pursuing higher classification accuracy alone, we prioritize model
+(Fig. 6 – right) compared to only pruning. Clustering (or P&C) is often                      deployability on constrained hardware, demonstrating that real-world
+suggested by WISDOM along with quantization, especially if 𝑤𝑓 𝑙ℎ is                          performance requires a balance between accuracy, resource footprint,
+high (more priority to lower flash consumption). Quantization on top                         and inference rate. Second, we conduct extensive benchmarking across
+of clustering does not significantly decrease flash consumption, but it                      20 commercially available IoT platforms, revealing that most state-
+provides huge savings to runtime memory and energy consumption,                              of-the-art sensing models are infeasible to deploy without significant
+
+                                                                                        12
+M.K. Lenka and A. Chakraborty                                                                                                                      Ad Hoc Networks 178 (2025) 103915
+
+
+modification. To support reproducibility and further research, we open-                          [12] A. Sen, A. Mandal, P. Karmakar, A. Das, S. Chakraborty, Passive Monitoring of
+source our datasets, benchmarking scripts, and models at https://                                     Dangerous Driving Behaviors Using mmWave Radar, Pervasive Mob. Comput.
+sense.cse.iitm.ac.in/wisdom/ [21]. Third, we develop an automated                                     103 (2024) 101949.
+                                                                                                 [13] H. Xue, W. Jiang, et al., DeepMV: Multi-View Deep Learning for Device-Free
+model optimization framework, WISDOM, that selects compressed and
+                                                                                                      Human Activity Recognition, Proc. ACM Interact. Mob. Wearable Ubiquitous
+quantized models tailored to user-defined constraints, achieving up to                                Technol. (2020).
+20%–25% reduction in model size and 70%–80% reduction in inference                               [14] B. Sheng, F. Xiao, et al., Deep Spatial–Temporal Model Based Cross-Scene Action
+latency, while maintaining bounded accuracy degradation (≤5%).                                        Recognition Using Commodity WiFi, IEEE Internet Things J. (2020).
+    We thoroughly benchmark candidate models by measuring their                                  [15] Y. Gu, X. Zhang, et al., WiGRUNT: WiFi-Enabled Gesture Recognition Using
+inference accuracy, inference rate, energy per inference, RAM, and                                    Dual-Attention Network, IEEE Trans. Hum.- Mach. Syst. (2022).
+flash memory consumption across our testbed. Experimental evaluation                             [16] K. He, X. Zhang, et al., Deep Residual Learning for Image Recognition, in: IEEE
+                                                                                                      Conference on Computer Vision and Pattern Recognition (IEEE CVPR), 2016.
+shows that WISDOM outperforms naive baselines: around 83% of the
+                                                                                                 [17] G. Menghani, Efficient Deep Learning: A Survey on Making Deep Learning Models
+models recommended by WISDOM achieve higher utility compared                                          Smaller, Faster, and Better, ACM Comput. Surv. 55 (12) (2023) 1–37.
+to the best quantized models, and in 99% of cases outperform the                                 [18] S. Han, H. Mao, W.J. Dally, Deep compression: Compressing Deep Neural
+best non-quantized models. These results demonstrate that simplis-                                    Networks with Pruning, Trained Quantization and Huffman Coding, 2015, arXiv
+tic strategies like pure quantization or uncompressed small models                                    preprint.
+are insufficient; effective model selection and compression must be                              [19] W. Roth, G. Schindler, B. Klein, R. Peharz, S. Tschiatschek, H. Fröning, F.
+jointly optimized, guided by application-specific constraints and sys-                                Pernkopf, Z. Ghahramani, Resource-efficient Neural Networks for Embedded
+                                                                                                      Systems, J. Mach. Learn. Res. 25 (50) (2024) 1–51.
+tem goals. We believe WISDOM represents an important step toward
+                                                                                                 [20] Y. Nimmagadda, Model Optimization Techniques for Edge Devices, in: Model Op-
+sustainable and scalable wireless sensing deployments for the emerging                                timization Methods for Efficient and Edge AI: Federated Learning Architectures,
+IoT landscape.                                                                                        Frameworks and Applications, Wiley Online Library, 2025, pp. 57–85.
+                                                                                                 [21] A. Chakraborty, Sensing and Networked Systems Engineering (SeNSE) Group, IIT
+CRediT authorship contribution statement                                                              Madras, WISDOM Dataset and Models, URL https://sense.cse.iitm.ac.in/wisdom/.
+                                                                                                 [22] D. Halperin, W. Hu, et al., Tool release: Gathering 802.11n traces with Channel
+    Manoj Kumar Lenka: Investigation. Ayon Chakraborty: Writing –                                     State Information, ACM SIGCOMM Comput. Commun. Rev. (2011).
+                                                                                                 [23] Y. Xie, Z. Li, et al., Precise Power Delay Profiling with Commodity WiFi, in:
+review & editing, Writing – original draft, Supervision, Project admin-
+                                                                                                      ACM International Conference on Mobile Computing and Networking (ACM
+istration, Conceptualization.                                                                         MobiCom), 2015.
+                                                                                                 [24] X. Jiao, W. Liu, et al., openwifi: A Free and Open-source IEEE 802. 11 SDR imple-
+Declaration of competing interest                                                                     mentation on SoC, in: IEEE Vehicular Technology Conference, VTC2020-Spring,
+                                                                                                      2020.
+    The authors declare the following financial interests/personal rela-                         [25] Z. Jiang, T.H. Luan, et al., Eliminating the Barriers: Demystifying WiFi Baseband
+tionships which may be considered as potential competing interests:                                   Design and Introducing the PicoScenes WiFi Sensing Platform, IEEE Internet
+                                                                                                      Things J. (2022).
+Ayon Chakraborty reports financial support and administrative support
+                                                                                                 [26] F. Gringoli, M. Schulz, et al., Free Your CSI: A Channel State Information
+were provided by Indian Institute of Technology Madras. If there
+                                                                                                      Extraction Platform For Modern WiFi Chipsets, in: International Workshop on
+are other authors, they declare that they have no known competing                                     Wireless Network Testbeds, Experimental Evaluation & Characterization, 2019.
+financial interests or personal relationships that could have appeared                           [27] M. Zhu, S. Gupta, To prune, or not to prune: exploring the efficacy of pruning
+to influence the work reported in this paper.                                                         for model compression, 2017, arXiv preprint.
+                                                                                                 [28] B. Jacob, S. Kligys, et al., Quantization and Training of Neural Networks for
+Data availability                                                                                     Efficient Integer-arithmetic-only Inference, in: IEEE Conference on Computer
+                                                                                                      Vision and Pattern Recognition (IEEE CVPR), 2018.
+                                                                                                 [29] C. Xiao, Y. Lei, et al., DeepSeg: Deep-Learning-Based Activity Segmentation
+   The data is shared by us and the URL is included in the paper draft.
+                                                                                                      Framework for Activity Recognition Using WiFi, IEEE Internet Things J. (2021).
+                                                                                                 [30] Z. Chen, L. Zhang, et al., WiFi CSI Based Passive Human Activity Recognition
+                                                                                                      Using Attention Based BLSTM, IEEE Trans. Mob. Comput. (2019).
+References                                                                                       [31] H. Zou, Y. Zhou, et al., DeepSense: Device-Free Human Activity Recognition via
+                                                                                                      Autoencoder Long-Term Recurrent Convolutional Network, in: IEEE International
+ [1] F. Miao, Y. Huang, Z. Lu, T. Ohtsuki, G. Gui, H. Sari, Wi-Fi Sensing Techniques
+                                                                                                      Conference on Communications, IEEE ICC, 2018.
+     for Human Activity Recognition: Brief Survey, Potential Challenges, and Research
+                                                                                                 [32] F. Wang, W. Gong, et al., On Spatial Diversity in Wi-Fi based Human Activity
+     Directions, ACM Comput. Surv. 57 (5) (2025) 1–30.
+                                                                                                      Recognition: A Deep Learning-Based Approach, IEEE Internet Things J. (2019).
+ [2] F. Meneghello, C. Chen, et al., Towards Integrated Sensing and Communications
+                                                                                                 [33] C. Li, M. Liu, et al., WiHF: Enable User Identified Gesture Recognition with WiFi,
+     in IEEE 802.11bf Wi-Fi Networks, 2022, arXiv preprint.
+ [3] E. Cianca, M. De Sanctis, et al., Radios as Sensors, IEEE Internet Things J. (2016).             in: IEEE Conference on Computer Communications, IEEE ICC, 2020.
+ [4] Y. Ma, G. Zhou, et al., Wi-Fi Sensing with Channel State Information: A Survey,             [34] X. Zhang, C. Tang, et al., WiFi-Based Cross-Domain Gesture Recognition via
+     ACM Comput. Surv. (2019).                                                                        Modified Prototypical Networks, IEEE Internet Things J. (2022).
+ [5] Y. Zheng, Y. Zhang, et al., Zero-Effort Cross-Domain Gesture Recognition with               [35] S.M. Hernandez, E. Bulut, WiFi Sensing on the Edge: Signal Processing Tech-
+     Wi-Fi, in: ACM International Conference on Mobile Systems, Applications, and                     niques and Challenges for Real-World Systems, IEEE Commun. Surv. Tutorials
+     Services (ACM MobiSys), 2019.                                                                    (2022).
+ [6] S. Liu, Y. Zhao, et al., WiCount: A Deep Learning Approach for Crowd Counting               [36] J. Yang, X. Chen, et al., EfficientFi: Toward Large-scale Lightweight WiFi Sensing
+     Using Wi-Fi Signals, in: IEEE International Symposium on Parallel and Distributed                via CSI Compression, IEEE Internet Things J. (2022).
+     Processing with Applications and IEEE International Conference on Ubiquitous                [37] S.M. Hernandez, E. Bulut, Lightweight and Standalone IoT Based WiFi Sensing
+     Computing and Communications, ISPA/IUCC, 2017.                                                   for Active Repositioning and Mobility, in: International Symposium on ‘‘A World
+ [7] W. Jiang, C. Miao, et al., Towards Environment Independent Device Free Human                     of Wireless, Mobile and Multimedia Networks’’, WoWMoM, 2020.
+     Activity Recognition, in: ACM International Conference on Mobile Computing                  [38] S.S. Saha, S.S. Sandha, et al., Machine Learning for Microcontroller-class
+     and Networking (ACM MobiCom), 2018.
+                                                                                                      Hardware – A Review, IEEE Sens. J. (2022).
+ [8] X. Zheng, K. Yang, J. Xiong, L. Liu, H. Ma, Pushing the limits of WiFi sensing
+                                                                                                 [39] G. Menghani, Efficient deep learning: A survey on making deep learning models
+     with low transmission rates, IEEE Trans. Mob. Comput. (2024).
+                                                                                                      smaller, faster, and better, ACM Comput. Surv. (2023).
+ [9] B. Barahimi, H. Singh, H. Tabassum, O. Waqar, M. Omer, RSCnet: Dynamic
+                                                                                                 [40] H. Cai, C. Gan, et al., TinyTL: Reduce memory, not parameters for efficient
+     CSI Compression for Cloud-based WiFi Sensing, in: ICC 2024-IEEE International
+     Conference on Communications, IEEE, 2024, pp. 4179–4184.                                         on-device learning, in: Advances in Neural Information Processing Systems,
+[10] Y. He, M. Wei, D. Li, P. Li, H. Li, CFNet: CSI Compression Feedback Network                      2020.
+     based on WiFi Sensing, Eng. Res. Express 7 (1) (2025) 015221.                               [41] M. Abadi, A. Agarwal, et al., TensorFlow: Large-scale machine learning on
+[11] A. Dhekne, A. Chakraborty, K. Sundaresan, S. Rangarajan, TrackIO: Tracking                       heterogeneous systems, 2015, URL https://www.tensorflow.org/.
+     First Responders Inside-Out, in: 16th USENIX Symposium on Networked Systems                 [42] R. David, J. Duke, et al., TensorFlow Lite Micro: Embedded Machine Learning
+     Design and Implementation, NSDI 2019.                                                            on TinyML Systems, 2020, arXiv preprint.
+
+
+                                                                                            13
+M.K. Lenka and A. Chakraborty                                                                                                              Ad Hoc Networks 178 (2025) 103915
+
+
+[43] S. Gayen, Y. Shankar, A. Chakraborty, Improving Network Resource Utilization          [46] S. Ioffe, C. Szegedy, Batch Normalization: Accelerating Deep Network Training
+     for Distributed Wireless Sensing Applications, in: Proceedings of the Twenty-              by Reducing Internal Covariate Shift, in: International Conference on Machine
+     Fifth International Symposium on Theory, Algorithmic Foundations, and Protocol             Learning, 2015.
+     Design for Mobile Networks and Mobile Computing (ACM MobiHoc), 2024, pp.              [47] G.E. Hinton, N. Srivastava, et al., Improving Neural Networks by Preventing
+     452–457.                                                                                   Co-adaptation of Feature Detectors, 2012, arXiv preprint.
+[44] N. Semiconductor, Power Profiler Kit II, URL https://www.nordicsemi.com/              [48] G. Strang, Linear algebra and its applications, 2006.
+     Products/Development-hardware/Power-Profiler-Kit-2.                                   [49] Y. Matsubara, M. Levorato, et al., Split computing and early exiting for deep
+[45] S. Hochreiter, J. Schmidhuber, Long short-term memory, Neural Comput. (1997).              learning applications: Survey and research challenges, ACM Comput. Surv.
+                                                                                                (2022).
+
+
+
+
+                                                                                      14
+

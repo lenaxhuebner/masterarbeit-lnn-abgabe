@@ -1,0 +1,22 @@
+{
+  "gru": {
+    "parameters": 84170,
+    "shape": [
+      2,
+      10
+    ],
+    "finite_gradients": true,
+    "padding_invariant": true,
+    "uses_delta_time": false
+  },
+  "cfc": {
+    "parameters": 108746,
+    "shape": [
+      2,
+      10
+    ],
+    "finite_gradients": true,
+    "padding_invariant": true,
+    "uses_delta_time": true
+  }
+}

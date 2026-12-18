@@ -1,0 +1,148 @@
+{
+  "references": [
+    {
+      "subject": 3,
+      "mode": "lstm128",
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/final/lstm128/seed_2/subject_03/lstm_seed2_20261106_204305_summary.json",
+      "summary_sha256": "f5f049eb7c6747125560fd5ea2ed54e35a853fd64ecb38819b8a647c317eff83",
+      "checkpoint_sha256": "ce33d62e1b99c70cfa3f7a05339ac33786b4436bf2d2825446665396d6f25850",
+      "reference_metrics": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm128/seed_2/subject_03.json",
+      "reference_metrics_sha256": "bc72b65ca27ec59350be3d353feffecb2ed9073faf8396368a659c8a8263af4a"
+    },
+    {
+      "subject": 3,
+      "mode": "lstm63",
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/final/lstm63/seed_2/subject_03/lstm_seed2_20261106_205012_summary.json",
+      "summary_sha256": "4b04e8bb8fbadf6bfaabad819b8e3bd78d74dbbf29f2132ecca624b7e768510c",
+      "checkpoint_sha256": "d5135b742bbb93ba41947a174e3823a32316a1e35639e2354d9b13a55d513db0",
+      "reference_metrics": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm63/seed_2/subject_03.json",
+      "reference_metrics_sha256": "05b87ea5a87a1cf4204800444ba33c2671711ba6a6466243ed1946b76e40d537"
+    },
+    {
+      "subject": 3,
+      "mode": "cfc128",
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/final/cfc128/seed_2/subject_03/cfc_seed2_20261106_205910_summary.json",
+      "summary_sha256": "9649b4c9a813a4c2c55436959f1caa80172b990557ea797c6c6f1d52250cfb96",
+      "checkpoint_sha256": "73b5b63a6daf6607e1d507c78ee3838ee449047dc015686eac9bdd6deba893c7",
+      "reference_metrics": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/cfc128/seed_2/subject_03.json",
+      "reference_metrics_sha256": "37b48e9976565cb0796b16102cdb21d90c6f504b3af355b016e1b9ce38ed6e55"
+    },
+    {
+      "subject": 4,
+      "mode": "lstm128",
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/final/lstm128/seed_2/subject_04/lstm_seed2_20261106_204517_summary.json",
+      "summary_sha256": "2a258a395d2c98d00e31db897a98940e2318bb0cf4360ee9050377b423519c8c",
+      "checkpoint_sha256": "87c10d4dfb259e07b15d5cee6084750dfb7a11049cdcd212d82b6eb85d88f180",
+      "reference_metrics": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm128/seed_2/subject_04.json",
+      "reference_metrics_sha256": "5ad997ac71732e43b92e916d6f156222ea6558adc83ef56b925b7ddac7e1ee91"
+    },
+    {
+      "subject": 4,
+      "mode": "lstm63",
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/final/lstm63/seed_2/subject_04/lstm_seed2_20261106_205251_summary.json",
+      "summary_sha256": "93d03356ccb3ee8036e5d264680129c4809b91aee82521fc39b7c7cc6c25ddd9",
+      "checkpoint_sha256": "0b3eed97d2e6ad25c60adca2854519a64f3ddab0dd387418fe2e2a0d4043cfed",
+      "reference_metrics": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm63/seed_2/subject_04.json",
+      "reference_metrics_sha256": "9d2678a25993326b6fbc401de3d64c1eb0282eeff0ecc46cea7411af7dcc36bf"
+    },
+    {
+      "subject": 4,
+      "mode": "cfc128",
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/final/cfc128/seed_2/subject_04/cfc_seed2_20261106_212250_summary.json",
+      "summary_sha256": "17aa4c0502a97f2a60eec6e95750c896438dc4eb82d7724f4f6330bfca92322a",
+      "checkpoint_sha256": "63fef8d7fd05f9bf4580b0a3f623f77c83d9821afef6490ed744f6ea6bea8b6e",
+      "reference_metrics": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/cfc128/seed_2/subject_04.json",
+      "reference_metrics_sha256": "41d4f927151edaae3e913453bf0440bd7353c28a9b4c51b34148c484d3892175"
+    },
+    {
+      "subject": 10,
+      "mode": "lstm128",
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/final/lstm128/seed_2/subject_10/lstm_seed2_20261106_204725_summary.json",
+      "summary_sha256": "3be56887917472cbd7008b12523af8939c0ae3d139f7054a3c7ca058cf628e34",
+      "checkpoint_sha256": "7d36a1ccf3c9e2576240a6f342711fc771a3f2f696c6ed85968f6b8a6623696a",
+      "reference_metrics": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm128/seed_2/subject_10.json",
+      "reference_metrics_sha256": "4b17c5cffd5af6a45a1a3ed12addb562a9cc010cb543114eae65f070bb046cf1"
+    },
+    {
+      "subject": 10,
+      "mode": "lstm63",
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/final/lstm63/seed_2/subject_10/lstm_seed2_20261106_205524_summary.json",
+      "summary_sha256": "dcd96fbb0be92bc58fe85457992902b93c6d285ee4dfd7c68e550d3dc8b24f25",
+      "checkpoint_sha256": "fb8db57c9e0aeb8269d168f719086c450f2c698bc04d09b305fc8604a4625ffa",
+      "reference_metrics": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/lstm63/seed_2/subject_10.json",
+      "reference_metrics_sha256": "cb1ed74504eb878aaca42d17f115fc77c48d02ed7df2e6b28a1a85d2ca3a971d"
+    },
+    {
+      "subject": 10,
+      "mode": "cfc128",
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/final/cfc128/seed_2/subject_10/cfc_seed2_20261106_215030_summary.json",
+      "summary_sha256": "4967a25c26b6e7fd39d567499d65e4b63c70796051ee4ed37f91bfc7555c8c1d",
+      "checkpoint_sha256": "f33886d70d5d34f3756f40adaefb03ecb9a4460dfc6e466167bbe73aed01c5d3",
+      "reference_metrics": "/home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/evaluation/cfc128/seed_2/subject_10.json",
+      "reference_metrics_sha256": "212daf3ec4d67da4c3dd082dcc8983dfb2cf9608ef3d5fb12238f81f15ad42b6"
+    }
+  ],
+  "training_seed": 2,
+  "controls": [
+    "identity",
+    "repeat_split",
+    "repeat_zero"
+  ],
+  "conditions": [
+    {
+      "loss_model": "iid",
+      "rate": 0.0,
+      "mask_seed": 0
+    },
+    {
+      "loss_model": "iid",
+      "rate": 0.5,
+      "mask_seed": 1
+    },
+    {
+      "loss_model": "iid",
+      "rate": 0.5,
+      "mask_seed": 2
+    },
+    {
+      "loss_model": "iid",
+      "rate": 0.5,
+      "mask_seed": 3
+    },
+    {
+      "loss_model": "iid",
+      "rate": 0.5,
+      "mask_seed": 4
+    },
+    {
+      "loss_model": "iid",
+      "rate": 0.5,
+      "mask_seed": 5
+    },
+    {
+      "loss_model": "burst",
+      "rate": 0.5,
+      "mask_seed": 1
+    },
+    {
+      "loss_model": "burst",
+      "rate": 0.5,
+      "mask_seed": 2
+    },
+    {
+      "loss_model": "burst",
+      "rate": 0.5,
+      "mask_seed": 3
+    },
+    {
+      "loss_model": "burst",
+      "rate": 0.5,
+      "mask_seed": 4
+    },
+    {
+      "loss_model": "burst",
+      "rate": 0.5,
+      "mask_seed": 5
+    }
+  ]
+}

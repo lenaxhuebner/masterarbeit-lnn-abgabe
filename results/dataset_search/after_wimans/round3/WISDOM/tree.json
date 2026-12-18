@@ -1,0 +1,177 @@
+{
+  "sha": "577ca900e4048d7a0b914d763049841d546d9484",
+  "url": "https://api.github.com/repos/senselab-iitm/wisdom/git/trees/577ca900e4048d7a0b914d763049841d546d9484",
+  "tree": [
+    {
+      "path": "papers",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b6a65f56d59926273fc862459d6fe60d7d3069c9",
+      "url": "https://api.github.com/repos/senselab-iitm/wisdom/git/trees/b6a65f56d59926273fc862459d6fe60d7d3069c9"
+    },
+    {
+      "path": "papers/artifact_wisdom.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13ae1f9f06c0111bf36a8ac1b7e05ddb3eacd67d",
+      "size": 3670780,
+      "url": "https://api.github.com/repos/senselab-iitm/wisdom/git/blobs/13ae1f9f06c0111bf36a8ac1b7e05ddb3eacd67d"
+    },
+    {
+      "path": "papers/workshop_wisdom.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c6dd6596e1315d8cbe5e9f053ac6b426e808950",
+      "size": 992014,
+      "url": "https://api.github.com/repos/senselab-iitm/wisdom/git/blobs/8c6dd6596e1315d8cbe5e9f053ac6b426e808950"
+    },
+    {
+      "path": "readme.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8d258696ee07cdaccf5682254e4355df49eb080d",
+      "size": 1853,
+      "url": "https://api.github.com/repos/senselab-iitm/wisdom/git/blobs/8d258696ee07cdaccf5682254e4355df49eb080d"
+    },
+    {
+      "path": "scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f984fbd90240b8b3e5d20d590011a527eada4665",
+      "url": "https://api.github.com/repos/senselab-iitm/wisdom/git/trees/f984fbd90240b8b3e5d20d590011a527eada4665"
+    },
+    {
+      "path": "scripts/compress_models",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8f569bb6eace573eef081b56d56af99b2c0b2dac",
+      "url": "https://api.github.com/repos/senselab-iitm/wisdom/git/trees/8f569bb6eace573eef081b56d56af99b2c0b2dac"
+    },
+    {
+      "path": "scripts/compress_models/convert_tflite_to_cc.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c405b2fc72525ae04440e6fc78d8bf94d5524ed",
+      "size": 681,
+      "url": "https://api.github.com/repos/senselab-iitm/wisdom/git/blobs/5c405b2fc72525ae04440e6fc78d8bf94d5524ed"
+    },
+    {
+      "path": "scripts/compress_models/tf_lite_convert.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0150ec86ffe3e65a4d50c3520b6c8dd5657be2b7",
+      "size": 12113,
+      "url": "https://api.github.com/repos/senselab-iitm/wisdom/git/blobs/0150ec86ffe3e65a4d50c3520b6c8dd5657be2b7"
+    },
+    {
+      "path": "scripts/compress_models/tf_lite_convert_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "840c4447dfa6cbb419b43ce960808ff94800d6e4",
+      "size": 486,
+      "url": "https://api.github.com/repos/senselab-iitm/wisdom/git/blobs/840c4447dfa6cbb419b43ce960808ff94800d6e4"
+    },
+    {
+      "path": "scripts/compress_models/tinyml_opt.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d6947c30318abd875bfe16f06ea7a8cd921ab420",
+      "size": 17250,
+      "url": "https://api.github.com/repos/senselab-iitm/wisdom/git/blobs/d6947c30318abd875bfe16f06ea7a8cd921ab420"
+    },
+    {
+      "path": "scripts/data_related",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c344dacff50e36909091b4dc31d616868152a7f2",
+      "url": "https://api.github.com/repos/senselab-iitm/wisdom/git/trees/c344dacff50e36909091b4dc31d616868152a7f2"
+    },
+    {
+      "path": "scripts/data_related/__pycache__",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "291be6db5d58724d0784750b4fb4bf9a0f6ca936",
+      "url": "https://api.github.com/repos/senselab-iitm/wisdom/git/trees/291be6db5d58724d0784750b4fb4bf9a0f6ca936"
+    },
+    {
+      "path": "scripts/data_related/__pycache__/preprocess.cpython-310.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "37eb736417e978449b6984b89d53fa349a33b648",
+      "size": 4012,
+      "url": "https://api.github.com/repos/senselab-iitm/wisdom/git/blobs/37eb736417e978449b6984b89d53fa349a33b648"
+    },
+    {
+      "path": "scripts/data_related/__pycache__/util.cpython-310.pyc",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6c63ec4bdf2bd8f878091cb61974a3b4d0de4a1",
+      "size": 721,
+      "url": "https://api.github.com/repos/senselab-iitm/wisdom/git/blobs/b6c63ec4bdf2bd8f878091cb61974a3b4d0de4a1"
+    },
+    {
+      "path": "scripts/data_related/data_viz.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "641589da544375eda49b3f0e18beb5acfef5d18c",
+      "size": 441261,
+      "url": "https://api.github.com/repos/senselab-iitm/wisdom/git/blobs/641589da544375eda49b3f0e18beb5acfef5d18c"
+    },
+    {
+      "path": "scripts/data_related/preprocess.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "e6c6633bcc6d91e9907142c323050cae455b11f7",
+      "size": 7961,
+      "url": "https://api.github.com/repos/senselab-iitm/wisdom/git/blobs/e6c6633bcc6d91e9907142c323050cae455b11f7"
+    },
+    {
+      "path": "scripts/data_related/util.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "b41581c0dfb4f3e0cc3e7e49385115ff746616c7",
+      "size": 458,
+      "url": "https://api.github.com/repos/senselab-iitm/wisdom/git/blobs/b41581c0dfb4f3e0cc3e7e49385115ff746616c7"
+    },
+    {
+      "path": "scripts/scripts_readme.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "51a2c681b9a839747f72c7555e0bc8c3a2aa30a5",
+      "size": 1473,
+      "url": "https://api.github.com/repos/senselab-iitm/wisdom/git/blobs/51a2c681b9a839747f72c7555e0bc8c3a2aa30a5"
+    },
+    {
+      "path": "scripts/train_models",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b7dc35ce7a59789062b70428bfeb9010f0da9501",
+      "url": "https://api.github.com/repos/senselab-iitm/wisdom/git/trees/b7dc35ce7a59789062b70428bfeb9010f0da9501"
+    },
+    {
+      "path": "scripts/train_models/train_cnn_models.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8455f7e33ab74f08d71ce1d0fb620fb737b6318d",
+      "size": 8999,
+      "url": "https://api.github.com/repos/senselab-iitm/wisdom/git/blobs/8455f7e33ab74f08d71ce1d0fb620fb737b6318d"
+    },
+    {
+      "path": "scripts/train_models/train_fc_models.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f0e1500ec80489ff381919ee3854177e6dd85ad",
+      "size": 7971,
+      "url": "https://api.github.com/repos/senselab-iitm/wisdom/git/blobs/1f0e1500ec80489ff381919ee3854177e6dd85ad"
+    },
+    {
+      "path": "scripts/train_models/train_rnn_models.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98d68b055a0d5d8dc280a807a32579a3aed8d85b",
+      "size": 6685,
+      "url": "https://api.github.com/repos/senselab-iitm/wisdom/git/blobs/98d68b055a0d5d8dc280a807a32579a3aed8d85b"
+    }
+  ],
+  "truncated": false
+}

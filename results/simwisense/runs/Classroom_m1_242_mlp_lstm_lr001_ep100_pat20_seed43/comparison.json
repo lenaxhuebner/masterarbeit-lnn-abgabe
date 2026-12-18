@@ -1,0 +1,10 @@
+{
+  "cnn_test_accuracy": 0.9775770902633667,
+  "lstm_test_accuracy": 0.916801948051948,
+  "accuracy_difference_percentage_points": -6.0775142211418665,
+  "cnn_macro_f1": 0.9724928561746493,
+  "lstm_macro_f1": 0.9174817067485165,
+  "exact_same_test_rows_verified": true,
+  "exact_same_source_file_hashes_verified": true,
+  "limitation": "One seed, one target person/monitor/room. Own model replaces original CNN; frameworks differ."
+}

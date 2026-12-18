@@ -1,0 +1,31 @@
+{
+  "run_id": "cfc_train25pct_seed2_20260728_120157",
+  "model_name": "cfc",
+  "dataset_path": "data\\generated\\toy_dataset_regular_3s.npz",
+  "dataset_variant": "regular_fixed_duration",
+  "device": "cpu",
+  "seed": 2,
+  "batch_size": 32,
+  "epochs": 20,
+  "learning_rate": 0.0007,
+  "hidden_size": 32,
+  "num_layers": 2,
+  "activation": "relu",
+  "wiring_sparsity_level": null,
+  "training_data_fraction": 0.25,
+  "n_samples": 600,
+  "full_train_size": 420,
+  "split_sizes": {
+    "train": 106,
+    "val": 90,
+    "test": 90
+  },
+  "best_epoch": 15,
+  "best_val_loss": 0.42790953053368463,
+  "best_val_accuracy": 1.0,
+  "best_val_f1_macro": 1.0,
+  "test_loss": 0.3474440130922529,
+  "test_accuracy": 1.0,
+  "test_f1_macro": 1.0,
+  "checkpoint_path": "results\\archive\\train25pct\\runs\\regular_3s_train25pct\\cfc\\cfc_train25pct_seed2_20260728_120157_best_model.pt"
+}

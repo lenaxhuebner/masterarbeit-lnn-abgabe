@@ -1,0 +1,126 @@
+{
+  "feature_control": {
+    "mode": "amplitude_sequence_zscore",
+    "input_size": 117,
+    "source_columns": [
+      19,
+      136
+    ],
+    "epsilon": 1e-08,
+    "constant_channels_zeroed": 0,
+    "max_abs_normalized_mean": 1.862645149230957e-08,
+    "max_abs_normalized_std_minus_one": 5.0579464505595695e-08,
+    "statistics": "Own valid sequence packets per subcarrier, population std; no labels or other samples",
+    "exclusions": "No RSSI, phase, time embedding. Padding -1 excluded from normalization.",
+    "causality": "Offline full-window classification; statistics unavailable before window completion"
+  },
+  "examples": [
+    {
+      "id": "domain1_row51",
+      "label": 0,
+      "packets": 81
+    },
+    {
+      "id": "domain1_row205",
+      "label": 1,
+      "packets": 45
+    },
+    {
+      "id": "domain1_row263",
+      "label": 2,
+      "packets": 78
+    },
+    {
+      "id": "domain1_row398",
+      "label": 3,
+      "packets": 62
+    },
+    {
+      "id": "domain1_row546",
+      "label": 4,
+      "packets": 61
+    },
+    {
+      "id": "domain1_row644",
+      "label": 5,
+      "packets": 99
+    },
+    {
+      "id": "domain1_row859",
+      "label": 6,
+      "packets": 75
+    },
+    {
+      "id": "domain1_row1072",
+      "label": 7,
+      "packets": 107
+    },
+    {
+      "id": "domain1_row1188",
+      "label": 8,
+      "packets": 98
+    },
+    {
+      "id": "domain1_row1276",
+      "label": 9,
+      "packets": 92
+    }
+  ],
+  "selected_channels_1based": [
+    104,
+    105,
+    113
+  ],
+  "split": "target1 validation; same examples as previous normalized amplitude figures",
+  "normalization": "Per recording and subcarrier population mean/std, epsilon1e-8; exact experimental function; independent numerical check passed",
+  "raw": "Published domain-scaled amplitudes, no extra centering or standardization; not unprocessed CSI",
+  "timing": "Same native packet arrival times in both columns; no resampling, smoothing or time changes",
+  "scales": {
+    "raw_heatmap": [
+      0.0,
+      0.8437128663063049
+    ],
+    "normalized_heatmap": [
+      -5.602659225463867,
+      5.602659225463867
+    ],
+    "raw_trace": [
+      -0.020874314941465855,
+      0.6209167437627912
+    ],
+    "normalized_trace": [
+      -3.2766570448875427,
+      4.652193248271942
+    ],
+    "note": "Each representation has its own units; scales are fixed across all activities and both pages, no per-panel autoscaling or clipping"
+  },
+  "pdfs": [
+    "amplitude_before_after_traces.pdf",
+    "amplitude_before_after_heatmaps.pdf"
+  ],
+  "pages_per_pdf": {
+    "amplitude_before_after_traces.pdf": 1,
+    "amplitude_before_after_heatmaps.pdf": 2
+  },
+  "trace_layout": {
+    "width_cm": 16,
+    "height_cm": 13.5,
+    "font_pt": 12,
+    "displayed_labels": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "displayed_example_ids": [
+      "domain1_row51",
+      "domain1_row205",
+      "domain1_row263",
+      "domain1_row398",
+      "domain1_row546"
+    ],
+    "selection": "First five activities in existing label order; no performance-based selection"
+  },
+  "limitations": "Single recording per activity; does not establish class separability or a timing advantage"
+}

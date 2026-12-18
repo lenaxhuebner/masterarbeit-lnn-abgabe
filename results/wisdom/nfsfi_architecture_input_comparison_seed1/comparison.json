@@ -1,0 +1,128 @@
+{
+  "rows": [
+    {
+      "representation": "differences",
+      "case": "gru64",
+      "accuracy": 0.8073260073260073,
+      "macro_f1": 0.8078353399673692,
+      "parameters": 43078,
+      "epochs": 33,
+      "selected_epoch": 23,
+      "seconds": 124.9315234290043
+    },
+    {
+      "representation": "differences",
+      "case": "gru98",
+      "accuracy": 0.8212454212454212,
+      "macro_f1": 0.8194608731243203,
+      "parameters": 67422,
+      "epochs": 34,
+      "selected_epoch": 24,
+      "seconds": 132.1586448300004
+    },
+    {
+      "representation": "differences",
+      "case": "cfc_real",
+      "accuracy": 0.7941391941391941,
+      "macro_f1": 0.7944649590971463,
+      "parameters": 67654,
+      "epochs": 36,
+      "selected_epoch": 26,
+      "seconds": 1119.1149571360002
+    },
+    {
+      "representation": "differences",
+      "case": "cfc_constant",
+      "accuracy": 0.8036630036630037,
+      "macro_f1": 0.8023285205050579,
+      "parameters": 67654,
+      "epochs": 31,
+      "selected_epoch": 21,
+      "seconds": 967.4810209439966
+    },
+    {
+      "representation": "amplitude",
+      "case": "gru64",
+      "accuracy": 0.9091575091575091,
+      "macro_f1": 0.9092876264868818,
+      "parameters": 43078,
+      "epochs": 35,
+      "selected_epoch": 25,
+      "seconds": 134.6099939889973
+    },
+    {
+      "representation": "amplitude",
+      "case": "gru98",
+      "accuracy": 0.9018315018315018,
+      "macro_f1": 0.9036865644956281,
+      "parameters": 67422,
+      "epochs": 28,
+      "selected_epoch": 18,
+      "seconds": 107.45478579600604
+    },
+    {
+      "representation": "amplitude",
+      "case": "cfc_real",
+      "accuracy": 0.9428571428571428,
+      "macro_f1": 0.9430476361754413,
+      "parameters": 67654,
+      "epochs": 72,
+      "selected_epoch": 62,
+      "seconds": 2295.572979826
+    },
+    {
+      "representation": "amplitude",
+      "case": "cfc_constant",
+      "accuracy": 0.9238095238095239,
+      "macro_f1": 0.9233863741156084,
+      "parameters": 67654,
+      "epochs": 52,
+      "selected_epoch": 42,
+      "seconds": 1626.7779019720037
+    },
+    {
+      "representation": "zscore",
+      "case": "gru64",
+      "accuracy": 0.8703296703296703,
+      "macro_f1": 0.872054439152619,
+      "parameters": 43078,
+      "epochs": 29,
+      "selected_epoch": 19,
+      "seconds": 110.92349502399156
+    },
+    {
+      "representation": "zscore",
+      "case": "gru98",
+      "accuracy": 0.8652014652014652,
+      "macro_f1": 0.8660845168819545,
+      "parameters": 67422,
+      "epochs": 23,
+      "selected_epoch": 13,
+      "seconds": 86.56448569700297
+    },
+    {
+      "representation": "zscore",
+      "case": "cfc_real",
+      "accuracy": 0.865934065934066,
+      "macro_f1": 0.866803003442374,
+      "parameters": 67654,
+      "epochs": 47,
+      "selected_epoch": 37,
+      "seconds": 1458.3378945589939
+    },
+    {
+      "representation": "zscore",
+      "case": "cfc_constant",
+      "accuracy": 0.8468864468864469,
+      "macro_f1": 0.8487218780440285,
+      "parameters": 67654,
+      "epochs": 31,
+      "selected_epoch": 21,
+      "seconds": 1018.2838691590005
+    }
+  ],
+  "new_completed": 8,
+  "planned_new": 8,
+  "seed": 1,
+  "scope": "All rows same NFS-Fi architecture, initial weights, WISDOM split/training; validation only"
+}

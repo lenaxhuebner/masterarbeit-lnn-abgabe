@@ -1,0 +1,1347 @@
+{
+  "scope": "All 18 source recordings used in both training runs, not all 26 downloaded files",
+  "timestamp_field": "local_timestamp",
+  "unit": "microseconds",
+  "clock": "Local packet receive counter, not UTC wall-clock time",
+  "metadata_precision_condition": "Modem/light sleep must be disabled; capture setting not verified",
+  "alternative_field": "rel_timestamp is host/system time when printing, not the packet receive clock",
+  "wrap_or_reset_correction": "None applied; negative intervals reported explicitly",
+  "recordings": 18,
+  "valid_iq_packets": 812754,
+  "raw_intervals_no_file_boundaries": {
+    "unit": "ms",
+    "count": 812736,
+    "nonfinite": 0,
+    "min": 0.156,
+    "mean": 6.834065012500985,
+    "median": 2.396,
+    "p90": 17.357,
+    "p95": 18.917,
+    "p99": 25.227300000000046,
+    "max": 355.294,
+    "cv": 1.3855831152294982,
+    "zero": 0,
+    "negative": 0,
+    "uint32_rollover_candidates": 0,
+    "gaps": {
+      "above_10ms": {
+        "count": 243060,
+        "fraction": 0.29906390266950156
+      },
+      "above_20ms": {
+        "count": 28092,
+        "fraction": 0.034564729506260335
+      },
+      "above_50ms": {
+        "count": 5825,
+        "fraction": 0.0071671489881093
+      },
+      "above_100ms": {
+        "count": 1237,
+        "fraction": 0.0015220194503504213
+      },
+      "above_1000ms": {
+        "count": 0,
+        "fraction": 0.0
+      }
+    }
+  },
+  "model_100_packet_windows": {
+    "windows": 7578,
+    "within_window_intervals": {
+      "unit": "ms",
+      "count": 750222,
+      "nonfinite": 0,
+      "min": 0.156,
+      "mean": 6.831779405296032,
+      "median": 2.393,
+      "p90": 17.363,
+      "p95": 18.919,
+      "p99": 25.222790000000035,
+      "max": 355.294,
+      "cv": 1.3852788069245283,
+      "zero": 0,
+      "negative": 0,
+      "uint32_rollover_candidates": 0,
+      "gaps": {
+        "above_10ms": {
+          "count": 224281,
+          "fraction": 0.298952843291719
+        },
+        "above_20ms": {
+          "count": 25908,
+          "fraction": 0.03453377800171149
+        },
+        "above_50ms": {
+          "count": 5357,
+          "fraction": 0.00714055306296003
+        },
+        "above_100ms": {
+          "count": 1133,
+          "fraction": 0.0015102196416527374
+        },
+        "above_1000ms": {
+          "count": 0,
+          "fraction": 0.0
+        }
+      }
+    },
+    "first_to_last_packet_duration": {
+      "unit": "s",
+      "count": 7578,
+      "nonfinite": 0,
+      "min": 0.582466,
+      "mean": 0.6763461611243072,
+      "median": 0.6683025,
+      "p90": 0.7431709000000001,
+      "p95": 0.7889950999999998,
+      "p99": 0.9159614999999995,
+      "max": 1.799647,
+      "cv": 0.09562414161126034
+    },
+    "windows_with_gaps": {
+      "above_50ms": {
+        "count": 4616,
+        "fraction": 0.6091316970176828
+      },
+      "above_100ms": {
+        "count": 968,
+        "fraction": 0.1277381894959092
+      },
+      "above_1000ms": {
+        "count": 0,
+        "fraction": 0.0
+      }
+    }
+  },
+  "splits": {
+    "train": {
+      "windows": 6138,
+      "within_window_intervals": {
+        "unit": "ms",
+        "count": 607662,
+        "nonfinite": 0,
+        "min": 0.156,
+        "mean": 6.825762392580086,
+        "median": 2.406,
+        "p90": 17.354,
+        "p95": 18.906,
+        "p99": 25.171,
+        "max": 355.294,
+        "cv": 1.3791833513266272,
+        "zero": 0,
+        "negative": 0,
+        "uint32_rollover_candidates": 0,
+        "gaps": {
+          "above_10ms": {
+            "count": 181709,
+            "fraction": 0.29902972376090653
+          },
+          "above_20ms": {
+            "count": 20904,
+            "fraction": 0.0344007030224039
+          },
+          "above_50ms": {
+            "count": 4306,
+            "fraction": 0.00708617619663563
+          },
+          "above_100ms": {
+            "count": 885,
+            "fraction": 0.0014564017496568817
+          },
+          "above_1000ms": {
+            "count": 0,
+            "fraction": 0.0
+          }
+        }
+      },
+      "first_to_last_packet_duration": {
+        "unit": "s",
+        "count": 6138,
+        "nonfinite": 0,
+        "min": 0.582466,
+        "mean": 0.6757504768654286,
+        "median": 0.6682030000000001,
+        "p90": 0.7431709000000001,
+        "p95": 0.7875120999999999,
+        "p99": 0.9077175700000003,
+        "max": 1.446375,
+        "cv": 0.09197807307857504
+      },
+      "windows_with_gap_above_100ms": 770
+    },
+    "validation": {
+      "windows": 682,
+      "within_window_intervals": {
+        "unit": "ms",
+        "count": 67518,
+        "nonfinite": 0,
+        "min": 0.157,
+        "mean": 6.829421680144555,
+        "median": 2.3804999999999996,
+        "p90": 17.386,
+        "p95": 18.946,
+        "p99": 24.889660000000003,
+        "max": 188.991,
+        "cv": 1.389843261738362,
+        "zero": 0,
+        "negative": 0,
+        "uint32_rollover_candidates": 0,
+        "gaps": {
+          "above_10ms": {
+            "count": 20082,
+            "fraction": 0.29743179596552033
+          },
+          "above_20ms": {
+            "count": 2317,
+            "fraction": 0.034316774785982995
+          },
+          "above_50ms": {
+            "count": 478,
+            "fraction": 0.007079593589857519
+          },
+          "above_100ms": {
+            "count": 105,
+            "fraction": 0.0015551408513285346
+          },
+          "above_1000ms": {
+            "count": 0,
+            "fraction": 0.0
+          }
+        }
+      },
+      "first_to_last_packet_duration": {
+        "unit": "s",
+        "count": 682,
+        "nonfinite": 0,
+        "min": 0.586771,
+        "mean": 0.6761127463343108,
+        "median": 0.6681064999999999,
+        "p90": 0.7377980999999999,
+        "p95": 0.7915305999999999,
+        "p99": 0.9307311799999998,
+        "max": 1.137234,
+        "cv": 0.09133090997681037
+      },
+      "windows_with_gap_above_100ms": 87
+    },
+    "test": {
+      "windows": 758,
+      "within_window_intervals": {
+        "unit": "ms",
+        "count": 75042,
+        "nonfinite": 0,
+        "min": 0.157,
+        "mean": 6.882624250419765,
+        "median": 2.322,
+        "p90": 17.404,
+        "p95": 19.001899999999992,
+        "p99": 25.95271999999997,
+        "max": 236.604,
+        "cv": 1.4289168387645768,
+        "zero": 0,
+        "negative": 0,
+        "uint32_rollover_candidates": 0,
+        "gaps": {
+          "above_10ms": {
+            "count": 22490,
+            "fraction": 0.2996988353188881
+          },
+          "above_20ms": {
+            "count": 2687,
+            "fraction": 0.035806614962287785
+          },
+          "above_50ms": {
+            "count": 573,
+            "fraction": 0.007635723994563044
+          },
+          "above_100ms": {
+            "count": 143,
+            "fraction": 0.0019055995309293463
+          },
+          "above_1000ms": {
+            "count": 0,
+            "fraction": 0.0
+          }
+        }
+      },
+      "first_to_last_packet_duration": {
+        "unit": "s",
+        "count": 758,
+        "nonfinite": 0,
+        "min": 0.591453,
+        "mean": 0.6813798007915568,
+        "median": 0.6691975,
+        "p90": 0.7507856,
+        "p95": 0.79567275,
+        "p99": 1.0090714799999976,
+        "max": 1.799647,
+        "cv": 0.12345571723232393
+      },
+      "windows_with_gap_above_100ms": 111
+    }
+  },
+  "files": [
+    {
+      "file_id": 0,
+      "path": "data/raw/wisdom/human_activity_recognition/indoors/lab/lab_empty_1685504223.572277.txt",
+      "label": 0,
+      "valid_iq_packets": 44697,
+      "parsed_rows": 44697,
+      "skipped_fragments_original_parser": 1,
+      "rows_with_missing_fields": 0,
+      "iq_rows_excluded": 0,
+      "nonfinite_timestamps": 0,
+      "first_local_timestamp_us": 150648884.0,
+      "last_local_timestamp_us": 457228513.0,
+      "last_minus_first_s": 306.579629,
+      "rx_state_counts": {
+        "0": 44695,
+        "59": 1,
+        "63": 1
+      },
+      "intervals": {
+        "unit": "ms",
+        "count": 44696,
+        "nonfinite": 0,
+        "min": 0.157,
+        "mean": 6.859218475926258,
+        "median": 2.321,
+        "p90": 17.393,
+        "p95": 19.76525,
+        "p99": 25.651500000000322,
+        "max": 248.168,
+        "cv": 1.4699522041657593,
+        "zero": 0,
+        "negative": 0,
+        "uint32_rollover_candidates": 0,
+        "gaps": {
+          "above_10ms": {
+            "count": 13055,
+            "fraction": 0.29208430284589226
+          },
+          "above_20ms": {
+            "count": 2100,
+            "fraction": 0.04698407016287811
+          },
+          "above_50ms": {
+            "count": 358,
+            "fraction": 0.008009665294433506
+          },
+          "above_100ms": {
+            "count": 113,
+            "fraction": 0.002528190442097727
+          },
+          "above_1000ms": {
+            "count": 0,
+            "fraction": 0.0
+          }
+        }
+      }
+    },
+    {
+      "file_id": 1,
+      "path": "data/raw/wisdom/human_activity_recognition/outdoors/parking/parking_empty_1685740580.4567273.txt",
+      "label": 0,
+      "valid_iq_packets": 45001,
+      "parsed_rows": 45001,
+      "skipped_fragments_original_parser": 1,
+      "rows_with_missing_fields": 0,
+      "iq_rows_excluded": 0,
+      "nonfinite_timestamps": 0,
+      "first_local_timestamp_us": 594527076.0,
+      "last_local_timestamp_us": 900573834.0,
+      "last_minus_first_s": 306.046758,
+      "rx_state_counts": {
+        "0": 45000,
+        "51": 1
+      },
+      "intervals": {
+        "unit": "ms",
+        "count": 45000,
+        "nonfinite": 0,
+        "min": 0.156,
+        "mean": 6.801039066666667,
+        "median": 1.904,
+        "p90": 17.418,
+        "p95": 18.873049999999996,
+        "p99": 26.053210000000043,
+        "max": 237.311,
+        "cv": 1.4610594471960605,
+        "zero": 0,
+        "negative": 0,
+        "uint32_rollover_candidates": 0,
+        "gaps": {
+          "above_10ms": {
+            "count": 13245,
+            "fraction": 0.29433333333333334
+          },
+          "above_20ms": {
+            "count": 1639,
+            "fraction": 0.036422222222222224
+          },
+          "above_50ms": {
+            "count": 290,
+            "fraction": 0.0064444444444444445
+          },
+          "above_100ms": {
+            "count": 69,
+            "fraction": 0.0015333333333333334
+          },
+          "above_1000ms": {
+            "count": 0,
+            "fraction": 0.0
+          }
+        }
+      }
+    },
+    {
+      "file_id": 2,
+      "path": "data/raw/wisdom/human_activity_recognition/indoors/corridor/corridor_empty_1685749485.6155138.txt",
+      "label": 0,
+      "valid_iq_packets": 46331,
+      "parsed_rows": 46331,
+      "skipped_fragments_original_parser": 0,
+      "rows_with_missing_fields": 0,
+      "iq_rows_excluded": 0,
+      "nonfinite_timestamps": 0,
+      "first_local_timestamp_us": 109333437.0,
+      "last_local_timestamp_us": 412084451.0,
+      "last_minus_first_s": 302.751014,
+      "rx_state_counts": {
+        "0": 46331
+      },
+      "intervals": {
+        "unit": "ms",
+        "count": 46330,
+        "nonfinite": 0,
+        "min": 0.157,
+        "mean": 6.534664666522771,
+        "median": 1.9495,
+        "p90": 17.075,
+        "p95": 18.220549999999996,
+        "p99": 23.646969999999996,
+        "max": 214.685,
+        "cv": 1.3333618113667987,
+        "zero": 0,
+        "negative": 0,
+        "uint32_rollover_candidates": 0,
+        "gaps": {
+          "above_10ms": {
+            "count": 13744,
+            "fraction": 0.2966544355709044
+          },
+          "above_20ms": {
+            "count": 1162,
+            "fraction": 0.025080941074897476
+          },
+          "above_50ms": {
+            "count": 278,
+            "fraction": 0.006000431685732786
+          },
+          "above_100ms": {
+            "count": 48,
+            "fraction": 0.0010360457586876754
+          },
+          "above_1000ms": {
+            "count": 0,
+            "fraction": 0.0
+          }
+        }
+      }
+    },
+    {
+      "file_id": 3,
+      "path": "data/raw/wisdom/human_activity_recognition/indoors/lab/lab_standing_1685504666.5088024.txt",
+      "label": 1,
+      "valid_iq_packets": 46995,
+      "parsed_rows": 46995,
+      "skipped_fragments_original_parser": 1,
+      "rows_with_missing_fields": 0,
+      "iq_rows_excluded": 0,
+      "nonfinite_timestamps": 0,
+      "first_local_timestamp_us": 593587623.0,
+      "last_local_timestamp_us": 905408285.0,
+      "last_minus_first_s": 311.820662,
+      "rx_state_counts": {
+        "0": 46994,
+        "168": 1
+      },
+      "intervals": {
+        "unit": "ms",
+        "count": 46994,
+        "nonfinite": 0,
+        "min": 0.156,
+        "mean": 6.6353292335191725,
+        "median": 2.4025,
+        "p90": 16.934,
+        "p95": 18.956,
+        "p99": 24.27658999999999,
+        "max": 172.983,
+        "cv": 1.4027327841129575,
+        "zero": 0,
+        "negative": 0,
+        "uint32_rollover_candidates": 0,
+        "gaps": {
+          "above_10ms": {
+            "count": 13587,
+            "fraction": 0.28912201557645656
+          },
+          "above_20ms": {
+            "count": 1722,
+            "fraction": 0.03664297569902541
+          },
+          "above_50ms": {
+            "count": 343,
+            "fraction": 0.007298804102651402
+          },
+          "above_100ms": {
+            "count": 85,
+            "fraction": 0.0018087415414733796
+          },
+          "above_1000ms": {
+            "count": 0,
+            "fraction": 0.0
+          }
+        }
+      }
+    },
+    {
+      "file_id": 4,
+      "path": "data/raw/wisdom/human_activity_recognition/outdoors/parking/parking_standing_1685741178.8062696.txt",
+      "label": 1,
+      "valid_iq_packets": 44262,
+      "parsed_rows": 44262,
+      "skipped_fragments_original_parser": 1,
+      "rows_with_missing_fields": 0,
+      "iq_rows_excluded": 0,
+      "nonfinite_timestamps": 0,
+      "first_local_timestamp_us": 143378283.0,
+      "last_local_timestamp_us": 451070498.0,
+      "last_minus_first_s": 307.692215,
+      "rx_state_counts": {
+        "0": 44258,
+        "50": 1,
+        "32": 1,
+        "19": 1,
+        "1": 1
+      },
+      "intervals": {
+        "unit": "ms",
+        "count": 44261,
+        "nonfinite": 0,
+        "min": 0.156,
+        "mean": 6.951768260997265,
+        "median": 2.957,
+        "p90": 17.439,
+        "p95": 18.796,
+        "p99": 23.908000000000023,
+        "max": 172.287,
+        "cv": 1.2972084614209545,
+        "zero": 0,
+        "negative": 0,
+        "uint32_rollover_candidates": 0,
+        "gaps": {
+          "above_10ms": {
+            "count": 13722,
+            "fraction": 0.31002462664648334
+          },
+          "above_20ms": {
+            "count": 1348,
+            "fraction": 0.030455705926210434
+          },
+          "above_50ms": {
+            "count": 317,
+            "fraction": 0.007162061408463433
+          },
+          "above_100ms": {
+            "count": 39,
+            "fraction": 0.0008811368925238924
+          },
+          "above_1000ms": {
+            "count": 0,
+            "fraction": 0.0
+          }
+        }
+      }
+    },
+    {
+      "file_id": 5,
+      "path": "data/raw/wisdom/human_activity_recognition/indoors/corridor/corridor_standing_1685750223.3215554.txt",
+      "label": 1,
+      "valid_iq_packets": 45577,
+      "parsed_rows": 45577,
+      "skipped_fragments_original_parser": 1,
+      "rows_with_missing_fields": 0,
+      "iq_rows_excluded": 0,
+      "nonfinite_timestamps": 0,
+      "first_local_timestamp_us": 847034944.0,
+      "last_local_timestamp_us": 1153948245.0,
+      "last_minus_first_s": 306.913301,
+      "rx_state_counts": {
+        "0": 45576,
+        "49": 1
+      },
+      "intervals": {
+        "unit": "ms",
+        "count": 45576,
+        "nonfinite": 0,
+        "min": 0.156,
+        "mean": 6.73409910918027,
+        "median": 1.615,
+        "p90": 17.766,
+        "p95": 18.75425,
+        "p99": 24.412750000000003,
+        "max": 162.55,
+        "cv": 1.3002028716023213,
+        "zero": 0,
+        "negative": 0,
+        "uint32_rollover_candidates": 0,
+        "gaps": {
+          "above_10ms": {
+            "count": 13912,
+            "fraction": 0.3052483763384237
+          },
+          "above_20ms": {
+            "count": 1355,
+            "fraction": 0.029730559943830087
+          },
+          "above_50ms": {
+            "count": 261,
+            "fraction": 0.005726698262243286
+          },
+          "above_100ms": {
+            "count": 26,
+            "fraction": 0.0005704756889591013
+          },
+          "above_1000ms": {
+            "count": 0,
+            "fraction": 0.0
+          }
+        }
+      }
+    },
+    {
+      "file_id": 6,
+      "path": "data/raw/wisdom/human_activity_recognition/indoors/lab/lab_sitting_1685505160.02395.txt",
+      "label": 2,
+      "valid_iq_packets": 43504,
+      "parsed_rows": 43504,
+      "skipped_fragments_original_parser": 1,
+      "rows_with_missing_fields": 0,
+      "iq_rows_excluded": 0,
+      "nonfinite_timestamps": 0,
+      "first_local_timestamp_us": 1087093469.0,
+      "last_local_timestamp_us": 1394205334.0,
+      "last_minus_first_s": 307.111865,
+      "rx_state_counts": {
+        "0": 43500,
+        "32": 1,
+        "45": 1,
+        "51": 1,
+        "63": 1
+      },
+      "intervals": {
+        "unit": "ms",
+        "count": 43503,
+        "nonfinite": 0,
+        "min": 0.166,
+        "mean": 7.059556007631658,
+        "median": 2.359,
+        "p90": 17.289,
+        "p95": 19.955,
+        "p99": 42.38706000000239,
+        "max": 216.115,
+        "cv": 1.57470550553822,
+        "zero": 0,
+        "negative": 0,
+        "uint32_rollover_candidates": 0,
+        "gaps": {
+          "above_10ms": {
+            "count": 12748,
+            "fraction": 0.2930372617980369
+          },
+          "above_20ms": {
+            "count": 2148,
+            "fraction": 0.049375905109992416
+          },
+          "above_50ms": {
+            "count": 416,
+            "fraction": 0.009562558903983633
+          },
+          "above_100ms": {
+            "count": 174,
+            "fraction": 0.003999724156954693
+          },
+          "above_1000ms": {
+            "count": 0,
+            "fraction": 0.0
+          }
+        }
+      }
+    },
+    {
+      "file_id": 7,
+      "path": "data/raw/wisdom/human_activity_recognition/outdoors/parking/parking_sitting_1685741578.0545967.txt",
+      "label": 2,
+      "valid_iq_packets": 43385,
+      "parsed_rows": 43385,
+      "skipped_fragments_original_parser": 1,
+      "rows_with_missing_fields": 0,
+      "iq_rows_excluded": 0,
+      "nonfinite_timestamps": 0,
+      "first_local_timestamp_us": 542636637.0,
+      "last_local_timestamp_us": 851962157.0,
+      "last_minus_first_s": 309.32552,
+      "rx_state_counts": {
+        "0": 43384,
+        "48": 1
+      },
+      "intervals": {
+        "unit": "ms",
+        "count": 43384,
+        "nonfinite": 0,
+        "min": 0.157,
+        "mean": 7.129944680066383,
+        "median": 3.416,
+        "p90": 17.296,
+        "p95": 18.911549999999995,
+        "p99": 25.405359999999988,
+        "max": 183.132,
+        "cv": 1.3222326226961814,
+        "zero": 0,
+        "negative": 0,
+        "uint32_rollover_candidates": 0,
+        "gaps": {
+          "above_10ms": {
+            "count": 13757,
+            "fraction": 0.3170984694818366
+          },
+          "above_20ms": {
+            "count": 1430,
+            "fraction": 0.03296146044624747
+          },
+          "above_50ms": {
+            "count": 353,
+            "fraction": 0.008136640236031717
+          },
+          "above_100ms": {
+            "count": 59,
+            "fraction": 0.0013599483680619582
+          },
+          "above_1000ms": {
+            "count": 0,
+            "fraction": 0.0
+          }
+        }
+      }
+    },
+    {
+      "file_id": 8,
+      "path": "data/raw/wisdom/human_activity_recognition/indoors/corridor/corridor_sitting_1685751375.4694774.txt",
+      "label": 2,
+      "valid_iq_packets": 46639,
+      "parsed_rows": 46639,
+      "skipped_fragments_original_parser": 1,
+      "rows_with_missing_fields": 0,
+      "iq_rows_excluded": 0,
+      "nonfinite_timestamps": 0,
+      "first_local_timestamp_us": 416624877.0,
+      "last_local_timestamp_us": 730741558.0,
+      "last_minus_first_s": 314.116681,
+      "rx_state_counts": {
+        "0": 46636,
+        "49": 1,
+        "117": 1,
+        "32": 1
+      },
+      "intervals": {
+        "unit": "ms",
+        "count": 46638,
+        "nonfinite": 0,
+        "min": 0.157,
+        "mean": 6.735209078433896,
+        "median": 2.246,
+        "p90": 17.192,
+        "p95": 18.637,
+        "p99": 24.874749999999935,
+        "max": 170.827,
+        "cv": 1.3206386029865644,
+        "zero": 0,
+        "negative": 0,
+        "uint32_rollover_candidates": 0,
+        "gaps": {
+          "above_10ms": {
+            "count": 14081,
+            "fraction": 0.3019211801535229
+          },
+          "above_20ms": {
+            "count": 1413,
+            "fraction": 0.03029718255499807
+          },
+          "above_50ms": {
+            "count": 311,
+            "fraction": 0.006668382006089455
+          },
+          "above_100ms": {
+            "count": 44,
+            "fraction": 0.0009434366825335563
+          },
+          "above_1000ms": {
+            "count": 0,
+            "fraction": 0.0
+          }
+        }
+      }
+    },
+    {
+      "file_id": 9,
+      "path": "data/raw/wisdom/human_activity_recognition/indoors/lab/lab_sittingupdown_1685506366.902033.txt",
+      "label": 3,
+      "valid_iq_packets": 45348,
+      "parsed_rows": 45348,
+      "skipped_fragments_original_parser": 0,
+      "rows_with_missing_fields": 0,
+      "iq_rows_excluded": 0,
+      "nonfinite_timestamps": 0,
+      "first_local_timestamp_us": 390145961.0,
+      "last_local_timestamp_us": 697686549.0,
+      "last_minus_first_s": 307.540588,
+      "rx_state_counts": {
+        "0": 45346,
+        "32": 1,
+        "63": 1
+      },
+      "intervals": {
+        "unit": "ms",
+        "count": 45347,
+        "nonfinite": 0,
+        "min": 0.157,
+        "mean": 6.781939003682713,
+        "median": 2.748,
+        "p90": 17.0864,
+        "p95": 19.160399999999996,
+        "p99": 25.77396000000002,
+        "max": 191.495,
+        "cv": 1.428141351751755,
+        "zero": 0,
+        "negative": 0,
+        "uint32_rollover_candidates": 0,
+        "gaps": {
+          "above_10ms": {
+            "count": 13070,
+            "fraction": 0.2882219330936997
+          },
+          "above_20ms": {
+            "count": 1782,
+            "fraction": 0.0392969766467462
+          },
+          "above_50ms": {
+            "count": 348,
+            "fraction": 0.007674157055593534
+          },
+          "above_100ms": {
+            "count": 86,
+            "fraction": 0.0018964870884512757
+          },
+          "above_1000ms": {
+            "count": 0,
+            "fraction": 0.0
+          }
+        }
+      }
+    },
+    {
+      "file_id": 10,
+      "path": "data/raw/wisdom/human_activity_recognition/outdoors/parking/parking_sittingupdown_1685741945.5226183.txt",
+      "label": 3,
+      "valid_iq_packets": 44061,
+      "parsed_rows": 44061,
+      "skipped_fragments_original_parser": 0,
+      "rows_with_missing_fields": 0,
+      "iq_rows_excluded": 0,
+      "nonfinite_timestamps": 0,
+      "first_local_timestamp_us": 910145945.0,
+      "last_local_timestamp_us": 1220543803.0,
+      "last_minus_first_s": 310.397858,
+      "rx_state_counts": {
+        "0": 44059,
+        "51": 1,
+        "247": 1
+      },
+      "intervals": {
+        "unit": "ms",
+        "count": 44060,
+        "nonfinite": 0,
+        "min": 0.158,
+        "mean": 7.044890104403087,
+        "median": 3.483,
+        "p90": 17.436,
+        "p95": 19.26909999999999,
+        "p99": 26.61045999999998,
+        "max": 222.165,
+        "cv": 1.3955400406783827,
+        "zero": 0,
+        "negative": 0,
+        "uint32_rollover_candidates": 0,
+        "gaps": {
+          "above_10ms": {
+            "count": 13312,
+            "fraction": 0.30213345438039035
+          },
+          "above_20ms": {
+            "count": 1732,
+            "fraction": 0.039310031774852476
+          },
+          "above_50ms": {
+            "count": 336,
+            "fraction": 0.007625964593735815
+          },
+          "above_100ms": {
+            "count": 77,
+            "fraction": 0.0017476168860644575
+          },
+          "above_1000ms": {
+            "count": 0,
+            "fraction": 0.0
+          }
+        }
+      }
+    },
+    {
+      "file_id": 11,
+      "path": "data/raw/wisdom/human_activity_recognition/indoors/corridor/corridor_sittingupdown_1685751017.898958.txt",
+      "label": 3,
+      "valid_iq_packets": 45464,
+      "parsed_rows": 45464,
+      "skipped_fragments_original_parser": 1,
+      "rows_with_missing_fields": 0,
+      "iq_rows_excluded": 0,
+      "nonfinite_timestamps": 0,
+      "first_local_timestamp_us": 59043330.0,
+      "last_local_timestamp_us": 366165561.0,
+      "last_minus_first_s": 307.122231,
+      "rx_state_counts": {
+        "0": 45463,
+        "32": 1
+      },
+      "intervals": {
+        "unit": "ms",
+        "count": 45463,
+        "nonfinite": 0,
+        "min": 0.157,
+        "mean": 6.755432571541694,
+        "median": 2.125,
+        "p90": 17.62,
+        "p95": 18.873,
+        "p99": 24.656459999999957,
+        "max": 134.025,
+        "cv": 1.3059226582841608,
+        "zero": 0,
+        "negative": 0,
+        "uint32_rollover_candidates": 0,
+        "gaps": {
+          "above_10ms": {
+            "count": 13813,
+            "fraction": 0.30382948771528495
+          },
+          "above_20ms": {
+            "count": 1400,
+            "fraction": 0.030794272265358642
+          },
+          "above_50ms": {
+            "count": 279,
+            "fraction": 0.006136858544310758
+          },
+          "above_100ms": {
+            "count": 29,
+            "fraction": 0.0006378813540681434
+          },
+          "above_1000ms": {
+            "count": 0,
+            "fraction": 0.0
+          }
+        }
+      }
+    },
+    {
+      "file_id": 12,
+      "path": "data/raw/wisdom/human_activity_recognition/indoors/lab/lab_jumping_1685508067.7758608.txt",
+      "label": 4,
+      "valid_iq_packets": 45755,
+      "parsed_rows": 45755,
+      "skipped_fragments_original_parser": 1,
+      "rows_with_missing_fields": 0,
+      "iq_rows_excluded": 0,
+      "nonfinite_timestamps": 0,
+      "first_local_timestamp_us": 260313609.0,
+      "last_local_timestamp_us": 568685610.0,
+      "last_minus_first_s": 308.372001,
+      "rx_state_counts": {
+        "0": 45754,
+        "32": 1
+      },
+      "intervals": {
+        "unit": "ms",
+        "count": 45754,
+        "nonfinite": 0,
+        "min": 0.157,
+        "mean": 6.739782335970626,
+        "median": 2.312,
+        "p90": 17.197700000000005,
+        "p95": 18.631349999999998,
+        "p99": 24.39447,
+        "max": 225.087,
+        "cv": 1.3862023605813172,
+        "zero": 0,
+        "negative": 0,
+        "uint32_rollover_candidates": 0,
+        "gaps": {
+          "above_10ms": {
+            "count": 13597,
+            "fraction": 0.297176203173493
+          },
+          "above_20ms": {
+            "count": 1440,
+            "fraction": 0.031472658128251084
+          },
+          "above_50ms": {
+            "count": 317,
+            "fraction": 0.006928355990733051
+          },
+          "above_100ms": {
+            "count": 67,
+            "fraction": 0.0014643528434672378
+          },
+          "above_1000ms": {
+            "count": 0,
+            "fraction": 0.0
+          }
+        }
+      }
+    },
+    {
+      "file_id": 13,
+      "path": "data/raw/wisdom/human_activity_recognition/outdoors/parking/parking_jumping_1685743199.2157178.txt",
+      "label": 4,
+      "valid_iq_packets": 45161,
+      "parsed_rows": 45161,
+      "skipped_fragments_original_parser": 0,
+      "rows_with_missing_fields": 0,
+      "iq_rows_excluded": 0,
+      "nonfinite_timestamps": 0,
+      "first_local_timestamp_us": 2163814523.0,
+      "last_local_timestamp_us": 2472795405.0,
+      "last_minus_first_s": 308.980882,
+      "rx_state_counts": {
+        "0": 45161
+      },
+      "intervals": {
+        "unit": "ms",
+        "count": 45160,
+        "nonfinite": 0,
+        "min": 0.157,
+        "mean": 6.841915013286093,
+        "median": 2.941,
+        "p90": 17.386,
+        "p95": 18.715049999999994,
+        "p99": 23.55803999999983,
+        "max": 229.611,
+        "cv": 1.3423632574207782,
+        "zero": 0,
+        "negative": 0,
+        "uint32_rollover_candidates": 0,
+        "gaps": {
+          "above_10ms": {
+            "count": 13527,
+            "fraction": 0.2995349867139061
+          },
+          "above_20ms": {
+            "count": 1260,
+            "fraction": 0.027900797165633304
+          },
+          "above_50ms": {
+            "count": 305,
+            "fraction": 0.0067537643932683794
+          },
+          "above_100ms": {
+            "count": 49,
+            "fraction": 0.0010850310008857396
+          },
+          "above_1000ms": {
+            "count": 0,
+            "fraction": 0.0
+          }
+        }
+      }
+    },
+    {
+      "file_id": 14,
+      "path": "data/raw/wisdom/human_activity_recognition/indoors/corridor/corridor_jumping_1685751761.0926085.txt",
+      "label": 4,
+      "valid_iq_packets": 45538,
+      "parsed_rows": 45538,
+      "skipped_fragments_original_parser": 1,
+      "rows_with_missing_fields": 0,
+      "iq_rows_excluded": 0,
+      "nonfinite_timestamps": 0,
+      "first_local_timestamp_us": 800489470.0,
+      "last_local_timestamp_us": 1107557076.0,
+      "last_minus_first_s": 307.067606,
+      "rx_state_counts": {
+        "0": 45538
+      },
+      "intervals": {
+        "unit": "ms",
+        "count": 45537,
+        "nonfinite": 0,
+        "min": 0.157,
+        "mean": 6.743255067307903,
+        "median": 2.222,
+        "p90": 17.392,
+        "p95": 18.734,
+        "p99": 24.761359999999986,
+        "max": 180.302,
+        "cv": 1.3066569941613535,
+        "zero": 0,
+        "negative": 0,
+        "uint32_rollover_candidates": 0,
+        "gaps": {
+          "above_10ms": {
+            "count": 13728,
+            "fraction": 0.3014691349891297
+          },
+          "above_20ms": {
+            "count": 1416,
+            "fraction": 0.031095592595032612
+          },
+          "above_50ms": {
+            "count": 296,
+            "fraction": 0.006500208621560489
+          },
+          "above_100ms": {
+            "count": 32,
+            "fraction": 0.0007027252563849177
+          },
+          "above_1000ms": {
+            "count": 0,
+            "fraction": 0.0
+          }
+        }
+      }
+    },
+    {
+      "file_id": 15,
+      "path": "data/raw/wisdom/human_activity_recognition/indoors/lab/lab_walking_1685507226.876064.txt",
+      "label": 5,
+      "valid_iq_packets": 43753,
+      "parsed_rows": 43753,
+      "skipped_fragments_original_parser": 1,
+      "rows_with_missing_fields": 0,
+      "iq_rows_excluded": 0,
+      "nonfinite_timestamps": 0,
+      "first_local_timestamp_us": 1250115884.0,
+      "last_local_timestamp_us": 1557870958.0,
+      "last_minus_first_s": 307.755074,
+      "rx_state_counts": {
+        "0": 43752,
+        "48": 1
+      },
+      "intervals": {
+        "unit": "ms",
+        "count": 43752,
+        "nonfinite": 0,
+        "min": 0.157,
+        "mean": 7.034080133479613,
+        "median": 2.8015,
+        "p90": 17.246,
+        "p95": 19.415449999999996,
+        "p99": 39.60324999999954,
+        "max": 355.294,
+        "cv": 1.5599218377536501,
+        "zero": 0,
+        "negative": 0,
+        "uint32_rollover_candidates": 0,
+        "gaps": {
+          "above_10ms": {
+            "count": 12696,
+            "fraction": 0.290181020296215
+          },
+          "above_20ms": {
+            "count": 1902,
+            "fraction": 0.04347229840921558
+          },
+          "above_50ms": {
+            "count": 396,
+            "fraction": 0.009051014810751509
+          },
+          "above_100ms": {
+            "count": 144,
+            "fraction": 0.0032912781130005485
+          },
+          "above_1000ms": {
+            "count": 0,
+            "fraction": 0.0
+          }
+        }
+      }
+    },
+    {
+      "file_id": 16,
+      "path": "data/raw/wisdom/human_activity_recognition/outdoors/parking/parking_walking_1685742761.396288.txt",
+      "label": 5,
+      "valid_iq_packets": 46369,
+      "parsed_rows": 46369,
+      "skipped_fragments_original_parser": 1,
+      "rows_with_missing_fields": 0,
+      "iq_rows_excluded": 0,
+      "nonfinite_timestamps": 0,
+      "first_local_timestamp_us": 1725992226.0,
+      "last_local_timestamp_us": 2045446174.0,
+      "last_minus_first_s": 319.453948,
+      "rx_state_counts": {
+        "0": 46369
+      },
+      "intervals": {
+        "unit": "ms",
+        "count": 46368,
+        "nonfinite": 0,
+        "min": 0.157,
+        "mean": 6.889534765355417,
+        "median": 3.099,
+        "p90": 17.2983,
+        "p95": 18.671950000000002,
+        "p99": 24.155990000000006,
+        "max": 229.707,
+        "cv": 1.3492945490610617,
+        "zero": 0,
+        "negative": 0,
+        "uint32_rollover_candidates": 0,
+        "gaps": {
+          "above_10ms": {
+            "count": 13932,
+            "fraction": 0.3004658385093168
+          },
+          "above_20ms": {
+            "count": 1355,
+            "fraction": 0.029222739820565908
+          },
+          "above_50ms": {
+            "count": 331,
+            "fraction": 0.007138543823326432
+          },
+          "above_100ms": {
+            "count": 58,
+            "fraction": 0.0012508626639061422
+          },
+          "above_1000ms": {
+            "count": 0,
+            "fraction": 0.0
+          }
+        }
+      }
+    },
+    {
+      "file_id": 17,
+      "path": "data/raw/wisdom/human_activity_recognition/indoors/corridor/corridor_walking_1685750603.6436868.txt",
+      "label": 5,
+      "valid_iq_packets": 44914,
+      "parsed_rows": 44914,
+      "skipped_fragments_original_parser": 1,
+      "rows_with_missing_fields": 0,
+      "iq_rows_excluded": 0,
+      "nonfinite_timestamps": 0,
+      "first_local_timestamp_us": 1227358239.0,
+      "last_local_timestamp_us": 1532601068.0,
+      "last_minus_first_s": 305.242829,
+      "rx_state_counts": {
+        "0": 44911,
+        "63": 1,
+        "66": 1,
+        "59": 1
+      },
+      "intervals": {
+        "unit": "ms",
+        "count": 44913,
+        "nonfinite": 0,
+        "min": 0.157,
+        "mean": 6.7963135172444495,
+        "median": 2.249,
+        "p90": 17.533,
+        "p95": 18.929,
+        "p99": 25.120999999999935,
+        "max": 182.287,
+        "cv": 1.3174348383070138,
+        "zero": 0,
+        "negative": 0,
+        "uint32_rollover_candidates": 0,
+        "gaps": {
+          "above_10ms": {
+            "count": 13534,
+            "fraction": 0.3013381426313094
+          },
+          "above_20ms": {
+            "count": 1488,
+            "fraction": 0.03313071939082226
+          },
+          "above_50ms": {
+            "count": 290,
+            "fraction": 0.0064569278382650905
+          },
+          "above_100ms": {
+            "count": 38,
+            "fraction": 0.000846080199496805
+          },
+          "above_1000ms": {
+            "count": 0,
+            "fraction": 0.0
+          }
+        }
+      }
+    }
+  ],
+  "example": {
+    "file": "data/raw/wisdom/human_activity_recognition/indoors/lab/lab_walking_1685507226.876064.txt",
+    "local_timestamp_us": [
+      1250115884,
+      1250116257,
+      1250138595,
+      1250139234,
+      1250142411,
+      1250155482,
+      1250156176,
+      1250156549
+    ],
+    "delta_ms": [
+      0.373,
+      22.338,
+      0.639,
+      3.177,
+      13.071,
+      0.694,
+      0.373
+    ],
+    "relative_to_first_ms": [
+      0.0,
+      0.373,
+      22.711,
+      23.35,
+      26.527,
+      39.598,
+      40.292,
+      40.665
+    ]
+  },
+  "packet_loss": {
+    "loss_rate_identifiable": false,
+    "reason": "No per-packet sender sequence number, sent-packet count or verified fixed transmit schedule in the logged schema. Receive gaps alone do not identify lost transmissions.",
+    "rx_state_note": "Only received/logged packets have an rx_state; zero errors do not demonstrate zero loss",
+    "logging_note": "Skipped/malformed fragments and deliberately trimmed boundary packets are distinct from radio packet loss",
+    "received_rows_nonzero_rx_state": 27,
+    "skipped_fragments_original_parser": 14
+  },
+  "checks": {
+    "cached_window_times_exactly_match_raw_parser_all_files": true,
+    "no_intervals_across_files_or_windows": true
+  }
+}

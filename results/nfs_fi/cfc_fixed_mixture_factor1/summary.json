@@ -1,0 +1,432 @@
+{
+  "model": "cfc_fixed_half",
+  "factor": 1,
+  "target": 1,
+  "completed": 3,
+  "planned": 3,
+  "results": [
+    {
+      "seed": 10,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_fixed_mixture_factor1/final/seed_10/cfc_fixed_half",
+      "result": {
+        "test_accuracy": 0.8684957426679281,
+        "test_macro_f1": 0.8564973477142956,
+        "test_loss": 0.3999401147608613,
+        "test_samples": 1057,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "best_pt_epoch": 49,
+        "best_ft_epoch": 52,
+        "confusion_counts": [
+          [
+            55,
+            5,
+            1,
+            2,
+            5,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            11,
+            58,
+            3,
+            3,
+            0,
+            7,
+            0,
+            2,
+            1,
+            0
+          ],
+          [
+            5,
+            0,
+            62,
+            11,
+            0,
+            7,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            88,
+            0,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            0,
+            109,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            3,
+            2,
+            132,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            107,
+            3,
+            6,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            126,
+            3,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            17,
+            76,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            2,
+            2,
+            105
+          ]
+        ],
+        "selection_file": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_fixed_mixture_factor1/selection.json",
+        "test_after_selection": true
+      }
+    },
+    {
+      "seed": 11,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_fixed_mixture_factor1/final/seed_11/cfc_fixed_half",
+      "result": {
+        "test_accuracy": 0.9309366130558183,
+        "test_macro_f1": 0.9271949437379814,
+        "test_loss": 0.21331971890117724,
+        "test_samples": 1057,
+        "best_pt_epoch": 50,
+        "best_ft_epoch": 200,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            67,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            78,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            2,
+            0,
+            73,
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            7,
+            88,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            111,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            3,
+            3,
+            1,
+            129,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            110,
+            4,
+            2,
+            7
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            131,
+            2,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            11,
+            88,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            109
+          ]
+        ],
+        "seconds": 388.58091179816984
+      }
+    },
+    {
+      "seed": 12,
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_fixed_mixture_factor1/final/seed_12/cfc_fixed_half",
+      "result": {
+        "test_accuracy": 0.9035004730368968,
+        "test_macro_f1": 0.8983561347208557,
+        "test_loss": 0.3073529362565747,
+        "test_samples": 1057,
+        "best_pt_epoch": 50,
+        "best_ft_epoch": 198,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            64,
+            2,
+            0,
+            2,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            11,
+            70,
+            0,
+            0,
+            1,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            66,
+            10,
+            1,
+            7,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            87,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            111,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            1,
+            5,
+            1,
+            129,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            106,
+            6,
+            1,
+            10
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            132,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            19,
+            79,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            111
+          ]
+        ],
+        "seconds": 387.74962164112367
+      }
+    }
+  ],
+  "metrics": {
+    "test_accuracy": {
+      "mean": 0.9009776095868811,
+      "sample_std": 0.03129679222683847
+    },
+    "test_macro_f1": {
+      "mean": 0.894016142057711,
+      "sample_std": 0.035548054421011284
+    }
+  },
+  "seed10_reused_training": true
+}

@@ -1,0 +1,41 @@
+{
+  "target": 1,
+  "seeds": [
+    10,
+    11,
+    12
+  ],
+  "reused_seed10": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_differences_target1_seed10",
+  "new_seeds": [
+    11,
+    12
+  ],
+  "cases": [
+    [
+      "gru_no_time",
+      "gru",
+      "no_embedding"
+    ],
+    [
+      "cfc_real",
+      "cfc",
+      "no_embedding"
+    ],
+    [
+      "cfc_constant",
+      "cfc",
+      "no_embedding_constant"
+    ]
+  ],
+  "feature_mode": "amplitude_difference",
+  "input_size": 118,
+  "transformation": "117 adjacent amplitude differences, first vector zero, plus matched zero channel; no zscore or division by delta",
+  "pt_epochs": 50,
+  "ft_epochs": 200,
+  "readout": "mean",
+  "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+  "hyperparameters": "Exactly prior model-specific PT and shared FT settings; no new search",
+  "selection": "Minimum source-validation loss then minimum target-validation loss, test after FT selection",
+  "primary_comparison": "Paired CfC real minus constant across same seeds",
+  "limitations": "Still one target; exploratory test, official preprocessing, known exploratory test; GRU without time is the main architecture baseline; time-input GRU excluded"
+}

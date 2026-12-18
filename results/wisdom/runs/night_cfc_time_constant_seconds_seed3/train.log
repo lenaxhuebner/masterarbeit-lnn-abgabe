@@ -1,0 +1,421 @@
+2026-10-21 22:15:55.030861: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-10-21 22:15:55.030908: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-10-21 22:15:55.031494: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+Model: "model"
+__________________________________________________________________________________________________
+ Layer (type)                Output Shape                 Param #   Connected to                  
+==================================================================================================
+ amplitudes (InputLayer)     [(None, 50, 50)]             0         []                            
+                                                                                                  
+ batch_normalization (Batch  (None, 50, 50)               200       ['amplitudes[0][0]']          
+ Normalization)                                                                                   
+                                                                                                  
+ delta_seconds (InputLayer)  [(None, 50, 1)]              0         []                            
+                                                                                                  
+ rnn (RNN)                   (None, 50, 70)               25944     ['batch_normalization[0][0]', 
+                                                                     'delta_seconds[0][0]']       
+                                                                                                  
+ rnn_1 (RNN)                 (None, 50, 35)               15884     ['rnn[0][0]',                 
+                                                                     'delta_seconds[0][0]']       
+                                                                                                  
+ mean_states (GlobalAverage  (None, 35)                   0         ['rnn_1[0][0]']               
+ Pooling1D)                                                                                       
+                                                                                                  
+ dense_30 (Dense)            (None, 6)                    216       ['mean_states[0][0]']         
+                                                                                                  
+==================================================================================================
+Total params: 42244 (165.02 KB)
+Trainable params: 42144 (164.62 KB)
+Non-trainable params: 100 (400.00 Byte)
+__________________________________________________________________________________________________
+Epoch 1/100
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1792613759.001818 2909163 device_compiler.h:186] Compiled cluster using XLA!  This line is logged at most once for the lifetime of the process.
+{"stage": "training", "completed_epochs": 1, "max_epochs": 100, "epoch_seconds": 18.144663106882945, "pid": 2909129, "metrics": {"loss": 1.1102073192596436, "accuracy": 0.5851038098335266, "val_loss": 0.7412475943565369, "val_accuracy": 0.7106227278709412}}
+1536/1536 - 18s - loss: 1.1102 - accuracy: 0.5851 - val_loss: 0.7412 - val_accuracy: 0.7106 - 18s/epoch - 12ms/step
+Epoch 2/100
+{"stage": "training", "completed_epochs": 2, "max_epochs": 100, "epoch_seconds": 13.840543265920132, "pid": 2909129, "metrics": {"loss": 0.8075326681137085, "accuracy": 0.6968660950660706, "val_loss": 0.5665921568870544, "val_accuracy": 0.7970696091651917}}
+1536/1536 - 14s - loss: 0.8075 - accuracy: 0.6969 - val_loss: 0.5666 - val_accuracy: 0.7971 - 14s/epoch - 9ms/step
+Epoch 3/100
+{"stage": "training", "completed_epochs": 3, "max_epochs": 100, "epoch_seconds": 13.98342422908172, "pid": 2909129, "metrics": {"loss": 0.725790798664093, "accuracy": 0.730402946472168, "val_loss": 0.46164631843566895, "val_accuracy": 0.8278388381004333}}
+1536/1536 - 14s - loss: 0.7258 - accuracy: 0.7304 - val_loss: 0.4616 - val_accuracy: 0.8278 - 14s/epoch - 9ms/step
+Epoch 4/100
+{"stage": "training", "completed_epochs": 4, "max_epochs": 100, "epoch_seconds": 13.911156449932605, "pid": 2909129, "metrics": {"loss": 0.6994516849517822, "accuracy": 0.7408221364021301, "val_loss": 0.4687044322490692, "val_accuracy": 0.8241758346557617}}
+1536/1536 - 14s - loss: 0.6995 - accuracy: 0.7408 - val_loss: 0.4687 - val_accuracy: 0.8242 - 14s/epoch - 9ms/step
+Epoch 5/100
+{"stage": "training", "completed_epochs": 5, "max_epochs": 100, "epoch_seconds": 13.94968197401613, "pid": 2909129, "metrics": {"loss": 0.6654491424560547, "accuracy": 0.7519739270210266, "val_loss": 0.4698939323425293, "val_accuracy": 0.8190476298332214}}
+1536/1536 - 14s - loss: 0.6654 - accuracy: 0.7520 - val_loss: 0.4699 - val_accuracy: 0.8190 - 14s/epoch - 9ms/step
+Epoch 6/100
+{"stage": "training", "completed_epochs": 6, "max_epochs": 100, "epoch_seconds": 13.890871002105996, "pid": 2909129, "metrics": {"loss": 0.6447954177856445, "accuracy": 0.7582417726516724, "val_loss": 0.4114447832107544, "val_accuracy": 0.8542124629020691}}
+1536/1536 - 14s - loss: 0.6448 - accuracy: 0.7582 - val_loss: 0.4114 - val_accuracy: 0.8542 - 14s/epoch - 9ms/step
+Epoch 7/100
+{"stage": "training", "completed_epochs": 7, "max_epochs": 100, "epoch_seconds": 13.9318967750296, "pid": 2909129, "metrics": {"loss": 0.6152152419090271, "accuracy": 0.7715099453926086, "val_loss": 0.4181815981864929, "val_accuracy": 0.8395604491233826}}
+1536/1536 - 14s - loss: 0.6152 - accuracy: 0.7715 - val_loss: 0.4182 - val_accuracy: 0.8396 - 14s/epoch - 9ms/step
+Epoch 8/100
+{"stage": "training", "completed_epochs": 8, "max_epochs": 100, "epoch_seconds": 13.893235710915178, "pid": 2909129, "metrics": {"loss": 0.5909296870231628, "accuracy": 0.7781847715377808, "val_loss": 0.3751213550567627, "val_accuracy": 0.8805860877037048}}
+1536/1536 - 14s - loss: 0.5909 - accuracy: 0.7782 - val_loss: 0.3751 - val_accuracy: 0.8806 - 14s/epoch - 9ms/step
+Epoch 9/100
+{"stage": "training", "completed_epochs": 9, "max_epochs": 100, "epoch_seconds": 13.848605423932895, "pid": 2909129, "metrics": {"loss": 0.5842257142066956, "accuracy": 0.7862433791160583, "val_loss": 0.3745719790458679, "val_accuracy": 0.8505494594573975}}
+1536/1536 - 14s - loss: 0.5842 - accuracy: 0.7862 - val_loss: 0.3746 - val_accuracy: 0.8505 - 14s/epoch - 9ms/step
+Epoch 10/100
+{"stage": "training", "completed_epochs": 10, "max_epochs": 100, "epoch_seconds": 13.90670979092829, "pid": 2909129, "metrics": {"loss": 0.5552206635475159, "accuracy": 0.7978835701942444, "val_loss": 0.3583717942237854, "val_accuracy": 0.8593406677246094}}
+1536/1536 - 14s - loss: 0.5552 - accuracy: 0.7979 - val_loss: 0.3584 - val_accuracy: 0.8593 - 14s/epoch - 9ms/step
+Epoch 11/100
+{"stage": "training", "completed_epochs": 11, "max_epochs": 100, "epoch_seconds": 13.868736402131617, "pid": 2909129, "metrics": {"loss": 0.5510806441307068, "accuracy": 0.8005697727203369, "val_loss": 0.3463342487812042, "val_accuracy": 0.8666666746139526}}
+1536/1536 - 14s - loss: 0.5511 - accuracy: 0.8006 - val_loss: 0.3463 - val_accuracy: 0.8667 - 14s/epoch - 9ms/step
+Epoch 12/100
+{"stage": "training", "completed_epochs": 12, "max_epochs": 100, "epoch_seconds": 14.017915569012985, "pid": 2909129, "metrics": {"loss": 0.5479283332824707, "accuracy": 0.7945461869239807, "val_loss": 0.3527955412864685, "val_accuracy": 0.8747252821922302}}
+1536/1536 - 14s - loss: 0.5479 - accuracy: 0.7945 - val_loss: 0.3528 - val_accuracy: 0.8747 - 14s/epoch - 9ms/step
+Epoch 13/100
+{"stage": "training", "completed_epochs": 13, "max_epochs": 100, "epoch_seconds": 14.082902637077495, "pid": 2909129, "metrics": {"loss": 0.5223538875579834, "accuracy": 0.809442400932312, "val_loss": 0.323840469121933, "val_accuracy": 0.8886446952819824}}
+1536/1536 - 14s - loss: 0.5224 - accuracy: 0.8094 - val_loss: 0.3238 - val_accuracy: 0.8886 - 14s/epoch - 9ms/step
+Epoch 14/100
+{"stage": "training", "completed_epochs": 14, "max_epochs": 100, "epoch_seconds": 14.269807040924206, "pid": 2909129, "metrics": {"loss": 0.5199980139732361, "accuracy": 0.8091982007026672, "val_loss": 0.31986984610557556, "val_accuracy": 0.8695970773696899}}
+1536/1536 - 14s - loss: 0.5200 - accuracy: 0.8092 - val_loss: 0.3199 - val_accuracy: 0.8696 - 14s/epoch - 9ms/step
+Epoch 15/100
+{"stage": "training", "completed_epochs": 15, "max_epochs": 100, "epoch_seconds": 14.169823217904195, "pid": 2909129, "metrics": {"loss": 0.5077447295188904, "accuracy": 0.8161172270774841, "val_loss": 0.3016051650047302, "val_accuracy": 0.8783882856369019}}
+1536/1536 - 14s - loss: 0.5077 - accuracy: 0.8161 - val_loss: 0.3016 - val_accuracy: 0.8784 - 14s/epoch - 9ms/step
+Epoch 16/100
+{"stage": "training", "completed_epochs": 16, "max_epochs": 100, "epoch_seconds": 14.12786894920282, "pid": 2909129, "metrics": {"loss": 0.4931640326976776, "accuracy": 0.8193731904029846, "val_loss": 0.3118838667869568, "val_accuracy": 0.867399275302887}}
+1536/1536 - 14s - loss: 0.4932 - accuracy: 0.8194 - val_loss: 0.3119 - val_accuracy: 0.8674 - 14s/epoch - 9ms/step
+Epoch 17/100
+{"stage": "training", "completed_epochs": 17, "max_epochs": 100, "epoch_seconds": 14.224014634033665, "pid": 2909129, "metrics": {"loss": 0.48762115836143494, "accuracy": 0.8193731904029846, "val_loss": 0.2832818925380707, "val_accuracy": 0.8886446952819824}}
+1536/1536 - 14s - loss: 0.4876 - accuracy: 0.8194 - val_loss: 0.2833 - val_accuracy: 0.8886 - 14s/epoch - 9ms/step
+Epoch 18/100
+{"stage": "training", "completed_epochs": 18, "max_epochs": 100, "epoch_seconds": 13.956000603036955, "pid": 2909129, "metrics": {"loss": 0.47492745518684387, "accuracy": 0.8207570314407349, "val_loss": 0.30768904089927673, "val_accuracy": 0.8754578828811646}}
+1536/1536 - 14s - loss: 0.4749 - accuracy: 0.8208 - val_loss: 0.3077 - val_accuracy: 0.8755 - 14s/epoch - 9ms/step
+Epoch 19/100
+{"stage": "training", "completed_epochs": 19, "max_epochs": 100, "epoch_seconds": 14.055253250990063, "pid": 2909129, "metrics": {"loss": 0.47778084874153137, "accuracy": 0.8277574181556702, "val_loss": 0.30030393600463867, "val_accuracy": 0.8893772959709167}}
+1536/1536 - 14s - loss: 0.4778 - accuracy: 0.8278 - val_loss: 0.3003 - val_accuracy: 0.8894 - 14s/epoch - 9ms/step
+Epoch 20/100
+{"stage": "training", "completed_epochs": 20, "max_epochs": 100, "epoch_seconds": 13.964196578832343, "pid": 2909129, "metrics": {"loss": 0.4624427556991577, "accuracy": 0.8301180005073547, "val_loss": 0.31384921073913574, "val_accuracy": 0.8666666746139526}}
+1536/1536 - 14s - loss: 0.4624 - accuracy: 0.8301 - val_loss: 0.3138 - val_accuracy: 0.8667 - 14s/epoch - 9ms/step
+Epoch 21/100
+{"stage": "training", "completed_epochs": 21, "max_epochs": 100, "epoch_seconds": 14.055091026006266, "pid": 2909129, "metrics": {"loss": 0.453530877828598, "accuracy": 0.8326414227485657, "val_loss": 0.2605936527252197, "val_accuracy": 0.9084249138832092}}
+1536/1536 - 14s - loss: 0.4535 - accuracy: 0.8326 - val_loss: 0.2606 - val_accuracy: 0.9084 - 14s/epoch - 9ms/step
+Epoch 22/100
+{"stage": "training", "completed_epochs": 22, "max_epochs": 100, "epoch_seconds": 14.024415459949523, "pid": 2909129, "metrics": {"loss": 0.4560776650905609, "accuracy": 0.8351648449897766, "val_loss": 0.3357839584350586, "val_accuracy": 0.858608067035675}}
+1536/1536 - 14s - loss: 0.4561 - accuracy: 0.8352 - val_loss: 0.3358 - val_accuracy: 0.8586 - 14s/epoch - 9ms/step
+Epoch 23/100
+{"stage": "training", "completed_epochs": 23, "max_epochs": 100, "epoch_seconds": 14.055552531033754, "pid": 2909129, "metrics": {"loss": 0.46294689178466797, "accuracy": 0.8314204216003418, "val_loss": 0.2874441146850586, "val_accuracy": 0.8864468932151794}}
+1536/1536 - 14s - loss: 0.4629 - accuracy: 0.8314 - val_loss: 0.2874 - val_accuracy: 0.8864 - 14s/epoch - 9ms/step
+Epoch 24/100
+{"stage": "training", "completed_epochs": 24, "max_epochs": 100, "epoch_seconds": 14.01675524096936, "pid": 2909129, "metrics": {"loss": 0.44236141443252563, "accuracy": 0.8361416459083557, "val_loss": 0.2765273451805115, "val_accuracy": 0.9142857193946838}}
+1536/1536 - 14s - loss: 0.4424 - accuracy: 0.8361 - val_loss: 0.2765 - val_accuracy: 0.9143 - 14s/epoch - 9ms/step
+Epoch 25/100
+{"stage": "training", "completed_epochs": 25, "max_epochs": 100, "epoch_seconds": 13.917530389968306, "pid": 2909129, "metrics": {"loss": 0.4405425190925598, "accuracy": 0.8379324674606323, "val_loss": 0.2663537859916687, "val_accuracy": 0.8930402994155884}}
+1536/1536 - 14s - loss: 0.4405 - accuracy: 0.8379 - val_loss: 0.2664 - val_accuracy: 0.8930 - 14s/epoch - 9ms/step
+Epoch 26/100
+{"stage": "training", "completed_epochs": 26, "max_epochs": 100, "epoch_seconds": 13.832461473997682, "pid": 2909129, "metrics": {"loss": 0.4317721724510193, "accuracy": 0.8420838713645935, "val_loss": 0.26662322878837585, "val_accuracy": 0.8996337056159973}}
+1536/1536 - 14s - loss: 0.4318 - accuracy: 0.8421 - val_loss: 0.2666 - val_accuracy: 0.8996 - 14s/epoch - 9ms/step
+Epoch 27/100
+{"stage": "training", "completed_epochs": 27, "max_epochs": 100, "epoch_seconds": 13.93845514813438, "pid": 2909129, "metrics": {"loss": 0.42869964241981506, "accuracy": 0.8437118530273438, "val_loss": 0.26145660877227783, "val_accuracy": 0.9098901152610779}}
+1536/1536 - 14s - loss: 0.4287 - accuracy: 0.8437 - val_loss: 0.2615 - val_accuracy: 0.9099 - 14s/epoch - 9ms/step
+Epoch 28/100
+{"stage": "training", "completed_epochs": 28, "max_epochs": 100, "epoch_seconds": 13.9932170889806, "pid": 2909129, "metrics": {"loss": 0.4364483058452606, "accuracy": 0.8407000303268433, "val_loss": 0.3026028573513031, "val_accuracy": 0.8857142925262451}}
+1536/1536 - 14s - loss: 0.4364 - accuracy: 0.8407 - val_loss: 0.3026 - val_accuracy: 0.8857 - 14s/epoch - 9ms/step
+Epoch 29/100
+{"stage": "training", "completed_epochs": 29, "max_epochs": 100, "epoch_seconds": 13.896876737941056, "pid": 2909129, "metrics": {"loss": 0.4256065785884857, "accuracy": 0.8458282351493835, "val_loss": 0.24766917526721954, "val_accuracy": 0.9113553166389465}}
+1536/1536 - 14s - loss: 0.4256 - accuracy: 0.8458 - val_loss: 0.2477 - val_accuracy: 0.9114 - 14s/epoch - 9ms/step
+Epoch 30/100
+{"stage": "training", "completed_epochs": 30, "max_epochs": 100, "epoch_seconds": 13.988729113014415, "pid": 2909129, "metrics": {"loss": 0.4139232039451599, "accuracy": 0.8470492362976074, "val_loss": 0.23980864882469177, "val_accuracy": 0.9223443269729614}}
+1536/1536 - 14s - loss: 0.4139 - accuracy: 0.8470 - val_loss: 0.2398 - val_accuracy: 0.9223 - 14s/epoch - 9ms/step
+Epoch 31/100
+{"stage": "training", "completed_epochs": 31, "max_epochs": 100, "epoch_seconds": 13.977381828939542, "pid": 2909129, "metrics": {"loss": 0.40879392623901367, "accuracy": 0.8499796390533447, "val_loss": 0.24726560711860657, "val_accuracy": 0.9186813235282898}}
+1536/1536 - 14s - loss: 0.4088 - accuracy: 0.8500 - val_loss: 0.2473 - val_accuracy: 0.9187 - 14s/epoch - 9ms/step
+Epoch 32/100
+{"stage": "training", "completed_epochs": 32, "max_epochs": 100, "epoch_seconds": 14.026194765930995, "pid": 2909129, "metrics": {"loss": 0.4137686491012573, "accuracy": 0.8542938828468323, "val_loss": 0.26556676626205444, "val_accuracy": 0.9106227159500122}}
+1536/1536 - 14s - loss: 0.4138 - accuracy: 0.8543 - val_loss: 0.2656 - val_accuracy: 0.9106 - 14s/epoch - 9ms/step
+Epoch 33/100
+{"stage": "training", "completed_epochs": 33, "max_epochs": 100, "epoch_seconds": 13.90409609512426, "pid": 2909129, "metrics": {"loss": 0.39855411648750305, "accuracy": 0.8559218645095825, "val_loss": 0.24346861243247986, "val_accuracy": 0.8996337056159973}}
+1536/1536 - 14s - loss: 0.3986 - accuracy: 0.8559 - val_loss: 0.2435 - val_accuracy: 0.8996 - 14s/epoch - 9ms/step
+Epoch 34/100
+{"stage": "training", "completed_epochs": 34, "max_epochs": 100, "epoch_seconds": 13.944117188919336, "pid": 2909129, "metrics": {"loss": 0.4072887599468231, "accuracy": 0.8525844812393188, "val_loss": 0.2407846301794052, "val_accuracy": 0.9172161221504211}}
+1536/1536 - 14s - loss: 0.4073 - accuracy: 0.8526 - val_loss: 0.2408 - val_accuracy: 0.9172 - 14s/epoch - 9ms/step
+Epoch 35/100
+{"stage": "training", "completed_epochs": 35, "max_epochs": 100, "epoch_seconds": 14.187900272896513, "pid": 2909129, "metrics": {"loss": 0.40231889486312866, "accuracy": 0.8523402810096741, "val_loss": 0.24859222769737244, "val_accuracy": 0.9076923131942749}}
+1536/1536 - 14s - loss: 0.4023 - accuracy: 0.8523 - val_loss: 0.2486 - val_accuracy: 0.9077 - 14s/epoch - 9ms/step
+Epoch 36/100
+{"stage": "training", "completed_epochs": 36, "max_epochs": 100, "epoch_seconds": 14.048169079935178, "pid": 2909129, "metrics": {"loss": 0.39974597096443176, "accuracy": 0.8592592477798462, "val_loss": 0.2525642514228821, "val_accuracy": 0.9120879173278809}}
+1536/1536 - 14s - loss: 0.3997 - accuracy: 0.8593 - val_loss: 0.2526 - val_accuracy: 0.9121 - 14s/epoch - 9ms/step
+Epoch 37/100
+{"stage": "training", "completed_epochs": 37, "max_epochs": 100, "epoch_seconds": 14.13232842599973, "pid": 2909129, "metrics": {"loss": 0.3800443708896637, "accuracy": 0.8621082901954651, "val_loss": 0.24473345279693604, "val_accuracy": 0.9003663063049316}}
+1536/1536 - 14s - loss: 0.3800 - accuracy: 0.8621 - val_loss: 0.2447 - val_accuracy: 0.9004 - 14s/epoch - 9ms/step
+Epoch 38/100
+{"stage": "training", "completed_epochs": 38, "max_epochs": 100, "epoch_seconds": 14.22959782811813, "pid": 2909129, "metrics": {"loss": 0.40317121148109436, "accuracy": 0.8502238392829895, "val_loss": 0.25369545817375183, "val_accuracy": 0.9091575145721436}}
+1536/1536 - 14s - loss: 0.4032 - accuracy: 0.8502 - val_loss: 0.2537 - val_accuracy: 0.9092 - 14s/epoch - 9ms/step
+Epoch 39/100
+{"stage": "training", "completed_epochs": 39, "max_epochs": 100, "epoch_seconds": 14.130611445056275, "pid": 2909129, "metrics": {"loss": 0.3876023590564728, "accuracy": 0.8614570498466492, "val_loss": 0.23360830545425415, "val_accuracy": 0.9128205180168152}}
+1536/1536 - 14s - loss: 0.3876 - accuracy: 0.8615 - val_loss: 0.2336 - val_accuracy: 0.9128 - 14s/epoch - 9ms/step
+Epoch 40/100
+{"stage": "training", "completed_epochs": 40, "max_epochs": 100, "epoch_seconds": 13.926419430179521, "pid": 2909129, "metrics": {"loss": 0.38373279571533203, "accuracy": 0.8603174686431885, "val_loss": 0.22581568360328674, "val_accuracy": 0.9223443269729614}}
+1536/1536 - 14s - loss: 0.3837 - accuracy: 0.8603 - val_loss: 0.2258 - val_accuracy: 0.9223 - 14s/epoch - 9ms/step
+Epoch 41/100
+{"stage": "training", "completed_epochs": 41, "max_epochs": 100, "epoch_seconds": 14.010101574007422, "pid": 2909129, "metrics": {"loss": 0.36627259850502014, "accuracy": 0.867073655128479, "val_loss": 0.23410280048847198, "val_accuracy": 0.9106227159500122}}
+1536/1536 - 14s - loss: 0.3663 - accuracy: 0.8671 - val_loss: 0.2341 - val_accuracy: 0.9106 - 14s/epoch - 9ms/step
+Epoch 42/100
+{"stage": "training", "completed_epochs": 42, "max_epochs": 100, "epoch_seconds": 13.850278105121106, "pid": 2909129, "metrics": {"loss": 0.3668108284473419, "accuracy": 0.8667480945587158, "val_loss": 0.2381228655576706, "val_accuracy": 0.9120879173278809}}
+1536/1536 - 14s - loss: 0.3668 - accuracy: 0.8667 - val_loss: 0.2381 - val_accuracy: 0.9121 - 14s/epoch - 9ms/step
+Epoch 43/100
+{"stage": "training", "completed_epochs": 43, "max_epochs": 100, "epoch_seconds": 13.87255816301331, "pid": 2909129, "metrics": {"loss": 0.3654134273529053, "accuracy": 0.866503894329071, "val_loss": 0.21654783189296722, "val_accuracy": 0.9135531187057495}}
+1536/1536 - 14s - loss: 0.3654 - accuracy: 0.8665 - val_loss: 0.2165 - val_accuracy: 0.9136 - 14s/epoch - 9ms/step
+Epoch 44/100
+{"stage": "training", "completed_epochs": 44, "max_epochs": 100, "epoch_seconds": 14.024867721134797, "pid": 2909129, "metrics": {"loss": 0.3747554421424866, "accuracy": 0.8660968542098999, "val_loss": 0.21303561329841614, "val_accuracy": 0.9289377331733704}}
+1536/1536 - 14s - loss: 0.3748 - accuracy: 0.8661 - val_loss: 0.2130 - val_accuracy: 0.9289 - 14s/epoch - 9ms/step
+Epoch 45/100
+{"stage": "training", "completed_epochs": 45, "max_epochs": 100, "epoch_seconds": 13.965479482896626, "pid": 2909129, "metrics": {"loss": 0.37562811374664307, "accuracy": 0.8641432523727417, "val_loss": 0.22683484852313995, "val_accuracy": 0.9216117262840271}}
+1536/1536 - 14s - loss: 0.3756 - accuracy: 0.8641 - val_loss: 0.2268 - val_accuracy: 0.9216 - 14s/epoch - 9ms/step
+Epoch 46/100
+{"stage": "training", "completed_epochs": 46, "max_epochs": 100, "epoch_seconds": 14.004322892986238, "pid": 2909129, "metrics": {"loss": 0.3461648225784302, "accuracy": 0.8734228610992432, "val_loss": 0.23010121285915375, "val_accuracy": 0.9157509207725525}}
+1536/1536 - 14s - loss: 0.3462 - accuracy: 0.8734 - val_loss: 0.2301 - val_accuracy: 0.9158 - 14s/epoch - 9ms/step
+Epoch 47/100
+{"stage": "training", "completed_epochs": 47, "max_epochs": 100, "epoch_seconds": 13.92836662195623, "pid": 2909129, "metrics": {"loss": 0.3658992052078247, "accuracy": 0.8662596940994263, "val_loss": 0.21144212782382965, "val_accuracy": 0.9340659379959106}}
+1536/1536 - 14s - loss: 0.3659 - accuracy: 0.8663 - val_loss: 0.2114 - val_accuracy: 0.9341 - 14s/epoch - 9ms/step
+Epoch 48/100
+{"stage": "training", "completed_epochs": 48, "max_epochs": 100, "epoch_seconds": 13.950748119968921, "pid": 2909129, "metrics": {"loss": 0.35671478509902954, "accuracy": 0.8722832798957825, "val_loss": 0.22481434047222137, "val_accuracy": 0.9062271118164062}}
+1536/1536 - 14s - loss: 0.3567 - accuracy: 0.8723 - val_loss: 0.2248 - val_accuracy: 0.9062 - 14s/epoch - 9ms/step
+Epoch 49/100
+{"stage": "training", "completed_epochs": 49, "max_epochs": 100, "epoch_seconds": 13.982315067201853, "pid": 2909129, "metrics": {"loss": 0.3537132441997528, "accuracy": 0.8716320991516113, "val_loss": 0.20042216777801514, "val_accuracy": 0.9340659379959106}}
+1536/1536 - 14s - loss: 0.3537 - accuracy: 0.8716 - val_loss: 0.2004 - val_accuracy: 0.9341 - 14s/epoch - 9ms/step
+Epoch 50/100
+{"stage": "training", "completed_epochs": 50, "max_epochs": 100, "epoch_seconds": 13.875443528173491, "pid": 2909129, "metrics": {"loss": 0.3519359529018402, "accuracy": 0.870573878288269, "val_loss": 0.19843323528766632, "val_accuracy": 0.9289377331733704}}
+1536/1536 - 14s - loss: 0.3519 - accuracy: 0.8706 - val_loss: 0.1984 - val_accuracy: 0.9289 - 14s/epoch - 9ms/step
+Epoch 51/100
+{"stage": "training", "completed_epochs": 51, "max_epochs": 100, "epoch_seconds": 13.874785924097523, "pid": 2909129, "metrics": {"loss": 0.3438379168510437, "accuracy": 0.8765161037445068, "val_loss": 0.2026827037334442, "val_accuracy": 0.930402934551239}}
+1536/1536 - 14s - loss: 0.3438 - accuracy: 0.8765 - val_loss: 0.2027 - val_accuracy: 0.9304 - 14s/epoch - 9ms/step
+Epoch 52/100
+{"stage": "training", "completed_epochs": 52, "max_epochs": 100, "epoch_seconds": 13.978060213150457, "pid": 2909129, "metrics": {"loss": 0.34119391441345215, "accuracy": 0.8750509023666382, "val_loss": 0.2067725509405136, "val_accuracy": 0.9260073304176331}}
+1536/1536 - 14s - loss: 0.3412 - accuracy: 0.8751 - val_loss: 0.2068 - val_accuracy: 0.9260 - 14s/epoch - 9ms/step
+Epoch 53/100
+{"stage": "training", "completed_epochs": 53, "max_epochs": 100, "epoch_seconds": 14.026686005992815, "pid": 2909129, "metrics": {"loss": 0.36488938331604004, "accuracy": 0.8681318759918213, "val_loss": 0.18885698914527893, "val_accuracy": 0.9406593441963196}}
+1536/1536 - 14s - loss: 0.3649 - accuracy: 0.8681 - val_loss: 0.1889 - val_accuracy: 0.9407 - 14s/epoch - 9ms/step
+Epoch 54/100
+{"stage": "training", "completed_epochs": 54, "max_epochs": 100, "epoch_seconds": 13.994162881048396, "pid": 2909129, "metrics": {"loss": 0.35003867745399475, "accuracy": 0.8726902604103088, "val_loss": 0.2397196739912033, "val_accuracy": 0.9047619104385376}}
+1536/1536 - 14s - loss: 0.3500 - accuracy: 0.8727 - val_loss: 0.2397 - val_accuracy: 0.9048 - 14s/epoch - 9ms/step
+Epoch 55/100
+{"stage": "training", "completed_epochs": 55, "max_epochs": 100, "epoch_seconds": 13.936866251053289, "pid": 2909129, "metrics": {"loss": 0.33908456563949585, "accuracy": 0.8765161037445068, "val_loss": 0.2037167251110077, "val_accuracy": 0.9391941428184509}}
+1536/1536 - 14s - loss: 0.3391 - accuracy: 0.8765 - val_loss: 0.2037 - val_accuracy: 0.9392 - 14s/epoch - 9ms/step
+Epoch 56/100
+{"stage": "training", "completed_epochs": 56, "max_epochs": 100, "epoch_seconds": 13.99927721102722, "pid": 2909129, "metrics": {"loss": 0.33617132902145386, "accuracy": 0.8785510659217834, "val_loss": 0.21253375709056854, "val_accuracy": 0.9179487228393555}}
+1536/1536 - 14s - loss: 0.3362 - accuracy: 0.8786 - val_loss: 0.2125 - val_accuracy: 0.9179 - 14s/epoch - 9ms/step
+Epoch 57/100
+{"stage": "training", "completed_epochs": 57, "max_epochs": 100, "epoch_seconds": 14.175542543875054, "pid": 2909129, "metrics": {"loss": 0.33109912276268005, "accuracy": 0.87684166431427, "val_loss": 0.20139160752296448, "val_accuracy": 0.9260073304176331}}
+1536/1536 - 14s - loss: 0.3311 - accuracy: 0.8768 - val_loss: 0.2014 - val_accuracy: 0.9260 - 14s/epoch - 9ms/step
+Epoch 58/100
+{"stage": "training", "completed_epochs": 58, "max_epochs": 100, "epoch_seconds": 14.17964241700247, "pid": 2909129, "metrics": {"loss": 0.325369268655777, "accuracy": 0.880667507648468, "val_loss": 0.19635635614395142, "val_accuracy": 0.9333333373069763}}
+1536/1536 - 14s - loss: 0.3254 - accuracy: 0.8807 - val_loss: 0.1964 - val_accuracy: 0.9333 - 14s/epoch - 9ms/step
+Epoch 59/100
+{"stage": "training", "completed_epochs": 59, "max_epochs": 100, "epoch_seconds": 14.117973739048466, "pid": 2909129, "metrics": {"loss": 0.32163184881210327, "accuracy": 0.8838421106338501, "val_loss": 0.20882277190685272, "val_accuracy": 0.9238095283508301}}
+1536/1536 - 14s - loss: 0.3216 - accuracy: 0.8838 - val_loss: 0.2088 - val_accuracy: 0.9238 - 14s/epoch - 9ms/step
+Epoch 60/100
+{"stage": "training", "completed_epochs": 60, "max_epochs": 100, "epoch_seconds": 14.140389274107292, "pid": 2909129, "metrics": {"loss": 0.3256540596485138, "accuracy": 0.8826211094856262, "val_loss": 0.18405045568943024, "val_accuracy": 0.934798538684845}}
+1536/1536 - 14s - loss: 0.3257 - accuracy: 0.8826 - val_loss: 0.1841 - val_accuracy: 0.9348 - 14s/epoch - 9ms/step
+Epoch 61/100
+{"stage": "training", "completed_epochs": 61, "max_epochs": 100, "epoch_seconds": 13.848278612829745, "pid": 2909129, "metrics": {"loss": 0.3306278884410858, "accuracy": 0.8786324858665466, "val_loss": 0.20905953645706177, "val_accuracy": 0.9201465249061584}}
+1536/1536 - 14s - loss: 0.3306 - accuracy: 0.8786 - val_loss: 0.2091 - val_accuracy: 0.9201 - 14s/epoch - 9ms/step
+Epoch 62/100
+{"stage": "training", "completed_epochs": 62, "max_epochs": 100, "epoch_seconds": 13.953817792003974, "pid": 2909129, "metrics": {"loss": 0.3237236738204956, "accuracy": 0.8823769092559814, "val_loss": 0.1994187831878662, "val_accuracy": 0.9340659379959106}}
+1536/1536 - 14s - loss: 0.3237 - accuracy: 0.8824 - val_loss: 0.1994 - val_accuracy: 0.9341 - 14s/epoch - 9ms/step
+Epoch 63/100
+{"stage": "training", "completed_epochs": 63, "max_epochs": 100, "epoch_seconds": 13.739522153045982, "pid": 2909129, "metrics": {"loss": 0.330152302980423, "accuracy": 0.8799349069595337, "val_loss": 0.20328226685523987, "val_accuracy": 0.9267399311065674}}
+1536/1536 - 14s - loss: 0.3302 - accuracy: 0.8799 - val_loss: 0.2033 - val_accuracy: 0.9267 - 14s/epoch - 9ms/step
+Epoch 64/100
+{"stage": "training", "completed_epochs": 64, "max_epochs": 100, "epoch_seconds": 13.954391840146855, "pid": 2909129, "metrics": {"loss": 0.33018210530281067, "accuracy": 0.8800162672996521, "val_loss": 0.19143623113632202, "val_accuracy": 0.9435897469520569}}
+1536/1536 - 14s - loss: 0.3302 - accuracy: 0.8800 - val_loss: 0.1914 - val_accuracy: 0.9436 - 14s/epoch - 9ms/step
+Epoch 65/100
+{"stage": "training", "completed_epochs": 65, "max_epochs": 100, "epoch_seconds": 13.960435541113839, "pid": 2909129, "metrics": {"loss": 0.3122090697288513, "accuracy": 0.8862841129302979, "val_loss": 0.18435102701187134, "val_accuracy": 0.9311355352401733}}
+1536/1536 - 14s - loss: 0.3122 - accuracy: 0.8863 - val_loss: 0.1844 - val_accuracy: 0.9311 - 14s/epoch - 9ms/step
+Epoch 66/100
+{"stage": "training", "completed_epochs": 66, "max_epochs": 100, "epoch_seconds": 13.79398145712912, "pid": 2909129, "metrics": {"loss": 0.3141343891620636, "accuracy": 0.8858770728111267, "val_loss": 0.21677932143211365, "val_accuracy": 0.9113553166389465}}
+1536/1536 - 14s - loss: 0.3141 - accuracy: 0.8859 - val_loss: 0.2168 - val_accuracy: 0.9114 - 14s/epoch - 9ms/step
+Epoch 67/100
+{"stage": "training", "completed_epochs": 67, "max_epochs": 100, "epoch_seconds": 13.819714788114652, "pid": 2909129, "metrics": {"loss": 0.3152226209640503, "accuracy": 0.8845747113227844, "val_loss": 0.1755395382642746, "val_accuracy": 0.9391941428184509}}
+1536/1536 - 14s - loss: 0.3152 - accuracy: 0.8846 - val_loss: 0.1755 - val_accuracy: 0.9392 - 14s/epoch - 9ms/step
+Epoch 68/100
+{"stage": "training", "completed_epochs": 68, "max_epochs": 100, "epoch_seconds": 13.86129322880879, "pid": 2909129, "metrics": {"loss": 0.31272760033607483, "accuracy": 0.8871794939041138, "val_loss": 0.18921147286891937, "val_accuracy": 0.9384615421295166}}
+1536/1536 - 14s - loss: 0.3127 - accuracy: 0.8872 - val_loss: 0.1892 - val_accuracy: 0.9385 - 14s/epoch - 9ms/step
+Epoch 69/100
+{"stage": "training", "completed_epochs": 69, "max_epochs": 100, "epoch_seconds": 14.058076760033146, "pid": 2909129, "metrics": {"loss": 0.3109610378742218, "accuracy": 0.8875864744186401, "val_loss": 0.19622574746608734, "val_accuracy": 0.930402934551239}}
+1536/1536 - 14s - loss: 0.3110 - accuracy: 0.8876 - val_loss: 0.1962 - val_accuracy: 0.9304 - 14s/epoch - 9ms/step
+Epoch 70/100
+{"stage": "training", "completed_epochs": 70, "max_epochs": 100, "epoch_seconds": 13.950131436111405, "pid": 2909129, "metrics": {"loss": 0.3183511793613434, "accuracy": 0.8829466700553894, "val_loss": 0.18064185976982117, "val_accuracy": 0.934798538684845}}
+1536/1536 - 14s - loss: 0.3184 - accuracy: 0.8829 - val_loss: 0.1806 - val_accuracy: 0.9348 - 14s/epoch - 9ms/step
+Epoch 71/100
+{"stage": "training", "completed_epochs": 71, "max_epochs": 100, "epoch_seconds": 13.893183517968282, "pid": 2909129, "metrics": {"loss": 0.312628835439682, "accuracy": 0.8914123177528381, "val_loss": 0.19192129373550415, "val_accuracy": 0.9260073304176331}}
+1536/1536 - 14s - loss: 0.3126 - accuracy: 0.8914 - val_loss: 0.1919 - val_accuracy: 0.9260 - 14s/epoch - 9ms/step
+Epoch 72/100
+{"stage": "training", "completed_epochs": 72, "max_epochs": 100, "epoch_seconds": 13.950131692923605, "pid": 2909129, "metrics": {"loss": 0.3122420310974121, "accuracy": 0.8897029161453247, "val_loss": 0.21079765260219574, "val_accuracy": 0.9142857193946838}}
+1536/1536 - 14s - loss: 0.3122 - accuracy: 0.8897 - val_loss: 0.2108 - val_accuracy: 0.9143 - 14s/epoch - 9ms/step
+Epoch 73/100
+{"stage": "training", "completed_epochs": 73, "max_epochs": 100, "epoch_seconds": 14.057385729858652, "pid": 2909129, "metrics": {"loss": 0.2920861840248108, "accuracy": 0.8930402994155884, "val_loss": 0.20222018659114838, "val_accuracy": 0.9274725317955017}}
+1536/1536 - 14s - loss: 0.2921 - accuracy: 0.8930 - val_loss: 0.2022 - val_accuracy: 0.9275 - 14s/epoch - 9ms/step
+Epoch 74/100
+{"stage": "training", "completed_epochs": 74, "max_epochs": 100, "epoch_seconds": 14.003977035172284, "pid": 2909129, "metrics": {"loss": 0.2986529767513275, "accuracy": 0.8949124813079834, "val_loss": 0.17721766233444214, "val_accuracy": 0.9355311393737793}}
+1536/1536 - 14s - loss: 0.2987 - accuracy: 0.8949 - val_loss: 0.1772 - val_accuracy: 0.9355 - 14s/epoch - 9ms/step
+Epoch 75/100
+{"stage": "training", "completed_epochs": 75, "max_epochs": 100, "epoch_seconds": 13.86123567307368, "pid": 2909129, "metrics": {"loss": 0.29610514640808105, "accuracy": 0.8898656964302063, "val_loss": 0.1752210110425949, "val_accuracy": 0.9377289414405823}}
+1536/1536 - 14s - loss: 0.2961 - accuracy: 0.8899 - val_loss: 0.1752 - val_accuracy: 0.9377 - 14s/epoch - 9ms/step
+Epoch 76/100
+{"stage": "training", "completed_epochs": 76, "max_epochs": 100, "epoch_seconds": 14.006940546212718, "pid": 2909129, "metrics": {"loss": 0.309734046459198, "accuracy": 0.8855515122413635, "val_loss": 0.19576700031757355, "val_accuracy": 0.9267399311065674}}
+1536/1536 - 14s - loss: 0.3097 - accuracy: 0.8856 - val_loss: 0.1958 - val_accuracy: 0.9267 - 14s/epoch - 9ms/step
+Epoch 77/100
+{"stage": "training", "completed_epochs": 77, "max_epochs": 100, "epoch_seconds": 14.167463710065931, "pid": 2909129, "metrics": {"loss": 0.3001484274864197, "accuracy": 0.890435516834259, "val_loss": 0.18662330508232117, "val_accuracy": 0.9252747297286987}}
+1536/1536 - 14s - loss: 0.3001 - accuracy: 0.8904 - val_loss: 0.1866 - val_accuracy: 0.9253 - 14s/epoch - 9ms/step
+Epoch 78/100
+{"stage": "training", "completed_epochs": 78, "max_epochs": 100, "epoch_seconds": 14.128658780129626, "pid": 2909129, "metrics": {"loss": 0.2927705943584442, "accuracy": 0.8910866975784302, "val_loss": 0.18727368116378784, "val_accuracy": 0.9318681359291077}}
+1536/1536 - 14s - loss: 0.2928 - accuracy: 0.8911 - val_loss: 0.1873 - val_accuracy: 0.9319 - 14s/epoch - 9ms/step
+Epoch 79/100
+{"stage": "training", "completed_epochs": 79, "max_epochs": 100, "epoch_seconds": 14.112625344889238, "pid": 2909129, "metrics": {"loss": 0.3010365962982178, "accuracy": 0.8912494778633118, "val_loss": 0.20774038136005402, "val_accuracy": 0.9252747297286987}}
+1536/1536 - 14s - loss: 0.3010 - accuracy: 0.8912 - val_loss: 0.2077 - val_accuracy: 0.9253 - 14s/epoch - 9ms/step
+Epoch 80/100
+{"stage": "training", "completed_epochs": 80, "max_epochs": 100, "epoch_seconds": 14.132967232959345, "pid": 2909129, "metrics": {"loss": 0.2973872423171997, "accuracy": 0.8914936780929565, "val_loss": 0.16472060978412628, "val_accuracy": 0.9479853510856628}}
+1536/1536 - 14s - loss: 0.2974 - accuracy: 0.8915 - val_loss: 0.1647 - val_accuracy: 0.9480 - 14s/epoch - 9ms/step
+Epoch 81/100
+{"stage": "training", "completed_epochs": 81, "max_epochs": 100, "epoch_seconds": 13.982333036139607, "pid": 2909129, "metrics": {"loss": 0.3058977425098419, "accuracy": 0.8900284767150879, "val_loss": 0.17308972775936127, "val_accuracy": 0.9428571462631226}}
+1536/1536 - 14s - loss: 0.3059 - accuracy: 0.8900 - val_loss: 0.1731 - val_accuracy: 0.9429 - 14s/epoch - 9ms/step
+Epoch 82/100
+{"stage": "training", "completed_epochs": 82, "max_epochs": 100, "epoch_seconds": 13.853817581897601, "pid": 2909129, "metrics": {"loss": 0.29246944189071655, "accuracy": 0.8930402994155884, "val_loss": 0.1952512562274933, "val_accuracy": 0.930402934551239}}
+1536/1536 - 14s - loss: 0.2925 - accuracy: 0.8930 - val_loss: 0.1953 - val_accuracy: 0.9304 - 14s/epoch - 9ms/step
+Epoch 83/100
+{"stage": "training", "completed_epochs": 83, "max_epochs": 100, "epoch_seconds": 14.00412497902289, "pid": 2909129, "metrics": {"loss": 0.2958836853504181, "accuracy": 0.8927960991859436, "val_loss": 0.1730652153491974, "val_accuracy": 0.936996340751648}}
+1536/1536 - 14s - loss: 0.2959 - accuracy: 0.8928 - val_loss: 0.1731 - val_accuracy: 0.9370 - 14s/epoch - 9ms/step
+Epoch 84/100
+{"stage": "training", "completed_epochs": 84, "max_epochs": 100, "epoch_seconds": 13.828806350938976, "pid": 2909129, "metrics": {"loss": 0.29396772384643555, "accuracy": 0.8949124813079834, "val_loss": 0.35638970136642456, "val_accuracy": 0.8703296780586243}}
+1536/1536 - 14s - loss: 0.2940 - accuracy: 0.8949 - val_loss: 0.3564 - val_accuracy: 0.8703 - 14s/epoch - 9ms/step
+Epoch 85/100
+{"stage": "training", "completed_epochs": 85, "max_epochs": 100, "epoch_seconds": 13.862670379923657, "pid": 2909129, "metrics": {"loss": 0.2898843586444855, "accuracy": 0.8920634984970093, "val_loss": 0.1804019957780838, "val_accuracy": 0.9362637400627136}}
+1536/1536 - 14s - loss: 0.2899 - accuracy: 0.8921 - val_loss: 0.1804 - val_accuracy: 0.9363 - 14s/epoch - 9ms/step
+Epoch 86/100
+{"stage": "training", "completed_epochs": 86, "max_epochs": 100, "epoch_seconds": 13.801352751906961, "pid": 2909129, "metrics": {"loss": 0.2925640046596527, "accuracy": 0.8919007182121277, "val_loss": 0.16524650156497955, "val_accuracy": 0.9465201497077942}}
+1536/1536 - 14s - loss: 0.2926 - accuracy: 0.8919 - val_loss: 0.1652 - val_accuracy: 0.9465 - 14s/epoch - 9ms/step
+Epoch 87/100
+{"stage": "training", "completed_epochs": 87, "max_epochs": 100, "epoch_seconds": 13.93471856508404, "pid": 2909129, "metrics": {"loss": 0.2865070402622223, "accuracy": 0.8980057239532471, "val_loss": 0.16737672686576843, "val_accuracy": 0.9487179517745972}}
+1536/1536 - 14s - loss: 0.2865 - accuracy: 0.8980 - val_loss: 0.1674 - val_accuracy: 0.9487 - 14s/epoch - 9ms/step
+Epoch 88/100
+{"stage": "training", "completed_epochs": 88, "max_epochs": 100, "epoch_seconds": 14.063324816059321, "pid": 2909129, "metrics": {"loss": 0.2886168956756592, "accuracy": 0.8976801037788391, "val_loss": 0.18098872900009155, "val_accuracy": 0.9413919448852539}}
+1536/1536 - 14s - loss: 0.2886 - accuracy: 0.8977 - val_loss: 0.1810 - val_accuracy: 0.9414 - 14s/epoch - 9ms/step
+Epoch 89/100
+{"stage": "training", "completed_epochs": 89, "max_epochs": 100, "epoch_seconds": 13.990406703902408, "pid": 2909129, "metrics": {"loss": 0.2882581651210785, "accuracy": 0.8988196849822998, "val_loss": 0.1859235316514969, "val_accuracy": 0.9413919448852539}}
+1536/1536 - 14s - loss: 0.2883 - accuracy: 0.8988 - val_loss: 0.1859 - val_accuracy: 0.9414 - 14s/epoch - 9ms/step
+Epoch 90/100
+Restoring model weights from the end of the best epoch: 80.
+{"stage": "training", "completed_epochs": 90, "max_epochs": 100, "epoch_seconds": 13.834901686990634, "pid": 2909129, "metrics": {"loss": 0.288552463054657, "accuracy": 0.8971102833747864, "val_loss": 0.1966651827096939, "val_accuracy": 0.9238095283508301}}
+1536/1536 - 14s - loss: 0.2886 - accuracy: 0.8971 - val_loss: 0.1967 - val_accuracy: 0.9238 - 14s/epoch - 9ms/step
+Epoch 90: early stopping
+{
+  "stage": "completed",
+  "epochs": 90,
+  "seconds": 1264.1815039529465,
+  "evaluation_split": "validation",
+  "validation": {
+    "loss": 0.16472065448760986,
+    "accuracy": 0.9479853510856628
+  },
+  "validation_accuracy_sample_weighted": 0.947985347985348,
+  "validation_macro_f1": 0.9485200865200918,
+  "confusion_matrix": [
+    [
+      202,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      204,
+      0,
+      3,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      252,
+      0,
+      1,
+      1
+    ],
+    [
+      4,
+      3,
+      7,
+      204,
+      5,
+      9
+    ],
+    [
+      0,
+      0,
+      2,
+      7,
+      211,
+      3
+    ],
+    [
+      6,
+      0,
+      1,
+      8,
+      10,
+      221
+    ]
+  ],
+  "classification_report": {
+    "0": {
+      "precision": 0.9528301886792453,
+      "recall": 0.9950738916256158,
+      "f1-score": 0.9734939759036144,
+      "support": 203.0
+    },
+    "1": {
+      "precision": 0.9855072463768116,
+      "recall": 0.9855072463768116,
+      "f1-score": 0.9855072463768116,
+      "support": 207.0
+    },
+    "2": {
+      "precision": 0.9618320610687023,
+      "recall": 0.9921259842519685,
+      "f1-score": 0.9767441860465116,
+      "support": 254.0
+    },
+    "3": {
+      "precision": 0.918918918918919,
+      "recall": 0.8793103448275862,
+      "f1-score": 0.8986784140969163,
+      "support": 232.0
+    },
+    "4": {
+      "precision": 0.9295154185022027,
+      "recall": 0.9461883408071748,
+      "f1-score": 0.9377777777777778,
+      "support": 223.0
+    },
+    "5": {
+      "precision": 0.9404255319148936,
+      "recall": 0.8983739837398373,
+      "f1-score": 0.918918918918919,
+      "support": 246.0
+    },
+    "accuracy": 0.947985347985348,
+    "macro avg": {
+      "precision": 0.948171560910129,
+      "recall": 0.949429965271499,
+      "f1-score": 0.9485200865200918,
+      "support": 1365.0
+    },
+    "weighted avg": {
+      "precision": 0.9476525129520742,
+      "recall": 0.947985347985348,
+      "f1-score": 0.9475342058118907,
+      "support": 1365.0
+    }
+  },
+  "minimum_val_loss_epoch_after_warmup": 80,
+  "early_stopping_best_epoch": 80,
+  "weights_match_early_stopping_best": true,
+  "note": "Original EarlyStopping rules; weights_match_early_stopping_best records whether evaluated weights match its best checkpoint; no test-based model selection"
+}

@@ -1,0 +1,4 @@
+run_id,seed,num_layers,activation,training_data_fraction,full_train_size,epochs_completed,best_epoch,best_val_accuracy,best_val_f1_macro,best_val_loss,test_accuracy,test_f1_macro,test_loss,checkpoint_path
+lnn_seed1_20260729_094245,1,2,relu,1.0,420,20,20,0.8666666666666667,0.8830645161290324,0.3540632771121131,0.8888888888888888,0.8822376753411237,0.29609711501333447,results\runs\regular_3s_variable_noise0p3_final\lnn\lnn_seed1_20260729_094245_best_model.pt
+lnn_seed2_20260729_094427,2,2,relu,1.0,420,20,15,0.8777777777777778,0.7855052992984027,0.2924567335181766,0.8,0.8140652557319225,0.3195646795961592,results\runs\regular_3s_variable_noise0p3_final\lnn\lnn_seed2_20260729_094427_best_model.pt
+lnn_seed3_20260729_094546,3,2,relu,1.0,420,20,19,0.9222222222222223,0.9211364732021212,0.23046561347113714,0.8777777777777778,0.8717589599942541,0.3276033533944024,results\runs\regular_3s_variable_noise0p3_final\lnn\lnn_seed3_20260729_094546_best_model.pt

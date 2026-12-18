@@ -1,0 +1,6 @@
+# Preserve recorded upstream bytes and SHA256 hashes on all platforms.
+third_party/** -text
+
+# Archived research material and upstream code are not project language sources.
+results/dataset_search/** linguist-documentation=true
+third_party/** linguist-vendored=true

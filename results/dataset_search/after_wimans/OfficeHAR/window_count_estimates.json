@@ -1,0 +1,50 @@
+{
+  "original": {
+    "per_class_windows_estimate": {
+      "train": {
+        "drink": 148,
+        "eat": 149,
+        "empty": 148,
+        "sleep": 68,
+        "smoke": 148,
+        "watch": 148,
+        "work": 148
+      },
+      "test": {
+        "drink": 148,
+        "eat": 148,
+        "empty": 148,
+        "sleep": 148,
+        "smoke": 148,
+        "watch": 148,
+        "work": 148
+      }
+    },
+    "balanced_train_estimate": 476,
+    "test_estimate": 1036
+  },
+  "corrected": {
+    "per_class_windows_estimate": {
+      "train": {
+        "drink": 148,
+        "eat": 149,
+        "empty": 148,
+        "sleep": 142,
+        "smoke": 148,
+        "watch": 148,
+        "work": 148
+      },
+      "test": {
+        "drink": 148,
+        "eat": 148,
+        "empty": 148,
+        "sleep": 148,
+        "smoke": 148,
+        "watch": 148,
+        "work": 148
+      }
+    },
+    "balanced_train_estimate": 994,
+    "test_estimate": 1036
+  }
+}

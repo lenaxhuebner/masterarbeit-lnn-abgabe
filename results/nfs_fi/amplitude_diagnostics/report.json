@@ -1,0 +1,153 @@
+{
+  "results": [
+    {
+      "features": "mean",
+      "training": "source_train",
+      "evaluation": "source_val",
+      "train_n": 4710,
+      "eval_n": 543,
+      "accuracy": 0.9558011049723757,
+      "macro_f1": 0.959934162458528
+    },
+    {
+      "features": "mean",
+      "training": "source_train",
+      "evaluation": "target_val",
+      "train_n": 4710,
+      "eval_n": 60,
+      "accuracy": 0.18333333333333332,
+      "macro_f1": 0.13161338661338662
+    },
+    {
+      "features": "mean",
+      "training": "target_train",
+      "evaluation": "target_val",
+      "train_n": 240,
+      "eval_n": 60,
+      "accuracy": 0.9166666666666666,
+      "macro_f1": 0.9150649350649349
+    },
+    {
+      "features": "std",
+      "training": "source_train",
+      "evaluation": "source_val",
+      "train_n": 4710,
+      "eval_n": 543,
+      "accuracy": 0.8729281767955801,
+      "macro_f1": 0.8780895518128471
+    },
+    {
+      "features": "std",
+      "training": "source_train",
+      "evaluation": "target_val",
+      "train_n": 4710,
+      "eval_n": 60,
+      "accuracy": 0.11666666666666667,
+      "macro_f1": 0.05031712473572939
+    },
+    {
+      "features": "std",
+      "training": "target_train",
+      "evaluation": "target_val",
+      "train_n": 240,
+      "eval_n": 60,
+      "accuracy": 0.85,
+      "macro_f1": 0.8457842157842158
+    },
+    {
+      "features": "mean+std",
+      "training": "source_train",
+      "evaluation": "source_val",
+      "train_n": 4710,
+      "eval_n": 543,
+      "accuracy": 0.9539594843462247,
+      "macro_f1": 0.958580972900633
+    },
+    {
+      "features": "mean+std",
+      "training": "source_train",
+      "evaluation": "target_val",
+      "train_n": 4710,
+      "eval_n": 60,
+      "accuracy": 0.05,
+      "macro_f1": 0.02078272604588394
+    },
+    {
+      "features": "mean+std",
+      "training": "target_train",
+      "evaluation": "target_val",
+      "train_n": 240,
+      "eval_n": 60,
+      "accuracy": 0.9166666666666666,
+      "macro_f1": 0.9165501165501165
+    }
+  ],
+  "amplitude_columns": [
+    19,
+    136
+  ],
+  "representation": "Official domain-minmax normalized amplitude of conjugate CSI-stream product,117 subcarriers; not raw single-antenna amplitude",
+  "normalization": "Additional plot scale: pooled source-training packet mean/std only; traces centered per sequence for display",
+  "selected_channels_1based": [
+    104,
+    105,
+    113
+  ],
+  "channel_selection": "Largest source-training standardized temporal variance",
+  "example_selection": "Per class, target-validation sequence near median duration and temporal variance by rank; no test examples",
+  "examples": [
+    {
+      "id": "domain1_row51",
+      "label": 0,
+      "packets": 81
+    },
+    {
+      "id": "domain1_row205",
+      "label": 1,
+      "packets": 45
+    },
+    {
+      "id": "domain1_row263",
+      "label": 2,
+      "packets": 78
+    },
+    {
+      "id": "domain1_row398",
+      "label": 3,
+      "packets": 62
+    },
+    {
+      "id": "domain1_row546",
+      "label": 4,
+      "packets": 61
+    },
+    {
+      "id": "domain1_row644",
+      "label": 5,
+      "packets": 99
+    },
+    {
+      "id": "domain1_row859",
+      "label": 6,
+      "packets": 75
+    },
+    {
+      "id": "domain1_row1072",
+      "label": 7,
+      "packets": 107
+    },
+    {
+      "id": "domain1_row1188",
+      "label": 8,
+      "packets": 98
+    },
+    {
+      "id": "domain1_row1276",
+      "label": 9,
+      "packets": 92
+    }
+  ],
+  "plots": "Class profiles are class medians over validation sequences; no smoothing or interpolation",
+  "probes": "Fixed ExtraTrees128, min_leaf2, sqrt features, balanced weights, seed42, no tuning; only mean/std, no RSSI/phase/time/packet count/order",
+  "limitations": "Exploratory train/validation only, small target validation60, original normalization before split retained. Separability is not proof of cross-person/general HAR recognition."
+}

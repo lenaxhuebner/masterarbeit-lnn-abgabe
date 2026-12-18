@@ -1,0 +1,21 @@
+{
+  "model_name": "lstm",
+  "dataset_path": "data/manifests/ehunam/loso/fold_test_f.csv",
+  "results_dir": "results/ehunam/runs/screen_mlp_hidden32_dropout02_seed1",
+  "training_data_fraction": 1.0,
+  "batch_size": 8,
+  "epochs": 50,
+  "early_stopping_patience": 8,
+  "evaluate_test": false,
+  "seeds": [1],
+  "encoder_name": "mlp",
+  "encoder_num_layers": 2,
+  "encoder_hidden_size": 32,
+  "encoder_output_size": 32,
+  "encoder_dropout": 0.2,
+  "encoder_activation": "relu",
+  "learning_rate": 0.0007,
+  "hidden_size": 39,
+  "num_layers": 2,
+  "activation": "lstm_internal"
+}

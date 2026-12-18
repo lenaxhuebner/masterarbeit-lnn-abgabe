@@ -1,0 +1,140 @@
+{
+  "files": [
+    {
+      "id": 27485900,
+      "name": "wifi_csi_har_dataset.zip",
+      "size": 512739259,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/27485900",
+      "supplied_md5": "711e794baee5a0bdab738cc85dcd2a2f",
+      "computed_md5": "711e794baee5a0bdab738cc85dcd2a2f",
+      "mimetype": "application/zip"
+    }
+  ],
+  "folder_structure": {},
+  "authors": [
+    {
+      "id": 10570823,
+      "full_name": "Andrii Zhuravchak",
+      "first_name": "Andrii",
+      "last_name": "Zhuravchak",
+      "is_active": true,
+      "url_name": "Andrii_Zhuravchak",
+      "orcid_id": ""
+    },
+    {
+      "id": 10570930,
+      "full_name": "Kapshii Oleh",
+      "first_name": "Kapshii",
+      "last_name": "Oleh",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    }
+  ],
+  "custom_fields": [],
+  "figshare_url": "https://figshare.com/articles/dataset/Dataset_for_Human_Activity_Recognition_using_Wi-Fi_Channel_State_Information_CSI_data/14386892",
+  "download_disabled": false,
+  "description": "<div>The dataset is organised as follows:</div><div>- There are 3 folders (room_1/2/3), which indicate data collected from 3 different rooms</div><div>- In each of that rooms there is a different number of folders indicating different data capturing session</div><div>- In each of that folder, there is data.csv files, which stores CSI data for each packet. Also, there are label.csv and label_boxes.csv which contain labels for activities and person bounding box respectively.</div><div><br></div><div><div><div><div><p>Dataset characteristic:</p><p>Activities - walking, sitting, standing, lying, getting up,<br></p><p>getting down, no activity</p><p># of people involved - 1</p><p># of rooms used - 3</p><p>WiFi router - TP-Link TL-WDR4300</p><p>Channel - 60</p><p>Bandwidth - 40MHz</p><p>Frequency - 5 GHz</p><p>Antennas - 2Rx x 2Tx</p><p># of subcarriers - 114</p><p><br></p><p>Check out http://github.com/retsediv/WIFI_CSI_based_HAR in case if you need the source code of data collection process, processing, analysis or model development</p><p><br></p><p><br></p><p>Disclaimer: All data were collected by myself and the only person performing activities was me. My purpose was to make the data easier available to the community for further research in time on COVID-19.</p></div></div></div></div>",
+  "funding": null,
+  "funding_list": [],
+  "version": 1,
+  "status": "public",
+  "size": 512739259,
+  "created_date": "2021-04-09T11:56:17Z",
+  "modified_date": "2021-04-11T07:01:46Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+    "value": 1,
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "tags": [
+    "wifi",
+    "csi",
+    "har",
+    "activities",
+    "ml",
+    "Applied Computer Science",
+    "Artificial Intelligence and Image Processing not elsewhere classified",
+    "Pattern Recognition and Data Mining"
+  ],
+  "keywords": [
+    "wifi",
+    "csi",
+    "har",
+    "activities",
+    "ml",
+    "Applied Computer Science",
+    "Artificial Intelligence and Image Processing not elsewhere classified",
+    "Pattern Recognition and Data Mining"
+  ],
+  "categories": [
+    {
+      "id": 28822,
+      "title": "Applied computing not elsewhere classified",
+      "parent_id": 28801,
+      "path": "/28798/28801/28822",
+      "source_id": "460199",
+      "taxonomy_id": 100
+    },
+    {
+      "id": 28864,
+      "title": "Artificial intelligence not elsewhere classified",
+      "parent_id": 28825,
+      "path": "/28798/28825/28864",
+      "source_id": "460299",
+      "taxonomy_id": 100
+    },
+    {
+      "id": 28891,
+      "title": "Pattern recognition",
+      "parent_id": 28867,
+      "path": "/28798/28867/28891",
+      "source_id": "460308",
+      "taxonomy_id": 100
+    },
+    {
+      "id": 28933,
+      "title": "Data mining and knowledge discovery",
+      "parent_id": 28927,
+      "path": "/28798/28927/28933",
+      "source_id": "460502",
+      "taxonomy_id": 100
+    }
+  ],
+  "references": [],
+  "has_linked_file": false,
+  "citation": "Zhuravchak, Andrii; Oleh, Kapshii (2021). Dataset for Human Activity Recognition using Wi-Fi Channel State Information (CSI) data. figshare. Dataset. https://doi.org/10.6084/m9.figshare.14386892.v1",
+  "related_materials": [],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": "file",
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 14386892,
+  "title": "Dataset for Human Activity Recognition using Wi-Fi Channel State Information (CSI) data",
+  "doi": "10.6084/m9.figshare.14386892.v1",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/14386892",
+  "published_date": "2021-04-09T11:56:17Z",
+  "thumb": "",
+  "defined_type": 3,
+  "defined_type_name": "dataset",
+  "group_id": null,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/14386892",
+  "url_public_api": "https://api.figshare.com/v2/articles/14386892",
+  "url_private_html": "https://figshare.com/account/articles/14386892",
+  "url_public_html": "https://figshare.com/articles/dataset/Dataset_for_Human_Activity_Recognition_using_Wi-Fi_Channel_State_Information_CSI_data/14386892",
+  "timeline": {
+    "posted": "2021-04-09T11:56:17",
+    "firstOnline": "2021-04-09"
+  },
+  "resource_title": null,
+  "resource_doi": null
+}

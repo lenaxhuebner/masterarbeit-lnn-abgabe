@@ -1,0 +1,29 @@
+--- original/main_demo.py
++++ adapted/main_demo.py
+@@ -21,7 +21,7 @@
+ from domain_adaption_tools import ForeverDataIterator
+ 
+ 
+-DEVICE_ID = 1
++DEVICE_ID = 0
+ SEED = 10
+ torch.cuda.set_device(DEVICE_ID)
+ np.random.seed(SEED)
+@@ -31,7 +31,7 @@
+ torch.backends.cudnn.benchmark = False
+ DEVICE = torch.device('cuda')
+ # #####################################################################################################################
+-FILE_PATH = '/Data/lixin/P2C_project/NFS_Fi'         # Data path (folder path): all the data
++FILE_PATH = '/home/lena/Projects/lnn_har/data/raw/nfs_fi/official_processed_demo'         # Data path (folder path): all the data
+ # #####################################################################################################################
+ # #####################################################################################################################
+ # region Running parameters
+@@ -69,7 +69,7 @@
+     Selcted_domain = circular_list(55,total_domain,sel_domain)
+     # Creat save path
+     parent_directory = os.path.abspath(os.path.join(os.getcwd(), ".."))
+-    Save_root_dir = parent_directory + '/Result_demo/demo/'   # Result and model path (folder path)
++    Save_root_dir = '/home/lena/Projects/lnn_har/results/nfs_fi/official_demo/run_seed10/'   # Result and model path (folder path)
+     SAVE_PATH = Save_root_dir + "Result_PTFT" + "_totalD" + str(total_domain) + "_D" + str(sel_domain)
+     Load_PATH = SAVE_PATH
+     if not os.path.exists(SAVE_PATH):

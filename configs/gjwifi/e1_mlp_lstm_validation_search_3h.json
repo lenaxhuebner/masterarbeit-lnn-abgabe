@@ -1,0 +1,27 @@
+{
+  "base_settings": "configs/gjwifi/e1_mlp_lstm_recording_minmax_seed1_settings.json",
+  "source_manifest": "data/manifests/gjwifi/paper_6class/windows_1s_overlap10.csv",
+  "manifest_root": "data/manifests/gjwifi/paper_6class/train_validation_all_subjects/environment_1",
+  "results_root": "results/gjwifi/runs/hyperparameter_search/e1/mlp_lstm_all_subjects_80_20",
+  "screen_split_seed": 42,
+  "confirmation_split_seeds": [43, 44],
+  "top_k": 4,
+  "trials": [
+    {"name": "baseline", "learning_rate": 0.001, "hidden_size": 39, "num_layers": 2, "batch_size": 64, "encoder_dropout": 0.0, "temporal_dropout": 0.0, "weight_decay": 0.00001},
+    {"name": "t01", "learning_rate": 0.0003, "hidden_size": 32, "num_layers": 1, "batch_size": 64, "encoder_dropout": 0.1, "temporal_dropout": 0.0, "weight_decay": 0.00001},
+    {"name": "t02", "learning_rate": 0.0006, "hidden_size": 64, "num_layers": 1, "batch_size": 128, "encoder_dropout": 0.0, "temporal_dropout": 0.0, "weight_decay": 0.0001},
+    {"name": "t03", "learning_rate": 0.001, "hidden_size": 96, "num_layers": 1, "batch_size": 32, "encoder_dropout": 0.2, "temporal_dropout": 0.0, "weight_decay": 0.000001},
+    {"name": "t04", "learning_rate": 0.0015, "hidden_size": 128, "num_layers": 1, "batch_size": 64, "encoder_dropout": 0.1, "temporal_dropout": 0.0, "weight_decay": 0.0},
+    {"name": "t05", "learning_rate": 0.002, "hidden_size": 32, "num_layers": 2, "batch_size": 128, "encoder_dropout": 0.2, "temporal_dropout": 0.1, "weight_decay": 0.00001},
+    {"name": "t06", "learning_rate": 0.0003, "hidden_size": 64, "num_layers": 2, "batch_size": 32, "encoder_dropout": 0.3, "temporal_dropout": 0.2, "weight_decay": 0.0001},
+    {"name": "t07", "learning_rate": 0.0006, "hidden_size": 96, "num_layers": 2, "batch_size": 64, "encoder_dropout": 0.1, "temporal_dropout": 0.3, "weight_decay": 0.001},
+    {"name": "t08", "learning_rate": 0.001, "hidden_size": 128, "num_layers": 2, "batch_size": 128, "encoder_dropout": 0.0, "temporal_dropout": 0.1, "weight_decay": 0.000001},
+    {"name": "t09", "learning_rate": 0.0015, "hidden_size": 32, "num_layers": 1, "batch_size": 32, "encoder_dropout": 0.3, "temporal_dropout": 0.0, "weight_decay": 0.001},
+    {"name": "t10", "learning_rate": 0.002, "hidden_size": 64, "num_layers": 1, "batch_size": 64, "encoder_dropout": 0.2, "temporal_dropout": 0.0, "weight_decay": 0.00001},
+    {"name": "t11", "learning_rate": 0.0003, "hidden_size": 96, "num_layers": 1, "batch_size": 128, "encoder_dropout": 0.1, "temporal_dropout": 0.0, "weight_decay": 0.0},
+    {"name": "t12", "learning_rate": 0.0006, "hidden_size": 128, "num_layers": 1, "batch_size": 32, "encoder_dropout": 0.3, "temporal_dropout": 0.0, "weight_decay": 0.0001},
+    {"name": "t13", "learning_rate": 0.001, "hidden_size": 32, "num_layers": 2, "batch_size": 64, "encoder_dropout": 0.1, "temporal_dropout": 0.2, "weight_decay": 0.000001},
+    {"name": "t14", "learning_rate": 0.0015, "hidden_size": 64, "num_layers": 2, "batch_size": 128, "encoder_dropout": 0.3, "temporal_dropout": 0.3, "weight_decay": 0.0},
+    {"name": "t15", "learning_rate": 0.002, "hidden_size": 96, "num_layers": 2, "batch_size": 32, "encoder_dropout": 0.0, "temporal_dropout": 0.1, "weight_decay": 0.0001}
+  ]
+}

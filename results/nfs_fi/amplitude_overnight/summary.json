@@ -1,0 +1,1218 @@
+{
+  "completed": 45,
+  "planned": 45,
+  "results": [
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 2,
+      "seed": 10,
+      "case": "gru_no_time",
+      "kind": "gru",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_02/seed_10/gru_no_time/results.json",
+      "test_accuracy": 0.8254887762490949,
+      "test_macro_f1": 0.8228431633806128,
+      "test_samples": 1381
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 2,
+      "seed": 10,
+      "case": "cfc_real",
+      "kind": "cfc",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_02/seed_10/cfc_real/results.json",
+      "test_accuracy": 0.8435916002896452,
+      "test_macro_f1": 0.8420585322616656,
+      "test_samples": 1381
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 2,
+      "seed": 10,
+      "case": "cfc_constant",
+      "kind": "cfc",
+      "time_mode": "no_embedding_constant",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_02/seed_10/cfc_constant/results.json",
+      "test_accuracy": 0.8102824040550326,
+      "test_macro_f1": 0.8067432635781937,
+      "test_samples": 1381
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 3,
+      "seed": 10,
+      "case": "gru_no_time",
+      "kind": "gru",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_03/seed_10/gru_no_time/results.json",
+      "test_accuracy": 0.9337298215802888,
+      "test_macro_f1": 0.9368448412860315,
+      "test_samples": 1177
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 3,
+      "seed": 10,
+      "case": "cfc_real",
+      "kind": "cfc",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_03/seed_10/cfc_real/results.json",
+      "test_accuracy": 0.9626168224299065,
+      "test_macro_f1": 0.963303826419834,
+      "test_samples": 1177
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 3,
+      "seed": 10,
+      "case": "cfc_constant",
+      "kind": "cfc",
+      "time_mode": "no_embedding_constant",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_03/seed_10/cfc_constant/results.json",
+      "test_accuracy": 0.9558198810535259,
+      "test_macro_f1": 0.9582743205457117,
+      "test_samples": 1177
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 4,
+      "seed": 10,
+      "case": "gru_no_time",
+      "kind": "gru",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_04/seed_10/gru_no_time/results.json",
+      "test_accuracy": 0.6705202312138728,
+      "test_macro_f1": 0.5727442982344209,
+      "test_samples": 519
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 4,
+      "seed": 10,
+      "case": "cfc_real",
+      "kind": "cfc",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_04/seed_10/cfc_real/results.json",
+      "test_accuracy": 0.7533718689788054,
+      "test_macro_f1": 0.7572792605390585,
+      "test_samples": 519
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 4,
+      "seed": 10,
+      "case": "cfc_constant",
+      "kind": "cfc",
+      "time_mode": "no_embedding_constant",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_04/seed_10/cfc_constant/results.json",
+      "test_accuracy": 0.766859344894027,
+      "test_macro_f1": 0.6733803895577055,
+      "test_samples": 519
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 5,
+      "seed": 10,
+      "case": "gru_no_time",
+      "kind": "gru",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_05/seed_10/gru_no_time/results.json",
+      "test_accuracy": 0.8566176470588235,
+      "test_macro_f1": 0.8554486849330536,
+      "test_samples": 1088
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 5,
+      "seed": 10,
+      "case": "cfc_real",
+      "kind": "cfc",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_05/seed_10/cfc_real/results.json",
+      "test_accuracy": 0.8841911764705882,
+      "test_macro_f1": 0.8826810345650177,
+      "test_samples": 1088
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 5,
+      "seed": 10,
+      "case": "cfc_constant",
+      "kind": "cfc",
+      "time_mode": "no_embedding_constant",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_05/seed_10/cfc_constant/results.json",
+      "test_accuracy": 0.8566176470588235,
+      "test_macro_f1": 0.8595468537013369,
+      "test_samples": 1088
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 2,
+      "seed": 11,
+      "case": "gru_no_time",
+      "kind": "gru",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_02/seed_11/gru_no_time/results.json",
+      "test_accuracy": 0.8377986965966691,
+      "test_macro_f1": 0.8339945978305112,
+      "test_samples": 1381
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 2,
+      "seed": 11,
+      "case": "cfc_real",
+      "kind": "cfc",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_02/seed_11/cfc_real/results.json",
+      "test_accuracy": 0.8725561187545257,
+      "test_macro_f1": 0.8718686060131269,
+      "test_samples": 1381
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 2,
+      "seed": 11,
+      "case": "cfc_constant",
+      "kind": "cfc",
+      "time_mode": "no_embedding_constant",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_02/seed_11/cfc_constant/results.json",
+      "test_accuracy": 0.8790731354091238,
+      "test_macro_f1": 0.8776015847220741,
+      "test_samples": 1381
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 3,
+      "seed": 11,
+      "case": "gru_no_time",
+      "kind": "gru",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_03/seed_11/gru_no_time/results.json",
+      "test_accuracy": 0.9345794392523364,
+      "test_macro_f1": 0.9366983046375191,
+      "test_samples": 1177
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 3,
+      "seed": 11,
+      "case": "cfc_real",
+      "kind": "cfc",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_03/seed_11/cfc_real/results.json",
+      "test_accuracy": 0.9609175870858114,
+      "test_macro_f1": 0.962183689720628,
+      "test_samples": 1177
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 3,
+      "seed": 11,
+      "case": "cfc_constant",
+      "kind": "cfc",
+      "time_mode": "no_embedding_constant",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_03/seed_11/cfc_constant/results.json",
+      "test_accuracy": 0.9566694987255735,
+      "test_macro_f1": 0.9572791446081194,
+      "test_samples": 1177
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 4,
+      "seed": 11,
+      "case": "gru_no_time",
+      "kind": "gru",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_04/seed_11/gru_no_time/results.json",
+      "test_accuracy": 0.6955684007707129,
+      "test_macro_f1": 0.6134776932485612,
+      "test_samples": 519
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 4,
+      "seed": 11,
+      "case": "cfc_real",
+      "kind": "cfc",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_04/seed_11/cfc_real/results.json",
+      "test_accuracy": 0.7687861271676301,
+      "test_macro_f1": 0.6987265917787393,
+      "test_samples": 519
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 4,
+      "seed": 11,
+      "case": "cfc_constant",
+      "kind": "cfc",
+      "time_mode": "no_embedding_constant",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_04/seed_11/cfc_constant/results.json",
+      "test_accuracy": 0.7572254335260116,
+      "test_macro_f1": 0.7198096989577778,
+      "test_samples": 519
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 5,
+      "seed": 11,
+      "case": "gru_no_time",
+      "kind": "gru",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_05/seed_11/gru_no_time/results.json",
+      "test_accuracy": 0.8501838235294118,
+      "test_macro_f1": 0.8477552360172804,
+      "test_samples": 1088
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 5,
+      "seed": 11,
+      "case": "cfc_real",
+      "kind": "cfc",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_05/seed_11/cfc_real/results.json",
+      "test_accuracy": 0.8667279411764706,
+      "test_macro_f1": 0.86465058214802,
+      "test_samples": 1088
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 5,
+      "seed": 11,
+      "case": "cfc_constant",
+      "kind": "cfc",
+      "time_mode": "no_embedding_constant",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_05/seed_11/cfc_constant/results.json",
+      "test_accuracy": 0.8933823529411765,
+      "test_macro_f1": 0.8922184887632166,
+      "test_samples": 1088
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 2,
+      "seed": 12,
+      "case": "gru_no_time",
+      "kind": "gru",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_02/seed_12/gru_no_time/results.json",
+      "test_accuracy": 0.7458363504706734,
+      "test_macro_f1": 0.7386762997391612,
+      "test_samples": 1381
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 2,
+      "seed": 12,
+      "case": "cfc_real",
+      "kind": "cfc",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_02/seed_12/cfc_real/results.json",
+      "test_accuracy": 0.8464880521361332,
+      "test_macro_f1": 0.8401278707414799,
+      "test_samples": 1381
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 2,
+      "seed": 12,
+      "case": "cfc_constant",
+      "kind": "cfc",
+      "time_mode": "no_embedding_constant",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_02/seed_12/cfc_constant/results.json",
+      "test_accuracy": 0.8609703113685735,
+      "test_macro_f1": 0.8540968078824827,
+      "test_samples": 1381
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 3,
+      "seed": 12,
+      "case": "gru_no_time",
+      "kind": "gru",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_03/seed_12/gru_no_time/results.json",
+      "test_accuracy": 0.9303313508920985,
+      "test_macro_f1": 0.9315159584726146,
+      "test_samples": 1177
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 3,
+      "seed": 12,
+      "case": "cfc_real",
+      "kind": "cfc",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_03/seed_12/cfc_real/results.json",
+      "test_accuracy": 0.9303313508920985,
+      "test_macro_f1": 0.9308661217425719,
+      "test_samples": 1177
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 3,
+      "seed": 12,
+      "case": "cfc_constant",
+      "kind": "cfc",
+      "time_mode": "no_embedding_constant",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_03/seed_12/cfc_constant/results.json",
+      "test_accuracy": 0.9507221750212405,
+      "test_macro_f1": 0.9515276231015811,
+      "test_samples": 1177
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 4,
+      "seed": 12,
+      "case": "gru_no_time",
+      "kind": "gru",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_04/seed_12/gru_no_time/results.json",
+      "test_accuracy": 0.7148362235067437,
+      "test_macro_f1": 0.6276999293319958,
+      "test_samples": 519
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 4,
+      "seed": 12,
+      "case": "cfc_real",
+      "kind": "cfc",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_04/seed_12/cfc_real/results.json",
+      "test_accuracy": 0.7726396917148363,
+      "test_macro_f1": 0.690819887468369,
+      "test_samples": 519
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 4,
+      "seed": 12,
+      "case": "cfc_constant",
+      "kind": "cfc",
+      "time_mode": "no_embedding_constant",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_04/seed_12/cfc_constant/results.json",
+      "test_accuracy": 0.7880539499036608,
+      "test_macro_f1": 0.7291485714104782,
+      "test_samples": 519
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 5,
+      "seed": 12,
+      "case": "gru_no_time",
+      "kind": "gru",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_05/seed_12/gru_no_time/results.json",
+      "test_accuracy": 0.8051470588235294,
+      "test_macro_f1": 0.8075528867412542,
+      "test_samples": 1088
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 5,
+      "seed": 12,
+      "case": "cfc_real",
+      "kind": "cfc",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_05/seed_12/cfc_real/results.json",
+      "test_accuracy": 0.8777573529411765,
+      "test_macro_f1": 0.877065292200283,
+      "test_samples": 1088
+    },
+    {
+      "study": "differences",
+      "feature": "amplitude_difference",
+      "target": 5,
+      "seed": 12,
+      "case": "cfc_constant",
+      "kind": "cfc",
+      "time_mode": "no_embedding_constant",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_05/seed_12/cfc_constant/results.json",
+      "test_accuracy": 0.8538602941176471,
+      "test_macro_f1": 0.85408087073617,
+      "test_samples": 1088
+    },
+    {
+      "study": "raw_amplitude_control",
+      "feature": "amplitude",
+      "target": 1,
+      "seed": 10,
+      "case": "gru_no_time",
+      "kind": "gru",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_10/gru_no_time/results.json",
+      "test_accuracy": 0.9309366130558183,
+      "test_macro_f1": 0.9304595897989104,
+      "test_samples": 1057
+    },
+    {
+      "study": "raw_amplitude_control",
+      "feature": "amplitude",
+      "target": 1,
+      "seed": 10,
+      "case": "cfc_real",
+      "kind": "cfc",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_10/cfc_real/results.json",
+      "test_accuracy": 0.9403973509933775,
+      "test_macro_f1": 0.93646568520871,
+      "test_samples": 1057
+    },
+    {
+      "study": "raw_amplitude_control",
+      "feature": "amplitude",
+      "target": 1,
+      "seed": 10,
+      "case": "cfc_constant",
+      "kind": "cfc",
+      "time_mode": "no_embedding_constant",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_10/cfc_constant/results.json",
+      "test_accuracy": 0.9470198675496688,
+      "test_macro_f1": 0.9420257271904987,
+      "test_samples": 1057
+    },
+    {
+      "study": "raw_amplitude_control",
+      "feature": "amplitude",
+      "target": 1,
+      "seed": 11,
+      "case": "gru_no_time",
+      "kind": "gru",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_11/gru_no_time/results.json",
+      "test_accuracy": 0.9205298013245033,
+      "test_macro_f1": 0.9188262517893818,
+      "test_samples": 1057
+    },
+    {
+      "study": "raw_amplitude_control",
+      "feature": "amplitude",
+      "target": 1,
+      "seed": 11,
+      "case": "cfc_real",
+      "kind": "cfc",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_11/cfc_real/results.json",
+      "test_accuracy": 0.9460737937559129,
+      "test_macro_f1": 0.9440519706011757,
+      "test_samples": 1057
+    },
+    {
+      "study": "raw_amplitude_control",
+      "feature": "amplitude",
+      "target": 1,
+      "seed": 11,
+      "case": "cfc_constant",
+      "kind": "cfc",
+      "time_mode": "no_embedding_constant",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_11/cfc_constant/results.json",
+      "test_accuracy": 0.9252601702932829,
+      "test_macro_f1": 0.9217957959815243,
+      "test_samples": 1057
+    },
+    {
+      "study": "raw_amplitude_control",
+      "feature": "amplitude",
+      "target": 1,
+      "seed": 12,
+      "case": "gru_no_time",
+      "kind": "gru",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_12/gru_no_time/results.json",
+      "test_accuracy": 0.9422894985808893,
+      "test_macro_f1": 0.9415848036888768,
+      "test_samples": 1057
+    },
+    {
+      "study": "raw_amplitude_control",
+      "feature": "amplitude",
+      "target": 1,
+      "seed": 12,
+      "case": "cfc_real",
+      "kind": "cfc",
+      "time_mode": "no_embedding",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_12/cfc_real/results.json",
+      "test_accuracy": 0.8987701040681173,
+      "test_macro_f1": 0.9033871036698182,
+      "test_samples": 1057
+    },
+    {
+      "study": "raw_amplitude_control",
+      "feature": "amplitude",
+      "target": 1,
+      "seed": 12,
+      "case": "cfc_constant",
+      "kind": "cfc",
+      "time_mode": "no_embedding_constant",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_12/cfc_constant/results.json",
+      "test_accuracy": 0.9394512771996215,
+      "test_macro_f1": 0.9387129549542891,
+      "test_samples": 1057
+    }
+  ],
+  "per_target": [
+    {
+      "study": "differences",
+      "target": 2,
+      "case": "gru_no_time",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.8030412744388125,
+        "sample_std": 0.049921799140168525
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.7985046869834284,
+        "sample_std": 0.05211204815357092
+      }
+    },
+    {
+      "study": "differences",
+      "target": 2,
+      "case": "cfc_real",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.8542119237267679,
+        "sample_std": 0.015952412881350016
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.8513516696720907,
+        "sample_std": 0.01779439156287669
+      }
+    },
+    {
+      "study": "differences",
+      "target": 2,
+      "case": "cfc_constant",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.8501086169442433,
+        "sample_std": 0.03565842795726321
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.8461472187275835,
+        "sample_std": 0.03609186050387384
+      }
+    },
+    {
+      "study": "differences",
+      "target": 3,
+      "case": "gru_no_time",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.9328802039082413,
+        "sample_std": 0.002247877069723544
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.9350197014653885,
+        "sample_std": 0.003035214896329097
+      }
+    },
+    {
+      "study": "differences",
+      "target": 3,
+      "case": "cfc_real",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.9512885868026055,
+        "sample_std": 0.01816937403834095
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.9521178792943447,
+        "sample_std": 0.018413081649624116
+      }
+    },
+    {
+      "study": "differences",
+      "target": 3,
+      "case": "cfc_constant",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.9544038516001132,
+        "sample_std": 0.0032166005923535837
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.9556936960851373,
+        "sample_std": 0.0036420759004898323
+      }
+    },
+    {
+      "study": "differences",
+      "target": 4,
+      "case": "gru_no_time",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.6936416184971098,
+        "sample_std": 0.022220737176629646
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.6046406402716593,
+        "sample_std": 0.028523682727176283
+      }
+    },
+    {
+      "study": "differences",
+      "target": 4,
+      "case": "cfc_real",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.764932562620424,
+        "sample_std": 0.010195573453042768
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.7156085799287223,
+        "sample_std": 0.03630376303028924
+      }
+    },
+    {
+      "study": "differences",
+      "target": 4,
+      "case": "cfc_constant",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.770712909441233,
+        "sample_std": 0.01577139262403167
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.7074462199753205,
+        "sample_std": 0.029869118436994888
+      }
+    },
+    {
+      "study": "differences",
+      "target": 5,
+      "case": "gru_no_time",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.8373161764705882,
+        "sample_std": 0.028044386585280044
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.836918935897196,
+        "sample_std": 0.025721021000862255
+      }
+    },
+    {
+      "study": "differences",
+      "target": 5,
+      "case": "cfc_real",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.8762254901960785,
+        "sample_std": 0.008831823103798762
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.8747989696377735,
+        "sample_std": 0.009226400547256135
+      }
+    },
+    {
+      "study": "differences",
+      "target": 5,
+      "case": "cfc_constant",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.8679534313725491,
+        "sample_std": 0.022065205367684883
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.8686154044002411,
+        "sample_std": 0.020622764994737638
+      }
+    },
+    {
+      "study": "raw_amplitude_control",
+      "target": 1,
+      "case": "gru_no_time",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.9312519709870704,
+        "sample_std": 0.010883275891981929
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.9302902150923896,
+        "sample_std": 0.011380221306455685
+      }
+    },
+    {
+      "study": "raw_amplitude_control",
+      "target": 1,
+      "case": "cfc_real",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.9284137496058026,
+        "sample_std": 0.02582856541083983
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.9279682531599013,
+        "sample_std": 0.021623196206952015
+      }
+    },
+    {
+      "study": "raw_amplitude_control",
+      "target": 1,
+      "case": "cfc_constant",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.9372437716808578,
+        "sample_std": 0.011046534145781734
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.9341781593754374,
+        "sample_std": 0.010850613226285381
+      }
+    }
+  ],
+  "cfc_real_minus_constant": [
+    {
+      "study": "differences",
+      "target": 2,
+      "seed": 10,
+      "test_accuracy": 0.03330919623461259,
+      "test_macro_f1": 0.0353152686834719
+    },
+    {
+      "study": "differences",
+      "target": 3,
+      "seed": 10,
+      "test_accuracy": 0.00679694137638065,
+      "test_macro_f1": 0.00502950587412232
+    },
+    {
+      "study": "differences",
+      "target": 4,
+      "seed": 10,
+      "test_accuracy": -0.013487475915221592,
+      "test_macro_f1": 0.08389887098135296
+    },
+    {
+      "study": "differences",
+      "target": 5,
+      "seed": 10,
+      "test_accuracy": 0.02757352941176472,
+      "test_macro_f1": 0.023134180863680798
+    },
+    {
+      "study": "differences",
+      "target": 2,
+      "seed": 11,
+      "test_accuracy": -0.00651701665459814,
+      "test_macro_f1": -0.005732978708947178
+    },
+    {
+      "study": "differences",
+      "target": 3,
+      "seed": 11,
+      "test_accuracy": 0.004248088360237934,
+      "test_macro_f1": 0.004904545112508596
+    },
+    {
+      "study": "differences",
+      "target": 4,
+      "seed": 11,
+      "test_accuracy": 0.011560693641618491,
+      "test_macro_f1": -0.021083107179038496
+    },
+    {
+      "study": "differences",
+      "target": 5,
+      "seed": 11,
+      "test_accuracy": -0.026654411764705954,
+      "test_macro_f1": -0.02756790661519659
+    },
+    {
+      "study": "differences",
+      "target": 2,
+      "seed": 12,
+      "test_accuracy": -0.014482259232440287,
+      "test_macro_f1": -0.01396893714100278
+    },
+    {
+      "study": "differences",
+      "target": 3,
+      "seed": 12,
+      "test_accuracy": -0.02039082412914195,
+      "test_macro_f1": -0.020661501359009238
+    },
+    {
+      "study": "differences",
+      "target": 4,
+      "seed": 12,
+      "test_accuracy": -0.015414258188824581,
+      "test_macro_f1": -0.0383286839421092
+    },
+    {
+      "study": "differences",
+      "target": 5,
+      "seed": 12,
+      "test_accuracy": 0.023897058823529438,
+      "test_macro_f1": 0.022984421464112947
+    },
+    {
+      "study": "raw_amplitude_control",
+      "target": 1,
+      "seed": 10,
+      "test_accuracy": -0.0066225165562913135,
+      "test_macro_f1": -0.0055600419817887214
+    },
+    {
+      "study": "raw_amplitude_control",
+      "target": 1,
+      "seed": 11,
+      "test_accuracy": 0.02081362346263005,
+      "test_macro_f1": 0.02225617461965146
+    },
+    {
+      "study": "raw_amplitude_control",
+      "target": 1,
+      "seed": 12,
+      "test_accuracy": -0.04068117313150421,
+      "test_macro_f1": -0.035325851284470855
+    }
+  ],
+  "raw_minus_normalized": [
+    {
+      "case": "gru_no_time",
+      "seed": 10,
+      "full_initial_hash_available": false,
+      "test_accuracy": 0.23841059602649006,
+      "test_macro_f1": 0.254767973172339
+    },
+    {
+      "case": "cfc_real",
+      "seed": 10,
+      "full_initial_hash_available": false,
+      "test_accuracy": 0.28192999053926204,
+      "test_macro_f1": 0.303297790325438
+    },
+    {
+      "case": "cfc_constant",
+      "seed": 10,
+      "full_initial_hash_available": false,
+      "test_accuracy": 0.24692526017029326,
+      "test_macro_f1": 0.26401759384034795
+    },
+    {
+      "case": "gru_no_time",
+      "seed": 11,
+      "full_initial_hash_available": true,
+      "test_accuracy": 0.18826868495742677,
+      "test_macro_f1": 0.21299642402549568
+    },
+    {
+      "case": "cfc_real",
+      "seed": 11,
+      "full_initial_hash_available": true,
+      "test_accuracy": 0.22989593188268687,
+      "test_macro_f1": 0.2453898375369531
+    },
+    {
+      "case": "cfc_constant",
+      "seed": 11,
+      "full_initial_hash_available": true,
+      "test_accuracy": 0.19489120151371808,
+      "test_macro_f1": 0.21146612307474622
+    },
+    {
+      "case": "gru_no_time",
+      "seed": 12,
+      "full_initial_hash_available": true,
+      "test_accuracy": 0.2015137180700094,
+      "test_macro_f1": 0.21584243695811678
+    },
+    {
+      "case": "cfc_real",
+      "seed": 12,
+      "full_initial_hash_available": true,
+      "test_accuracy": 0.16934720908230838,
+      "test_macro_f1": 0.19586976205350481
+    },
+    {
+      "case": "cfc_constant",
+      "seed": 12,
+      "full_initial_hash_available": true,
+      "test_accuracy": 0.19489120151371797,
+      "test_macro_f1": 0.20936852890402968
+    }
+  ],
+  "differences_all_five_targets": [
+    {
+      "target": 1,
+      "case": "gru_no_time",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.8877325764742983,
+        "sample_std": 0.008532166041292116
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.8787774250414578,
+        "sample_std": 0.009596025500673623
+      }
+    },
+    {
+      "target": 1,
+      "case": "cfc_real",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.9344055502995899,
+        "sample_std": 0.01002719211326688
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.9298200818948984,
+        "sample_std": 0.00950284042107468
+      }
+    },
+    {
+      "target": 1,
+      "case": "cfc_constant",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.9252601702932829,
+        "sample_std": 0.013006364318701502
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.920017894126388,
+        "sample_std": 0.012636504333131966
+      }
+    },
+    {
+      "target": 2,
+      "case": "gru_no_time",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.8030412744388125,
+        "sample_std": 0.049921799140168525
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.7985046869834284,
+        "sample_std": 0.05211204815357092
+      }
+    },
+    {
+      "target": 2,
+      "case": "cfc_real",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.8542119237267679,
+        "sample_std": 0.015952412881350016
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.8513516696720907,
+        "sample_std": 0.01779439156287669
+      }
+    },
+    {
+      "target": 2,
+      "case": "cfc_constant",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.8501086169442433,
+        "sample_std": 0.03565842795726321
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.8461472187275835,
+        "sample_std": 0.03609186050387384
+      }
+    },
+    {
+      "target": 3,
+      "case": "gru_no_time",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.9328802039082413,
+        "sample_std": 0.002247877069723544
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.9350197014653885,
+        "sample_std": 0.003035214896329097
+      }
+    },
+    {
+      "target": 3,
+      "case": "cfc_real",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.9512885868026055,
+        "sample_std": 0.01816937403834095
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.9521178792943447,
+        "sample_std": 0.018413081649624116
+      }
+    },
+    {
+      "target": 3,
+      "case": "cfc_constant",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.9544038516001132,
+        "sample_std": 0.0032166005923535837
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.9556936960851373,
+        "sample_std": 0.0036420759004898323
+      }
+    },
+    {
+      "target": 4,
+      "case": "gru_no_time",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.6936416184971098,
+        "sample_std": 0.022220737176629646
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.6046406402716593,
+        "sample_std": 0.028523682727176283
+      }
+    },
+    {
+      "target": 4,
+      "case": "cfc_real",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.764932562620424,
+        "sample_std": 0.010195573453042768
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.7156085799287223,
+        "sample_std": 0.03630376303028924
+      }
+    },
+    {
+      "target": 4,
+      "case": "cfc_constant",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.770712909441233,
+        "sample_std": 0.01577139262403167
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.7074462199753205,
+        "sample_std": 0.029869118436994888
+      }
+    },
+    {
+      "target": 5,
+      "case": "gru_no_time",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.8373161764705882,
+        "sample_std": 0.028044386585280044
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.836918935897196,
+        "sample_std": 0.025721021000862255
+      }
+    },
+    {
+      "target": 5,
+      "case": "cfc_real",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.8762254901960785,
+        "sample_std": 0.008831823103798762
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.8747989696377735,
+        "sample_std": 0.009226400547256135
+      }
+    },
+    {
+      "target": 5,
+      "case": "cfc_constant",
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.8679534313725491,
+        "sample_std": 0.022065205367684883
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.8686154044002411,
+        "sample_std": 0.020622764994737638
+      }
+    }
+  ],
+  "differences_equal_target_mean_complete_only": {
+    "gru_no_time": {
+      "test_accuracy": 0.83092236995781,
+      "test_macro_f1": 0.810772277931826
+    },
+    "cfc_real": {
+      "test_accuracy": 0.8762128227290932,
+      "test_macro_f1": 0.864739436085566
+    },
+    "cfc_constant": {
+      "test_accuracy": 0.8736877959302843,
+      "test_macro_f1": 0.8595840866629342
+    }
+  },
+  "target1_differences_summary": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_difference_confirmation_target1/summary.json",
+  "note": "Partial groups are not final comparisons. Target1 difference results reused by reference."
+}

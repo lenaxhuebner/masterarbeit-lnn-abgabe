@@ -1,0 +1,89 @@
+{
+  "stage": "01_aggregation",
+  "selection_metric": "mean validation macro-F1 over seeds 1-3; validation loss breaks ties",
+  "candidates": [
+    {
+      "name": "last_linear",
+      "best_val_f1_macro_mean": 0.39466249907408096,
+      "best_val_f1_macro_std": 0.09835037026816527,
+      "best_val_loss_mean": 1.5133962491673314,
+      "best_val_accuracy_mean": 0.3972966449432778,
+      "best_checkpoint_train_accuracy_mean": 0.6340081947457218,
+      "trainable_parameters": 32908
+    },
+    {
+      "name": "last_mlp32",
+      "best_val_f1_macro_mean": 0.405278480944503,
+      "best_val_f1_macro_std": 0.02090093977287201,
+      "best_val_loss_mean": 1.454837182395101,
+      "best_val_accuracy_mean": 0.41479604151580984,
+      "best_checkpoint_train_accuracy_mean": 0.6331043624969872,
+      "trainable_parameters": 34146
+    },
+    {
+      "name": "attention_mlp32",
+      "best_val_f1_macro_mean": 0.4513856724449607,
+      "best_val_f1_macro_std": 0.07178295412733586,
+      "best_val_loss_mean": 1.3324640568632622,
+      "best_val_accuracy_mean": 0.464277093893314,
+      "best_checkpoint_train_accuracy_mean": 0.6455772475295252,
+      "trainable_parameters": 34186
+    },
+    {
+      "name": "last_attention_mlp32",
+      "best_val_f1_macro_mean": 0.4205490176580144,
+      "best_val_f1_macro_std": 0.05571960410736602,
+      "best_val_loss_mean": 1.4102392547406237,
+      "best_val_accuracy_mean": 0.426743905382573,
+      "best_checkpoint_train_accuracy_mean": 0.6380151843817786,
+      "trainable_parameters": 35434
+    },
+    {
+      "name": "full_summary_mlp32",
+      "best_val_f1_macro_mean": 0.47099703926729997,
+      "best_val_f1_macro_std": 0.027888854814306613,
+      "best_val_loss_mean": 1.3475184505353537,
+      "best_val_accuracy_mean": 0.4781559256577359,
+      "best_checkpoint_train_accuracy_mean": 0.721649795131357,
+      "trainable_parameters": 37930
+    }
+  ],
+  "winner": "full_summary_mlp32",
+  "winner_settings": {
+    "model_name": "lstm",
+    "dataset_path": "data/manifests/ehunam/loso/fold_test_f.csv",
+    "feature_representation": "amplitude",
+    "training_data_fraction": 1.0,
+    "batch_size": 8,
+    "epochs": 100,
+    "early_stopping_patience": 15,
+    "evaluate_test": false,
+    "seeds": [
+      1,
+      2,
+      3
+    ],
+    "length_bucketing": true,
+    "length_bucket_size_multiplier": 10,
+    "encoder_name": "mlp",
+    "encoder_num_layers": 2,
+    "encoder_hidden_size": 32,
+    "encoder_output_size": 32,
+    "encoder_dropout": 0.0,
+    "encoder_activation": "gelu",
+    "learning_rate": 0.001,
+    "hidden_size": 39,
+    "num_layers": 2,
+    "temporal_dropout": 0.0,
+    "activation": "lstm_internal",
+    "lstm_aggregation": "last_attention_max_attention_std",
+    "lstm_classifier_hidden_size": 32,
+    "lstm_classifier_dropout": 0.0,
+    "weight_decay": 0.0,
+    "lr_scheduler": "none",
+    "lr_scheduler_factor": 0.5,
+    "lr_scheduler_patience": 4,
+    "min_learning_rate": 1e-05,
+    "results_dir": "results/ehunam/runs/weekend_lstm_aggregation_search/01_aggregation/full_summary_mlp32"
+  }
+}

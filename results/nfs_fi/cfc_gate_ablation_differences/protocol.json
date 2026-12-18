@@ -1,0 +1,159 @@
+{
+  "target": 1,
+  "seeds": [
+    10,
+    11,
+    12
+  ],
+  "training_runs": 30,
+  "search_runs": 18,
+  "repeat_runs": 12,
+  "architectures": {
+    "cfc_full": {
+      "kind": "cfc",
+      "gate": "default",
+      "backbone": 128,
+      "hidden": 64,
+      "parameters": 76490
+    },
+    "cfc_no_time": {
+      "kind": "cfc",
+      "gate": "no_time",
+      "backbone": 128,
+      "hidden": 64,
+      "parameters": 68234
+    },
+    "cfc_fixed_half": {
+      "kind": "cfc",
+      "gate": "fixed_half",
+      "backbone": 128,
+      "hidden": 64,
+      "parameters": 59978
+    },
+    "cfc_no_time_matched": {
+      "kind": "cfc",
+      "gate": "no_time",
+      "backbone": 154,
+      "hidden": 64,
+      "parameters": 76580
+    },
+    "cfc_fixed_half_matched": {
+      "kind": "cfc",
+      "gate": "fixed_half",
+      "backbone": 192,
+      "hidden": 64,
+      "parameters": 76426
+    },
+    "gru98": {
+      "kind": "gru",
+      "gate": "default",
+      "backbone": 128,
+      "hidden": 98,
+      "parameters": 76258
+    }
+  },
+  "search_seed": 10,
+  "factors": [
+    0.3,
+    1.0,
+    3.0
+  ],
+  "search": [
+    {
+      "mode": "cfc_full",
+      "factor": 0.3
+    },
+    {
+      "mode": "cfc_full",
+      "factor": 1.0
+    },
+    {
+      "mode": "cfc_full",
+      "factor": 3.0
+    },
+    {
+      "mode": "cfc_no_time",
+      "factor": 0.3
+    },
+    {
+      "mode": "cfc_no_time",
+      "factor": 1.0
+    },
+    {
+      "mode": "cfc_no_time",
+      "factor": 3.0
+    },
+    {
+      "mode": "cfc_fixed_half",
+      "factor": 0.3
+    },
+    {
+      "mode": "cfc_fixed_half",
+      "factor": 1.0
+    },
+    {
+      "mode": "cfc_fixed_half",
+      "factor": 3.0
+    },
+    {
+      "mode": "cfc_no_time_matched",
+      "factor": 0.3
+    },
+    {
+      "mode": "cfc_no_time_matched",
+      "factor": 1.0
+    },
+    {
+      "mode": "cfc_no_time_matched",
+      "factor": 3.0
+    },
+    {
+      "mode": "cfc_fixed_half_matched",
+      "factor": 0.3
+    },
+    {
+      "mode": "cfc_fixed_half_matched",
+      "factor": 1.0
+    },
+    {
+      "mode": "cfc_fixed_half_matched",
+      "factor": 3.0
+    },
+    {
+      "mode": "gru98",
+      "factor": 0.3
+    },
+    {
+      "mode": "gru98",
+      "factor": 1.0
+    },
+    {
+      "mode": "gru98",
+      "factor": 3.0
+    }
+  ],
+  "features": "117 adjacent amplitude differences plus zero channel; first vector zero; no zscore, RSSI, phase, time embedding or loss augmentation",
+  "time": "Native measured intervals in seconds, unchanged. No-time and fixed-half cells structurally ignore deltas. GRU ignores deltas.",
+  "equations": {
+    "full": "g=sigmoid(a(z)*dt+b(z)); h=(1-g)*tanh(ff1(z))+g*tanh(ff2(z))",
+    "no_time": "g=sigmoid(b(z)); time_a head removed",
+    "fixed_half": "g=0.5; both time heads removed"
+  },
+  "capacity": "Report actual used parameter counts. Include fixed-backbone128 ablations and separately nearest-width parameter-matched controls154/192.",
+  "learning_rates": "Same3 multipliers on all base learning rates per architecture. CfC PT .0001/WD .001; GRU PT .001/WD .01. All FT MLP .003, temporal .0009, WD .001. Multiply PT/FT LRs by factor, retain WD.",
+  "fixed": {
+    "pt_epochs": 50,
+    "ft_epochs": 200,
+    "readout": "mean",
+    "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json"
+  },
+  "selection": "Per architecture minimum target-validation loss after source-validation PT checkpoint selection; ties lower factor. No target-test DataLoader during search.",
+  "final": "Lock all six choices before any new test evaluation; evaluate selected seed10 checkpoints, repeat fixed choices on seeds11/12.",
+  "limitations": "Known exploratory target1 test and small60-example validation. Seed10 used for selection. Equal candidate/epoch budget, not equal compute; model-specific base LR/WD retained. Removing gate components tests architecture mechanisms, not continuity in general. Widening backbone is an additional architectural change.",
+  "sha256": {
+    "scripts/queue_nfsfi_gate_ablation.py": "e7dcd2e96e2857a32e8b4b1bd1a5c35d9161207d71ba2b4570ebd5b14aaa190a",
+    "scripts/run_nfsfi_validation_comparison.py": "2d4a94f3e1e03ec2616392c8d27b7be18d873be388dabc0abb48d6333554c29a",
+    "scripts/nfsfi_cfc_gate_ablation.py": "f73829c4275e5b697e8f7b5f3ad9397bf9a0c7ea2418a2b8027f27e19ee359bc",
+    "results/nfs_fi/overnight_mean_time/target_01/splits.json": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa"
+  }
+}

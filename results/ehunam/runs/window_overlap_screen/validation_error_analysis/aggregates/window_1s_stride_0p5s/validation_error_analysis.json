@@ -1,0 +1,83 @@
+{
+  "title": "window_1s_stride_0p5s \u2013 aggregierte innere Validierung",
+  "group": "window_1s_stride_0p5s",
+  "runs": [
+    "lstm_seed1_20260929_170448",
+    "lstm_seed1_20260929_174044",
+    "lstm_seed1_20260929_181601"
+  ],
+  "checkpoint_kind": "best_f1",
+  "split": "validation",
+  "outer_test_evaluated": false,
+  "validation_loss": 1.4436445755915035,
+  "class_names": [
+    "W",
+    "S",
+    "J",
+    "T",
+    "G",
+    "F"
+  ],
+  "accuracy": 0.5276501715415479,
+  "macro_precision": 0.5245094603386554,
+  "macro_recall": 0.5227150273285811,
+  "macro_f1": 0.5222190126351699,
+  "weighted_f1": 0.5275381350308481,
+  "samples": 17197,
+  "per_class": [
+    {
+      "class_index": 0,
+      "activity": "W",
+      "precision": 0.32079646017699115,
+      "recall": 0.2703206562266965,
+      "f1": 0.2934034803723189,
+      "support": 2682,
+      "predicted_count": 2260
+    },
+    {
+      "class_index": 1,
+      "activity": "S",
+      "precision": 0.6247450713800136,
+      "recall": 0.6474110602324762,
+      "f1": 0.6358761459955025,
+      "support": 2839,
+      "predicted_count": 2942
+    },
+    {
+      "class_index": 2,
+      "activity": "J",
+      "precision": 0.38638018936635105,
+      "recall": 0.38964377524788835,
+      "f1": 0.38800511976595353,
+      "support": 2723,
+      "predicted_count": 2746
+    },
+    {
+      "class_index": 3,
+      "activity": "T",
+      "precision": 0.7781858244583181,
+      "recall": 0.7456016889514426,
+      "f1": 0.7615453728661276,
+      "support": 2842,
+      "predicted_count": 2723
+    },
+    {
+      "class_index": 4,
+      "activity": "G",
+      "precision": 0.6352863726135616,
+      "recall": 0.5891330891330891,
+      "f1": 0.6113398796325625,
+      "support": 3276,
+      "predicted_count": 3038
+    },
+    {
+      "class_index": 5,
+      "activity": "F",
+      "precision": 0.4016628440366973,
+      "recall": 0.49417989417989416,
+      "f1": 0.4431440771785545,
+      "support": 2835,
+      "predicted_count": 3488
+    }
+  ]
+}

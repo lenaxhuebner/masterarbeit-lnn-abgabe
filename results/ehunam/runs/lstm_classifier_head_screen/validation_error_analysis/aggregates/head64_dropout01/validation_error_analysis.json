@@ -1,0 +1,83 @@
+{
+  "title": "head64_dropout01 \u2013 aggregierte innere Validierung",
+  "group": "head64_dropout01",
+  "runs": [
+    "lstm_seed1_20260929_094123",
+    "lstm_seed1_20260929_100559",
+    "lstm_seed1_20260929_102754"
+  ],
+  "checkpoint_kind": "best_f1",
+  "split": "validation",
+  "outer_test_evaluated": false,
+  "validation_loss": 1.733123826362542,
+  "class_names": [
+    "W",
+    "S",
+    "J",
+    "T",
+    "G",
+    "F"
+  ],
+  "accuracy": 0.5259928215815677,
+  "macro_precision": 0.5236888528483293,
+  "macro_recall": 0.5169842563477071,
+  "macro_f1": 0.5196702982496517,
+  "weighted_f1": 0.5286007157561019,
+  "samples": 8637,
+  "per_class": [
+    {
+      "class_index": 0,
+      "activity": "W",
+      "precision": 0.2709237445753255,
+      "recall": 0.323943661971831,
+      "f1": 0.29507089804186365,
+      "support": 1349,
+      "predicted_count": 1613
+    },
+    {
+      "class_index": 1,
+      "activity": "S",
+      "precision": 0.6832116788321168,
+      "recall": 0.6559215136650315,
+      "f1": 0.6692885234179478,
+      "support": 1427,
+      "predicted_count": 1370
+    },
+    {
+      "class_index": 2,
+      "activity": "J",
+      "precision": 0.3199685534591195,
+      "recall": 0.2979502196193265,
+      "f1": 0.30856709628506446,
+      "support": 1366,
+      "predicted_count": 1272
+    },
+    {
+      "class_index": 3,
+      "activity": "T",
+      "precision": 0.7918518518518518,
+      "recall": 0.7496493688639552,
+      "f1": 0.7701729106628241,
+      "support": 1426,
+      "predicted_count": 1350
+    },
+    {
+      "class_index": 4,
+      "activity": "G",
+      "precision": 0.7187685020722321,
+      "recall": 0.7366504854368932,
+      "f1": 0.7275996403955649,
+      "support": 1648,
+      "predicted_count": 1689
+    },
+    {
+      "class_index": 5,
+      "activity": "F",
+      "precision": 0.3574087862993299,
+      "recall": 0.3377902885292048,
+      "f1": 0.3473227206946455,
+      "support": 1421,
+      "predicted_count": 1343
+    }
+  ]
+}

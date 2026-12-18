@@ -1,0 +1,39 @@
+{
+  "manifest_path": "data/manifests/ehunam/loso/fold_test_f.csv",
+  "device": "cuda",
+  "sample_count": 96,
+  "batch_size": 8,
+  "bucket_size_multiplier": 10,
+  "repeats": 3,
+  "seed": 42,
+  "measurements": {
+    "random": {
+      "elapsed_seconds_median": 9.30898768408224,
+      "elapsed_seconds_mean": 9.30673995501517,
+      "elapsed_seconds_std": 0.007972178834850019,
+      "elapsed_seconds_runs": [
+        9.30898768408224,
+        9.297885215957649,
+        9.313346965005621
+      ],
+      "samples_per_second_median": 10.312614352702788,
+      "padding_fraction": 0.21921381337252022,
+      "batch_count": 12
+    },
+    "length_bucketed": {
+      "elapsed_seconds_median": 7.742204462992959,
+      "elapsed_seconds_mean": 7.730932888303262,
+      "elapsed_seconds_std": 0.05663012186134675,
+      "elapsed_seconds_runs": [
+        7.742204462992959,
+        7.781079574953765,
+        7.669514626963064
+      ],
+      "samples_per_second_median": 12.399569200073618,
+      "padding_fraction": 0.06834122391723652,
+      "batch_count": 12
+    }
+  },
+  "speedup": 1.2023691351188623,
+  "all_samples_identical": true
+}

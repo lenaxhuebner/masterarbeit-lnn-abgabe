@@ -1,0 +1,29 @@
+{
+  "run_id": "gru_seed2_20260721_094823",
+  "model_name": "gru",
+  "dataset_path": "data/generated/toy_dataset_strong_irregular_interpolated.npz",
+  "dataset_variant": "interpolated",
+  "device": "cpu",
+  "seed": 2,
+  "batch_size": 32,
+  "epochs": 20,
+  "learning_rate": 0.0007,
+  "hidden_size": 32,
+  "num_layers": 2,
+  "activation": "gru_internal",
+  "wiring_sparsity_level": null,
+  "n_samples": 600,
+  "split_sizes": {
+    "train": 420,
+    "val": 90,
+    "test": 90
+  },
+  "best_epoch": 17,
+  "best_val_loss": 0.4905046588844723,
+  "best_val_accuracy": 0.9777777777777777,
+  "best_val_f1_macro": 0.9611111111111111,
+  "test_loss": 0.5424331532584297,
+  "test_accuracy": 0.9,
+  "test_f1_macro": 0.9062430851904537,
+  "checkpoint_path": "results\\runs\\strong_irregular_final\\gru_interpolated\\gru_seed2_20260721_094823_best_model.pt"
+}

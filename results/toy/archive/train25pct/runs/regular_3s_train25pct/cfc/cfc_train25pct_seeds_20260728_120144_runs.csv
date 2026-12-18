@@ -1,0 +1,4 @@
+run_id,seed,num_layers,activation,training_data_fraction,full_train_size,best_epoch,best_val_accuracy,best_val_f1_macro,best_val_loss,test_accuracy,test_f1_macro,test_loss,checkpoint_path
+cfc_train25pct_seed1_20260728_120144,1,2,relu,0.25,420,6,1.0,1.0,1.4847575638029311,1.0,1.0,1.4633149888780381,results\archive\train25pct\runs\regular_3s_train25pct\cfc\cfc_train25pct_seed1_20260728_120144_best_model.pt
+cfc_train25pct_seed2_20260728_120157,2,2,relu,0.25,420,15,1.0,1.0,0.42790953053368463,1.0,1.0,0.3474440130922529,results\archive\train25pct\runs\regular_3s_train25pct\cfc\cfc_train25pct_seed2_20260728_120157_best_model.pt
+cfc_train25pct_seed3_20260728_120205,3,2,relu,0.25,420,12,1.0,1.0,0.5557568245463901,1.0,1.0,0.4725862834188673,results\archive\train25pct\runs\regular_3s_train25pct\cfc\cfc_train25pct_seed3_20260728_120205_best_model.pt

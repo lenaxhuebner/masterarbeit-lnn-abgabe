@@ -1,0 +1,24 @@
+{
+  "verified": true,
+  "test_windows": 1517,
+  "models": [
+    {
+      "model": "LSTM 50\u00d750",
+      "accuracy": 0.9400131839156229,
+      "macro_f1": 0.9393348069001034,
+      "epochs": 38,
+      "parameters": 49136,
+      "best_epoch": 28,
+      "weights_match_best": true
+    },
+    {
+      "model": "CfC 50\u00d750",
+      "accuracy": 0.7185234014502307,
+      "macro_f1": 0.712992650625648,
+      "epochs": 22,
+      "parameters": 42244,
+      "best_epoch": 12,
+      "weights_match_best": true
+    }
+  ]
+}

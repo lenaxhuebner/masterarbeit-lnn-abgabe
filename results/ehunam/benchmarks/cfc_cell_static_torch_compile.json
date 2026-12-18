@@ -1,0 +1,53 @@
+{
+  "manifest_path": "data/manifests/ehunam/loso/fold_test_f.csv",
+  "device": "cuda",
+  "torch_version": "2.12.1+cu130",
+  "sample_count_benchmarked": 32,
+  "batch_size": 8,
+  "benchmark_batch_count": 4,
+  "bucket_size_multiplier": 10,
+  "padding_fraction": 0.048497460496613964,
+  "repeats": 3,
+  "seed": 42,
+  "compile": {
+    "scope": "cells",
+    "backend": "inductor",
+    "mode": "default",
+    "dynamic": false
+  },
+  "warmup_seconds": {
+    "eager": 2.560096406028606,
+    "compiled": 3.147925683995709
+  },
+  "correctness": {
+    "numerically_close": true,
+    "logits_max_abs_difference": 3.725290298461914e-08,
+    "gradients_max_abs_difference": 8.381903171539307e-09,
+    "rtol": 0.0001,
+    "atol": 1e-05
+  },
+  "measurements": {
+    "eager": {
+      "elapsed_seconds_median": 2.335473067010753,
+      "elapsed_seconds_mean": 2.3366248827272407,
+      "elapsed_seconds_std": 0.01182211720154487,
+      "elapsed_seconds_runs": [
+        2.348980750073679,
+        2.32542083109729,
+        2.335473067010753
+      ]
+    },
+    "compiled": {
+      "elapsed_seconds_median": 2.377931870985776,
+      "elapsed_seconds_mean": 2.376583373018851,
+      "elapsed_seconds_std": 0.006532193094790129,
+      "elapsed_seconds_runs": [
+        2.377931870985776,
+        2.382336075999774,
+        2.3694821720710024
+      ]
+    }
+  },
+  "steady_state_speedup": 0.9821446507811756,
+  "estimated_break_even_passes": null
+}

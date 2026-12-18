@@ -1,0 +1,8192 @@
+{
+  "completed": 49,
+  "planned": 105,
+  "results": [
+    {
+      "job": {
+        "id": "t01_s10_gru_native",
+        "target": 1,
+        "seed": 10,
+        "condition": "gru_native",
+        "model": "gru",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_01/seed_10",
+        "run_name": "gru_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/readout_comparison_seed10/gru_mean"
+      },
+      "result": {
+        "test_accuracy": 0.8921475875118259,
+        "test_macro_f1": 0.8906089891758733,
+        "test_loss": 0.4727895849881583,
+        "test_samples": 1057,
+        "best_pt_epoch": 50,
+        "best_ft_epoch": 119,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            65,
+            1,
+            2,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            74,
+            0,
+            1,
+            2,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            2,
+            75,
+            0,
+            1,
+            4,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            2,
+            1,
+            2,
+            84,
+            0,
+            4,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            111,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            2,
+            14,
+            0,
+            1,
+            1,
+            119,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            98,
+            4,
+            15,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            119,
+            3,
+            8
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            4,
+            2,
+            86,
+            9
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            112
+          ]
+        ],
+        "seconds": 69.96668851404684
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 50,
+        "loss": 0.011485333357306865,
+        "accuracy": 0.9976645435244161,
+        "val_loss": 0.0888586237522367,
+        "val_accuracy": 0.9834254143646409,
+        "seconds": 0.9236438649822958
+      }
+    },
+    {
+      "job": {
+        "id": "t01_s10_cfc_native",
+        "target": 1,
+        "seed": 10,
+        "condition": "cfc_native",
+        "model": "cfc",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_01/seed_10",
+        "run_name": "cfc_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/readout_comparison_seed10/cfc_mean"
+      },
+      "result": {
+        "test_accuracy": 0.9176915799432356,
+        "test_macro_f1": 0.918625225540595,
+        "test_loss": 0.2420991044760265,
+        "test_samples": 1057,
+        "best_pt_epoch": 39,
+        "best_ft_epoch": 192,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            64,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            79,
+            0,
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            81,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            94,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            110,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            2,
+            135,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            97,
+            5,
+            19,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            124,
+            4,
+            4
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            6,
+            15,
+            75,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            111
+          ]
+        ],
+        "seconds": 512.6004222839838
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 39,
+        "loss": 0.04748251256068294,
+        "accuracy": 0.9904458598726115,
+        "val_loss": 0.08603835643764798,
+        "val_accuracy": 0.9723756906077348,
+        "seconds": 7.109682868001983
+      }
+    },
+    {
+      "job": {
+        "id": "t01_s10_gru_no_embedding",
+        "target": 1,
+        "seed": 10,
+        "condition": "gru_no_embedding",
+        "model": "gru",
+        "time_mode": "no_embedding",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_01/seed_10",
+        "run_name": "gru_no_embedding",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_no_embedding/seed_10/gru"
+      },
+      "result": {
+        "test_accuracy": 0.9262062440870388,
+        "test_macro_f1": 0.9264844507940678,
+        "test_loss": 0.3144837025522535,
+        "test_samples": 1057,
+        "best_pt_epoch": 18,
+        "best_ft_epoch": 157,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            65,
+            3,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            78,
+            2,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            82,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            94,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            111,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            5,
+            0,
+            1,
+            0,
+            122,
+            5,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            94,
+            9,
+            16,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            131,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            9,
+            90,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            112
+          ]
+        ],
+        "seconds": 66.91119628504384
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 18,
+        "loss": 0.06660295894444622,
+        "accuracy": 0.9760084925690021,
+        "val_loss": 0.09264440737102132,
+        "val_accuracy": 0.9779005524861878,
+        "seconds": 0.8673854310181923
+      }
+    },
+    {
+      "job": {
+        "id": "t01_s10_cfc_no_embedding",
+        "target": 1,
+        "seed": 10,
+        "condition": "cfc_no_embedding",
+        "model": "cfc",
+        "time_mode": "no_embedding",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_01/seed_10",
+        "run_name": "cfc_no_embedding",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_no_embedding/seed_10/cfc"
+      },
+      "result": {
+        "test_accuracy": 0.9337748344370861,
+        "test_macro_f1": 0.9334067918951163,
+        "test_loss": 0.22299843398517558,
+        "test_samples": 1057,
+        "best_pt_epoch": 40,
+        "best_ft_epoch": 174,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            63,
+            1,
+            0,
+            2,
+            0,
+            1,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            77,
+            0,
+            0,
+            0,
+            3,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            80,
+            1,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            94,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            111,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            0,
+            0,
+            0,
+            1,
+            132,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            102,
+            5,
+            15,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            125,
+            8,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            5,
+            92,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            111
+          ]
+        ],
+        "seconds": 504.13003600295633
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 40,
+        "loss": 0.05254742716401499,
+        "accuracy": 0.9889596602972399,
+        "val_loss": 0.09802384852923961,
+        "val_accuracy": 0.9668508287292817,
+        "seconds": 7.04335502901813
+      }
+    },
+    {
+      "job": {
+        "id": "t01_s10_cfc_constant_cell",
+        "target": 1,
+        "seed": 10,
+        "condition": "cfc_constant_cell",
+        "model": "cfc",
+        "time_mode": "constant_cell",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_01/seed_10",
+        "run_name": "cfc_constant_cell",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/seed_10/cfc_constant_cell"
+      },
+      "result": {
+        "test_accuracy": 0.9035004730368968,
+        "test_macro_f1": 0.9011966169709351,
+        "test_loss": 0.32063040653174935,
+        "test_samples": 1057,
+        "best_pt_epoch": 41,
+        "best_ft_epoch": 80,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            63,
+            3,
+            0,
+            2,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            7,
+            74,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            3,
+            77,
+            3,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            92,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            110,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            8,
+            0,
+            0,
+            2,
+            119,
+            5,
+            0,
+            4,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            96,
+            2,
+            22,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            133,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            17,
+            80,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            111
+          ]
+        ],
+        "seconds": 502.0912605879712
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 41,
+        "loss": 0.037134461003630534,
+        "accuracy": 0.9925690021231423,
+        "val_loss": 0.08839169205003461,
+        "val_accuracy": 0.9760589318600368,
+        "seconds": 6.9670356959686615
+      }
+    },
+    {
+      "job": {
+        "id": "t01_s10_cfc_constant_all",
+        "target": 1,
+        "seed": 10,
+        "condition": "cfc_constant_all",
+        "model": "cfc",
+        "time_mode": "constant_all",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_01/seed_10",
+        "run_name": "cfc_constant_all",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/seed_10/cfc_constant_all"
+      },
+      "result": {
+        "test_accuracy": 0.9290444654683065,
+        "test_macro_f1": 0.9253901662223349,
+        "test_loss": 0.2322353794571636,
+        "test_samples": 1057,
+        "best_pt_epoch": 37,
+        "best_ft_epoch": 95,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            68,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            9,
+            73,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            2,
+            80,
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            89,
+            0,
+            2,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            109,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            137,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            110,
+            7,
+            4,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            132,
+            1,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            17,
+            72,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            112
+          ]
+        ],
+        "seconds": 499.1604494919884
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 37,
+        "loss": 0.056639174525398614,
+        "accuracy": 0.9876857749469214,
+        "val_loss": 0.08412969663986185,
+        "val_accuracy": 0.9742173112338858,
+        "seconds": 6.880628356011584
+      }
+    },
+    {
+      "job": {
+        "id": "t01_s10_cfc_no_embedding_constant",
+        "target": 1,
+        "seed": 10,
+        "condition": "cfc_no_embedding_constant",
+        "model": "cfc",
+        "time_mode": "no_embedding_constant",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_01/seed_10",
+        "run_name": "cfc_no_embedding_constant"
+      },
+      "result": {
+        "test_accuracy": 0.935666982024598,
+        "test_macro_f1": 0.9362829834746119,
+        "test_loss": 0.2139295925031167,
+        "test_samples": 1057,
+        "best_pt_epoch": 47,
+        "best_ft_epoch": 127,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            67,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            78,
+            1,
+            0,
+            1,
+            3,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            78,
+            1,
+            1,
+            3,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            1,
+            92,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            113,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            1,
+            0,
+            127,
+            8,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            114,
+            4,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            131,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            10,
+            12,
+            78,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            111
+          ]
+        ],
+        "seconds": 507.2018844530103
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 47,
+        "loss": 0.02326571356125508,
+        "accuracy": 0.9953290870488323,
+        "val_loss": 0.07691052792041561,
+        "val_accuracy": 0.9797421731123389,
+        "seconds": 7.041498310980387
+      }
+    },
+    {
+      "job": {
+        "id": "t01_s11_gru_native",
+        "target": 1,
+        "seed": 11,
+        "condition": "gru_native",
+        "model": "gru",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_01/seed_11",
+        "run_name": "gru_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/seed_11/gru"
+      },
+      "result": {
+        "test_accuracy": 0.8987701040681173,
+        "test_macro_f1": 0.8973419996332448,
+        "test_loss": 0.33036876153271355,
+        "test_samples": 1057,
+        "best_pt_epoch": 44,
+        "best_ft_epoch": 151,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            64,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            3,
+            79,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            4,
+            75,
+            0,
+            0,
+            3,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            92,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            109,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            5,
+            0,
+            0,
+            1,
+            130,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            1,
+            1,
+            0,
+            0,
+            71,
+            15,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            130,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            13,
+            88,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            112
+          ]
+        ],
+        "seconds": 69.20393281098222
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 44,
+        "loss": 0.06705993971809143,
+        "accuracy": 0.9768577494692144,
+        "val_loss": 0.09412281603499231,
+        "val_accuracy": 0.9686924493554327,
+        "seconds": 0.9041649519931525
+      }
+    },
+    {
+      "job": {
+        "id": "t01_s11_cfc_native",
+        "target": 1,
+        "seed": 11,
+        "condition": "cfc_native",
+        "model": "cfc",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_01/seed_11",
+        "run_name": "cfc_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/seed_11/cfc"
+      },
+      "result": {
+        "test_accuracy": 0.9337748344370861,
+        "test_macro_f1": 0.9297233499644175,
+        "test_loss": 0.25473854709733823,
+        "test_samples": 1057,
+        "best_pt_epoch": 50,
+        "best_ft_epoch": 115,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            67,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            7,
+            77,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            75,
+            5,
+            2,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            95,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            111,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            1,
+            0,
+            0,
+            135,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            116,
+            3,
+            2,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            130,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            7,
+            22,
+            70,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            111
+          ]
+        ],
+        "seconds": 504.5940612059785
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 50,
+        "loss": 0.016259604131292765,
+        "accuracy": 0.9991507430997877,
+        "val_loss": 0.06870162478797344,
+        "val_accuracy": 0.9815837937384899,
+        "seconds": 6.937726319010835
+      }
+    },
+    {
+      "job": {
+        "id": "t01_s11_gru_no_embedding",
+        "target": 1,
+        "seed": 11,
+        "condition": "gru_no_embedding",
+        "model": "gru",
+        "time_mode": "no_embedding",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_01/seed_11",
+        "run_name": "gru_no_embedding",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_no_embedding/seed_11/gru"
+      },
+      "result": {
+        "test_accuracy": 0.934720908230842,
+        "test_macro_f1": 0.9362917668466997,
+        "test_loss": 0.24582613681816898,
+        "test_samples": 1057,
+        "best_pt_epoch": 33,
+        "best_ft_epoch": 197,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            67,
+            1,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            76,
+            0,
+            1,
+            0,
+            4,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            83,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            93,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            110,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            5,
+            1,
+            1,
+            0,
+            131,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            103,
+            5,
+            11,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            120,
+            10,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            93,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            112
+          ]
+        ],
+        "seconds": 66.8355918059824
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 33,
+        "loss": 0.036452053572326074,
+        "accuracy": 0.9881104033970276,
+        "val_loss": 0.07259318265467059,
+        "val_accuracy": 0.9705340699815838,
+        "seconds": 0.8548629800206982
+      }
+    },
+    {
+      "job": {
+        "id": "t01_s11_cfc_no_embedding",
+        "target": 1,
+        "seed": 11,
+        "condition": "cfc_no_embedding",
+        "model": "cfc",
+        "time_mode": "no_embedding",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_01/seed_11",
+        "run_name": "cfc_no_embedding",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_no_embedding/seed_11/cfc"
+      },
+      "result": {
+        "test_accuracy": 0.9195837275307474,
+        "test_macro_f1": 0.9165492731093442,
+        "test_loss": 0.2569817089288017,
+        "test_samples": 1057,
+        "best_pt_epoch": 38,
+        "best_ft_epoch": 129,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            63,
+            5,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            6,
+            74,
+            2,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            83,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            83,
+            0,
+            2,
+            0,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            112,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            6,
+            0,
+            0,
+            0,
+            132,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            101,
+            5,
+            17,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            131,
+            2,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            15,
+            82,
+            2
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            111
+          ]
+        ],
+        "seconds": 504.2762028859579
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 38,
+        "loss": 0.03713808807755985,
+        "accuracy": 0.9936305732484076,
+        "val_loss": 0.07937258641144627,
+        "val_accuracy": 0.9742173112338858,
+        "seconds": 6.920759534987155
+      }
+    },
+    {
+      "job": {
+        "id": "t01_s11_cfc_constant_cell",
+        "target": 1,
+        "seed": 11,
+        "condition": "cfc_constant_cell",
+        "model": "cfc",
+        "time_mode": "constant_cell",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_01/seed_11",
+        "run_name": "cfc_constant_cell",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/seed_11/cfc_constant_cell"
+      },
+      "result": {
+        "test_accuracy": 0.9318826868495743,
+        "test_macro_f1": 0.9283087961952017,
+        "test_loss": 0.24314796696209975,
+        "test_samples": 1057,
+        "best_pt_epoch": 44,
+        "best_ft_epoch": 172,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            64,
+            3,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            77,
+            1,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            74,
+            5,
+            1,
+            0,
+            0,
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            93,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            109,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            1,
+            0,
+            0,
+            1,
+            132,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            115,
+            3,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            127,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            6,
+            11,
+            83,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            111
+          ]
+        ],
+        "seconds": 503.7807233480271
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 44,
+        "loss": 0.0427188810957655,
+        "accuracy": 0.9900212314225053,
+        "val_loss": 0.07244655687506027,
+        "val_accuracy": 0.9797421731123389,
+        "seconds": 6.987724472011905
+      }
+    },
+    {
+      "job": {
+        "id": "t01_s11_cfc_constant_all",
+        "target": 1,
+        "seed": 11,
+        "condition": "cfc_constant_all",
+        "model": "cfc",
+        "time_mode": "constant_all",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_01/seed_11",
+        "run_name": "cfc_constant_all",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/seed_11/cfc_constant_all"
+      },
+      "result": {
+        "test_accuracy": 0.935666982024598,
+        "test_macro_f1": 0.9332627067095318,
+        "test_loss": 0.2394052542390984,
+        "test_samples": 1057,
+        "best_pt_epoch": 44,
+        "best_ft_epoch": 177,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            64,
+            3,
+            1,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            74,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            82,
+            2,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            92,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            110,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            1,
+            136,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            106,
+            9,
+            8,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            130,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            15,
+            83,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            112
+          ]
+        ],
+        "seconds": 502.1092528469744
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 44,
+        "loss": 0.044914160917993565,
+        "accuracy": 0.9885350318471338,
+        "val_loss": 0.08323795613223896,
+        "val_accuracy": 0.9723756906077348,
+        "seconds": 6.973064694961067
+      }
+    },
+    {
+      "job": {
+        "id": "t01_s12_gru_native",
+        "target": 1,
+        "seed": 12,
+        "condition": "gru_native",
+        "model": "gru",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_01/seed_12",
+        "run_name": "gru_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/seed_12/gru"
+      },
+      "result": {
+        "test_accuracy": 0.9063386944181646,
+        "test_macro_f1": 0.9044499232042036,
+        "test_loss": 0.38578300514859687,
+        "test_samples": 1057,
+        "best_pt_epoch": 39,
+        "best_ft_epoch": 121,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            62,
+            3,
+            0,
+            0,
+            0,
+            3,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            71,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            77,
+            1,
+            1,
+            0,
+            0,
+            3,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            1,
+            85,
+            0,
+            2,
+            3,
+            1,
+            2,
+            1
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            110,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            7,
+            0,
+            0,
+            1,
+            131,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            99,
+            3,
+            19,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            124,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            13,
+            87,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            112
+          ]
+        ],
+        "seconds": 66.61160034599015
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 39,
+        "loss": 0.0474970447915881,
+        "accuracy": 0.9825902335456476,
+        "val_loss": 0.07331327501938269,
+        "val_accuracy": 0.9705340699815838,
+        "seconds": 0.8289835210307501
+      }
+    },
+    {
+      "job": {
+        "id": "t01_s12_cfc_native",
+        "target": 1,
+        "seed": 12,
+        "condition": "cfc_native",
+        "model": "cfc",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_01/seed_12",
+        "run_name": "cfc_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/seed_12/cfc"
+      },
+      "result": {
+        "test_accuracy": 0.9271523178807947,
+        "test_macro_f1": 0.9241375553523306,
+        "test_loss": 0.2642879210654364,
+        "test_samples": 1057,
+        "best_pt_epoch": 45,
+        "best_ft_epoch": 168,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            66,
+            2,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            71,
+            3,
+            0,
+            0,
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            81,
+            1,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            1,
+            91,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            110,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            9,
+            0,
+            0,
+            0,
+            129,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            107,
+            1,
+            13,
+            2
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            130,
+            2,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            11,
+            83,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            112
+          ]
+        ],
+        "seconds": 499.8841476790258
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 45,
+        "loss": 0.029615280162661697,
+        "accuracy": 0.9951167728237792,
+        "val_loss": 0.11297289277967168,
+        "val_accuracy": 0.9668508287292817,
+        "seconds": 6.9385024110088125
+      }
+    },
+    {
+      "job": {
+        "id": "t01_s12_gru_no_embedding",
+        "target": 1,
+        "seed": 12,
+        "condition": "gru_no_embedding",
+        "model": "gru",
+        "time_mode": "no_embedding",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_01/seed_12",
+        "run_name": "gru_no_embedding",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_no_embedding/seed_12/gru"
+      },
+      "result": {
+        "test_accuracy": 0.934720908230842,
+        "test_macro_f1": 0.9328891590073172,
+        "test_loss": 0.27600089109495796,
+        "test_samples": 1057,
+        "best_pt_epoch": 41,
+        "best_ft_epoch": 64,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            67,
+            1,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            79,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            78,
+            0,
+            1,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            91,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            113,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            10,
+            0,
+            0,
+            0,
+            124,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            117,
+            3,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            129,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            5,
+            15,
+            78,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            112
+          ]
+        ],
+        "seconds": 66.75395196297904
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 41,
+        "loss": 0.010059542530522762,
+        "accuracy": 0.9976645435244161,
+        "val_loss": 0.07042532005307864,
+        "val_accuracy": 0.9760589318600368,
+        "seconds": 0.8578623870271258
+      }
+    },
+    {
+      "job": {
+        "id": "t01_s12_cfc_no_embedding",
+        "target": 1,
+        "seed": 12,
+        "condition": "cfc_no_embedding",
+        "model": "cfc",
+        "time_mode": "no_embedding",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_01/seed_12",
+        "run_name": "cfc_no_embedding",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_no_embedding/seed_12/cfc"
+      },
+      "result": {
+        "test_accuracy": 0.8921475875118259,
+        "test_macro_f1": 0.8902621888583699,
+        "test_loss": 0.39197293197420713,
+        "test_samples": 1057,
+        "best_pt_epoch": 41,
+        "best_ft_epoch": 122,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            66,
+            0,
+            0,
+            1,
+            2,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            77,
+            1,
+            2,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            3,
+            69,
+            8,
+            3,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            92,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            3,
+            0,
+            0,
+            110,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            3,
+            0,
+            135,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            1,
+            0,
+            0,
+            0,
+            91,
+            15,
+            12,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            122,
+            0,
+            11
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            0,
+            1,
+            2,
+            20,
+            69,
+            7
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            112
+          ]
+        ],
+        "seconds": 498.01424732099986
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 41,
+        "loss": 0.03946348122714558,
+        "accuracy": 0.9925690021231423,
+        "val_loss": 0.08477757231745711,
+        "val_accuracy": 0.9723756906077348,
+        "seconds": 6.85825572302565
+      }
+    },
+    {
+      "job": {
+        "id": "t01_s12_cfc_constant_cell",
+        "target": 1,
+        "seed": 12,
+        "condition": "cfc_constant_cell",
+        "model": "cfc",
+        "time_mode": "constant_cell",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_01/seed_12",
+        "run_name": "cfc_constant_cell",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/seed_12/cfc_constant_cell"
+      },
+      "result": {
+        "test_accuracy": 0.9082308420056765,
+        "test_macro_f1": 0.906129835521973,
+        "test_loss": 0.29620589163284766,
+        "test_samples": 1057,
+        "best_pt_epoch": 39,
+        "best_ft_epoch": 110,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            65,
+            3,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            82,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            75,
+            3,
+            2,
+            0,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            2,
+            89,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            0,
+            0,
+            109,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            16,
+            0,
+            1,
+            2,
+            114,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            116,
+            2,
+            2,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            124,
+            2,
+            5
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            10,
+            8,
+            74,
+            9
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            112
+          ]
+        ],
+        "seconds": 502.13440745999105
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 39,
+        "loss": 0.03336773907840885,
+        "accuracy": 0.9951167728237792,
+        "val_loss": 0.10614746924263338,
+        "val_accuracy": 0.9705340699815838,
+        "seconds": 6.924184378003702
+      }
+    },
+    {
+      "job": {
+        "id": "t01_s12_cfc_constant_all",
+        "target": 1,
+        "seed": 12,
+        "condition": "cfc_constant_all",
+        "model": "cfc",
+        "time_mode": "constant_all",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_01/seed_12",
+        "run_name": "cfc_constant_all",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/seed_12/cfc_constant_all"
+      },
+      "result": {
+        "test_accuracy": 0.9063386944181646,
+        "test_macro_f1": 0.904749791368942,
+        "test_loss": 0.29314736020156557,
+        "test_samples": 1057,
+        "best_pt_epoch": 41,
+        "best_ft_epoch": 123,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            64,
+            1,
+            0,
+            1,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            78,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            76,
+            7,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            92,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            110,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            5,
+            0,
+            1,
+            1,
+            126,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            0,
+            2,
+            0,
+            0,
+            98,
+            7,
+            11,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            133,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            22,
+            69,
+            9
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            112
+          ]
+        ],
+        "seconds": 504.6423611629871
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 41,
+        "loss": 0.04796539392844317,
+        "accuracy": 0.9898089171974522,
+        "val_loss": 0.10137930989924057,
+        "val_accuracy": 0.9742173112338858,
+        "seconds": 6.933556871023029
+      }
+    },
+    {
+      "job": {
+        "id": "t02_s10_gru_native",
+        "target": 2,
+        "seed": 10,
+        "condition": "gru_native",
+        "model": "gru",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_02/seed_10",
+        "run_name": "gru_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/seed_10/gru"
+      },
+      "result": {
+        "test_accuracy": 0.8631426502534395,
+        "test_macro_f1": 0.8584121724155832,
+        "test_loss": 0.4468949946968032,
+        "test_samples": 1381,
+        "best_pt_epoch": 35,
+        "best_ft_epoch": 181,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            96,
+            0,
+            0,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            104,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            88,
+            19,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            3,
+            96,
+            2,
+            7,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            119,
+            6,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            18,
+            12,
+            6,
+            15,
+            9,
+            267,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            79,
+            29,
+            28,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            88,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            1,
+            0,
+            8,
+            2,
+            118,
+            6
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            137
+          ]
+        ],
+        "seconds": 63.808770938019734
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 35,
+        "loss": 0.03136782521316189,
+        "accuracy": 0.989812089653611,
+        "val_loss": 0.08776805060915649,
+        "val_accuracy": 0.9765625,
+        "seconds": 0.7839323040097952
+      }
+    },
+    {
+      "job": {
+        "id": "t02_s10_cfc_native",
+        "target": 2,
+        "seed": 10,
+        "condition": "cfc_native",
+        "model": "cfc",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_02/seed_10",
+        "run_name": "cfc_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/seed_10/cfc"
+      },
+      "result": {
+        "test_accuracy": 0.8776249094858798,
+        "test_macro_f1": 0.8804296511717853,
+        "test_loss": 0.41225223302582226,
+        "test_samples": 1381,
+        "best_pt_epoch": 44,
+        "best_ft_epoch": 165,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            95,
+            0,
+            2,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            104,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            102,
+            9,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            10,
+            98,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            125,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            10,
+            22,
+            18,
+            14,
+            255,
+            3,
+            4,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            119,
+            9,
+            6,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            88,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            32,
+            3,
+            92,
+            9
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            134
+          ]
+        ],
+        "seconds": 485.4233753429726
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 44,
+        "loss": 0.037764337267313396,
+        "accuracy": 0.9943400498075617,
+        "val_loss": 0.07411289983429015,
+        "val_accuracy": 0.970703125,
+        "seconds": 6.308758816041518
+      }
+    },
+    {
+      "job": {
+        "id": "t02_s10_gru_no_embedding",
+        "target": 2,
+        "seed": 10,
+        "condition": "gru_no_embedding",
+        "model": "gru",
+        "time_mode": "no_embedding",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_02/seed_10",
+        "run_name": "gru_no_embedding"
+      },
+      "result": {
+        "test_accuracy": 0.8674873280231716,
+        "test_macro_f1": 0.8679693515397421,
+        "test_loss": 0.5071840188455897,
+        "test_samples": 1381,
+        "best_pt_epoch": 44,
+        "best_ft_epoch": 76,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            98,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            104,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            95,
+            13,
+            4,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            97,
+            2,
+            3,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            122,
+            2,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            8,
+            14,
+            26,
+            14,
+            259,
+            0,
+            0,
+            2,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            97,
+            19,
+            18,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            85,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            20,
+            7,
+            105,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            136
+          ]
+        ],
+        "seconds": 64.84790545102442
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 44,
+        "loss": 0.011366052375634341,
+        "accuracy": 0.9968304278922345,
+        "val_loss": 0.07591894897632301,
+        "val_accuracy": 0.9765625,
+        "seconds": 0.8170747919939458
+      }
+    },
+    {
+      "job": {
+        "id": "t02_s10_cfc_no_embedding",
+        "target": 2,
+        "seed": 10,
+        "condition": "cfc_no_embedding",
+        "model": "cfc",
+        "time_mode": "no_embedding",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_02/seed_10",
+        "run_name": "cfc_no_embedding"
+      },
+      "result": {
+        "test_accuracy": 0.9015206372194062,
+        "test_macro_f1": 0.8972472142889343,
+        "test_loss": 0.3634124870326405,
+        "test_samples": 1381,
+        "best_pt_epoch": 42,
+        "best_ft_epoch": 195,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            95,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            104,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            91,
+            20,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            102,
+            0,
+            5,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            125,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            3,
+            13,
+            10,
+            295,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            116,
+            16,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            84,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            29,
+            4,
+            100,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            133
+          ]
+        ],
+        "seconds": 480.3690681660082
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 42,
+        "loss": 0.05599604360116167,
+        "accuracy": 0.9889064976228209,
+        "val_loss": 0.1041005221195519,
+        "val_accuracy": 0.96484375,
+        "seconds": 6.314885772997513
+      }
+    },
+    {
+      "job": {
+        "id": "t02_s10_cfc_no_embedding_constant",
+        "target": 2,
+        "seed": 10,
+        "condition": "cfc_no_embedding_constant",
+        "model": "cfc",
+        "time_mode": "no_embedding_constant",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_02/seed_10",
+        "run_name": "cfc_no_embedding_constant"
+      },
+      "result": {
+        "test_accuracy": 0.9051412020275162,
+        "test_macro_f1": 0.9013776245277881,
+        "test_loss": 0.31585912893348894,
+        "test_samples": 1381,
+        "best_pt_epoch": 47,
+        "best_ft_epoch": 87,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            94,
+            0,
+            2,
+            2,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            104,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            112,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            17,
+            89,
+            0,
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            126,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            12,
+            10,
+            6,
+            293,
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            115,
+            10,
+            10,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            84,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            26,
+            6,
+            99,
+            6
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            134
+          ]
+        ],
+        "seconds": 486.98168370797066
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 47,
+        "loss": 0.043636453567582584,
+        "accuracy": 0.9900384876613085,
+        "val_loss": 0.09216727048624307,
+        "val_accuracy": 0.96875,
+        "seconds": 6.531284896016587
+      }
+    },
+    {
+      "job": {
+        "id": "t02_s11_gru_native",
+        "target": 2,
+        "seed": 11,
+        "condition": "gru_native",
+        "model": "gru",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_02/seed_11",
+        "run_name": "gru_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/seed_11/gru"
+      },
+      "result": {
+        "test_accuracy": 0.8196958725561188,
+        "test_macro_f1": 0.8255759823123693,
+        "test_loss": 0.7871194057150391,
+        "test_samples": 1381,
+        "best_pt_epoch": 42,
+        "best_ft_epoch": 83,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            96,
+            0,
+            1,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            104,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            108,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            43,
+            59,
+            0,
+            9,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            0,
+            121,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            7,
+            50,
+            15,
+            3,
+            248,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            108,
+            1,
+            25,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10,
+            69,
+            10,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            0,
+            0,
+            0,
+            21,
+            1,
+            109,
+            3
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            3,
+            0,
+            22,
+            110
+          ]
+        ],
+        "seconds": 64.01082419598242
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 42,
+        "loss": 0.03277972319287006,
+        "accuracy": 0.9861897215304505,
+        "val_loss": 0.0956719988171244,
+        "val_accuracy": 0.97265625,
+        "seconds": 0.7963448709924705
+      }
+    },
+    {
+      "job": {
+        "id": "t02_s11_cfc_native",
+        "target": 2,
+        "seed": 11,
+        "condition": "cfc_native",
+        "model": "cfc",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_02/seed_11",
+        "run_name": "cfc_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/seed_11/cfc"
+      },
+      "result": {
+        "test_accuracy": 0.8602461984069515,
+        "test_macro_f1": 0.8652003255515339,
+        "test_loss": 0.4495582760114069,
+        "test_samples": 1381,
+        "best_pt_epoch": 50,
+        "best_ft_epoch": 109,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            92,
+            1,
+            0,
+            2,
+            1,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            104,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            3,
+            91,
+            14,
+            0,
+            1,
+            1,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            102,
+            0,
+            3,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            125,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            7,
+            38,
+            9,
+            19,
+            248,
+            3,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            113,
+            11,
+            12,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            80,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            27,
+            2,
+            105,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            9,
+            128
+          ]
+        ],
+        "seconds": 484.0651909149601
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 50,
+        "loss": 0.029155575290601362,
+        "accuracy": 0.9938872537921666,
+        "val_loss": 0.10423672629985958,
+        "val_accuracy": 0.97265625,
+        "seconds": 6.2542053870274685
+      }
+    },
+    {
+      "job": {
+        "id": "t02_s12_gru_native",
+        "target": 2,
+        "seed": 12,
+        "condition": "gru_native",
+        "model": "gru",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_02/seed_12",
+        "run_name": "gru_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/seed_12/gru"
+      },
+      "result": {
+        "test_accuracy": 0.8515568428674873,
+        "test_macro_f1": 0.8512047190632058,
+        "test_loss": 0.5724253219584035,
+        "test_samples": 1381,
+        "best_pt_epoch": 45,
+        "best_ft_epoch": 24,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            96,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            104,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            96,
+            11,
+            1,
+            2,
+            1,
+            2,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            12,
+            94,
+            3,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            126,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            12,
+            6,
+            26,
+            15,
+            16,
+            249,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            85,
+            15,
+            31,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            81,
+            4,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            12,
+            4,
+            110,
+            11
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            135
+          ]
+        ],
+        "seconds": 64.156806287996
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 45,
+        "loss": 0.017119301834547684,
+        "accuracy": 0.9945664478152593,
+        "val_loss": 0.07259398634778336,
+        "val_accuracy": 0.974609375,
+        "seconds": 0.796124286018312
+      }
+    },
+    {
+      "job": {
+        "id": "t02_s12_cfc_native",
+        "target": 2,
+        "seed": 12,
+        "condition": "cfc_native",
+        "model": "cfc",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_02/seed_12",
+        "run_name": "cfc_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_02/seed_12/cfc"
+      },
+      "result": {
+        "test_accuracy": 0.889210716871832,
+        "test_macro_f1": 0.8882172618083187,
+        "test_loss": 0.4197805950190173,
+        "test_samples": 1381,
+        "best_pt_epoch": 42,
+        "best_ft_epoch": 182,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            96,
+            0,
+            0,
+            2,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            104,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            99,
+            14,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            104,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            126,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            6,
+            11,
+            15,
+            13,
+            276,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            108,
+            18,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            88,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            23,
+            6,
+            102,
+            6
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            12,
+            125
+          ]
+        ],
+        "seconds": 484.25706375099253
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 42,
+        "loss": 0.04986371059212745,
+        "accuracy": 0.9909440796920987,
+        "val_loss": 0.10078982380218804,
+        "val_accuracy": 0.96875,
+        "seconds": 6.256807771045715
+      }
+    },
+    {
+      "job": {
+        "id": "t03_s10_gru_native",
+        "target": 3,
+        "seed": 10,
+        "condition": "gru_native",
+        "model": "gru",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_03/seed_10",
+        "run_name": "gru_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/seed_10/gru"
+      },
+      "result": {
+        "test_accuracy": 0.9277824978759558,
+        "test_macro_f1": 0.9342826720367627,
+        "test_loss": 0.23976565380924925,
+        "test_samples": 1177,
+        "best_pt_epoch": 34,
+        "best_ft_epoch": 40,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            108,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            81,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            108,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            4,
+            103,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            85,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            147,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            99,
+            9,
+            17,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            111,
+            19,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            9,
+            121,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            0,
+            129
+          ]
+        ],
+        "seconds": 65.52143712801626
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 34,
+        "loss": 0.017984596354442786,
+        "accuracy": 0.9945663986089981,
+        "val_loss": 0.10157740577907455,
+        "val_accuracy": 0.9680451127819549,
+        "seconds": 0.8428224790259264
+      }
+    },
+    {
+      "job": {
+        "id": "t03_s10_cfc_native",
+        "target": 3,
+        "seed": 10,
+        "condition": "cfc_native",
+        "model": "cfc",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_03/seed_10",
+        "run_name": "cfc_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/seed_10/cfc"
+      },
+      "result": {
+        "test_accuracy": 0.9524214103653356,
+        "test_macro_f1": 0.9567503861758826,
+        "test_loss": 0.14689746788982222,
+        "test_samples": 1177,
+        "best_pt_epoch": 45,
+        "best_ft_epoch": 139,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            108,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            81,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            110,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            2,
+            106,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            86,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            147,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            109,
+            7,
+            8,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            125,
+            1,
+            8
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            4,
+            13,
+            116,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            133
+          ]
+        ],
+        "seconds": 476.86775896395557
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 45,
+        "loss": 0.0326317406116368,
+        "accuracy": 0.9928276461638774,
+        "val_loss": 0.11464206106904754,
+        "val_accuracy": 0.9511278195488722,
+        "seconds": 6.2014514789916575
+      }
+    },
+    {
+      "job": {
+        "id": "t03_s10_gru_no_embedding",
+        "target": 3,
+        "seed": 10,
+        "condition": "gru_no_embedding",
+        "model": "gru",
+        "time_mode": "no_embedding",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_03/seed_10",
+        "run_name": "gru_no_embedding"
+      },
+      "result": {
+        "test_accuracy": 0.9209855564995751,
+        "test_macro_f1": 0.9257951719298431,
+        "test_loss": 0.3304147129576137,
+        "test_samples": 1177,
+        "best_pt_epoch": 44,
+        "best_ft_epoch": 116,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            108,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            80,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            106,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            106,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            1,
+            82,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            147,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            106,
+            8,
+            4,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            101,
+            9,
+            20
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10,
+            8,
+            116,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            132
+          ]
+        ],
+        "seconds": 66.86078820796683
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 44,
+        "loss": 0.01774574077808191,
+        "accuracy": 0.9941317104977179,
+        "val_loss": 0.13469366721906945,
+        "val_accuracy": 0.9661654135338346,
+        "seconds": 0.8828576750238426
+      }
+    },
+    {
+      "job": {
+        "id": "t03_s10_cfc_no_embedding",
+        "target": 3,
+        "seed": 10,
+        "condition": "cfc_no_embedding",
+        "model": "cfc",
+        "time_mode": "no_embedding",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_03/seed_10",
+        "run_name": "cfc_no_embedding"
+      },
+      "result": {
+        "test_accuracy": 0.9439252336448598,
+        "test_macro_f1": 0.9503788560376654,
+        "test_loss": 0.16111891100162556,
+        "test_samples": 1177,
+        "best_pt_epoch": 36,
+        "best_ft_epoch": 111,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            108,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            82,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            110,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            109,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            85,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            147,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            106,
+            4,
+            14,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            111,
+            12,
+            14
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            13,
+            120,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            133
+          ]
+        ],
+        "seconds": 482.7017005259986
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 36,
+        "loss": 0.045837183801347575,
+        "accuracy": 0.9928276461638774,
+        "val_loss": 0.1210334881916082,
+        "val_accuracy": 0.9624060150375939,
+        "seconds": 6.425193867995404
+      }
+    },
+    {
+      "job": {
+        "id": "t03_s10_cfc_no_embedding_constant",
+        "target": 3,
+        "seed": 10,
+        "condition": "cfc_no_embedding_constant",
+        "model": "cfc",
+        "time_mode": "no_embedding_constant",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_03/seed_10",
+        "run_name": "cfc_no_embedding_constant"
+      },
+      "result": {
+        "test_accuracy": 0.9583687340696686,
+        "test_macro_f1": 0.962994564301099,
+        "test_loss": 0.1301702511898015,
+        "test_samples": 1177,
+        "best_pt_epoch": 36,
+        "best_ft_epoch": 93,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            108,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            82,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            111,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            109,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            85,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            147,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            122,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            120,
+            7,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            14,
+            4,
+            119,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10,
+            0,
+            125
+          ]
+        ],
+        "seconds": 483.53301387495594
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 36,
+        "loss": 0.04667685719940085,
+        "accuracy": 0.9919582699413171,
+        "val_loss": 0.12498120930662057,
+        "val_accuracy": 0.9680451127819549,
+        "seconds": 6.385175571020227
+      }
+    },
+    {
+      "job": {
+        "id": "t03_s11_gru_native",
+        "target": 3,
+        "seed": 11,
+        "condition": "gru_native",
+        "model": "gru",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_03/seed_11",
+        "run_name": "gru_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/seed_11/gru"
+      },
+      "result": {
+        "test_accuracy": 0.9422259983007647,
+        "test_macro_f1": 0.9489805360285966,
+        "test_loss": 0.20216477684480413,
+        "test_samples": 1177,
+        "best_pt_epoch": 29,
+        "best_ft_epoch": 64,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            108,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            81,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            110,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            108,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            85,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            147,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            109,
+            2,
+            14,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            108,
+            20,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            2,
+            131,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            2,
+            9,
+            122
+          ]
+        ],
+        "seconds": 65.64463713904843
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 29,
+        "loss": 0.09796960049966086,
+        "accuracy": 0.9673983916539882,
+        "val_loss": 0.11246169696358922,
+        "val_accuracy": 0.9699248120300752,
+        "seconds": 0.8257419479778036
+      }
+    },
+    {
+      "job": {
+        "id": "t03_s11_cfc_native",
+        "target": 3,
+        "seed": 11,
+        "condition": "cfc_native",
+        "model": "cfc",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_03/seed_11",
+        "run_name": "cfc_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/seed_11/cfc"
+      },
+      "result": {
+        "test_accuracy": 0.9600679694137638,
+        "test_macro_f1": 0.9630369410683723,
+        "test_loss": 0.1325167729792295,
+        "test_samples": 1177,
+        "best_pt_epoch": 49,
+        "best_ft_epoch": 157,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            108,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            79,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            111,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            108,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            86,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            146,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            2,
+            0,
+            0,
+            118,
+            3,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            116,
+            11,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            4,
+            124,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            134
+          ]
+        ],
+        "seconds": 478.54491679999046
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 49,
+        "loss": 0.02267554762330529,
+        "accuracy": 0.9976092153879591,
+        "val_loss": 0.08718608936673045,
+        "val_accuracy": 0.9774436090225563,
+        "seconds": 6.375807796022855
+      }
+    },
+    {
+      "job": {
+        "id": "t03_s12_gru_native",
+        "target": 3,
+        "seed": 12,
+        "condition": "gru_native",
+        "model": "gru",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_03/seed_12",
+        "run_name": "gru_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/seed_12/gru"
+      },
+      "result": {
+        "test_accuracy": 0.9388275276125744,
+        "test_macro_f1": 0.9443402317692504,
+        "test_loss": 0.18406336492175962,
+        "test_samples": 1177,
+        "best_pt_epoch": 45,
+        "best_ft_epoch": 124,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            108,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            106,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            108,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            86,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            147,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            104,
+            10,
+            9,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            116,
+            11,
+            9
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            15,
+            119,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            131
+          ]
+        ],
+        "seconds": 66.92034978698939
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 45,
+        "loss": 0.022523341906495624,
+        "accuracy": 0.9930449902195175,
+        "val_loss": 0.09071085640558399,
+        "val_accuracy": 0.9793233082706767,
+        "seconds": 0.8811364190187305
+      }
+    },
+    {
+      "job": {
+        "id": "t03_s12_cfc_native",
+        "target": 3,
+        "seed": 12,
+        "condition": "cfc_native",
+        "model": "cfc",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_03/seed_12",
+        "run_name": "cfc_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_03/seed_12/cfc"
+      },
+      "result": {
+        "test_accuracy": 0.9549702633814783,
+        "test_macro_f1": 0.9588284247322761,
+        "test_loss": 0.14233559298985016,
+        "test_samples": 1177,
+        "best_pt_epoch": 47,
+        "best_ft_epoch": 127,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            108,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            81,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            110,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            107,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            84,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            147,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            109,
+            5,
+            11,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            121,
+            5,
+            8
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            10,
+            122,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            135
+          ]
+        ],
+        "seconds": 479.3684392760042
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 47,
+        "loss": 0.03806126558004683,
+        "accuracy": 0.991523581830037,
+        "val_loss": 0.10915762667467159,
+        "val_accuracy": 0.9605263157894737,
+        "seconds": 6.327806491986848
+      }
+    },
+    {
+      "job": {
+        "id": "t04_s10_gru_native",
+        "target": 4,
+        "seed": 10,
+        "condition": "gru_native",
+        "model": "gru",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_04/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_04/seed_10",
+        "run_name": "gru_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_04/seed_10/gru"
+      },
+      "result": {
+        "test_accuracy": 0.8227360308285164,
+        "test_macro_f1": 0.7742127099438747,
+        "test_loss": 0.6657176256929107,
+        "test_samples": 519,
+        "best_pt_epoch": 48,
+        "best_ft_epoch": 105,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            7,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            8,
+            0,
+            0,
+            1,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            15,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            1,
+            0,
+            16,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            106,
+            2,
+            19,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            101,
+            25,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            19,
+            85,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            82
+          ]
+        ],
+        "seconds": 64.64077328902204
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 48,
+        "loss": 0.006458192598074675,
+        "accuracy": 0.9981110691348697,
+        "val_loss": 0.055439566349234484,
+        "val_accuracy": 0.986863711001642,
+        "seconds": 0.9583377310191281
+      }
+    },
+    {
+      "job": {
+        "id": "t04_s10_cfc_native",
+        "target": 4,
+        "seed": 10,
+        "condition": "cfc_native",
+        "model": "cfc",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_04/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_04/seed_10",
+        "run_name": "cfc_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_04/seed_10/cfc"
+      },
+      "result": {
+        "test_accuracy": 0.7707129094412332,
+        "test_macro_f1": 0.7221500527349806,
+        "test_loss": 0.5354481520353743,
+        "test_samples": 519,
+        "best_pt_epoch": 45,
+        "best_ft_epoch": 196,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            7,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            11,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            16,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            123,
+            2,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            9,
+            86,
+            32,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            40,
+            19,
+            51,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            84
+          ]
+        ],
+        "seconds": 498.6080811099964
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 45,
+        "loss": 0.019360821213872986,
+        "accuracy": 0.9967888175292784,
+        "val_loss": 0.04359811516279853,
+        "val_accuracy": 0.9885057471264368,
+        "seconds": 7.674963117984589
+      }
+    },
+    {
+      "job": {
+        "id": "t04_s11_gru_native",
+        "target": 4,
+        "seed": 11,
+        "condition": "gru_native",
+        "model": "gru",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_04/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_04/seed_11",
+        "run_name": "gru_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_04/seed_11/gru"
+      },
+      "result": {
+        "test_accuracy": 0.8285163776493256,
+        "test_macro_f1": 0.7809292197294588,
+        "test_loss": 0.5290098529693048,
+        "test_samples": 519,
+        "best_pt_epoch": 19,
+        "best_ft_epoch": 198,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            8,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            11,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            15,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            18,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            114,
+            3,
+            11,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            3,
+            104,
+            19,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            18,
+            21,
+            72,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            83
+          ]
+        ],
+        "seconds": 64.62709134601755
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 19,
+        "loss": 0.07462992312820803,
+        "accuracy": 0.9726105024556101,
+        "val_loss": 0.06259542228944587,
+        "val_accuracy": 0.9786535303776683,
+        "seconds": 0.9468804839998484
+      }
+    },
+    {
+      "job": {
+        "id": "t04_s11_cfc_native",
+        "target": 4,
+        "seed": 11,
+        "condition": "cfc_native",
+        "model": "cfc",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_04/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_04/seed_11",
+        "run_name": "cfc_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_04/seed_11/cfc"
+      },
+      "result": {
+        "test_accuracy": 0.7398843930635838,
+        "test_macro_f1": 0.6835904464684303,
+        "test_loss": 0.632169644150036,
+        "test_samples": 519,
+        "best_pt_epoch": 49,
+        "best_ft_epoch": 141,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            5,
+            3,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            8,
+            0,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            19,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            113,
+            6,
+            9,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10,
+            94,
+            23,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            47,
+            24,
+            39,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            84
+          ]
+        ],
+        "seconds": 496.66536330699455
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 49,
+        "loss": 0.024395656554520265,
+        "accuracy": 0.994522100491122,
+        "val_loss": 0.05808973730173213,
+        "val_accuracy": 0.9802955665024631,
+        "seconds": 7.731913027004339
+      }
+    },
+    {
+      "job": {
+        "id": "t04_s12_gru_native",
+        "target": 4,
+        "seed": 12,
+        "condition": "gru_native",
+        "model": "gru",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_04/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_04/seed_12",
+        "run_name": "gru_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_04/seed_12/gru"
+      },
+      "result": {
+        "test_accuracy": 0.7745664739884393,
+        "test_macro_f1": 0.753866292507198,
+        "test_loss": 0.5944533925270213,
+        "test_samples": 519,
+        "best_pt_epoch": 43,
+        "best_ft_epoch": 35,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            7,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            9,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            16,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            19,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            107,
+            7,
+            14,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            8,
+            96,
+            22,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            0,
+            0,
+            0,
+            15,
+            36,
+            57,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            84
+          ]
+        ],
+        "seconds": 64.9940292010433
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 43,
+        "loss": 0.013898171550528476,
+        "accuracy": 0.9956554590102002,
+        "val_loss": 0.061409052663248746,
+        "val_accuracy": 0.9770114942528736,
+        "seconds": 0.9695331370458007
+      }
+    },
+    {
+      "job": {
+        "id": "t04_s12_cfc_native",
+        "target": 4,
+        "seed": 12,
+        "condition": "cfc_native",
+        "model": "cfc",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_04/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_04/seed_12",
+        "run_name": "cfc_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_04/seed_12/cfc"
+      },
+      "result": {
+        "test_accuracy": 0.8188824662813102,
+        "test_macro_f1": 0.7738241385895334,
+        "test_loss": 0.6164579817285916,
+        "test_samples": 519,
+        "best_pt_epoch": 39,
+        "best_ft_epoch": 191,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            8,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            13,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            14,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            7,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            19,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            125,
+            1,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            7,
+            105,
+            13,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            36,
+            24,
+            50,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            84
+          ]
+        ],
+        "seconds": 493.79715629300335
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 39,
+        "loss": 0.035835441828201885,
+        "accuracy": 0.9918775972799395,
+        "val_loss": 0.06221499153350179,
+        "val_accuracy": 0.9835796387520526,
+        "seconds": 7.666872280009557
+      }
+    },
+    {
+      "job": {
+        "id": "t05_s10_gru_native",
+        "target": 5,
+        "seed": 10,
+        "condition": "gru_native",
+        "model": "gru",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_05/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_05/seed_10",
+        "run_name": "gru_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_05/seed_10/gru"
+      },
+      "result": {
+        "test_accuracy": 0.8795955882352942,
+        "test_macro_f1": 0.8762908376606701,
+        "test_loss": 0.39077456295490265,
+        "test_samples": 1088,
+        "best_pt_epoch": 47,
+        "best_ft_epoch": 13,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            107,
+            6,
+            3,
+            4,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0
+          ],
+          [
+            2,
+            109,
+            5,
+            2,
+            3,
+            1,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            2,
+            0,
+            104,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            3,
+            7,
+            96,
+            1,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            93,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            2,
+            1,
+            110,
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            51,
+            2,
+            14,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            98,
+            6,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            30,
+            5,
+            97,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            2,
+            92
+          ]
+        ],
+        "seconds": 66.28988772496814
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 47,
+        "loss": 0.04639414619609761,
+        "accuracy": 0.9848355403673644,
+        "val_loss": 0.06556431932581795,
+        "val_accuracy": 0.9833333333333333,
+        "seconds": 0.8532877379911952
+      }
+    },
+    {
+      "job": {
+        "id": "t05_s10_cfc_native",
+        "target": 5,
+        "seed": 10,
+        "condition": "cfc_native",
+        "model": "cfc",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_05/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_05/seed_10",
+        "run_name": "cfc_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_05/seed_10/cfc"
+      },
+      "result": {
+        "test_accuracy": 0.8988970588235294,
+        "test_macro_f1": 0.8943298657813747,
+        "test_loss": 0.3655538355164668,
+        "test_samples": 1088,
+        "best_pt_epoch": 41,
+        "best_ft_epoch": 147,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            119,
+            2,
+            1,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            115,
+            1,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            101,
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            3
+          ],
+          [
+            2,
+            0,
+            2,
+            102,
+            4,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            11,
+            0,
+            2,
+            79,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            117,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            58,
+            3,
+            10,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            4,
+            99,
+            3,
+            2
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            29,
+            10,
+            94,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            94
+          ]
+        ],
+        "seconds": 506.16432425100356
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 41,
+        "loss": 0.03526056880654114,
+        "accuracy": 0.9946604015378043,
+        "val_loss": 0.10154893906028183,
+        "val_accuracy": 0.9666666666666667,
+        "seconds": 6.9064048629952595
+      }
+    },
+    {
+      "job": {
+        "id": "t05_s11_gru_native",
+        "target": 5,
+        "seed": 11,
+        "condition": "gru_native",
+        "model": "gru",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_05/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_05/seed_11",
+        "run_name": "gru_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_05/seed_11/gru"
+      },
+      "result": {
+        "test_accuracy": 0.8878676470588235,
+        "test_macro_f1": 0.8834295505890111,
+        "test_loss": 0.40656156202449517,
+        "test_samples": 1088,
+        "best_pt_epoch": 38,
+        "best_ft_epoch": 149,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            121,
+            1,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            9,
+            112,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            107,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            4,
+            1,
+            94,
+            3,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            91,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            2,
+            112,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            52,
+            2,
+            13,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            104,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            42,
+            7,
+            83,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            3,
+            3,
+            90
+          ]
+        ],
+        "seconds": 66.14322020497639
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 38,
+        "loss": 0.00985441551516322,
+        "accuracy": 0.9967962409226826,
+        "val_loss": 0.06936090985933939,
+        "val_accuracy": 0.9685185185185186,
+        "seconds": 0.8572467640042305
+      }
+    },
+    {
+      "job": {
+        "id": "t05_s11_cfc_native",
+        "target": 5,
+        "seed": 11,
+        "condition": "cfc_native",
+        "model": "cfc",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_05/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_05/seed_11",
+        "run_name": "cfc_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_05/seed_11/cfc"
+      },
+      "result": {
+        "test_accuracy": 0.8952205882352942,
+        "test_macro_f1": 0.8923503911286993,
+        "test_loss": 0.31325482226469936,
+        "test_samples": 1088,
+        "best_pt_epoch": 41,
+        "best_ft_epoch": 97,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            120,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            9,
+            112,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            102,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            6,
+            0,
+            2,
+            103,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            0,
+            0,
+            1,
+            89,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            6,
+            0,
+            111,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            55,
+            2,
+            12,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            11,
+            97,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            38,
+            5,
+            90,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            95
+          ]
+        ],
+        "seconds": 510.58275984803913
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 41,
+        "loss": 0.03398646047638808,
+        "accuracy": 0.9942332336608287,
+        "val_loss": 0.07683975255047834,
+        "val_accuracy": 0.9740740740740741,
+        "seconds": 7.030056340969168
+      }
+    },
+    {
+      "job": {
+        "id": "t05_s12_gru_native",
+        "target": 5,
+        "seed": 12,
+        "condition": "gru_native",
+        "model": "gru",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_05/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_05/seed_12",
+        "run_name": "gru_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_05/seed_12/gru"
+      },
+      "result": {
+        "test_accuracy": 0.8556985294117647,
+        "test_macro_f1": 0.8529793898333958,
+        "test_loss": 0.45458870994694095,
+        "test_samples": 1088,
+        "best_pt_epoch": 30,
+        "best_ft_epoch": 12,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            118,
+            1,
+            2,
+            0,
+            1,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            91,
+            1,
+            0,
+            13,
+            8,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            105,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            7,
+            10,
+            87,
+            2,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            91,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            113,
+            4,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            59,
+            1,
+            8,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            12,
+            92,
+            4,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            44,
+            5,
+            81,
+            4
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            94
+          ]
+        ],
+        "seconds": 66.63937039201846
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 30,
+        "loss": 0.06132173799478601,
+        "accuracy": 0.979282357966681,
+        "val_loss": 0.08269668287701076,
+        "val_accuracy": 0.9703703703703703,
+        "seconds": 0.8617675369605422
+      }
+    },
+    {
+      "job": {
+        "id": "t05_s12_cfc_native",
+        "target": 5,
+        "seed": 12,
+        "condition": "cfc_native",
+        "model": "cfc",
+        "time_mode": "native",
+        "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_05/splits.json",
+        "output": "/home/lena/Projects/lnn_har/results/nfs_fi/time_controls_multi_target/target_05/seed_12",
+        "run_name": "cfc_native",
+        "reuse": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_05/seed_12/cfc"
+      },
+      "result": {
+        "test_accuracy": 0.8832720588235294,
+        "test_macro_f1": 0.8803037107620216,
+        "test_loss": 0.3792758798774551,
+        "test_samples": 1088,
+        "best_pt_epoch": 42,
+        "best_ft_epoch": 120,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            110,
+            2,
+            7,
+            0,
+            2,
+            2,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            4,
+            116,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            107,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            2,
+            103,
+            5,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            2,
+            88,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            8,
+            0,
+            2,
+            0,
+            107,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            1,
+            1,
+            0,
+            0,
+            59,
+            0,
+            7,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            99,
+            2,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            41,
+            6,
+            87,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            5,
+            0,
+            85
+          ]
+        ],
+        "seconds": 509.35981744300807
+      },
+      "selected_pretraining": {
+        "phase": "pretraining",
+        "epoch": 42,
+        "loss": 0.031404066810186274,
+        "accuracy": 0.9959419051687313,
+        "val_loss": 0.08571650915675694,
+        "val_accuracy": 0.9740740740740741,
+        "seconds": 6.854719921015203
+      }
+    }
+  ],
+  "per_target": {
+    "t01_gru_native": {
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.8990854619993692,
+        "sample_std": 0.007100807473476968
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.8974669706711073,
+        "sample_std": 0.006921313243480336
+      }
+    },
+    "t02_gru_native": {
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.8447984552256819,
+        "sample_std": 0.022498054931655395
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.8450642912637195,
+        "sample_std": 0.01725782388640381
+      }
+    },
+    "t03_gru_native": {
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.9362786745964317,
+        "sample_std": 0.0075515670495459935
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.9425344799448698,
+        "sample_std": 0.00751347830362552
+      }
+    },
+    "t04_gru_native": {
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.8086062941554272,
+        "sample_std": 0.029620687366988363
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.7696694073935105,
+        "sample_std": 0.014091902142984638
+      }
+    },
+    "t05_gru_native": {
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.8743872549019608,
+        "sample_std": 0.016705031715950454
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.8708999260276923,
+        "sample_std": 0.015924808277861108
+      }
+    },
+    "t01_cfc_native": {
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.9262062440870388,
+        "sample_std": 0.008083258037197278
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.9241620436191145,
+        "sample_std": 0.005549102737206173
+      }
+    },
+    "t02_cfc_native": {
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.8756939415882211,
+        "sample_std": 0.014578487927146002
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.8779490795105459,
+        "sample_std": 0.01170725268742122
+      }
+    },
+    "t03_cfc_native": {
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.9558198810535258,
+        "sample_std": 0.0038934372939302257
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.9595385839921771,
+        "sample_std": 0.003202879600435978
+      }
+    },
+    "t04_cfc_native": {
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.7764932562620425,
+        "sample_std": 0.03981498712865479
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.7265215459309814,
+        "sample_std": 0.045275404614685856
+      }
+    },
+    "t05_cfc_native": {
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.8924632352941178,
+        "sample_std": 0.008169296339444477
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.8889946558906986,
+        "sample_std": 0.00759137506631052
+      }
+    },
+    "t01_gru_no_embedding": {
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.9318826868495743,
+        "sample_std": 0.00491594363548403
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.9318884588826949,
+        "sample_std": 0.0049796498464868885
+      }
+    },
+    "t02_gru_no_embedding": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": 0.8674873280231716,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": 0.8679693515397421,
+        "sample_std": null
+      }
+    },
+    "t03_gru_no_embedding": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": 0.9209855564995751,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": 0.9257951719298431,
+        "sample_std": null
+      }
+    },
+    "t01_cfc_no_embedding": {
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.9151687164932198,
+        "sample_std": 0.0211619035885306
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.9134060846209436,
+        "sample_std": 0.02174336492369149
+      }
+    },
+    "t02_cfc_no_embedding": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": 0.9015206372194062,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": 0.8972472142889343,
+        "sample_std": null
+      }
+    },
+    "t03_cfc_no_embedding": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": 0.9439252336448598,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": 0.9503788560376654,
+        "sample_std": null
+      }
+    },
+    "t01_cfc_constant_cell": {
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.9145380006307159,
+        "sample_std": 0.015206008768516199
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.9118784162293699,
+        "sample_std": 0.014441336526938216
+      }
+    },
+    "t01_cfc_constant_all": {
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.9236833806370232,
+        "sample_std": 0.015381581076325725
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.9211342214336029,
+        "sample_std": 0.014725195578954553
+      }
+    },
+    "t01_cfc_no_embedding_constant": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": 0.935666982024598,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": 0.9362829834746119,
+        "sample_std": null
+      }
+    },
+    "t02_cfc_no_embedding_constant": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": 0.9051412020275162,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": 0.9013776245277881,
+        "sample_std": null
+      }
+    },
+    "t03_cfc_no_embedding_constant": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": 0.9583687340696686,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": 0.962994564301099,
+        "sample_std": null
+      }
+    }
+  },
+  "overall_equal_target_weight": {
+    "gru_native": {
+      "test_accuracy": {
+        "n": 5,
+        "mean": 0.8726312281757741,
+        "sample_std": 0.04906058239393456
+      },
+      "test_macro_f1": {
+        "n": 5,
+        "mean": 0.8651270150601797,
+        "sample_std": 0.06439290061296919
+      }
+    },
+    "cfc_native": {
+      "test_accuracy": {
+        "n": 5,
+        "mean": 0.8853353116569892,
+        "sample_std": 0.06824379820813974
+      },
+      "test_macro_f1": {
+        "n": 5,
+        "mean": 0.8754331817887036,
+        "sample_std": 0.08918119094024819
+      }
+    },
+    "gru_no_embedding": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": 0.9318826868495743,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": 0.9318884588826949,
+        "sample_std": null
+      }
+    },
+    "cfc_no_embedding": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": 0.9151687164932198,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": 0.9134060846209436,
+        "sample_std": null
+      }
+    },
+    "cfc_constant_cell": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": 0.9145380006307159,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": 0.9118784162293699,
+        "sample_std": null
+      }
+    },
+    "cfc_constant_all": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": 0.9236833806370232,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": 0.9211342214336029,
+        "sample_std": null
+      }
+    }
+  },
+  "control_minus_native": {
+    "t01_gru_no_embedding_minus_native": {
+      "test_accuracy": {
+        "n": 3,
+        "mean": 0.032797224850204976,
+        "sample_std": 0.003938819298895249
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": 0.03442148821158767,
+        "sample_std": 0.005404012086615166
+      }
+    },
+    "t02_gru_no_embedding_minus_native": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": 0.00434467776973213,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": 0.009557179124158877,
+        "sample_std": null
+      }
+    },
+    "t03_gru_no_embedding_minus_native": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": -0.00679694137638065,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": -0.008487500106919676,
+        "sample_std": null
+      }
+    },
+    "gru_no_embedding_minus_native_equal_target_means": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": 0.032797224850204976,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": 0.03442148821158767,
+        "sample_std": null
+      }
+    },
+    "t01_cfc_no_embedding_minus_native": {
+      "test_accuracy": {
+        "n": 3,
+        "mean": -0.011037527593819004,
+        "sample_std": 0.02568957660601236
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": -0.01075595899817087,
+        "sample_std": 0.024418430519442133
+      }
+    },
+    "t02_cfc_no_embedding_minus_native": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": 0.02389572773352644,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": 0.016817563117148993,
+        "sample_std": null
+      }
+    },
+    "t03_cfc_no_embedding_minus_native": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": -0.008496176720475757,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": -0.00637153013821723,
+        "sample_std": null
+      }
+    },
+    "cfc_no_embedding_minus_native_equal_target_means": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": -0.011037527593819004,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": -0.01075595899817087,
+        "sample_std": null
+      }
+    },
+    "t01_cfc_constant_cell_minus_native": {
+      "test_accuracy": {
+        "n": 3,
+        "mean": -0.011668243456322891,
+        "sample_std": 0.008790513948133932
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": -0.012283627389744423,
+        "sample_std": 0.00941734641443222
+      }
+    },
+    "cfc_constant_cell_minus_native_equal_target_means": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": -0.011668243456322891,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": -0.012283627389744423,
+        "sample_std": null
+      }
+    },
+    "t01_cfc_constant_all_minus_native": {
+      "test_accuracy": {
+        "n": 3,
+        "mean": -0.002522863450015733,
+        "sample_std": 0.016531494698304824
+      },
+      "test_macro_f1": {
+        "n": 3,
+        "mean": -0.003027822185511453,
+        "sample_std": 0.014259623755748256
+      }
+    },
+    "cfc_constant_all_minus_native_equal_target_means": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": -0.002522863450015733,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": -0.003027822185511453,
+        "sample_std": null
+      }
+    },
+    "t01_cfc_no_embedding_constant_minus_native": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": 0.01797540208136239,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": 0.017657757934016916,
+        "sample_std": null
+      }
+    },
+    "t02_cfc_no_embedding_constant_minus_native": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": 0.027516292541636456,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": 0.020947973356002847,
+        "sample_std": null
+      }
+    },
+    "t03_cfc_no_embedding_constant_minus_native": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": 0.005947323704333041,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": 0.006244178125216382,
+        "sample_std": null
+      }
+    }
+  },
+  "cfc_real_minus_constant_without_embedding": {
+    "1": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": -0.0018921475875118832,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": -0.0028761915794955906,
+        "sample_std": null
+      }
+    },
+    "2": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": -0.003620564808110016,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": -0.004130410238853854,
+        "sample_std": null
+      }
+    },
+    "3": {
+      "test_accuracy": {
+        "n": 1,
+        "mean": -0.014443500424808797,
+        "sample_std": null
+      },
+      "test_macro_f1": {
+        "n": 1,
+        "mean": -0.012615708263433612,
+        "sample_std": null
+      }
+    }
+  },
+  "note": "Partial until completed; overall means weight each completed target equally; std across target means differs from seed std."
+}

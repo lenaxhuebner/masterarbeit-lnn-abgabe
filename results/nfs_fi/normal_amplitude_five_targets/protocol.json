@@ -1,0 +1,72 @@
+{
+  "targets": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "seeds": [
+    10,
+    11,
+    12
+  ],
+  "training_runs": 120,
+  "stages": [
+    [
+      "main",
+      [
+        "gru98",
+        "cfc_real"
+      ]
+    ],
+    [
+      "constant_control",
+      [
+        "cfc_constant"
+      ]
+    ]
+  ],
+  "candidates_per_model_target": 6,
+  "learning_rate_factors": [
+    0.3,
+    1.0,
+    3.0
+  ],
+  "pretraining_weight_decay": [
+    0.001,
+    0.01
+  ],
+  "base_learning_rates": {
+    "gru_pt": 0.001,
+    "cfc_pt": 0.0001,
+    "ft_mlp": 0.003,
+    "ft_temporal": 0.0009
+  },
+  "learning_rate_rule": "Multiply all three learning rates by candidate factor. Same grid size, model-specific PT base.",
+  "fixed": {
+    "pt_epochs": 50,
+    "ft_epochs": 200,
+    "ft_weight_decay": 0.001,
+    "readout": "mean",
+    "features": "117 published amplitude features, no extra zscore, differences, time embedding or packet-loss augmentation"
+  },
+  "selection": "Seed10: minimum target validation loss, ties factor then PT weight decay. PT checkpoint by source validation loss. Lock every target/model choice in each stage before any test evaluation in that stage.",
+  "repeats": "Seeds11/12 repeat selected hyperparameters. Seed10 selected checkpoint evaluated without retraining.",
+  "reuse": "Fresh validation-only searches; no existing test results used for candidate selection.",
+  "limitations": "Previously inspected exploratory test splits. Equal candidates and epochs, not equal wall time. Domain-level published amplitude scaling predates splits. Repeated seeds share test recordings; target training folds overlap.",
+  "parameters": {
+    "gru98": 76130,
+    "cfc_real": 76362,
+    "cfc_constant": 76362
+  },
+  "sha256": {
+    "scripts/queue_nfsfi_amplitude_main.py": "7ecd5290f9e441301aeff9b8f5703cde20c5545bd72834d412356d87d028cd3d",
+    "scripts/run_nfsfi_validation_comparison.py": "053aaf58fd1105aefb3b7e3a05bcb87062d21a1c94a99df67e9e0499251db1e8",
+    "results/nfs_fi/overnight_mean_time/target_01/splits.json": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+    "results/nfs_fi/overnight_mean_time/target_02/splits.json": "8127c97ef6ad4214c62be0d18d99be2b8281be941d2e379b106e3dac76e8aa6d",
+    "results/nfs_fi/overnight_mean_time/target_03/splits.json": "9032ef548fe6ccc6ac0beca784db98841fd471cef0e577c45cc53d10f4521644",
+    "results/nfs_fi/overnight_mean_time/target_04/splits.json": "bb9e00f6a39516fad48d3d8042f7890f39b3c97d35d6b03e189052978376782f",
+    "results/nfs_fi/overnight_mean_time/target_05/splits.json": "f06d57da9086ec3ecc7378101f2a7ecc56b6f0271a93f7237076768fc293bec4"
+  }
+}

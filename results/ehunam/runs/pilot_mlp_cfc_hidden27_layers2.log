@@ -1,0 +1,31 @@
+
+Running cfc with seed 1
+Epoch 01 | train loss 1.7249, train acc 0.219, train f1 0.206 | val loss 1.8300, val acc 0.171, val f1 0.140
+Epoch 02 | train loss 1.6171, train acc 0.278, train f1 0.248 | val loss 1.6807, val acc 0.261, val f1 0.205
+Epoch 03 | train loss 1.5199, train acc 0.330, train f1 0.296 | val loss 1.5824, val acc 0.306, val f1 0.309
+Epoch 04 | train loss 1.4412, train acc 0.376, train f1 0.353 | val loss 1.5548, val acc 0.313, val f1 0.280
+Epoch 05 | train loss 1.3911, train acc 0.408, train f1 0.386 | val loss 1.5010, val acc 0.362, val f1 0.351
+Epoch 06 | train loss 1.3536, train acc 0.425, train f1 0.403 | val loss 1.6142, val acc 0.330, val f1 0.307
+Epoch 07 | train loss 1.3130, train acc 0.447, train f1 0.426 | val loss 1.5464, val acc 0.356, val f1 0.346
+Epoch 08 | train loss 1.2833, train acc 0.458, train f1 0.438 | val loss 1.5597, val acc 0.359, val f1 0.347
+Epoch 09 | train loss 1.2558, train acc 0.468, train f1 0.450 | val loss 1.6120, val acc 0.355, val f1 0.343
+Epoch 10 | train loss 1.2310, train acc 0.488, train f1 0.471 | val loss 1.7091, val acc 0.355, val f1 0.348
+Epoch 11 | train loss 1.2089, train acc 0.488, train f1 0.471 | val loss 1.4345, val acc 0.398, val f1 0.389
+Epoch 12 | train loss 1.1839, train acc 0.511, train f1 0.494 | val loss 1.4957, val acc 0.390, val f1 0.386
+Epoch 13 | train loss 1.1576, train acc 0.514, train f1 0.493 | val loss 1.6232, val acc 0.375, val f1 0.365
+Epoch 14 | train loss 1.1500, train acc 0.523, train f1 0.507 | val loss 1.4802, val acc 0.399, val f1 0.406
+Epoch 15 | train loss 1.1290, train acc 0.527, train f1 0.510 | val loss 1.4882, val acc 0.407, val f1 0.393
+Epoch 16 | train loss 1.1088, train acc 0.536, train f1 0.519 | val loss 1.5128, val acc 0.397, val f1 0.397
+Epoch 17 | train loss 1.0912, train acc 0.548, train f1 0.532 | val loss 1.5544, val acc 0.412, val f1 0.403
+Epoch 18 | train loss 1.0787, train acc 0.552, train f1 0.535 | val loss 1.5211, val acc 0.415, val f1 0.404
+Epoch 19 | train loss 1.0548, train acc 0.564, train f1 0.547 | val loss 1.5349, val acc 0.400, val f1 0.399
+Early stopping after epoch 19: validation loss did not improve for 8 epochs.
+Best epoch 11 | val loss 1.4345, val acc 0.398, val f1 0.389
+Test evaluation skipped for this model-selection run.
+History saved to: results/ehunam/runs/pilot_mlp_cfc_hidden27_layers2/cfc_seed1_20260910_154438_history.csv
+Summary saved to: results/ehunam/runs/pilot_mlp_cfc_hidden27_layers2/cfc_seed1_20260910_154438_summary.json
+Best model saved to: results/ehunam/runs/pilot_mlp_cfc_hidden27_layers2/cfc_seed1_20260910_154438_best_model.pt
+
+cfc over seeds [1] | test evaluation skipped
+Seed summary saved to: results/ehunam/runs/pilot_mlp_cfc_hidden27_layers2/cfc_seeds_20260910_154438_summary.json
+Seed runs saved to: results/ehunam/runs/pilot_mlp_cfc_hidden27_layers2/cfc_seeds_20260910_154438_runs.csv

@@ -1,0 +1,21 @@
+{
+  "source_file": "data1/drink.csv",
+  "source_revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+  "partial_file": true,
+  "bytes": 2097152,
+  "sha256": "b8f64bb8f0644b4a652d8aa898241690d6cb82c77c1e5242e221da15b81bea55",
+  "valid_rows_128_iq": 4667,
+  "invalid_rows": 0,
+  "duration_seconds": 22.776441,
+  "timestamp_differences_microseconds": {
+    "min": 141,
+    "median": 4000.0,
+    "p99": 12000,
+    "max": 50001,
+    "nonpositive": 0
+  },
+  "missing_metadata_paths": [
+    "data2/sleep_1.csv"
+  ],
+  "timestamp_unit": "microseconds per authors; no independent firmware audit"
+}

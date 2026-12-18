@@ -1,0 +1,114 @@
+[
+  {
+    "training_condition": "measured_seconds",
+    "pattern": "iid",
+    "loss_rate": 0.1,
+    "real_minus_constant_accuracy_pp": 0.00814000814000811,
+    "sample_std_pp": 0.05083433454129733
+  },
+  {
+    "training_condition": "measured_seconds",
+    "pattern": "iid",
+    "loss_rate": 0.3,
+    "real_minus_constant_accuracy_pp": 0.024420024420024333,
+    "sample_std_pp": 0.11190661037743159
+  },
+  {
+    "training_condition": "measured_seconds",
+    "pattern": "iid",
+    "loss_rate": 0.5,
+    "real_minus_constant_accuracy_pp": 0.03256003256003244,
+    "sample_std_pp": 0.05639563069007314
+  },
+  {
+    "training_condition": "measured_seconds",
+    "pattern": "iid",
+    "loss_rate": 0.7,
+    "real_minus_constant_accuracy_pp": 0.09768009768010104,
+    "sample_std_pp": 0.2751996988909584
+  },
+  {
+    "training_condition": "measured_seconds",
+    "pattern": "block",
+    "loss_rate": 0.1,
+    "real_minus_constant_accuracy_pp": -0.04070004070004056,
+    "sample_std_pp": 0.06145571375881744
+  },
+  {
+    "training_condition": "measured_seconds",
+    "pattern": "block",
+    "loss_rate": 0.3,
+    "real_minus_constant_accuracy_pp": -0.01628001628001622,
+    "sample_std_pp": 0.0857603073085283
+  },
+  {
+    "training_condition": "measured_seconds",
+    "pattern": "block",
+    "loss_rate": 0.5,
+    "real_minus_constant_accuracy_pp": 0.03256003256003244,
+    "sample_std_pp": 0.08576030730852831
+  },
+  {
+    "training_condition": "measured_seconds",
+    "pattern": "block",
+    "loss_rate": 0.7,
+    "real_minus_constant_accuracy_pp": -0.11396011396011356,
+    "sample_std_pp": 0.18968140330046404
+  },
+  {
+    "training_condition": "measured_train_mean",
+    "pattern": "iid",
+    "loss_rate": 0.1,
+    "real_minus_constant_accuracy_pp": 0.9116809116809085,
+    "sample_std_pp": 1.0060733939262723
+  },
+  {
+    "training_condition": "measured_train_mean",
+    "pattern": "iid",
+    "loss_rate": 0.3,
+    "real_minus_constant_accuracy_pp": 0.2767602767602758,
+    "sample_std_pp": 1.4174837314474669
+  },
+  {
+    "training_condition": "measured_train_mean",
+    "pattern": "iid",
+    "loss_rate": 0.5,
+    "real_minus_constant_accuracy_pp": -0.5860805860805878,
+    "sample_std_pp": 0.9042006633247279
+  },
+  {
+    "training_condition": "measured_train_mean",
+    "pattern": "iid",
+    "loss_rate": 0.7,
+    "real_minus_constant_accuracy_pp": -2.9222629222629153,
+    "sample_std_pp": 0.7974300301522826
+  },
+  {
+    "training_condition": "measured_train_mean",
+    "pattern": "block",
+    "loss_rate": 0.1,
+    "real_minus_constant_accuracy_pp": 0.6756206756206733,
+    "sample_std_pp": 1.2281435384642885
+  },
+  {
+    "training_condition": "measured_train_mean",
+    "pattern": "block",
+    "loss_rate": 0.3,
+    "real_minus_constant_accuracy_pp": 1.098901098901095,
+    "sample_std_pp": 1.2478130687219706
+  },
+  {
+    "training_condition": "measured_train_mean",
+    "pattern": "block",
+    "loss_rate": 0.5,
+    "real_minus_constant_accuracy_pp": 1.1396011396011394,
+    "sample_std_pp": 1.5454872493357197
+  },
+  {
+    "training_condition": "measured_train_mean",
+    "pattern": "block",
+    "loss_rate": 0.7,
+    "real_minus_constant_accuracy_pp": 0.6023606023606038,
+    "sample_std_pp": 1.1944196502382152
+  }
+]

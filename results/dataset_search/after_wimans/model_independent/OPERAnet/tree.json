@@ -1,0 +1,115 @@
+{
+  "sha": "229e75d77ae7b7a7459cdbb5513b474421c5a16f",
+  "url": "https://api.github.com/repos/RogetK/ODDET/git/trees/229e75d77ae7b7a7459cdbb5513b474421c5a16f",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f8e92f6c2331fb736844ccb328e69c57ea4e266",
+      "size": 32,
+      "url": "https://api.github.com/repos/RogetK/ODDET/git/blobs/7f8e92f6c2331fb736844ccb328e69c57ea4e266"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76aecaba14b117bdd9088082c549e09807d4f1d6",
+      "size": 1066,
+      "url": "https://api.github.com/repos/RogetK/ODDET/git/blobs/76aecaba14b117bdd9088082c549e09807d4f1d6"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5bd3e6e6de2ed494f083f4165ef8f727fcbd097e",
+      "size": 1043,
+      "url": "https://api.github.com/repos/RogetK/ODDET/git/blobs/5bd3e6e6de2ed494f083f4165ef8f727fcbd097e"
+    },
+    {
+      "path": "configs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e1ae9596b4fff84e78455ab97af8b0e5c8cdf127",
+      "url": "https://api.github.com/repos/RogetK/ODDET/git/trees/e1ae9596b4fff84e78455ab97af8b0e5c8cdf127"
+    },
+    {
+      "path": "configs/config.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a478cd5561e7941b795c95ff9af81ded670e2392",
+      "size": 123,
+      "url": "https://api.github.com/repos/RogetK/ODDET/git/blobs/a478cd5561e7941b795c95ff9af81ded670e2392"
+    },
+    {
+      "path": "configs/sets",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d57bba0a9d9ed57e8f753ca8967d200bd4d77cd5",
+      "url": "https://api.github.com/repos/RogetK/ODDET/git/trees/d57bba0a9d9ed57e8f753ca8967d200bd4d77cd5"
+    },
+    {
+      "path": "configs/sets/uwb1_cfg.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eddeba16e45951b8b95acd0a1bb13089f4ba0ac6",
+      "size": 31,
+      "url": "https://api.github.com/repos/RogetK/ODDET/git/blobs/eddeba16e45951b8b95acd0a1bb13089f4ba0ac6"
+    },
+    {
+      "path": "descriptors",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9e4342a1e88d1301dd79df3a0df4bb788ceb989f",
+      "url": "https://api.github.com/repos/RogetK/ODDET/git/trees/9e4342a1e88d1301dd79df3a0df4bb788ceb989f"
+    },
+    {
+      "path": "descriptors/uwb1.yml",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf226f7698229532d6c46c0d94e5570dd174aabd",
+      "size": 100,
+      "url": "https://api.github.com/repos/RogetK/ODDET/git/blobs/cf226f7698229532d6c46c0d94e5570dd174aabd"
+    },
+    {
+      "path": "liboddet",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "096e0b6daea6ea8ad52589c90e317d5ebba84bfa",
+      "url": "https://api.github.com/repos/RogetK/ODDET/git/trees/096e0b6daea6ea8ad52589c90e317d5ebba84bfa"
+    },
+    {
+      "path": "liboddet/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/RogetK/ODDET/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "liboddet/parse.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1750b08fe9804efc9a7a31d2f15096555fe1618",
+      "size": 167,
+      "url": "https://api.github.com/repos/RogetK/ODDET/git/blobs/e1750b08fe9804efc9a7a31d2f15096555fe1618"
+    },
+    {
+      "path": "oddet.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "3f982eb62b90373ff9a30cf61d0e7c55c669e118",
+      "size": 6131,
+      "url": "https://api.github.com/repos/RogetK/ODDET/git/blobs/3f982eb62b90373ff9a30cf61d0e7c55c669e118"
+    },
+    {
+      "path": "test_oddet.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "37e159836d9c3fe0b4aff4abf014e69b84621f09",
+      "size": 47,
+      "url": "https://api.github.com/repos/RogetK/ODDET/git/blobs/37e159836d9c3fe0b4aff4abf014e69b84621f09"
+    }
+  ],
+  "truncated": false
+}

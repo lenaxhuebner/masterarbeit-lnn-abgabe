@@ -1,0 +1,165 @@
+{
+  "sha": "78bd0769f8398b1300c083aad15053eaa435e935",
+  "url": "https://api.github.com/repos/ermongroup/Wifi_Activity_Recognition/git/trees/78bd0769f8398b1300c083aad15053eaa435e935",
+  "tree": [
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "size": 35149,
+      "url": "https://api.github.com/repos/ermongroup/Wifi_Activity_Recognition/git/blobs/f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+    },
+    {
+      "path": "PCA_STFT_visualize.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "40d9afb927e32cec1c653c8fc03da20907be58c8",
+      "size": 3124752,
+      "url": "https://api.github.com/repos/ermongroup/Wifi_Activity_Recognition/git/blobs/40d9afb927e32cec1c653c8fc03da20907be58c8"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "48f34ec5f78ea14631285df3df9a0bee60e62059",
+      "size": 1643,
+      "url": "https://api.github.com/repos/ermongroup/Wifi_Activity_Recognition/git/blobs/48f34ec5f78ea14631285df3df9a0bee60e62059"
+    },
+    {
+      "path": "cross_vali_data_convert_merge.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5bba890ac4f8a798d9c84d081210cb46ffed3c5",
+      "size": 3409,
+      "url": "https://api.github.com/repos/ermongroup/Wifi_Activity_Recognition/git/blobs/c5bba890ac4f8a798d9c84d081210cb46ffed3c5"
+    },
+    {
+      "path": "cross_vali_input_data.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8fb82e1004ad35a712aa0952503d9b502e2dc23",
+      "size": 3335,
+      "url": "https://api.github.com/repos/ermongroup/Wifi_Activity_Recognition/git/blobs/f8fb82e1004ad35a712aa0952503d9b502e2dc23"
+    },
+    {
+      "path": "cross_vali_recurrent_network_wifi_activity.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "62af7ce48af529e4a8e31cffffe651c613546e27",
+      "size": 9334,
+      "url": "https://api.github.com/repos/ermongroup/Wifi_Activity_Recognition/git/blobs/62af7ce48af529e4a8e31cffffe651c613546e27"
+    },
+    {
+      "path": "datfile_convert_final",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "867e038d3d0943ffb4f61bc87cc9967df65d8d2c",
+      "url": "https://api.github.com/repos/ermongroup/Wifi_Activity_Recognition/git/trees/867e038d3d0943ffb4f61bc87cc9967df65d8d2c"
+    },
+    {
+      "path": "datfile_convert_final/Activity_datfile_to_csvfile.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e27751e463611ccdb5085786a6449f110e71c77c",
+      "size": 1422,
+      "url": "https://api.github.com/repos/ermongroup/Wifi_Activity_Recognition/git/blobs/e27751e463611ccdb5085786a6449f110e71c77c"
+    },
+    {
+      "path": "datfile_convert_final/Function",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "82640bf9b3f68c4b81846e6aea5942f1bda503cd",
+      "url": "https://api.github.com/repos/ermongroup/Wifi_Activity_Recognition/git/trees/82640bf9b3f68c4b81846e6aea5942f1bda503cd"
+    },
+    {
+      "path": "datfile_convert_final/Function/dbinv.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fed2af5d3e998fe340ce9979b4a37e78de690839",
+      "size": 145,
+      "url": "https://api.github.com/repos/ermongroup/Wifi_Activity_Recognition/git/blobs/fed2af5d3e998fe340ce9979b4a37e78de690839"
+    },
+    {
+      "path": "datfile_convert_final/Function/get_scaled_csi.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "81b07a12a2d3616530a018c944173774f1596271",
+      "size": 1842,
+      "url": "https://api.github.com/repos/ermongroup/Wifi_Activity_Recognition/git/blobs/81b07a12a2d3616530a018c944173774f1596271"
+    },
+    {
+      "path": "datfile_convert_final/Function/get_total_rss.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e36a868be630183de7a20e57cfa8a7a9495ef70a",
+      "size": 592,
+      "url": "https://api.github.com/repos/ermongroup/Wifi_Activity_Recognition/git/blobs/e36a868be630183de7a20e57cfa8a7a9495ef70a"
+    },
+    {
+      "path": "datfile_convert_final/Function/read_bf_file.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c1dc84f1200dc67e1d832a4fa094facef93feca7",
+      "size": 2577,
+      "url": "https://api.github.com/repos/ermongroup/Wifi_Activity_Recognition/git/blobs/c1dc84f1200dc67e1d832a4fa094facef93feca7"
+    },
+    {
+      "path": "datfile_convert_final/Function/read_bfee.c",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c338ddf62747c03950821bac2013d4bdf70557dc",
+      "size": 4584,
+      "url": "https://api.github.com/repos/ermongroup/Wifi_Activity_Recognition/git/blobs/c338ddf62747c03950821bac2013d4bdf70557dc"
+    },
+    {
+      "path": "datfile_convert_final/Function/read_bfee.mexa64",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bff9e4421ec88944c6dff5438d7adc0613d2be6c",
+      "size": 12613,
+      "url": "https://api.github.com/repos/ermongroup/Wifi_Activity_Recognition/git/blobs/bff9e4421ec88944c6dff5438d7adc0613d2be6c"
+    },
+    {
+      "path": "datfile_convert_final/Function/read_bfee.mexmaci64",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2aa2f3cc4746f815d21a1fae623eb3ace9b05788",
+      "size": 13368,
+      "url": "https://api.github.com/repos/ermongroup/Wifi_Activity_Recognition/git/blobs/2aa2f3cc4746f815d21a1fae623eb3ace9b05788"
+    },
+    {
+      "path": "datfile_convert_final/Function/read_bfee.mexw32",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d8fcc5f56aa006cb5f3296372c699ebe2d7dfbb",
+      "size": 11776,
+      "url": "https://api.github.com/repos/ermongroup/Wifi_Activity_Recognition/git/blobs/5d8fcc5f56aa006cb5f3296372c699ebe2d7dfbb"
+    },
+    {
+      "path": "datfile_convert_final/Function/read_bfee.mexw64",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "637ea636c7ddd792657efd0716c09e5839f6a5c1",
+      "size": 10752,
+      "url": "https://api.github.com/repos/ermongroup/Wifi_Activity_Recognition/git/blobs/637ea636c7ddd792657efd0716c09e5839f6a5c1"
+    },
+    {
+      "path": "datfile_convert_final/interp_filename_change_for_input_3.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "53a5d2430d65f016015f50e0627d569ce6be369e",
+      "size": 949,
+      "url": "https://api.github.com/repos/ermongroup/Wifi_Activity_Recognition/git/blobs/53a5d2430d65f016015f50e0627d569ce6be369e"
+    },
+    {
+      "path": "datfile_convert_final/phase_calibration.m",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91cc125787c09294f1698aa2436f115768656ca3",
+      "size": 561,
+      "url": "https://api.github.com/repos/ermongroup/Wifi_Activity_Recognition/git/blobs/91cc125787c09294f1698aa2436f115768656ca3"
+    }
+  ],
+  "truncated": false
+}

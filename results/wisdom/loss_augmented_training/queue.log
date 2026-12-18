@@ -1,0 +1,9 @@
+{"mode": "measured", "seed": 1, "returncode": 0, "verified": true}
+{"mode": "constant", "seed": 1, "returncode": 0, "verified": true}
+{"mode": "measured", "seed": 2, "returncode": 0, "verified": true}
+{"mode": "constant", "seed": 2, "returncode": 0, "verified": true}
+{"mode": "measured", "seed": 3, "returncode": 0, "verified": true}
+{"mode": "constant", "seed": 3, "returncode": 0, "verified": true}
+2026-10-22 12:40:22.720159: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-10-22 12:40:22.720194: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-10-22 12:40:22.720795: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered

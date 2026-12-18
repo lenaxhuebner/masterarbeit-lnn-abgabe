@@ -1,0 +1,100 @@
+{
+  "model": "cfc_autoncp",
+  "seed": 11,
+  "split_seed": 20261027,
+  "source_train": 4710,
+  "source_val": 543,
+  "replay": 600,
+  "target_train": 240,
+  "target_val": 60,
+  "target_test": 1057,
+  "batch_size": 64,
+  "pt_epochs": 50,
+  "ft_epochs": 200,
+  "pt_lr": 0.0001,
+  "ft_mlp_lr": 0.003,
+  "ft_temporal_lr": 0.0009,
+  "pt_weight_decay": 0.001,
+  "ft_weight_decay": 0.001,
+  "readout": "mean",
+  "readout_features": 64,
+  "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+  "timing_control": {
+    "mode": "no_embedding",
+    "constant_seconds": 0.02302272116005007,
+    "estimated_from": "Positive intervals of source_train only",
+    "first_delta": 0,
+    "padding_delta": 0,
+    "embedding": "All16 channels zero at valid packets; padding -1"
+  },
+  "feature_control": {
+    "mode": "amplitude_difference",
+    "input_size": 118,
+    "source_columns": [
+      19,
+      136
+    ],
+    "amplitude_features": 117,
+    "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+    "extra_channel": "Zero dummy channel",
+    "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+    "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+    "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+    "causality": "Only current and previous packet amplitude needed"
+  },
+  "packet_loss_augmentation": {
+    "enabled": false,
+    "rates": [
+      0,
+      0.2,
+      0.5,
+      0.7
+    ],
+    "patterns": [
+      "iid",
+      "block"
+    ],
+    "scope": "source_train,target_train,replay only",
+    "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+    "validation": "Uncorrupted",
+    "time": "Real intervals accumulated after deletion",
+    "retain_endpoints": true
+  },
+  "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+  "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+  "test": "Only after selection; previously inspected target split, exploratory comparison",
+  "time_input": "Native positive gaps in seconds; first0; LTC internally clamps to1e-6 seconds",
+  "architecture": "Packet MLP 118->128->64, cfc_autoncp, motor/state64 masked mean, projection64->32->32->10",
+  "parameter_count": 84031,
+  "common_initial_sha256": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+  "full_initial_sha256": "e093c5d29e56c1bbdfd9deaa6fe998ddcfbe5d1d1bffc287be688fdf7aa02ade",
+  "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+  "torch": "2.0.1+cu117",
+  "gpu": "NVIDIA GeForce RTX 3070 Ti",
+  "gpu_memory_fraction": 0.28,
+  "recurrent_configuration": {
+    "cell": "ncps.torch.WiredCfCCell",
+    "state_size": 128,
+    "output_size": 64,
+    "wiring": "AutoNCP",
+    "wiring_seed": 22222,
+    "sparsity_level": 0.2,
+    "layer_sizes": [
+      39,
+      25,
+      64
+    ],
+    "time_unit": "native seconds",
+    "first_delta": 0,
+    "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+    "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+  },
+  "parameter_audit": {
+    "registered_parameters": 84031,
+    "trainable_parameters": 72718,
+    "fixed_parameters": 11313,
+    "masked_trainable_coefficients": 2054,
+    "structurally_unmasked_trainable_parameters": 70664,
+    "note": "Masked ff weights are excluded from the unmasked count. Input-dependent zero gradients or an always-zero input channel are not subtracted. Not parameter-matched to dense CfC/GRU."
+  }
+}

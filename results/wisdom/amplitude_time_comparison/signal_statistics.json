@@ -1,0 +1,140 @@
+{
+  "WISDOM": {
+    "train_windows": 12285,
+    "validation_windows": 1365,
+    "features": 50,
+    "validation_dt_ms": {
+      "n": 66885,
+      "mean": 6.827660192868361,
+      "median": 2.376000000026579,
+      "p05": 0.24700000000166256,
+      "p95": 18.921799999998253,
+      "p99": 25.135599999976,
+      "max": 234.68300000013187
+    },
+    "validation_native_timestamp_windows": 1365,
+    "validation_reconstructed_timestamp_windows": 0,
+    "validation_duration_s": {
+      "n": 1365,
+      "mean": 0.3345553494505497,
+      "median": 0.3175520000000063,
+      "p05": 0.2937811999999667,
+      "p95": 0.4137441999999737,
+      "p99": 0.5234401600000809,
+      "max": 1.3434789999998884
+    },
+    "validation_temporal_variance_train_standardized": {
+      "n": 1365,
+      "mean": 0.294430069642847,
+      "median": 0.24927625427654032,
+      "p05": 0.12486407280074543,
+      "p95": 0.5995069659825842,
+      "p99": 1.0047886875647272,
+      "max": 1.718399552158103
+    },
+    "validation_step_to_temporal_variance_ratio": {
+      "n": 1365,
+      "mean": 1.6636129576430414,
+      "median": 1.7129870558744926,
+      "p05": 0.8934900826147087,
+      "p95": 2.270570598435356,
+      "p99": 2.422822331492137,
+      "max": 2.578404768393461
+    },
+    "spearman_dt_vs_amplitude_change": 0.08716423975761008,
+    "example_id": "12912",
+    "example_recording": "15"
+  },
+  "GJWiFi E1": {
+    "train_windows": 8347,
+    "validation_windows": 2093,
+    "features": 90,
+    "validation_dt_ms": {
+      "n": 596985,
+      "mean": 3.2111941839059814,
+      "median": 3.1249523162841797,
+      "p05": 3.0559897422790527,
+      "p95": 3.2179951667785645,
+      "p99": 6.257057189941406,
+      "max": 106.14395141601562
+    },
+    "validation_native_timestamp_windows": 1922,
+    "validation_reconstructed_timestamp_windows": 171,
+    "validation_duration_s": {
+      "n": 2093,
+      "mean": 0.9973723740880704,
+      "median": 0.9968569874763489,
+      "p05": 0.995271635055542,
+      "p95": 0.9999650120735168,
+      "p99": 0.999992094039917,
+      "max": 0.9999989867210388
+    },
+    "validation_temporal_variance_train_standardized": {
+      "n": 2093,
+      "mean": 0.5434018549226374,
+      "median": 0.5158662353472611,
+      "p05": 0.08541754684806048,
+      "p95": 1.0809011398701516,
+      "p99": 1.3365324626657182,
+      "max": 1.8038795098008962
+    },
+    "validation_step_to_temporal_variance_ratio": {
+      "n": 2093,
+      "mean": 0.926021200762858,
+      "median": 0.6359118965085342,
+      "p05": 0.06460522180887922,
+      "p95": 2.1476093694841647,
+      "p99": 2.275268583058169,
+      "max": 2.467213613505282
+    },
+    "spearman_dt_vs_amplitude_change": 0.004305814972460823,
+    "example_id": "E1_S08_C03_A06_T04|window=03",
+    "example_recording": "E1_S08_C03_A06_T04"
+  },
+  "GJWiFi E1 without Hampel": {
+    "train_windows": 8347,
+    "validation_windows": 2093,
+    "features": 90,
+    "validation_dt_ms": {
+      "n": 596985,
+      "mean": 3.2111941839059814,
+      "median": 3.1249523162841797,
+      "p05": 3.0559897422790527,
+      "p95": 3.2179951667785645,
+      "p99": 6.257057189941406,
+      "max": 106.14395141601562
+    },
+    "validation_native_timestamp_windows": 1922,
+    "validation_reconstructed_timestamp_windows": 171,
+    "validation_duration_s": {
+      "n": 2093,
+      "mean": 0.9973723740880704,
+      "median": 0.9968569874763489,
+      "p05": 0.995271635055542,
+      "p95": 0.9999650120735168,
+      "p99": 0.999992094039917,
+      "max": 0.9999989867210388
+    },
+    "validation_temporal_variance_train_standardized": {
+      "n": 2093,
+      "mean": 0.5989081857712446,
+      "median": 0.5841928596141979,
+      "p05": 0.08861279972132863,
+      "p95": 1.180096590822745,
+      "p99": 1.4746679604274375,
+      "max": 3.0873116181010496
+    },
+    "validation_step_to_temporal_variance_ratio": {
+      "n": 2093,
+      "mean": 1.022574199162431,
+      "median": 0.8356912787488208,
+      "p05": 0.06769188502779185,
+      "p95": 2.184384727688702,
+      "p99": 2.3158822474245557,
+      "max": 2.4722086483590635
+    },
+    "spearman_dt_vs_amplitude_change": 0.004528290052107973,
+    "example_id": "E1_S08_C03_A06_T04|window=03",
+    "example_recording": "E1_S08_C03_A06_T04"
+  }
+}

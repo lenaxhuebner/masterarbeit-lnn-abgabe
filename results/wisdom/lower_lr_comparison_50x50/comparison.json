@@ -1,0 +1,41 @@
+{
+  "verified": true,
+  "models": [
+    {
+      "model": "lstm",
+      "learning_rate": 0.001,
+      "rate_label": "0,001",
+      "accuracy": 0.9479235332893869,
+      "macro_f1": 0.9478837023059765,
+      "epochs": 44,
+      "evaluated_epoch": 34
+    },
+    {
+      "model": "lstm",
+      "learning_rate": 0.0003,
+      "rate_label": "0,0003",
+      "accuracy": 0.9479235332893869,
+      "macro_f1": 0.9478645977903534,
+      "epochs": 71,
+      "evaluated_epoch": 61
+    },
+    {
+      "model": "cfc",
+      "learning_rate": 0.001,
+      "rate_label": "0,001",
+      "accuracy": 0.8905735003295979,
+      "macro_f1": 0.8856517885589756,
+      "epochs": 31,
+      "evaluated_epoch": 21
+    },
+    {
+      "model": "cfc",
+      "learning_rate": 0.0003,
+      "rate_label": "0,0003",
+      "accuracy": 0.9301252471984179,
+      "macro_f1": 0.9297834610556411,
+      "epochs": 56,
+      "evaluated_epoch": 46
+    }
+  ]
+}

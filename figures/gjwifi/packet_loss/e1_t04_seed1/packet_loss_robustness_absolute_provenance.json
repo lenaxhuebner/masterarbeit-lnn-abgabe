@@ -1,0 +1,212 @@
+{
+  "source": "results/gjwifi/packet_loss/e1_t04_seed1/packet_loss_subjects.csv",
+  "source_sha256": "50ad8bb2b0cc1eba2b8aeabeb18bd35e44e4b7a6aef33f28cf9d378afac6b1ef",
+  "width_cm": 15,
+  "height_cm": 6.3,
+  "font": "Computer Modern Roman",
+  "font_size_tex_pt": 12,
+  "colors": {
+    "lstm": "#002D4C",
+    "cfc": "#CC6600"
+  },
+  "heading": null,
+  "loss_rate_range": [
+    0,
+    0.5
+  ],
+  "rows": [
+    {
+      "model": "lstm",
+      "loss_model": "iid",
+      "loss_rate": 0.0,
+      "mean": 0.5522484221328126,
+      "subject_sd": 0.06011998742965151,
+      "subjects": 10
+    },
+    {
+      "model": "lstm",
+      "loss_model": "iid",
+      "loss_rate": 0.1,
+      "mean": 0.548567464837532,
+      "subject_sd": 0.05817631446449344,
+      "subjects": 10
+    },
+    {
+      "model": "lstm",
+      "loss_model": "iid",
+      "loss_rate": 0.2,
+      "mean": 0.5376965856771926,
+      "subject_sd": 0.052792652624927765,
+      "subjects": 10
+    },
+    {
+      "model": "lstm",
+      "loss_model": "iid",
+      "loss_rate": 0.3,
+      "mean": 0.5215031545822011,
+      "subject_sd": 0.05049750069043437,
+      "subjects": 10
+    },
+    {
+      "model": "lstm",
+      "loss_model": "iid",
+      "loss_rate": 0.4,
+      "mean": 0.49915624522291263,
+      "subject_sd": 0.04857061466550016,
+      "subjects": 10
+    },
+    {
+      "model": "lstm",
+      "loss_model": "iid",
+      "loss_rate": 0.5,
+      "mean": 0.4727282897870689,
+      "subject_sd": 0.04614735750159966,
+      "subjects": 10
+    },
+    {
+      "model": "cfc",
+      "loss_model": "iid",
+      "loss_rate": 0.0,
+      "mean": 0.5354534003777905,
+      "subject_sd": 0.04735435769491361,
+      "subjects": 10
+    },
+    {
+      "model": "cfc",
+      "loss_model": "iid",
+      "loss_rate": 0.1,
+      "mean": 0.5383821219758399,
+      "subject_sd": 0.04483094714974993,
+      "subjects": 10
+    },
+    {
+      "model": "cfc",
+      "loss_model": "iid",
+      "loss_rate": 0.2,
+      "mean": 0.5379767151758881,
+      "subject_sd": 0.04050990231298526,
+      "subjects": 10
+    },
+    {
+      "model": "cfc",
+      "loss_model": "iid",
+      "loss_rate": 0.3,
+      "mean": 0.5335351623150635,
+      "subject_sd": 0.038002940960668904,
+      "subjects": 10
+    },
+    {
+      "model": "cfc",
+      "loss_model": "iid",
+      "loss_rate": 0.4,
+      "mean": 0.5274161740624496,
+      "subject_sd": 0.03716383099912946,
+      "subjects": 10
+    },
+    {
+      "model": "cfc",
+      "loss_model": "iid",
+      "loss_rate": 0.5,
+      "mean": 0.5137168027645707,
+      "subject_sd": 0.038362774389173675,
+      "subjects": 10
+    },
+    {
+      "model": "lstm",
+      "loss_model": "burst",
+      "loss_rate": 0.0,
+      "mean": 0.5522484221328126,
+      "subject_sd": 0.06011998742965151,
+      "subjects": 10
+    },
+    {
+      "model": "lstm",
+      "loss_model": "burst",
+      "loss_rate": 0.1,
+      "mean": 0.54253623604511,
+      "subject_sd": 0.0583024192455778,
+      "subjects": 10
+    },
+    {
+      "model": "lstm",
+      "loss_model": "burst",
+      "loss_rate": 0.2,
+      "mean": 0.5298555298492975,
+      "subject_sd": 0.05280290022618924,
+      "subjects": 10
+    },
+    {
+      "model": "lstm",
+      "loss_model": "burst",
+      "loss_rate": 0.3,
+      "mean": 0.5149703340388427,
+      "subject_sd": 0.053528256166804095,
+      "subjects": 10
+    },
+    {
+      "model": "lstm",
+      "loss_model": "burst",
+      "loss_rate": 0.4,
+      "mean": 0.496529990725641,
+      "subject_sd": 0.05005653126483359,
+      "subjects": 10
+    },
+    {
+      "model": "lstm",
+      "loss_model": "burst",
+      "loss_rate": 0.5,
+      "mean": 0.4726062623187369,
+      "subject_sd": 0.04675810366783704,
+      "subjects": 10
+    },
+    {
+      "model": "cfc",
+      "loss_model": "burst",
+      "loss_rate": 0.0,
+      "mean": 0.5354534003777905,
+      "subject_sd": 0.04735435769491361,
+      "subjects": 10
+    },
+    {
+      "model": "cfc",
+      "loss_model": "burst",
+      "loss_rate": 0.1,
+      "mean": 0.5339800730062452,
+      "subject_sd": 0.043494398971114484,
+      "subjects": 10
+    },
+    {
+      "model": "cfc",
+      "loss_model": "burst",
+      "loss_rate": 0.2,
+      "mean": 0.5302445175018287,
+      "subject_sd": 0.04341480000702573,
+      "subjects": 10
+    },
+    {
+      "model": "cfc",
+      "loss_model": "burst",
+      "loss_rate": 0.3,
+      "mean": 0.5230094796783158,
+      "subject_sd": 0.03995226387543755,
+      "subjects": 10
+    },
+    {
+      "model": "cfc",
+      "loss_model": "burst",
+      "loss_rate": 0.4,
+      "mean": 0.5107451732950139,
+      "subject_sd": 0.036819593910368695,
+      "subjects": 10
+    },
+    {
+      "model": "cfc",
+      "loss_model": "burst",
+      "loss_rate": 0.5,
+      "mean": 0.5006057577502641,
+      "subject_sd": 0.038350618385665884,
+      "subjects": 10
+    }
+  ],
+  "spread": "Sample SD over subject means, identical to upper row of original overview"
+}

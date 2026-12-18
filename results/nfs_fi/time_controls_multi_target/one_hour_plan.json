@@ -1,0 +1,15 @@
+{
+  "requested_at_unix": 1793174020.2804003,
+  "targets": [
+    2,
+    3
+  ],
+  "seed": 10,
+  "conditions": [
+    "gru_no_embedding",
+    "cfc_no_embedding",
+    "cfc_no_embedding_constant"
+  ],
+  "reason": "Reduced six-job pilot; user explicitly removed fixed deadline",
+  "fixed_deadline": false
+}

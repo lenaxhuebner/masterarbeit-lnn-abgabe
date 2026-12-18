@@ -1,0 +1,379 @@
+{
+  "figures": {
+    "model_comparison_subjects": {
+      "values": {
+        "gru_test_accuracy": {
+          "mean_percent": [
+            89.90854619993692,
+            84.47984552256818,
+            93.62786745964317,
+            80.86062941554272,
+            87.43872549019608
+          ],
+          "seed_sd_pp": [
+            0.7100807473476969,
+            2.2498054931655393,
+            0.7551567049545993,
+            2.9620687366988365,
+            1.6705031715950454
+          ]
+        },
+        "cfc_test_accuracy": {
+          "mean_percent": [
+            92.62062440870388,
+            87.5693941588221,
+            95.58198810535258,
+            77.64932562620425,
+            89.24632352941177
+          ],
+          "seed_sd_pp": [
+            0.8083258037197277,
+            1.4578487927146002,
+            0.3893437293930226,
+            3.9814987128654793,
+            0.8169296339444477
+          ]
+        },
+        "gru_test_macro_f1": {
+          "mean_percent": [
+            89.74669706711073,
+            84.50642912637196,
+            94.25344799448698,
+            76.96694073935106,
+            87.08999260276923
+          ],
+          "seed_sd_pp": [
+            0.6921313243480336,
+            1.725782388640381,
+            0.751347830362552,
+            1.4091902142984638,
+            1.5924808277861109
+          ]
+        },
+        "cfc_test_macro_f1": {
+          "mean_percent": [
+            92.41620436191144,
+            87.7949079510546,
+            95.95385839921771,
+            72.65215459309815,
+            88.89946558906986
+          ],
+          "seed_sd_pp": [
+            0.5549102737206173,
+            1.1707252687421221,
+            0.3202879600435978,
+            4.527540461468585,
+            0.759137506631052
+          ]
+        }
+      },
+      "scope": "Five targets; seed10/11/12; error bars sample SD across seeds; target4 reduced support"
+    },
+    "cfc_hyperparameters": {
+      "labels": [
+        "lr $10^{-3}$",
+        "lr $3\\cdot10^{-4}$",
+        "lr $10^{-4}$",
+        "Zeit skaliert\nlr $3\\cdot10^{-4}$",
+        "Zeit konstant\nlr $3\\cdot10^{-4}$",
+        "Weight Decay 0,001\nlr $10^{-4}$",
+        "Weight Decay 0\nlr $10^{-4}$",
+        "Backbone 64\nlr $10^{-4}$"
+      ],
+      "accuracy_percent": [
+        57.4585635359116,
+        78.26887661141805,
+        86.55616942909761,
+        75.32228360957643,
+        74.95395948434623,
+        89.31860036832413,
+        86.3720073664825,
+        87.29281767955801
+      ],
+      "scope": "Single-factor PT controls; default WD .01/backbone128; scaled/constant time at lr .0003; selected by validation loss"
+    },
+    "readout_comparison": {
+      "values": {
+        "gru": {
+          "pt": [
+            97.97421731123389,
+            98.34254143646409,
+            97.05340699815838
+          ],
+          "test": [
+            87.22800378429517,
+            89.21475875118259,
+            93.5666982024598
+          ]
+        },
+        "cfc": {
+          "pt": [
+            89.31860036832413,
+            97.23756906077348,
+            97.05340699815838
+          ],
+          "test": [
+            79.47019867549669,
+            91.76915799432356,
+            90.63386944181646
+          ]
+        }
+      },
+      "scope": "Mean and last have equal parameter count; EHUNAM readout adds6209 parameters; model-specific PT hyperparameters fixed"
+    },
+    "time_controls_target1": {
+      "labels": [
+        "GRU: Embedding echt",
+        "GRU: Embedding entfernt",
+        "CfC: Embedding echt\nZellzeit echt",
+        "CfC: Embedding entfernt\nZellzeit echt",
+        "CfC: Embedding echt\nZellzeit konstant",
+        "CfC: Embedding konstant\nZellzeit konstant"
+      ],
+      "values": [
+        {
+          "mean": 0.8990854619993692,
+          "sample_std": 0.007100807473476968
+        },
+        {
+          "mean": 0.9318826868495743,
+          "sample_std": 0.00491594363548403,
+          "mean_paired_difference": 0.032797224850204976
+        },
+        {
+          "mean": 0.9262062440870388,
+          "sample_std": 0.008083258037197278
+        },
+        {
+          "mean": 0.9151687164932198,
+          "sample_std": 0.0211619035885306,
+          "mean_paired_difference": -0.011037527593819004
+        },
+        {
+          "mean": 0.9145380006307159,
+          "sample_std": 0.015206008768516199
+        },
+        {
+          "mean": 0.9236833806370232,
+          "sample_std": 0.015381581076325725
+        }
+      ],
+      "scope": "Three seeds per row; explicit embedding controls; direct CfC time only"
+    },
+    "time_controls_pilot": {
+      "labels": [
+        "GRU ohne Embedding",
+        "CfC: echte Zellzeit",
+        "CfC: konstante Zellzeit"
+      ],
+      "accuracy_percent": [
+        [
+          92.62062440870388,
+          93.37748344370861,
+          93.5666982024598
+        ],
+        [
+          86.74873280231716,
+          90.15206372194062,
+          90.51412020275163
+        ],
+        [
+          92.09855564995752,
+          94.39252336448598,
+          95.83687340696686
+        ]
+      ],
+      "scope": "Targets1-3, seed10 only; lines connect different target persons for visual comparison, not a temporal trend"
+    },
+    "packet_loss_inference": {
+      "accuracy_percent": {
+        "iid_gru": [
+          90.48930428699286,
+          90.01547228093881,
+          88.40292393691321,
+          84.61423430691991,
+          73.85093288083485
+        ],
+        "iid_cfc_real": [
+          92.64069017671174,
+          92.74592831438656,
+          92.50155198186323,
+          90.87114564198878,
+          82.14709546648045
+        ],
+        "iid_cfc_constant_input": [
+          92.66161207137552,
+          92.6969066253317,
+          92.3607148689486,
+          91.28854780962268,
+          84.73751622848397
+        ],
+        "iid_cfc_constant_trained": [
+          93.30589727072609,
+          93.23456067120034,
+          92.32566742446826,
+          90.79920965485661,
+          83.79174389406087
+        ],
+        "block_gru": [
+          90.48930428699286,
+          89.17455232566857,
+          84.3025709889226,
+          77.51613331737975,
+          64.87581973007681
+        ],
+        "block_cfc_real": [
+          92.64069017671174,
+          92.02066887732485,
+          88.29083338427452,
+          82.71213200374319,
+          70.64783478889777
+        ],
+        "block_cfc_constant_input": [
+          92.66161207137552,
+          91.95834626366324,
+          88.08187191394028,
+          82.57107261517595,
+          71.27355586462298
+        ],
+        "block_cfc_constant_trained": [
+          93.30589727072609,
+          92.35718487678022,
+          88.27551875349023,
+          82.39383458207689,
+          70.51818726644457
+        ]
+      },
+      "scope": "Equal mean of three target means, each averaging three masks",
+      "retained_endpoints": true,
+      "embedding": "removed",
+      "rates": "Requested total packet loss, capped to retain endpoints; no interpolation"
+    },
+    "packet_loss_training": {
+      "accuracy_percent": {
+        "iid_gru_clean": [
+          92.62062440870388,
+          92.55755282245349,
+          92.21065909807632,
+          90.44465468306528,
+          82.02459791863767
+        ],
+        "iid_gru_augmented": [
+          95.36423841059603,
+          95.42730999684642,
+          94.57584358246609,
+          94.10280668558813,
+          88.74172185430463
+        ],
+        "iid_cfc_clean": [
+          93.37748344370861,
+          93.34594765058341,
+          93.44055502995901,
+          91.2645853043204,
+          81.14159571113214
+        ],
+        "iid_cfc_augmented": [
+          93.66130558183539,
+          94.10280668558815,
+          93.69284137496058,
+          92.87291075370545,
+          88.67865026805424
+        ],
+        "block_gru_clean": [
+          92.62062440870388,
+          92.21065909807632,
+          87.8271838536739,
+          81.04698833175655,
+          69.69410280668559
+        ],
+        "block_gru_augmented": [
+          95.36423841059603,
+          94.79659413434248,
+          91.83222958057394,
+          87.54336171554714,
+          76.94733522548093
+        ],
+        "block_cfc_clean": [
+          93.37748344370861,
+          92.4314096499527,
+          88.52097130242825,
+          80.73163040050459,
+          67.77041942604856
+        ],
+        "block_cfc_augmented": [
+          93.66130558183539,
+          93.88205613371176,
+          91.359192683696,
+          86.56575212866603,
+          77.67265846736045
+        ]
+      },
+      "scope": "Single target; mean of three masks",
+      "retained_endpoints": true,
+      "embedding": "removed",
+      "rates": "Requested total packet loss, capped to retain endpoints; no interpolation"
+    },
+    "augmentation_time_effect": {
+      "values": {
+        "iid": {
+          "mean_pp": [
+            0.0,
+            0.0630715862503961,
+            -0.0630715862503924,
+            -0.0315357931251962,
+            0.22075055187638082
+          ],
+          "mask_sd_pp": [
+            0,
+            0.05462159594982434,
+            0.1445151590966905,
+            0.054621595949821126,
+            0.42660830206461114
+          ]
+        },
+        "block": {
+          "mean_pp": [
+            0.0,
+            0.0630715862503924,
+            -0.09460737937558861,
+            0.1576789656259847,
+            0.5045726900031503
+          ],
+          "mask_sd_pp": [
+            0,
+            0.054621595949821126,
+            0.3411117573759698,
+            0.19694096494476246,
+            0.10924319189964225
+          ]
+        }
+      },
+      "scope": "Paired mask differences; error bars SD across three loss masks, not training seeds; single clean baseline has no repetition"
+    }
+  },
+  "source_sha256": {
+    "overnight_mean_time/summary.json": "1cd61920bef22f5147033f28d0f79e20b592def0831bb674a032f5c2a14595a0",
+    "cfc_pretraining_investigation/summary.json": "d11767247ffed0fde0e6119c22783c18b9b81d3f06749dced6a075340850853e",
+    "cfc_regularization_investigation/summary.json": "d3e66f3530bcd10b62899af4d366e5dab1da4383c9052d5114528025e78bf1e5",
+    "validation_gru_cfc_seed10/gru/history.json": "15d8b11d38f0976a3c48ea4d43349526f73b91dbb07747a90d76912409683d1a",
+    "validation_gru_cfc_seed10/gru/results.json": "a316c1d5b071943570e7350a427c45a69f7302d8c18519afcca5b367faee0cd7",
+    "readout_comparison_seed10/gru_mean/history.json": "af5a6efa03c8d81a20fa3ab2a551d50961d310a720ada313d8ca1508a512db40",
+    "readout_comparison_seed10/gru_mean/results.json": "e74aa116b7ebe68fc46a194cb8288678a982684552c191184832fa86d6f50698",
+    "ehunam_readout_seed10/gru_summary/history.json": "9b51c1fdb9a759813be5701c15ba916a753334239283026d3abdf8174b6b7d7f",
+    "ehunam_readout_seed10/gru_summary/results.json": "9b51974f0d2ef29f20b8cea185d0f851271bcca00dd1e3930193aa8df6d53dd2",
+    "readout_comparison_seed10/cfc_last/history.json": "0e1e4d7c757d0e927a3a52a9a6234cafa1e796299b07341d5b889a5411dd98b5",
+    "readout_comparison_seed10/cfc_last/results.json": "7f5aa83e6e7962f54072f7cb6472129844f7ea8855c4b1e467522bebe6058bf6",
+    "readout_comparison_seed10/cfc_mean/history.json": "f1be8a69b899cedeeb0e36f3aa8f41ab64b51a286c27c4f489905b96d44741d2",
+    "readout_comparison_seed10/cfc_mean/results.json": "e433e329ce38655f3592e4dd645e5d2b3a9e842f8795e601065c9d87b7c1b42c",
+    "ehunam_readout_seed10/cfc_summary/history.json": "bdf0f3faa5cfcf1076426732309c4735502e3bc85c4659d83c89ea620d76d796",
+    "ehunam_readout_seed10/cfc_summary/results.json": "6ead491c22c82eedbc0045786c1f81d6353ce0797a97d7b65224080fa91eb322",
+    "overnight_no_embedding/summary.json": "49e224dfb0f62f45b07e6431f611614d841f67b9f45a91e91054d04e83944ca8",
+    "time_controls_multi_target/summary.json": "8c994ebd17e1736c87c51c5b2ced0be01f7e1827a0061524919ea35f619aa5e8",
+    "packet_loss_pilot_seed10/summary.json": "d62a14cd262ffb5d74f1e61c92393a3893c61b86d13d4707eb0c3e38133f1d77",
+    "packet_loss_training_target1_seed10/comparison.json": "cf27e8efa8296e3eab0b60058203542130380cf25b788bd78a06caafcdbd8e3d"
+  },
+  "font": "Computer Modern Roman12pt",
+  "width_cm": 16,
+  "format": "PDF only",
+  "caveats": "Exploratory inspected tests, domain normalization before split; scopes and error units differ by experiment"
+}

@@ -1,0 +1,19 @@
+{
+  "training_pid": 2276328,
+  "command": [
+    "/home/lena/Projects/lnn_har/.venv/bin/python",
+    "-u",
+    "/home/lena/Projects/lnn_har/scripts/run_simwisense_lstm.py",
+    "--learning-rate",
+    "0.001",
+    "--max-epochs",
+    "100",
+    "--early-patience",
+    "20",
+    "--early-min-delta",
+    "0.001",
+    "--run-dir",
+    "/home/lena/Projects/lnn_har/results/simwisense/runs/Classroom_m1_242_mlp_lstm_lr001_ep100_pat20_seed42"
+  ],
+  "runner_sha256": "4a68f3654fbfbb706568e31da70678b7224c1131dfd49b753603deb4a6398a4d"
+}

@@ -1,0 +1,107 @@
+{
+  "model": "cfc_70_35",
+  "hidden_sizes": [
+    70,
+    35
+  ],
+  "parameters": 42244,
+  "input_shape": [
+    50,
+    50
+  ],
+  "variant": "original_50x50",
+  "source_commit": "577ca900e4048d7a0b914d763049841d546d9484",
+  "seed": 1,
+  "batch_size": 8,
+  "max_epochs": 100,
+  "optimizer": {
+    "module": "keras.optimizers",
+    "class_name": "Adam",
+    "config": {
+      "name": "Adam",
+      "weight_decay": null,
+      "clipnorm": null,
+      "global_clipnorm": null,
+      "clipvalue": null,
+      "use_ema": false,
+      "ema_momentum": 0.99,
+      "ema_overwrite_frequency": null,
+      "jit_compile": true,
+      "is_legacy_optimizer": false,
+      "learning_rate": 0.0003000000142492354,
+      "beta_1": 0.9,
+      "beta_2": 0.999,
+      "epsilon": 1e-07,
+      "amsgrad": false
+    },
+    "registered_name": null
+  },
+  "tensorflow": "2.15.1",
+  "keras": "2.15.0",
+  "numpy": "1.26.4",
+  "sklearn": "1.4.2",
+  "python": "3.11.17 (main, Oct 14 2026, 01:05:33) [Clang 23.1.3 ]",
+  "gpu_devices": [
+    "/physical_device:GPU:0"
+  ],
+  "pid": 18756,
+  "prepared_data_dir": "/home/lena/Projects/lnn_har/data/processed/wisdom/window_zscore_50x50",
+  "prepared_manifest_sha256": "a25e865725e011f0e42d2174792fffff5af28f12ec4fc6643a4e71d027e6a370",
+  "created_at_utc": "2026-11-09T15:43:52.705356+00:00",
+  "deviations": [
+    "Paper says 100x48; published source and saved artifacts use 50x50",
+    "TF 2.15.1 / Keras 2.15.0 runtime; examined author artifacts use Keras 2.13.1",
+    "Explicit initialization seed; original code does not set one",
+    "Adam learning rate set to 0.0003; other optimizer settings unchanged",
+    "Classify the arithmetic mean of all second-layer states instead of the last state; no extra parameters",
+    "Replace LSTM70->35 with exact ncps.torch CfC default equations via validated TensorFlow adapter",
+    "CfC has 42244 parameters vs LSTM49136; state sizes equal, parameter counts differ",
+    "Constant source-training mean seconds supplied to both CfC layers; LSTM has no time input",
+    "XLA compilation enabled for the custom CfC recurrence",
+    "Per own 50-packet window/channel z-score, same NFS-Fi transformation; timestamps unchanged"
+  ],
+  "evaluation_split": "validation",
+  "evaluation": "Validation only after original early stopping; no test metrics",
+  "initial_weights_override": {
+    "path": "/home/lena/Projects/lnn_har/results/wisdom/runs/cfc_70_35_original50x50_mean_seconds_lr3e4_seed1/initial_weights.npz",
+    "sha256": "c42124cf89656761bbb6ff81e39fb08f3f2c1d84ca3ca8c063469757873fccf0"
+  },
+  "time_input": {
+    "mode": "constant",
+    "scale": "seconds",
+    "training_mean_seconds": 0.006834088295831153,
+    "first_delta": 0.0,
+    "unit": "seconds"
+  },
+  "learning_rate_override": 0.0003,
+  "cfc": {
+    "mode": "default",
+    "activation": "lecun_tanh",
+    "backbone_units": 64,
+    "backbone_layers": 1,
+    "backbone_dropout": 0.0,
+    "mixed_memory": false,
+    "time_unit": "seconds",
+    "first_delta": 0.0,
+    "time_conversion": "float64 difference of stored microseconds divided by 1e6, then float32",
+    "initialization": "Actual ncps.torch cells and linear classifier, torch.manual_seed(1)",
+    "torch_reference_sha256": "a80306ac9b8a72ca509d0e4094b7eadffa8fbbfc603e434f32078304a2150440",
+    "tensorflow_adapter_verified": true,
+    "jit_compile": true,
+    "readout": "mean",
+    "aggregation": "Arithmetic mean of every second-layer state"
+  },
+  "feature_control": {
+    "mode": "amplitude_sequence_zscore",
+    "epsilon": 1e-08,
+    "source_manifest_sha256": "5af6eff0487dadf0357834b4b7840dbbd1371844e97b614b6fa33ada8a19a1cf",
+    "source_data_dir": "/home/lena/Projects/lnn_har/data/processed/wisdom/original_code_50x50",
+    "axis": "50 packets within each own window, separately for each of 50 channels",
+    "std": "population (ddof=0); std<=1e-8 gives all zeros",
+    "fitted_global_statistics": false,
+    "labels_used": false,
+    "timestamps_and_packet_order": "unchanged",
+    "original_clipping": "Retained; original percentile used full dataset before split",
+    "causality": "Offline full-window statistics; not online packet-causal"
+  }
+}

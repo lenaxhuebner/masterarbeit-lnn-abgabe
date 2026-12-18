@@ -1,0 +1,212 @@
+{
+  "jobs": [
+    {
+      "model": "cfc_ncp",
+      "seed": 1,
+      "folder": "night_cfc_ncp_50x50_mean_lr0003_seed1",
+      "group": "liquid_comparison",
+      "time_mode": "measured",
+      "time_scale": "seconds",
+      "validation_only": true
+    },
+    {
+      "model": "ltc",
+      "seed": 1,
+      "folder": "night_ltc_50x50_mean_lr0003_seed1",
+      "group": "liquid_comparison",
+      "time_mode": "measured",
+      "time_scale": "seconds",
+      "validation_only": true
+    },
+    {
+      "model": "cfc",
+      "seed": 1,
+      "folder": "night_cfc_time_constant_seconds_seed1",
+      "group": "time_ablation",
+      "time_mode": "constant",
+      "time_scale": "seconds",
+      "validation_only": true
+    },
+    {
+      "model": "cfc",
+      "seed": 1,
+      "folder": "night_cfc_time_measured_train_mean_seed1",
+      "group": "time_ablation",
+      "time_mode": "measured",
+      "time_scale": "train_mean",
+      "validation_only": true
+    },
+    {
+      "model": "cfc",
+      "seed": 1,
+      "folder": "night_cfc_time_constant_train_mean_seed1",
+      "group": "time_ablation",
+      "time_mode": "constant",
+      "time_scale": "train_mean",
+      "validation_only": true
+    },
+    {
+      "model": "lstm",
+      "seed": 4,
+      "folder": "har_rnn_70_35_original50x50_mean_lr3e4_seed4",
+      "group": "seed_extension",
+      "time_mode": "measured",
+      "time_scale": "seconds",
+      "validation_only": false
+    },
+    {
+      "model": "cfc",
+      "seed": 4,
+      "folder": "cfc_70_35_original50x50_mean_seconds_lr3e4_seed4",
+      "group": "seed_extension",
+      "time_mode": "measured",
+      "time_scale": "seconds",
+      "validation_only": false
+    },
+    {
+      "model": "lstm",
+      "seed": 5,
+      "folder": "har_rnn_70_35_original50x50_mean_lr3e4_seed5",
+      "group": "seed_extension",
+      "time_mode": "measured",
+      "time_scale": "seconds",
+      "validation_only": false
+    },
+    {
+      "model": "cfc",
+      "seed": 5,
+      "folder": "cfc_70_35_original50x50_mean_seconds_lr3e4_seed5",
+      "group": "seed_extension",
+      "time_mode": "measured",
+      "time_scale": "seconds",
+      "validation_only": false
+    },
+    {
+      "model": "cfc_ncp",
+      "seed": 2,
+      "folder": "night_cfc_ncp_50x50_mean_lr0003_seed2",
+      "group": "liquid_comparison",
+      "time_mode": "measured",
+      "time_scale": "seconds",
+      "validation_only": true
+    },
+    {
+      "model": "ltc",
+      "seed": 2,
+      "folder": "night_ltc_50x50_mean_lr0003_seed2",
+      "group": "liquid_comparison",
+      "time_mode": "measured",
+      "time_scale": "seconds",
+      "validation_only": true
+    },
+    {
+      "model": "cfc_ncp",
+      "seed": 3,
+      "folder": "night_cfc_ncp_50x50_mean_lr0003_seed3",
+      "group": "liquid_comparison",
+      "time_mode": "measured",
+      "time_scale": "seconds",
+      "validation_only": true
+    },
+    {
+      "model": "ltc",
+      "seed": 3,
+      "folder": "night_ltc_50x50_mean_lr0003_seed3",
+      "group": "liquid_comparison",
+      "time_mode": "measured",
+      "time_scale": "seconds",
+      "validation_only": true
+    },
+    {
+      "model": "cfc",
+      "seed": 2,
+      "folder": "night_cfc_time_constant_seconds_seed2",
+      "group": "time_ablation",
+      "time_mode": "constant",
+      "time_scale": "seconds",
+      "validation_only": true
+    },
+    {
+      "model": "cfc",
+      "seed": 2,
+      "folder": "night_cfc_time_measured_train_mean_seed2",
+      "group": "time_ablation",
+      "time_mode": "measured",
+      "time_scale": "train_mean",
+      "validation_only": true
+    },
+    {
+      "model": "cfc",
+      "seed": 2,
+      "folder": "night_cfc_time_constant_train_mean_seed2",
+      "group": "time_ablation",
+      "time_mode": "constant",
+      "time_scale": "train_mean",
+      "validation_only": true
+    },
+    {
+      "model": "cfc",
+      "seed": 3,
+      "folder": "night_cfc_time_constant_seconds_seed3",
+      "group": "time_ablation",
+      "time_mode": "constant",
+      "time_scale": "seconds",
+      "validation_only": true
+    },
+    {
+      "model": "cfc",
+      "seed": 3,
+      "folder": "night_cfc_time_measured_train_mean_seed3",
+      "group": "time_ablation",
+      "time_mode": "measured",
+      "time_scale": "train_mean",
+      "validation_only": true
+    },
+    {
+      "model": "cfc",
+      "seed": 3,
+      "folder": "night_cfc_time_constant_train_mean_seed3",
+      "group": "time_ablation",
+      "time_mode": "constant",
+      "time_scale": "train_mean",
+      "validation_only": true
+    }
+  ],
+  "training_runs": 19,
+  "learning_rate": 0.0003,
+  "readout": "mean",
+  "input_shape": [
+    50,
+    50
+  ],
+  "batch_size": 8,
+  "max_epochs": 100,
+  "time_units": "seconds unless predeclared train_mean time ablation",
+  "source_sha256": {
+    "run_wisdom_original.py": "c392616c38f3a99933d9d7e2dd81444af41fb09340081750a4043142f19a42d0",
+    "wisdom_cfc_tf.py": "364a819069ff8237bd591631555227ffe81beb68cc63829825959690f3498fbe",
+    "wisdom_liquid_tf.py": "f96ad03f8333b9506a20f360c8b75544989be20ce432db6c3828fd97d36f90c3",
+    "wisdom_overnight_common.py": "ebc558b284a696b6e18c42e17e1e4ceb2ae7ae32c4598549149727d4f7f06a57",
+    "run_wisdom_overnight.py": "3fa89494f8f213d0b1de4b717ac0123f492e67630b89f0398048b9fa1e86f898",
+    "evaluate_wisdom_overnight_loss.py": "67555e1f4d1c424d8e1a5778a4bda2251c1aa7dda9eca2796ab6df8d6094bf62"
+  },
+  "created_at_utc": "2026-10-21T13:54:48.782003+00:00",
+  "loss_rates": [
+    0.1,
+    0.3,
+    0.5,
+    0.7
+  ],
+  "loss_mask_seeds": [
+    101,
+    102,
+    103
+  ],
+  "loss_training_seeds": [
+    1,
+    2,
+    3
+  ],
+  "endpoints_retained": true,
+  "loss_scope": "validation only"
+}

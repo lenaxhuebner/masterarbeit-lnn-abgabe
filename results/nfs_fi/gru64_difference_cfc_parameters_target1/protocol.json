@@ -1,0 +1,47 @@
+{
+  "target": 1,
+  "seeds": [
+    10,
+    11,
+    12
+  ],
+  "model": "GRU64",
+  "parameters": 51914,
+  "training_runs": 3,
+  "feature_mode": "amplitude_difference",
+  "inputs": "117 adjacent amplitude differences plus zero channel; first vector zero; no division by dt; no extra zscore, time embedding or loss augmentation",
+  "changed": {
+    "pt_lr": {
+      "old": 0.001,
+      "new": 0.0001
+    },
+    "pt_weight_decay": {
+      "old": 0.01,
+      "new": 0.001
+    }
+  },
+  "unchanged": {
+    "pt_epochs": 50,
+    "ft_epochs": 200,
+    "ft_mlp_lr": 0.003,
+    "ft_temporal_lr": 0.0009,
+    "ft_weight_decay": 0.001,
+    "readout": "mean",
+    "batch_size": 64,
+    "replay_batch_size": 128
+  },
+  "selection": "Fixed CfC training parameters; no new LR search. Source-validation PT checkpoint, target-validation FT checkpoint. Test once after selection.",
+  "comparison": "Paired against reference GRU runs on identical splits and seeds; verify identical initial weights and input/time metadata.",
+  "limitations": "Known exploratory target1 test; both PT LR and weight decay change together; cannot separate their individual effects. Same test across seeds.",
+  "gpu_memory_fraction": 0.28,
+  "min_free_gpu_mib": 2048,
+  "sha256": {
+    "scripts/queue_nfsfi_gru_cfc_training_parameters.py": "bb3d8b28603b7ce216b97dffd7cc120b36966c3bdce7f5123faec000a6cf1093",
+    "scripts/run_nfsfi_validation_comparison.py": "3e86537bd93c749725efd1a72b33c44e8eb152c96447c4ec64730c5d6af27615",
+    "results/nfs_fi/overnight_mean_time/target_01/splits.json": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+    "scripts/queue_nfsfi_gru64_difference_cfc_parameters.py": "35fbf5084dacc72a3879bb6b3d061916926b15ed59364e6877ce1093bcc589df",
+    "results/nfs_fi/amplitude_differences_target1_seed10/gru_no_time/config.json": "b2e7fc3b778cc21d69f4c7ad400107c670e7b2e9a3f4d6133ae6df20cc0eddba",
+    "results/nfs_fi/amplitude_difference_confirmation_target1/seed_11/gru_no_time/config.json": "4234e5acbfe1d82f984a031aa24005a64598c4dc9a3e7c2bfb4248ef995180f3",
+    "results/nfs_fi/amplitude_difference_confirmation_target1/seed_12/gru_no_time/config.json": "6966fd7d17bdc42942870be81f2ada0f6b00c218762a4ec0a5a6c78bdf773673"
+  }
+}

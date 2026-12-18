@@ -1,0 +1,32 @@
+{
+  "seed": 1,
+  "features": 50,
+  "torch": "2.12.1+cu130",
+  "ncps": "1.0.1",
+  "time_unit": "seconds",
+  "ncp": {
+    "units": 70,
+    "outputs": 6,
+    "layer_sizes": [
+      39,
+      25,
+      6
+    ],
+    "wiring_seed": 22222,
+    "sparsity_level": 0.2,
+    "parameters_total_including_masks": 26565,
+    "parameters_trainable": 21308
+  },
+  "ltc": {
+    "hidden_sizes": [
+      70,
+      35
+    ],
+    "ode_unfolds": 6,
+    "implicit_param_constraints": true,
+    "min_delta_seconds": 1e-06,
+    "propagated_value": "raw state as in project LTCClassifier",
+    "parameters_total_including_masks": 61356,
+    "parameters_trainable": 49281
+  }
+}

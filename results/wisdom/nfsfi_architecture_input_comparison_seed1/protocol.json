@@ -1,0 +1,69 @@
+{
+  "seed": 1,
+  "planned_new_runs": 8,
+  "representations": {
+    "amplitude": {
+      "cache": "original_code_50x50",
+      "folder": "nfsfi_architecture_amplitude_seed1",
+      "mode": "amplitude",
+      "description": "Original clipped WISDOM amplitudes; no extra z-score or differences"
+    },
+    "zscore": {
+      "cache": "window_zscore_50x50",
+      "folder": "nfsfi_architecture_zscore_seed1",
+      "mode": "amplitude_sequence_zscore",
+      "description": "Per-window/channel population z-score of original clipped amplitudes; no differences"
+    }
+  },
+  "cases": [
+    [
+      "gru64",
+      "gru",
+      64,
+      "none"
+    ],
+    [
+      "gru98",
+      "gru",
+      98,
+      "none"
+    ],
+    [
+      "cfc_real",
+      "cfc",
+      64,
+      "measured"
+    ],
+    [
+      "cfc_constant",
+      "cfc",
+      64,
+      "constant"
+    ]
+  ],
+  "baseline": "/home/lena/Projects/lnn_har/results/wisdom/nfsfi_architecture_difference_seed1",
+  "same_initial_weights": true,
+  "same_splits_and_times": true,
+  "training": {
+    "optimizer": "Adam",
+    "learning_rate": 0.0003,
+    "weight_decay": 0,
+    "epsilon": 1e-07,
+    "batch_size": 8,
+    "max_epochs": 100,
+    "early_stopping": {
+      "monitor": "validation_loss",
+      "start_epoch": 6,
+      "patience": 10,
+      "min_delta": 0.0001,
+      "restore_best": true
+    }
+  },
+  "evaluation": "Existing validation only; no test evaluation",
+  "normalization": "Own full-window/channel mean and population std, epsilon1e-8, constant channels zero",
+  "original_amplitude": "Original clipping retained; not unprocessed complex CSI",
+  "no_new_preprocessing": true,
+  "limitations": "One exploratory seed, known validation and recording-overlapping split; original all-data clipping retained",
+  "runner_sha256": "93fb8da02740a05465c4a39416dd7256a864c353603262b1567fb2ef72920e69",
+  "shared_runner_sha256": "fdde6796a7673109e040307cbfaf91a994ba24b6c732a5b796a450026a58a0ff"
+}

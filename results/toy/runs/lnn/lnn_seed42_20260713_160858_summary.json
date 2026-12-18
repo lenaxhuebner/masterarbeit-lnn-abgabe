@@ -1,0 +1,18 @@
+{
+  "run_id": "lnn_seed42_20260713_160858",
+  "model_name": "lnn",
+  "dataset_path": "data/generated/toy_dataset.npz",
+  "device": "cpu",
+  "seed": 42,
+  "batch_size": 32,
+  "epochs": 20,
+  "learning_rate": 0.001,
+  "n_samples": 600,
+  "split_sizes": {
+    "train": 420,
+    "val": 90,
+    "test": 90
+  },
+  "test_loss": 0.035263185699780784,
+  "test_accuracy": 1.0
+}

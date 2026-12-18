@@ -1,0 +1,49 @@
+{
+  "cases": [
+    [
+      "lstm",
+      "lstm",
+      "measured"
+    ],
+    [
+      "cfc_real",
+      "cfc",
+      "measured"
+    ],
+    [
+      "cfc_constant",
+      "cfc",
+      "constant"
+    ]
+  ],
+  "seed": 1,
+  "data_dir": "/home/lena/Projects/lnn_har/data/processed/wisdom/amplitude_difference_50x50",
+  "input_shape": [
+    50,
+    50
+  ],
+  "learning_rate": 0.0003,
+  "readout": "mean",
+  "batch_size": 8,
+  "max_epochs": 100,
+  "early_stopping": "Original val_loss rules, patience10, min_delta1e-4, start_epoch5",
+  "checkpoint_selection": "Validation loss; no test evaluation",
+  "time_scale": "seconds; constant uses training mean",
+  "normalized_input": "Adjacent original amplitudes within own50-packet window; first vector0; no z-score, no time division, no extra channels",
+  "source_manifest_sha256": "f9f68eb992d32528afb89a41766fb63e7b56b629a44aa2f0b1f60fef8a5d6948",
+  "runner_sha256": "ae3b8d5acd94c63dffc7689c994914f9d11201902c281709686305b5ee826ef8",
+  "shared_runner_sha256": "2d154794d4dfe2303e63ef7dc7be675ef0589f3262fb6ded65af3bd1d792a4be",
+  "original_trainer_sha256": "6627b7b6244c38d4950f855ee4b48b1f802f38525ce48ad20af2c1b1cfb8c25f",
+  "initial_weights": {
+    "lstm": {
+      "path": "/home/lena/Projects/lnn_har/results/wisdom/runs/har_rnn_70_35_original50x50_mean_lr3e4_seed1/initial_weights.npz",
+      "sha256": "c4106cb4cd631dfbb1319bb8783e5137a2d6d99c4c5df5f679997b3078facebc"
+    },
+    "cfc": {
+      "path": "/home/lena/Projects/lnn_har/results/wisdom/runs/cfc_70_35_original50x50_mean_seconds_lr3e4_seed1/initial_weights.npz",
+      "sha256": "c42124cf89656761bbb6ff81e39fb08f3f2c1d84ca3ca8c063469757873fccf0"
+    }
+  },
+  "gpu_policy": "Wait for healthy driver and at least3072MiB free, recheck every30s",
+  "limitations": "One seed; original recording-overlapping split and original global clipping retained"
+}

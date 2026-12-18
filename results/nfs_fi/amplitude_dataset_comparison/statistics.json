@@ -1,0 +1,298 @@
+{
+  "NFS-Fi": {
+    "dataset": "NFS-Fi",
+    "analysis_train_windows": 4710,
+    "analysis_validation_windows": 60,
+    "channels": 117,
+    "positive_native_packet_interval_ms": {
+      "n": 4632,
+      "median": 10.503172874450684,
+      "mean": 24.36111075348419,
+      "p05": 0.35044699907302856,
+      "p95": 98.75788241624832,
+      "max": 462.6504182815552
+    },
+    "window_duration_seconds": {
+      "n": 60,
+      "median": 1.9309089775197208,
+      "mean": 1.8806777501689793,
+      "p05": 1.5035050929291174,
+      "p95": 1.9915576922081528,
+      "max": 1.9922387562692165
+    },
+    "packet_count": {
+      "n": 60,
+      "median": 78.0,
+      "mean": 78.2,
+      "p05": 40.9,
+      "p95": 115.14999999999999,
+      "max": 129.0
+    },
+    "temporal_variance_in_train_sd": {
+      "n": 60,
+      "median": 0.6095435684445816,
+      "mean": 0.6025929504395221,
+      "p05": 0.13392444834664557,
+      "p95": 0.9835255238270176,
+      "max": 1.1062904704265335
+    },
+    "step_energy_to_within_window_variance": {
+      "n": 60,
+      "median": 0.5108620100301701,
+      "mean": 0.5830010021415564,
+      "p05": 0.22644863337348556,
+      "p95": 1.0538045207704068,
+      "max": 1.1776629979434945
+    },
+    "amplitude_lag1": {
+      "n": 60,
+      "median": 0.744401703970734,
+      "mean": 0.7078821594148097,
+      "p05": 0.45583060898891464,
+      "p95": 0.8871041264164532,
+      "max": 0.9149283115091034
+    },
+    "difference_lag1": {
+      "n": 60,
+      "median": -0.23235984613648003,
+      "mean": -0.264416825646276,
+      "p05": -0.5006913970628283,
+      "p95": -0.06181918156221443,
+      "max": -0.011298297140196301
+    },
+    "spearman_dt_vs_step_rms": 0.5067075020408064,
+    "median_within_window_spearman": 0.5125287555114384,
+    "native_validation_windows": 60,
+    "excluded_zero_intervals": 0,
+    "amplitude_lag_undefined_windows": 0,
+    "difference_lag_undefined_windows": 0,
+    "selected_walking_id": "domain1_row1276",
+    "selected_channels_1based": [
+      104,
+      105,
+      113
+    ]
+  },
+  "EHUNAM": {
+    "dataset": "EHUNAM",
+    "analysis_train_windows": 11064,
+    "analysis_validation_windows": 2762,
+    "channels": 241,
+    "positive_native_packet_interval_ms": {
+      "n": 2350356,
+      "median": 0.8349418640136719,
+      "mean": 1.1493204868167117,
+      "p05": 0.20694732666015625,
+      "p95": 2.398967742919922,
+      "max": 903.933048248291
+    },
+    "window_duration_seconds": {
+      "n": 2762,
+      "median": 0.9983725547790527,
+      "mean": 0.978027625674359,
+      "p05": 0.8992940306663513,
+      "p95": 0.9996480822563172,
+      "max": 0.9999861717224121
+    },
+    "packet_count": {
+      "n": 2762,
+      "median": 1010.0,
+      "mean": 851.961622013034,
+      "p05": 75.0,
+      "p95": 1167.9499999999998,
+      "max": 1243.0
+    },
+    "temporal_variance_in_train_sd": {
+      "n": 2762,
+      "median": 0.03828279836982973,
+      "mean": 0.07001719791617254,
+      "p05": 0.0028949931151029842,
+      "p95": 0.21607871977895607,
+      "max": 0.5589548641131071
+    },
+    "step_energy_to_within_window_variance": {
+      "n": 2762,
+      "median": 0.6359816916052072,
+      "mean": 0.7149655574127898,
+      "p05": 0.08872898169215927,
+      "p95": 1.5866569494124323,
+      "max": 4.016220671474599
+    },
+    "amplitude_lag1": {
+      "n": 2760,
+      "median": 0.6820129156832128,
+      "mean": 0.6432254693098639,
+      "p05": 0.20541559158683748,
+      "p95": 0.9556294147894345,
+      "max": 0.9864322035160354
+    },
+    "difference_lag1": {
+      "n": 2756,
+      "median": -0.36398196332999305,
+      "mean": -0.3353009135243491,
+      "p05": -0.4659877421292394,
+      "p95": -0.07011625356562676,
+      "max": -0.011684338627735717
+    },
+    "spearman_dt_vs_step_rms": 0.13010064218453735,
+    "median_within_window_spearman": 0.08038585822731047,
+    "native_validation_windows": 2762,
+    "excluded_zero_intervals": 0,
+    "amplitude_lag_undefined_windows": 2,
+    "difference_lag_undefined_windows": 6,
+    "selected_walking_id": "irregular/MC1_06_HAR_g_W_#_#_01|rx=2|window=0018",
+    "selected_channels_1based": [
+      179,
+      180,
+      178
+    ]
+  },
+  "WISDOM": {
+    "dataset": "WISDOM",
+    "analysis_train_windows": 12285,
+    "analysis_validation_windows": 1365,
+    "channels": 50,
+    "positive_native_packet_interval_ms": {
+      "n": 66885,
+      "median": 2.376000000026579,
+      "mean": 6.827660192868361,
+      "p05": 0.24700000000166256,
+      "p95": 18.921799999998253,
+      "max": 234.68300000013187
+    },
+    "window_duration_seconds": {
+      "n": 1365,
+      "median": 0.3175520000000063,
+      "mean": 0.3345553494505497,
+      "p05": 0.2937811999999667,
+      "p95": 0.4137441999999737,
+      "max": 1.3434789999998884
+    },
+    "packet_count": {
+      "n": 1365,
+      "median": 50.0,
+      "mean": 50.0,
+      "p05": 50.0,
+      "p95": 50.0,
+      "max": 50.0
+    },
+    "temporal_variance_in_train_sd": {
+      "n": 1365,
+      "median": 0.2492762542765403,
+      "mean": 0.294430069642847,
+      "p05": 0.12486407280074543,
+      "p95": 0.5995069659825842,
+      "max": 1.718399552158103
+    },
+    "step_energy_to_within_window_variance": {
+      "n": 1365,
+      "median": 1.7129870558744926,
+      "mean": 1.6636129576430414,
+      "p05": 0.8934900826147086,
+      "p95": 2.270570598435356,
+      "max": 2.5784047683934617
+    },
+    "amplitude_lag1": {
+      "n": 1365,
+      "median": 0.13626303411144555,
+      "mean": 0.16654486597683202,
+      "p05": -0.13554362155030591,
+      "p95": 0.5551826508738736,
+      "max": 0.8496455091911591
+    },
+    "difference_lag1": {
+      "n": 1365,
+      "median": -0.46141919698468525,
+      "mean": -0.4540535558550133,
+      "p05": -0.5971857369314673,
+      "p95": -0.2855157360208841,
+      "max": -0.000955149584099152
+    },
+    "spearman_dt_vs_step_rms": 0.08716423975761008,
+    "median_within_window_spearman": 0.08663265306122449,
+    "native_validation_windows": 1365,
+    "excluded_zero_intervals": 0,
+    "amplitude_lag_undefined_windows": 0,
+    "difference_lag_undefined_windows": 0,
+    "selected_walking_id": "12912",
+    "selected_channels_1based": [
+      13,
+      12,
+      10
+    ]
+  },
+  "GJWiFi E1": {
+    "dataset": "GJWiFi E1",
+    "analysis_train_windows": 8347,
+    "analysis_validation_windows": 2093,
+    "channels": 90,
+    "positive_native_packet_interval_ms": {
+      "n": 596985,
+      "median": 3.1249523162841797,
+      "mean": 3.2111941839059814,
+      "p05": 3.0559897422790527,
+      "p95": 3.2179951667785645,
+      "max": 106.14395141601562
+    },
+    "window_duration_seconds": {
+      "n": 2093,
+      "median": 0.9968569874763489,
+      "mean": 0.9973723740880704,
+      "p05": 0.995271635055542,
+      "p95": 0.9999650120735168,
+      "max": 0.9999989867210388
+    },
+    "packet_count": {
+      "n": 2093,
+      "median": 315.0,
+      "mean": 312.2919254658385,
+      "p05": 294.0,
+      "p95": 320.0,
+      "max": 321.0
+    },
+    "temporal_variance_in_train_sd": {
+      "n": 2093,
+      "median": 0.5158662353472611,
+      "mean": 0.5434018549226374,
+      "p05": 0.08541754684806048,
+      "p95": 1.0809011398701514,
+      "max": 1.8038795098008968
+    },
+    "step_energy_to_within_window_variance": {
+      "n": 2093,
+      "median": 0.6359118965085343,
+      "mean": 0.9260212007628578,
+      "p05": 0.06460522180887922,
+      "p95": 2.1476093694841647,
+      "max": 2.467213613505281
+    },
+    "amplitude_lag1": {
+      "n": 2093,
+      "median": 0.6817980370745365,
+      "mean": 0.5365368829609827,
+      "p05": -0.07339467164025197,
+      "p95": 0.967688059378497,
+      "max": 0.9875685949880532
+    },
+    "difference_lag1": {
+      "n": 2093,
+      "median": -0.475723921679761,
+      "mean": -0.45048780718916875,
+      "p05": -0.5573182950506277,
+      "p95": -0.23279771740538868,
+      "max": 0.13885700326722772
+    },
+    "spearman_dt_vs_step_rms": 0.004305814972460837,
+    "median_within_window_spearman": 0.016280400132143314,
+    "native_validation_windows": 1922,
+    "excluded_zero_intervals": 0,
+    "amplitude_lag_undefined_windows": 0,
+    "difference_lag_undefined_windows": 0,
+    "selected_walking_id": "E1_S08_C03_A06_T04|window=03",
+    "selected_channels_1based": [
+      75,
+      73,
+      69
+    ]
+  }
+}

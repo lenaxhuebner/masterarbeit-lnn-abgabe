@@ -1,0 +1,43 @@
+{
+  "started_utc": "2026-10-19T07:13:20.117797+00:00",
+  "samples": 594,
+  "train_samples": 475,
+  "test_samples": 119,
+  "validation_samples": 0,
+  "seeds": [
+    39,
+    40,
+    41
+  ],
+  "epochs_per_seed": 200,
+  "batch_size": 16,
+  "model": "BatchNorm(valid packets) -> packed LSTM(270,512) -> Linear(512,9)",
+  "input": "Native packet amplitudes, no pooling/interpolation; no explicit time input",
+  "target": "Activity of sole present person; identity ignored; nine classes including nothing/rest",
+  "loss": "CrossEntropyLoss, unweighted; one class per window",
+  "optimizer": "Adam lr=0.001, weight_decay=0",
+  "selection": "Best test accuracy over epochs; test used for selection as in original protocol",
+  "split_policy": "train_test_split(test_size=0.2, shuffle=True, random_state=39), no stratification/person separation",
+  "differences_from_original": [
+    "One-person subset",
+    "Identity-independent 9-class activity task and cross entropy",
+    "Native LSTM without pooling, valid-packet BN, batch16 as in previous native run"
+  ],
+  "torch": "2.0.1+cu117",
+  "gpu": "NVIDIA GeForce RTX 3070 Ti",
+  "model_sha256": "a0a3af65cb419e9060ae0aa99a01ee4d88221b281f3431ccf012982707cc4cac",
+  "runner_sha256": "7f7cbf3f7619c3bb1ed05d832ccd78bc015bca59fe12ad8092d6592488ee82f9",
+  "original_planned_seeds": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+  ],
+  "plan_change": "User requested three seeds; existing first seed preserved"
+}

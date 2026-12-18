@@ -1,0 +1,32 @@
+VERIFIED_DOMAIN 1 time_error 1.0887946375673363e-06
+VERIFIED_DOMAIN 2 time_error 1.0895967591708494e-06
+VERIFIED_DOMAIN 3 time_error 1.088296306260561e-06
+VERIFIED_DOMAIN 4 time_error 1.0879586513634631e-06
+VERIFIED_DOMAIN 5 time_error 1.0918495187738422e-06
+/home/lena/Projects/lnn_har/data/processed/wimans/env/lib/python3.9/site-packages/torch/nn/modules/rnn.py:71: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.1 and num_layers=1
+  warnings.warn("dropout option adds dropout after all but last "
+EVAL clean 0.0 0 {"gru_clean": 0.9262062440870388, "gru_augmented": 0.9536423841059603, "cfc_clean": 0.9337748344370861, "cfc_augmented": 0.9366130558183539, "cfc_augmented_constant_input": 0.9366130558183539}
+EVAL iid 0.2 101 {"gru_clean": 0.924314096499527, "gru_augmented": 0.956480605487228, "cfc_clean": 0.9290444654683065, "cfc_augmented": 0.9441816461684012, "cfc_augmented_constant_input": 0.9432355723746452}
+EVAL iid 0.2 102 {"gru_clean": 0.9262062440870388, "gru_augmented": 0.9545884578997161, "cfc_clean": 0.934720908230842, "cfc_augmented": 0.9366130558183539, "cfc_augmented_constant_input": 0.9366130558183539}
+EVAL iid 0.2 103 {"gru_clean": 0.9262062440870388, "gru_augmented": 0.9517502365184485, "cfc_clean": 0.9366130558183539, "cfc_augmented": 0.9422894985808893, "cfc_augmented_constant_input": 0.9413434247871334}
+EVAL block 0.2 101 {"gru_clean": 0.9309366130558183, "gru_augmented": 0.9498580889309366, "cfc_clean": 0.9224219489120151, "cfc_augmented": 0.9394512771996215, "cfc_augmented_constant_input": 0.9385052034058656}
+EVAL block 0.2 102 {"gru_clean": 0.9186376537369915, "gru_augmented": 0.9489120151371807, "cfc_clean": 0.9167455061494797, "cfc_augmented": 0.935666982024598, "cfc_augmented_constant_input": 0.935666982024598}
+EVAL block 0.2 103 {"gru_clean": 0.9167455061494797, "gru_augmented": 0.945127719962157, "cfc_clean": 0.9337748344370861, "cfc_augmented": 0.9413434247871334, "cfc_augmented_constant_input": 0.9403973509933775}
+EVAL iid 0.5 101 {"gru_clean": 0.9186376537369915, "gru_augmented": 0.945127719962157, "cfc_clean": 0.9318826868495743, "cfc_augmented": 0.9328287606433302, "cfc_augmented_constant_input": 0.9337748344370861}
+EVAL iid 0.5 102 {"gru_clean": 0.9205298013245033, "gru_augmented": 0.9498580889309366, "cfc_clean": 0.9366130558183539, "cfc_augmented": 0.9337748344370861, "cfc_augmented_constant_input": 0.935666982024598}
+EVAL iid 0.5 103 {"gru_clean": 0.9271523178807947, "gru_augmented": 0.9422894985808893, "cfc_clean": 0.934720908230842, "cfc_augmented": 0.9441816461684012, "cfc_augmented_constant_input": 0.9432355723746452}
+EVAL block 0.5 101 {"gru_clean": 0.8826868495742668, "gru_augmented": 0.9186376537369915, "cfc_clean": 0.8807947019867549, "cfc_augmented": 0.9186376537369915, "cfc_augmented_constant_input": 0.9157994323557237}
+EVAL block 0.5 102 {"gru_clean": 0.8694418164616841, "gru_augmented": 0.9167455061494797, "cfc_clean": 0.8883632923368022, "cfc_augmented": 0.912961210974456, "cfc_augmented_constant_input": 0.9148533585619678}
+EVAL block 0.5 103 {"gru_clean": 0.8826868495742668, "gru_augmented": 0.9195837275307474, "cfc_clean": 0.8864711447492905, "cfc_augmented": 0.9091769157994324, "cfc_augmented_constant_input": 0.912961210974456}
+EVAL iid 0.7 101 {"gru_clean": 0.9063386944181646, "gru_augmented": 0.9422894985808893, "cfc_clean": 0.9139072847682119, "cfc_augmented": 0.9280983916745507, "cfc_augmented_constant_input": 0.9280983916745507}
+EVAL iid 0.7 102 {"gru_clean": 0.8968779564806055, "gru_augmented": 0.9375591296121097, "cfc_clean": 0.9063386944181646, "cfc_augmented": 0.9224219489120151, "cfc_augmented_constant_input": 0.923368022705771}
+EVAL iid 0.7 103 {"gru_clean": 0.9101229895931883, "gru_augmented": 0.9432355723746452, "cfc_clean": 0.9176915799432356, "cfc_augmented": 0.935666982024598, "cfc_augmented_constant_input": 0.935666982024598}
+EVAL block 0.7 101 {"gru_clean": 0.8136234626300851, "gru_augmented": 0.879848628192999, "cfc_clean": 0.8107852412488175, "cfc_augmented": 0.8684957426679281, "cfc_augmented_constant_input": 0.8647114474929044}
+EVAL block 0.7 102 {"gru_clean": 0.8060548722800378, "gru_augmented": 0.8741721854304636, "cfc_clean": 0.8079470198675497, "cfc_augmented": 0.8599810785241249, "cfc_augmented_constant_input": 0.859035004730369}
+EVAL block 0.7 103 {"gru_clean": 0.8117313150425733, "gru_augmented": 0.8722800378429517, "cfc_clean": 0.8032166508987701, "cfc_augmented": 0.8684957426679281, "cfc_augmented_constant_input": 0.8684957426679281}
+EVAL iid 0.9 101 {"gru_clean": 0.8164616840113529, "gru_augmented": 0.8807947019867549, "cfc_clean": 0.8098391674550615, "cfc_augmented": 0.8893093661305582, "cfc_augmented_constant_input": 0.8874172185430463}
+EVAL iid 0.9 102 {"gru_clean": 0.8174077578051088, "gru_augmented": 0.8817407757805109, "cfc_clean": 0.8051087984862819, "cfc_augmented": 0.8845789971617786, "cfc_augmented_constant_input": 0.8864711447492905}
+EVAL iid 0.9 103 {"gru_clean": 0.826868495742668, "gru_augmented": 0.8997161778618732, "cfc_clean": 0.8192999053926207, "cfc_augmented": 0.8864711447492905, "cfc_augmented_constant_input": 0.879848628192999}
+EVAL block 0.9 101 {"gru_clean": 0.6934720908230843, "gru_augmented": 0.7663197729422895, "cfc_clean": 0.6792809839167455, "cfc_augmented": 0.78240302743614, "cfc_augmented_constant_input": 0.7767265846736046}
+EVAL block 0.9 102 {"gru_clean": 0.6934720908230843, "gru_augmented": 0.7729422894985809, "cfc_clean": 0.6783349101229896, "cfc_augmented": 0.7615894039735099, "cfc_augmented_constant_input": 0.7578051087984863}
+EVAL block 0.9 103 {"gru_clean": 0.7038789025543992, "gru_augmented": 0.7691579943235572, "cfc_clean": 0.6754966887417219, "cfc_augmented": 0.7861873226111636, "cfc_augmented_constant_input": 0.7805108798486282}

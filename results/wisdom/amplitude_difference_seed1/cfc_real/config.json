@@ -1,0 +1,113 @@
+{
+  "model": "cfc_70_35",
+  "hidden_sizes": [
+    70,
+    35
+  ],
+  "parameters": 42244,
+  "input_shape": [
+    50,
+    50
+  ],
+  "variant": "original_50x50",
+  "source_commit": "577ca900e4048d7a0b914d763049841d546d9484",
+  "seed": 1,
+  "batch_size": 8,
+  "max_epochs": 100,
+  "optimizer": {
+    "module": "keras.optimizers",
+    "class_name": "Adam",
+    "config": {
+      "name": "Adam",
+      "weight_decay": null,
+      "clipnorm": null,
+      "global_clipnorm": null,
+      "clipvalue": null,
+      "use_ema": false,
+      "ema_momentum": 0.99,
+      "ema_overwrite_frequency": null,
+      "jit_compile": true,
+      "is_legacy_optimizer": false,
+      "learning_rate": 0.0003000000142492354,
+      "beta_1": 0.9,
+      "beta_2": 0.999,
+      "epsilon": 1e-07,
+      "amsgrad": false
+    },
+    "registered_name": null
+  },
+  "tensorflow": "2.15.1",
+  "keras": "2.15.0",
+  "numpy": "1.26.4",
+  "sklearn": "1.4.2",
+  "python": "3.11.17 (main, Oct 14 2026, 01:05:33) [Clang 23.1.3 ]",
+  "gpu_devices": [
+    "/physical_device:GPU:0"
+  ],
+  "pid": 32219,
+  "prepared_data_dir": "/home/lena/Projects/lnn_har/data/processed/wisdom/amplitude_difference_50x50",
+  "prepared_manifest_sha256": "f9f68eb992d32528afb89a41766fb63e7b56b629a44aa2f0b1f60fef8a5d6948",
+  "created_at_utc": "2026-11-09T17:53:36.682549+00:00",
+  "deviations": [
+    "Paper says 100x48; published source and saved artifacts use 50x50",
+    "TF 2.15.1 / Keras 2.15.0 runtime; examined author artifacts use Keras 2.13.1",
+    "Explicit initialization seed; original code does not set one",
+    "Adam learning rate set to 0.0003; other optimizer settings unchanged",
+    "Classify the arithmetic mean of all second-layer states instead of the last state; no extra parameters",
+    "Replace LSTM70->35 with exact ncps.torch CfC default equations via validated TensorFlow adapter",
+    "CfC has 42244 parameters vs LSTM49136; state sizes equal, parameter counts differ",
+    "Measured elapsed seconds supplied to both CfC layers; LSTM has no time input",
+    "XLA compilation enabled for the custom CfC recurrence",
+    "Adjacent original amplitudes within own50-packet window; first vector0; no z-score, no time division, no extra channels; timestamps unchanged"
+  ],
+  "evaluation_split": "validation",
+  "evaluation": "Validation only after original early stopping; no test metrics",
+  "initial_weights_override": {
+    "path": "/home/lena/Projects/lnn_har/results/wisdom/runs/cfc_70_35_original50x50_mean_seconds_lr3e4_seed1/initial_weights.npz",
+    "sha256": "c42124cf89656761bbb6ff81e39fb08f3f2c1d84ca3ca8c063469757873fccf0"
+  },
+  "time_input": {
+    "mode": "measured",
+    "scale": "seconds",
+    "training_mean_seconds": 0.006834088295831153,
+    "first_delta": 0.0,
+    "unit": "seconds"
+  },
+  "learning_rate_override": 0.0003,
+  "cfc": {
+    "mode": "default",
+    "activation": "lecun_tanh",
+    "backbone_units": 64,
+    "backbone_layers": 1,
+    "backbone_dropout": 0.0,
+    "mixed_memory": false,
+    "time_unit": "seconds",
+    "first_delta": 0.0,
+    "time_conversion": "float64 difference of stored microseconds divided by 1e6, then float32",
+    "initialization": "Actual ncps.torch cells and linear classifier, torch.manual_seed(1)",
+    "torch_reference_sha256": "a80306ac9b8a72ca509d0e4094b7eadffa8fbbfc603e434f32078304a2150440",
+    "tensorflow_adapter_verified": true,
+    "jit_compile": true,
+    "readout": "mean",
+    "aggregation": "Arithmetic mean of every second-layer state"
+  },
+  "feature_control": {
+    "mode": "amplitude_difference",
+    "source_data_dir": "/home/lena/Projects/lnn_har/data/processed/wisdom/original_code_50x50",
+    "source_manifest_sha256": "5af6eff0487dadf0357834b4b7840dbbd1371844e97b614b6fa33ada8a19a1cf",
+    "transformation": "d[0,c]=0; d[t,c]=a[t,c]-a[t-1,c], independently within each window",
+    "calculation_dtype": "float64 subtraction then float32 storage",
+    "input_size": 50,
+    "packets": 50,
+    "division_by_delta_t": false,
+    "zscore": false,
+    "extra_channels": false,
+    "labels_used": false,
+    "fitted_statistics": false,
+    "timestamps_and_packet_order": "unchanged",
+    "constant_offsets": "removed; amplitude scaling and fluctuation size remain",
+    "original_clipping": "Retained; original percentile used full dataset before split",
+    "boundary": "No differences across windows or recordings; first vector0 retains original input shape",
+    "causality": "Current and preceding amplitude only, after existing original clipping"
+  }
+}

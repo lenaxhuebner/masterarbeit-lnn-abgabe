@@ -1,0 +1,214 @@
+START hidden32 dropout 0.1 seed1
+
+========================================================================
+LOSO: test subject a
+========================================================================
+
+Running lstm with seed 1
+Epoch 01 | train loss 1.6925, train acc 0.259, train f1 0.227 | val loss 1.8590, val acc 0.114, val f1 0.107
+Epoch 02 | train loss 1.5560, train acc 0.333, train f1 0.306 | val loss 1.8277, val acc 0.148, val f1 0.147
+Epoch 03 | train loss 1.4623, train acc 0.371, train f1 0.351 | val loss 1.8650, val acc 0.132, val f1 0.137
+Epoch 04 | train loss 1.3991, train acc 0.408, train f1 0.390 | val loss 1.8836, val acc 0.167, val f1 0.171
+Epoch 05 | train loss 1.4623, train acc 0.382, train f1 0.365 | val loss 1.8935, val acc 0.143, val f1 0.127
+Epoch 06 | train loss 1.4705, train acc 0.378, train f1 0.370 | val loss 1.9424, val acc 0.191, val f1 0.207
+Epoch 07 | train loss 1.4570, train acc 0.384, train f1 0.371 | val loss 1.8862, val acc 0.219, val f1 0.211
+Epoch 08 | train loss 1.4681, train acc 0.379, train f1 0.367 | val loss 1.9815, val acc 0.136, val f1 0.126
+Epoch 09 | train loss 1.4861, train acc 0.382, train f1 0.363 | val loss 1.8515, val acc 0.188, val f1 0.180
+Epoch 10 | train loss 1.4674, train acc 0.360, train f1 0.347 | val loss 1.7894, val acc 0.233, val f1 0.224
+Epoch 11 | train loss 1.4854, train acc 0.364, train f1 0.354 | val loss 1.7940, val acc 0.210, val f1 0.184
+Epoch 12 | train loss 1.4818, train acc 0.370, train f1 0.361 | val loss 1.8523, val acc 0.142, val f1 0.154
+Epoch 13 | train loss 1.5098, train acc 0.355, train f1 0.346 | val loss 1.8448, val acc 0.154, val f1 0.177
+Epoch 14 | train loss 1.4540, train acc 0.375, train f1 0.365 | val loss 1.9295, val acc 0.181, val f1 0.159
+Epoch 15 | train loss 1.4542, train acc 0.385, train f1 0.373 | val loss 1.8762, val acc 0.221, val f1 0.215
+Epoch 16 | train loss 1.4322, train acc 0.392, train f1 0.378 | val loss 1.7950, val acc 0.193, val f1 0.203
+Epoch 17 | train loss 1.4094, train acc 0.402, train f1 0.391 | val loss 1.8676, val acc 0.149, val f1 0.179
+Epoch 18 | train loss 1.3725, train acc 0.425, train f1 0.418 | val loss 1.8338, val acc 0.213, val f1 0.200
+Early stopping after epoch 18: validation loss did not improve for 8 epochs.
+Best epoch 10 | val loss 1.7894, val acc 0.233, val f1 0.224
+Test | loss 1.4961, accuracy 0.359, macro f1 0.339
+History saved to: results/ehunam/runs/screen_mlp_hidden32_dropout01_seed1/fold_test_a/lstm_seed1_20260915_112147_history.csv
+Summary saved to: results/ehunam/runs/screen_mlp_hidden32_dropout01_seed1/fold_test_a/lstm_seed1_20260915_112147_summary.json
+Best model saved to: results/ehunam/runs/screen_mlp_hidden32_dropout01_seed1/fold_test_a/lstm_seed1_20260915_112147_best_model.pt
+
+lstm over seeds [1] | test acc 0.359 +/- 0.000, test f1 0.339 +/- 0.000
+Seed summary saved to: results/ehunam/runs/screen_mlp_hidden32_dropout01_seed1/fold_test_a/lstm_seeds_20260915_112147_summary.json
+Seed runs saved to: results/ehunam/runs/screen_mlp_hidden32_dropout01_seed1/fold_test_a/lstm_seeds_20260915_112147_runs.csv
+
+========================================================================
+LOSO: test subject d
+========================================================================
+
+Running lstm with seed 1
+Epoch 01 | train loss 1.7009, train acc 0.252, train f1 0.230 | val loss 1.8888, val acc 0.091, val f1 0.078
+Epoch 02 | train loss 1.5678, train acc 0.325, train f1 0.312 | val loss 1.9024, val acc 0.143, val f1 0.122
+Epoch 03 | train loss 1.5142, train acc 0.348, train f1 0.334 | val loss 1.8236, val acc 0.167, val f1 0.141
+Epoch 04 | train loss 1.5066, train acc 0.358, train f1 0.335 | val loss 1.8292, val acc 0.180, val f1 0.166
+Epoch 05 | train loss 1.4650, train acc 0.373, train f1 0.347 | val loss 1.8034, val acc 0.194, val f1 0.167
+Epoch 06 | train loss 1.4686, train acc 0.378, train f1 0.357 | val loss 1.7877, val acc 0.188, val f1 0.185
+Epoch 07 | train loss 1.4813, train acc 0.368, train f1 0.350 | val loss 1.8350, val acc 0.197, val f1 0.182
+Epoch 08 | train loss 1.4509, train acc 0.389, train f1 0.367 | val loss 1.9081, val acc 0.217, val f1 0.199
+Epoch 09 | train loss 1.4934, train acc 0.376, train f1 0.355 | val loss 1.6904, val acc 0.231, val f1 0.202
+Epoch 10 | train loss 1.4178, train acc 0.405, train f1 0.380 | val loss 1.7697, val acc 0.230, val f1 0.208
+Epoch 11 | train loss 1.4564, train acc 0.392, train f1 0.372 | val loss 1.9057, val acc 0.195, val f1 0.166
+Epoch 12 | train loss 1.4960, train acc 0.370, train f1 0.348 | val loss 1.7563, val acc 0.261, val f1 0.258
+Epoch 13 | train loss 1.3751, train acc 0.425, train f1 0.410 | val loss 1.7917, val acc 0.265, val f1 0.239
+Epoch 14 | train loss 1.3674, train acc 0.424, train f1 0.412 | val loss 1.7479, val acc 0.225, val f1 0.213
+Epoch 15 | train loss 1.3081, train acc 0.451, train f1 0.440 | val loss 1.8443, val acc 0.183, val f1 0.211
+Epoch 16 | train loss 1.3104, train acc 0.449, train f1 0.437 | val loss 2.3124, val acc 0.248, val f1 0.205
+Epoch 17 | train loss 1.3276, train acc 0.447, train f1 0.435 | val loss 1.7248, val acc 0.310, val f1 0.289
+Early stopping after epoch 17: validation loss did not improve for 8 epochs.
+Best epoch 09 | val loss 1.6904, val acc 0.231, val f1 0.202
+Test | loss 1.5951, accuracy 0.315, macro f1 0.291
+History saved to: results/ehunam/runs/screen_mlp_hidden32_dropout01_seed1/fold_test_d/lstm_seed1_20260915_113809_history.csv
+Summary saved to: results/ehunam/runs/screen_mlp_hidden32_dropout01_seed1/fold_test_d/lstm_seed1_20260915_113809_summary.json
+Best model saved to: results/ehunam/runs/screen_mlp_hidden32_dropout01_seed1/fold_test_d/lstm_seed1_20260915_113809_best_model.pt
+
+lstm over seeds [1] | test acc 0.315 +/- 0.000, test f1 0.291 +/- 0.000
+Seed summary saved to: results/ehunam/runs/screen_mlp_hidden32_dropout01_seed1/fold_test_d/lstm_seeds_20260915_113809_summary.json
+Seed runs saved to: results/ehunam/runs/screen_mlp_hidden32_dropout01_seed1/fold_test_d/lstm_seeds_20260915_113809_runs.csv
+
+========================================================================
+LOSO: test subject f
+========================================================================
+
+Running lstm with seed 1
+Epoch 01 | train loss 1.7039, train acc 0.253, train f1 0.252 | val loss 2.0165, val acc 0.036, val f1 0.043
+Epoch 02 | train loss 1.5901, train acc 0.303, train f1 0.298 | val loss 1.9648, val acc 0.123, val f1 0.122
+Epoch 03 | train loss 1.4995, train acc 0.351, train f1 0.342 | val loss 1.8682, val acc 0.133, val f1 0.137
+Epoch 04 | train loss 1.5073, train acc 0.354, train f1 0.347 | val loss 1.8819, val acc 0.136, val f1 0.131
+Epoch 05 | train loss 1.4984, train acc 0.364, train f1 0.352 | val loss 1.7665, val acc 0.191, val f1 0.154
+Epoch 06 | train loss 1.4604, train acc 0.383, train f1 0.369 | val loss 1.9698, val acc 0.161, val f1 0.136
+Epoch 07 | train loss 1.5064, train acc 0.359, train f1 0.351 | val loss 1.8151, val acc 0.169, val f1 0.160
+Epoch 08 | train loss 1.4729, train acc 0.374, train f1 0.364 | val loss 1.8684, val acc 0.178, val f1 0.159
+Epoch 09 | train loss 1.4235, train acc 0.387, train f1 0.371 | val loss 1.8786, val acc 0.160, val f1 0.155
+Epoch 10 | train loss 1.3993, train acc 0.398, train f1 0.383 | val loss 1.7394, val acc 0.241, val f1 0.215
+Epoch 11 | train loss 1.3853, train acc 0.412, train f1 0.400 | val loss 1.7991, val acc 0.177, val f1 0.187
+Epoch 12 | train loss 1.4897, train acc 0.377, train f1 0.366 | val loss 1.8300, val acc 0.182, val f1 0.180
+Epoch 13 | train loss 1.4327, train acc 0.404, train f1 0.393 | val loss 1.8092, val acc 0.191, val f1 0.192
+Epoch 14 | train loss 1.3737, train acc 0.417, train f1 0.409 | val loss 1.9486, val acc 0.210, val f1 0.203
+Epoch 15 | train loss 1.3076, train acc 0.449, train f1 0.438 | val loss 1.9248, val acc 0.227, val f1 0.214
+Epoch 16 | train loss 1.3806, train acc 0.423, train f1 0.418 | val loss 1.8277, val acc 0.213, val f1 0.203
+Epoch 17 | train loss 1.4507, train acc 0.390, train f1 0.387 | val loss 2.1262, val acc 0.193, val f1 0.175
+Epoch 18 | train loss 1.4810, train acc 0.390, train f1 0.381 | val loss 1.9296, val acc 0.128, val f1 0.142
+Early stopping after epoch 18: validation loss did not improve for 8 epochs.
+Best epoch 10 | val loss 1.7394, val acc 0.241, val f1 0.215
+Test | loss 1.5432, accuracy 0.348, macro f1 0.336
+History saved to: results/ehunam/runs/screen_mlp_hidden32_dropout01_seed1/fold_test_f/lstm_seed1_20260915_115514_history.csv
+Summary saved to: results/ehunam/runs/screen_mlp_hidden32_dropout01_seed1/fold_test_f/lstm_seed1_20260915_115514_summary.json
+Best model saved to: results/ehunam/runs/screen_mlp_hidden32_dropout01_seed1/fold_test_f/lstm_seed1_20260915_115514_best_model.pt
+
+lstm over seeds [1] | test acc 0.348 +/- 0.000, test f1 0.336 +/- 0.000
+Seed summary saved to: results/ehunam/runs/screen_mlp_hidden32_dropout01_seed1/fold_test_f/lstm_seeds_20260915_115514_summary.json
+Seed runs saved to: results/ehunam/runs/screen_mlp_hidden32_dropout01_seed1/fold_test_f/lstm_seeds_20260915_115514_runs.csv
+LOSO summary saved to: results/ehunam/runs/screen_mlp_hidden32_dropout01_seed1/loso_summary.json
+LOSO fold metrics saved to: results/ehunam/runs/screen_mlp_hidden32_dropout01_seed1/loso_folds.csv
+START hidden32 dropout 0.2 seed1
+
+========================================================================
+LOSO: test subject a
+========================================================================
+
+Running lstm with seed 1
+Epoch 01 | train loss 1.6911, train acc 0.256, train f1 0.227 | val loss 1.8374, val acc 0.104, val f1 0.122
+Epoch 02 | train loss 1.5716, train acc 0.319, train f1 0.292 | val loss 1.9160, val acc 0.085, val f1 0.105
+Epoch 03 | train loss 1.4994, train acc 0.356, train f1 0.338 | val loss 1.8001, val acc 0.143, val f1 0.160
+Epoch 04 | train loss 1.5755, train acc 0.330, train f1 0.310 | val loss 1.8329, val acc 0.080, val f1 0.103
+Epoch 05 | train loss 1.6397, train acc 0.303, train f1 0.275 | val loss 1.8642, val acc 0.101, val f1 0.112
+Epoch 06 | train loss 1.6172, train acc 0.309, train f1 0.284 | val loss 1.8790, val acc 0.086, val f1 0.111
+Epoch 07 | train loss 1.5719, train acc 0.318, train f1 0.301 | val loss 1.9264, val acc 0.088, val f1 0.088
+Epoch 08 | train loss 1.5146, train acc 0.336, train f1 0.318 | val loss 1.8616, val acc 0.102, val f1 0.121
+Epoch 09 | train loss 1.5265, train acc 0.339, train f1 0.325 | val loss 1.7174, val acc 0.212, val f1 0.220
+Epoch 10 | train loss 1.4647, train acc 0.367, train f1 0.347 | val loss 1.7824, val acc 0.234, val f1 0.213
+Epoch 11 | train loss 1.4089, train acc 0.387, train f1 0.374 | val loss 1.7661, val acc 0.221, val f1 0.228
+Epoch 12 | train loss 1.3495, train acc 0.411, train f1 0.396 | val loss 1.7442, val acc 0.224, val f1 0.230
+Epoch 13 | train loss 1.3568, train acc 0.407, train f1 0.401 | val loss 1.7073, val acc 0.180, val f1 0.188
+Epoch 14 | train loss 1.3403, train acc 0.415, train f1 0.401 | val loss 1.8825, val acc 0.231, val f1 0.206
+Epoch 15 | train loss 1.2954, train acc 0.439, train f1 0.428 | val loss 1.7630, val acc 0.205, val f1 0.210
+Epoch 16 | train loss 1.3808, train acc 0.417, train f1 0.406 | val loss 1.7538, val acc 0.193, val f1 0.214
+Epoch 17 | train loss 1.3144, train acc 0.441, train f1 0.432 | val loss 1.8531, val acc 0.183, val f1 0.195
+Epoch 18 | train loss 1.2602, train acc 0.453, train f1 0.446 | val loss 1.7205, val acc 0.256, val f1 0.244
+Epoch 19 | train loss 1.3426, train acc 0.445, train f1 0.441 | val loss 1.8598, val acc 0.210, val f1 0.193
+Epoch 20 | train loss 1.3510, train acc 0.425, train f1 0.418 | val loss 1.8589, val acc 0.225, val f1 0.226
+Epoch 21 | train loss 1.2998, train acc 0.450, train f1 0.442 | val loss 1.8226, val acc 0.242, val f1 0.239
+Early stopping after epoch 21: validation loss did not improve for 8 epochs.
+Best epoch 13 | val loss 1.7073, val acc 0.180, val f1 0.188
+Test | loss 1.5732, accuracy 0.299, macro f1 0.287
+History saved to: results/ehunam/runs/screen_mlp_hidden32_dropout02_seed1/fold_test_a/lstm_seed1_20260915_121132_history.csv
+Summary saved to: results/ehunam/runs/screen_mlp_hidden32_dropout02_seed1/fold_test_a/lstm_seed1_20260915_121132_summary.json
+Best model saved to: results/ehunam/runs/screen_mlp_hidden32_dropout02_seed1/fold_test_a/lstm_seed1_20260915_121132_best_model.pt
+
+lstm over seeds [1] | test acc 0.299 +/- 0.000, test f1 0.287 +/- 0.000
+Seed summary saved to: results/ehunam/runs/screen_mlp_hidden32_dropout02_seed1/fold_test_a/lstm_seeds_20260915_121132_summary.json
+Seed runs saved to: results/ehunam/runs/screen_mlp_hidden32_dropout02_seed1/fold_test_a/lstm_seeds_20260915_121132_runs.csv
+
+========================================================================
+LOSO: test subject d
+========================================================================
+
+Running lstm with seed 1
+Epoch 01 | train loss 1.7018, train acc 0.257, train f1 0.235 | val loss 1.9224, val acc 0.122, val f1 0.088
+Epoch 02 | train loss 1.5828, train acc 0.316, train f1 0.288 | val loss 2.0696, val acc 0.127, val f1 0.113
+Epoch 03 | train loss 1.5318, train acc 0.353, train f1 0.331 | val loss 1.8940, val acc 0.154, val f1 0.132
+Epoch 04 | train loss 1.5660, train acc 0.331, train f1 0.312 | val loss 1.8778, val acc 0.200, val f1 0.154
+Epoch 05 | train loss 1.4841, train acc 0.365, train f1 0.346 | val loss 1.8411, val acc 0.218, val f1 0.198
+Epoch 06 | train loss 1.4857, train acc 0.373, train f1 0.359 | val loss 1.8392, val acc 0.142, val f1 0.131
+Epoch 07 | train loss 1.4060, train acc 0.406, train f1 0.386 | val loss 1.7686, val acc 0.200, val f1 0.173
+Epoch 08 | train loss 1.4780, train acc 0.374, train f1 0.357 | val loss 1.9798, val acc 0.151, val f1 0.137
+Epoch 09 | train loss 1.5078, train acc 0.358, train f1 0.337 | val loss 1.7391, val acc 0.196, val f1 0.177
+Epoch 10 | train loss 1.5032, train acc 0.363, train f1 0.350 | val loss 1.7982, val acc 0.208, val f1 0.209
+Epoch 11 | train loss 1.4366, train acc 0.391, train f1 0.368 | val loss 1.7915, val acc 0.244, val f1 0.231
+Epoch 12 | train loss 1.3881, train acc 0.413, train f1 0.391 | val loss 1.8650, val acc 0.199, val f1 0.182
+Epoch 13 | train loss 1.3697, train acc 0.420, train f1 0.399 | val loss 1.7955, val acc 0.179, val f1 0.171
+Epoch 14 | train loss 1.4205, train acc 0.397, train f1 0.379 | val loss 1.8564, val acc 0.191, val f1 0.177
+Epoch 15 | train loss 1.3585, train acc 0.424, train f1 0.403 | val loss 1.8685, val acc 0.175, val f1 0.174
+Epoch 16 | train loss 1.3055, train acc 0.442, train f1 0.429 | val loss 1.8749, val acc 0.222, val f1 0.207
+Epoch 17 | train loss 1.3185, train acc 0.446, train f1 0.427 | val loss 1.7393, val acc 0.201, val f1 0.201
+Early stopping after epoch 17: validation loss did not improve for 8 epochs.
+Best epoch 09 | val loss 1.7391, val acc 0.196, val f1 0.177
+Test | loss 1.6663, accuracy 0.277, macro f1 0.261
+History saved to: results/ehunam/runs/screen_mlp_hidden32_dropout02_seed1/fold_test_d/lstm_seed1_20260915_123036_history.csv
+Summary saved to: results/ehunam/runs/screen_mlp_hidden32_dropout02_seed1/fold_test_d/lstm_seed1_20260915_123036_summary.json
+Best model saved to: results/ehunam/runs/screen_mlp_hidden32_dropout02_seed1/fold_test_d/lstm_seed1_20260915_123036_best_model.pt
+
+lstm over seeds [1] | test acc 0.277 +/- 0.000, test f1 0.261 +/- 0.000
+Seed summary saved to: results/ehunam/runs/screen_mlp_hidden32_dropout02_seed1/fold_test_d/lstm_seeds_20260915_123036_summary.json
+Seed runs saved to: results/ehunam/runs/screen_mlp_hidden32_dropout02_seed1/fold_test_d/lstm_seeds_20260915_123036_runs.csv
+
+========================================================================
+LOSO: test subject f
+========================================================================
+
+Running lstm with seed 1
+Epoch 01 | train loss 1.6972, train acc 0.251, train f1 0.249 | val loss 2.0145, val acc 0.060, val f1 0.064
+Epoch 02 | train loss 1.5778, train acc 0.313, train f1 0.303 | val loss 2.0146, val acc 0.097, val f1 0.105
+Epoch 03 | train loss 1.5138, train acc 0.344, train f1 0.337 | val loss 1.9619, val acc 0.119, val f1 0.127
+Epoch 04 | train loss 1.5143, train acc 0.342, train f1 0.333 | val loss 1.9283, val acc 0.128, val f1 0.122
+Epoch 05 | train loss 1.5426, train acc 0.335, train f1 0.327 | val loss 1.8951, val acc 0.142, val f1 0.125
+Epoch 06 | train loss 1.4733, train acc 0.376, train f1 0.367 | val loss 1.8485, val acc 0.168, val f1 0.148
+Epoch 07 | train loss 1.4921, train acc 0.366, train f1 0.360 | val loss 1.7996, val acc 0.219, val f1 0.220
+Epoch 08 | train loss 1.4885, train acc 0.362, train f1 0.360 | val loss 1.8442, val acc 0.169, val f1 0.162
+Epoch 09 | train loss 1.4814, train acc 0.362, train f1 0.358 | val loss 1.9041, val acc 0.140, val f1 0.167
+Epoch 10 | train loss 1.4178, train acc 0.399, train f1 0.393 | val loss 1.8231, val acc 0.199, val f1 0.194
+Epoch 11 | train loss 1.4576, train acc 0.375, train f1 0.369 | val loss 1.7842, val acc 0.125, val f1 0.138
+Epoch 12 | train loss 1.4174, train acc 0.394, train f1 0.388 | val loss 1.7279, val acc 0.221, val f1 0.225
+Epoch 13 | train loss 1.4225, train acc 0.399, train f1 0.393 | val loss 1.8379, val acc 0.190, val f1 0.157
+Epoch 14 | train loss 1.4116, train acc 0.399, train f1 0.388 | val loss 1.8729, val acc 0.172, val f1 0.173
+Epoch 15 | train loss 1.3623, train acc 0.410, train f1 0.405 | val loss 1.7622, val acc 0.168, val f1 0.155
+Epoch 16 | train loss 1.3990, train acc 0.396, train f1 0.392 | val loss 1.9230, val acc 0.169, val f1 0.156
+Epoch 17 | train loss 1.4174, train acc 0.395, train f1 0.390 | val loss 1.7760, val acc 0.194, val f1 0.184
+Epoch 18 | train loss 1.4022, train acc 0.410, train f1 0.404 | val loss 1.8290, val acc 0.227, val f1 0.218
+Epoch 19 | train loss 1.3559, train acc 0.418, train f1 0.410 | val loss 1.8647, val acc 0.224, val f1 0.230
+Epoch 20 | train loss 1.3943, train acc 0.411, train f1 0.407 | val loss 1.8679, val acc 0.188, val f1 0.171
+Early stopping after epoch 20: validation loss did not improve for 8 epochs.
+Best epoch 12 | val loss 1.7279, val acc 0.221, val f1 0.225
+Test | loss 1.5831, accuracy 0.317, macro f1 0.315
+History saved to: results/ehunam/runs/screen_mlp_hidden32_dropout02_seed1/fold_test_f/lstm_seed1_20260915_124709_history.csv
+Summary saved to: results/ehunam/runs/screen_mlp_hidden32_dropout02_seed1/fold_test_f/lstm_seed1_20260915_124709_summary.json
+Best model saved to: results/ehunam/runs/screen_mlp_hidden32_dropout02_seed1/fold_test_f/lstm_seed1_20260915_124709_best_model.pt
+
+lstm over seeds [1] | test acc 0.317 +/- 0.000, test f1 0.315 +/- 0.000
+Seed summary saved to: results/ehunam/runs/screen_mlp_hidden32_dropout02_seed1/fold_test_f/lstm_seeds_20260915_124709_summary.json
+Seed runs saved to: results/ehunam/runs/screen_mlp_hidden32_dropout02_seed1/fold_test_f/lstm_seeds_20260915_124709_runs.csv
+LOSO summary saved to: results/ehunam/runs/screen_mlp_hidden32_dropout02_seed1/loso_summary.json
+LOSO fold metrics saved to: results/ehunam/runs/screen_mlp_hidden32_dropout02_seed1/loso_folds.csv
+DROPOUT SCREEN COMPLETE

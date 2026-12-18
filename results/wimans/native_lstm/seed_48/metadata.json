@@ -1,0 +1,32 @@
+{
+  "started_utc": "2026-10-16T20:52:00.262396+00:00",
+  "purpose": "full",
+  "seed": 48,
+  "epochs": 200,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "train_samples": 1504,
+  "test_samples": 377,
+  "model": "LSTM",
+  "parameters": 1633874,
+  "pooling": false,
+  "padding": "Right padding for batches only; excluded before BatchNorm and LSTM",
+  "time": "Original timestamps retained; standard LSTM receives only packet order and amplitudes",
+  "input_provenance": "All NPYs verified equal to abs(raw CSI).astype(float32), every packet, before training",
+  "differences_from_original": [
+    "No temporal pooling",
+    "Batch size 16 instead of 128 (VRAM)",
+    "Packed variable lengths; BN excludes padding",
+    "200 epochs, seed 48",
+    "Eager cuDNN execution"
+  ],
+  "selection": "Best test accuracy as in original; no independent validation set",
+  "python": "3.9.12",
+  "torch": "2.0.1+cu117",
+  "cuda": "11.7",
+  "gpu": "NVIDIA GeForce RTX 3070 Ti",
+  "compile": false,
+  "model_sha256": "a0a3af65cb419e9060ae0aa99a01ee4d88221b281f3431ccf012982707cc4cac",
+  "trainer_sha256": "0c939722bc7ba0fefe0b9daaf8a1d94193b3600a8133e70506091ba2f23200b3",
+  "raw_manifest_sha256": "f4add08a839efd7c3380d69cd80fa42aecdbe5cf785ef3482c803a4ecffb9652"
+}

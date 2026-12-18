@@ -1,0 +1,2 @@
+run_id,seed,num_layers,trainable_parameters,activation,ode_unfolds,cfc_backbone_units,cfc_backbone_layers,selection_metric,training_data_fraction,full_train_size,epochs_completed,best_epoch,best_val_accuracy,best_val_f1_macro,best_val_loss,test_accuracy,test_f1_macro,test_loss,checkpoint_path
+lstm_seed1_20260910_074552,1,2,28940,lstm_internal,,,,val_loss,1.0,11095,30,30,0.38787666433076384,0.38354116571877084,1.424776670643727,,,,results/ehunam/runs/pilot_cnn_lstm_hidden39_layers2/lstm_seed1_20260910_074552_best_model.pt

@@ -1,0 +1,60 @@
+{
+  "splits": {
+    "train": {
+      "windows": 12285,
+      "input_shape": [
+        50,
+        50
+      ],
+      "first_vector_zero": true,
+      "independent_adjacent_subtraction_passed": true,
+      "max_reconstruction_error": 1.0728836059570312e-06,
+      "max_telescoping_error": 1.0728836059570312e-06,
+      "labels_and_provenance_byte_identical": true
+    },
+    "validation": {
+      "windows": 1365,
+      "input_shape": [
+        50,
+        50
+      ],
+      "first_vector_zero": true,
+      "independent_adjacent_subtraction_passed": true,
+      "max_reconstruction_error": 9.5367431640625e-07,
+      "max_telescoping_error": 9.5367431640625e-07,
+      "labels_and_provenance_byte_identical": true
+    },
+    "test": {
+      "windows": 1517,
+      "input_shape": [
+        50,
+        50
+      ],
+      "first_vector_zero": true,
+      "independent_adjacent_subtraction_passed": true,
+      "max_reconstruction_error": 9.5367431640625e-07,
+      "max_telescoping_error": 9.5367431640625e-07,
+      "labels_and_provenance_byte_identical": true
+    }
+  },
+  "offset_invariance_max_abs_error": 0.0,
+  "feature_control": {
+    "mode": "amplitude_difference",
+    "source_data_dir": "/home/lena/Projects/lnn_har/data/processed/wisdom/original_code_50x50",
+    "source_manifest_sha256": "5af6eff0487dadf0357834b4b7840dbbd1371844e97b614b6fa33ada8a19a1cf",
+    "transformation": "d[0,c]=0; d[t,c]=a[t,c]-a[t-1,c], independently within each window",
+    "calculation_dtype": "float64 subtraction then float32 storage",
+    "input_size": 50,
+    "packets": 50,
+    "division_by_delta_t": false,
+    "zscore": false,
+    "extra_channels": false,
+    "labels_used": false,
+    "fitted_statistics": false,
+    "timestamps_and_packet_order": "unchanged",
+    "constant_offsets": "removed; amplitude scaling and fluctuation size remain",
+    "original_clipping": "Retained; original percentile used full dataset before split",
+    "boundary": "No differences across windows or recordings; first vector0 retains original input shape",
+    "causality": "Current and preceding amplitude only, after existing original clipping"
+  }
+}

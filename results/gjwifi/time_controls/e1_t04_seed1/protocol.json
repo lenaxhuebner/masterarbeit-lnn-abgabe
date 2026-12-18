@@ -1,0 +1,116 @@
+{
+  "subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "training_seed": 1,
+  "modes": [
+    "native",
+    "constant",
+    "shuffled"
+  ],
+  "rates": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5
+  ],
+  "mask_seeds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "checkpoint_selection": "Existing validation-loss checkpoints; no new training or selection",
+  "constant": "Mean positive train intervals per LOSO fold; training recording window-covered ranges, no test statistics; same constant under all loss rates. First delta0.",
+  "shuffled": "Positive retained intervals deterministically permuted per test sample and loss condition; first/padding0; same duration, interval multiset, amplitudes and order",
+  "pairing": "Same original GJWiFiDataset loss masks for every mode; transform only delta_times after collation. Rate0 evaluated once and copied to both loss-type summaries.",
+  "loss": "iid and burst8, five masks per positive rate as in prior packet-loss experiment",
+  "native_check": "Native accuracy and Macro-F1 must reproduce earlier evaluation for every condition",
+  "metrics": "Accuracy, macroF1, changed labels and probability differences against native on same examples",
+  "limitations": "Test-time intervention on frozen native-trained CfC only; no retraining under modified clocks. Shuffle is one deterministic permutation per sample/condition. One training seed. Known exploratory test.",
+  "sources": [
+    {
+      "subject": 1,
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/runs/final_model_comparison/e1/mlp_cfc_t04/subject_01/cfc_seed1_20261015_095645_summary.json",
+      "summary_sha256": "2c60b59c167ae13b2a14a3f67587fcc0d92d0f63ff7abaa94cc2b6c709029308",
+      "checkpoint": "results/gjwifi/runs/final_model_comparison/e1/mlp_cfc_t04/subject_01/cfc_seed1_20261015_095645_best_model.pt",
+      "checkpoint_sha256": "d8a483fa41a989a65f378f89c3e850d6c88b105d266efdb33da7e30665038508"
+    },
+    {
+      "subject": 2,
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/runs/final_model_comparison/e1/mlp_cfc_t04/subject_02/cfc_seed1_20261015_101732_summary.json",
+      "summary_sha256": "a62a2045066d3cd7ec22cfde70b1d7d1b234fdaaaff7ee66721cf33f4dfff433",
+      "checkpoint": "results/gjwifi/runs/final_model_comparison/e1/mlp_cfc_t04/subject_02/cfc_seed1_20261015_101732_best_model.pt",
+      "checkpoint_sha256": "6b440f2557a9b054ff30377ea23f8d00e10c9e2f708873918fdf3fab525c05dc"
+    },
+    {
+      "subject": 3,
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/runs/final_model_comparison/e1/mlp_cfc_t04/subject_03/cfc_seed1_20261015_103808_summary.json",
+      "summary_sha256": "7f5dd45aeb2c75d2451a11c94bdd32f18a0313d9e6b71045bae6eddf7aa40495",
+      "checkpoint": "results/gjwifi/runs/final_model_comparison/e1/mlp_cfc_t04/subject_03/cfc_seed1_20261015_103808_best_model.pt",
+      "checkpoint_sha256": "f6589bcf11d597978f289b25e2f0e184b75305c12271fc4db5514a89fd902ae5"
+    },
+    {
+      "subject": 4,
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/runs/final_model_comparison/e1/mlp_cfc_t04/subject_04/cfc_seed1_20261015_105844_summary.json",
+      "summary_sha256": "e8044629d2555c937445702050a52757b5c8175b0951fa384b3dac0958b4b080",
+      "checkpoint": "results/gjwifi/runs/final_model_comparison/e1/mlp_cfc_t04/subject_04/cfc_seed1_20261015_105844_best_model.pt",
+      "checkpoint_sha256": "85b1843e9678e172443550273151bb170fbebadf2b9ec83a8956f95a3b31231f"
+    },
+    {
+      "subject": 5,
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/runs/final_model_comparison/e1/mlp_cfc_t04/subject_05/cfc_seed1_20261015_111803_summary.json",
+      "summary_sha256": "44c4d7e7a2db93133d2da10b1c85dfc39b966ff36824a378cbf41f0174d90795",
+      "checkpoint": "results/gjwifi/runs/final_model_comparison/e1/mlp_cfc_t04/subject_05/cfc_seed1_20261015_111803_best_model.pt",
+      "checkpoint_sha256": "ab20fd77d812a97684be502491399524c9f2034424cf31e65f280a501ff5d6aa"
+    },
+    {
+      "subject": 6,
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/runs/final_model_comparison/e1/mlp_cfc_t04/subject_06/cfc_seed1_20261015_114541_summary.json",
+      "summary_sha256": "761107e96b4974e5f339e0774fdeb88433d4ad081afdeac4ef63b2657261fdfd",
+      "checkpoint": "results/gjwifi/runs/final_model_comparison/e1/mlp_cfc_t04/subject_06/cfc_seed1_20261015_114541_best_model.pt",
+      "checkpoint_sha256": "a6c730dcae9bf8ac1fef1d888553a24f0925c4d48c9635b9950d06bed85c9c41"
+    },
+    {
+      "subject": 7,
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/runs/final_model_comparison/e1/mlp_cfc_t04/subject_07/cfc_seed1_20261015_120148_summary.json",
+      "summary_sha256": "3d0179ce588d44d593e2145dde5716927340664f734d300798352a24c3fd2305",
+      "checkpoint": "results/gjwifi/runs/final_model_comparison/e1/mlp_cfc_t04/subject_07/cfc_seed1_20261015_120148_best_model.pt",
+      "checkpoint_sha256": "ce16e039ed7fb034c09fbe32ae3d407a0a2cabd92c314208e3bf9a9c7435b71d"
+    },
+    {
+      "subject": 8,
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/runs/final_model_comparison/e1/mlp_cfc_t04/subject_08/cfc_seed1_20261015_122444_summary.json",
+      "summary_sha256": "179d501435d16c3b84345b310565f71056738a96e3bc431e629e6061393799d2",
+      "checkpoint": "results/gjwifi/runs/final_model_comparison/e1/mlp_cfc_t04/subject_08/cfc_seed1_20261015_122444_best_model.pt",
+      "checkpoint_sha256": "105e9ea65e061e334099dfc798ab2e599ba9180ea0d7d80b8e5b4a25ad985729"
+    },
+    {
+      "subject": 9,
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/runs/final_model_comparison/e1/mlp_cfc_t04/subject_09/cfc_seed1_20261015_124528_summary.json",
+      "summary_sha256": "5e9424f1b556968f83464671026fc56c217196fa2f71eae7709d9a2d34fc3c03",
+      "checkpoint": "results/gjwifi/runs/final_model_comparison/e1/mlp_cfc_t04/subject_09/cfc_seed1_20261015_124528_best_model.pt",
+      "checkpoint_sha256": "b655f413643b1973710ead1ed71a21724c1afe32e524cf9592bb9d3834ecb094"
+    },
+    {
+      "subject": 10,
+      "summary": "/home/lena/Projects/lnn_har/results/gjwifi/runs/final_model_comparison/e1/mlp_cfc_t04/subject_10/cfc_seed1_20261015_131128_summary.json",
+      "summary_sha256": "6b382779135bfaa0cace6aa1fe860a5ec259018e350ce29b2dc1d4964d325bf6",
+      "checkpoint": "results/gjwifi/runs/final_model_comparison/e1/mlp_cfc_t04/subject_10/cfc_seed1_20261015_131128_best_model.pt",
+      "checkpoint_sha256": "584aff0c5e6fa14dbef62fc68343c7d93bec2747b4a3ebc3891dd47a2a3f512d"
+    }
+  ],
+  "script_sha256": "ec1cf7ee84f1523228fd29c1329fab38aa3e24a644873fa2bffc868560446be7"
+}

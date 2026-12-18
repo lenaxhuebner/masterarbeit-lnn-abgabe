@@ -1,0 +1,158 @@
+
+Running lstm with seed 1
+Epoch 01 | train loss 1.6413, train acc 0.302, train f1 0.292 | val loss 1.8202, val acc 0.170, val f1 0.162 | lr 0.001 | time 55.6 s
+Epoch 02 | train loss 1.3664, train acc 0.440, train f1 0.436 | val loss 1.5911, val acc 0.320, val f1 0.317 | lr 0.001 | time 55.2 s
+Epoch 03 | train loss 1.1930, train acc 0.523, train f1 0.520 | val loss 1.6439, val acc 0.281, val f1 0.300 | lr 0.001 | time 52.2 s
+Epoch 04 | train loss 1.0807, train acc 0.569, train f1 0.568 | val loss 1.5993, val acc 0.280, val f1 0.305 | lr 0.001 | time 54.6 s
+Epoch 05 | train loss 0.9572, train acc 0.627, train f1 0.625 | val loss 1.6465, val acc 0.362, val f1 0.352 | lr 0.001 | time 52.3 s
+Epoch 06 | train loss 0.9565, train acc 0.617, train f1 0.616 | val loss 1.5241, val acc 0.382, val f1 0.381 | lr 0.001 | time 51.1 s
+Epoch 07 | train loss 0.9080, train acc 0.637, train f1 0.637 | val loss 1.6430, val acc 0.371, val f1 0.357 | lr 0.001 | time 51.2 s
+Epoch 08 | train loss 0.8353, train acc 0.667, train f1 0.666 | val loss 1.8410, val acc 0.285, val f1 0.309 | lr 0.001 | time 52.6 s
+Epoch 09 | train loss 0.7784, train acc 0.690, train f1 0.690 | val loss 1.5761, val acc 0.410, val f1 0.406 | lr 0.001 | time 53.2 s
+Epoch 10 | train loss 0.7214, train acc 0.717, train f1 0.716 | val loss 1.5000, val acc 0.406, val f1 0.409 | lr 0.001 | time 54.3 s
+Epoch 11 | train loss 0.6830, train acc 0.735, train f1 0.735 | val loss 1.4330, val acc 0.438, val f1 0.440 | lr 0.001 | time 53.8 s
+Epoch 12 | train loss 0.6332, train acc 0.758, train f1 0.758 | val loss 1.7061, val acc 0.354, val f1 0.360 | lr 0.001 | time 52.1 s
+Epoch 13 | train loss 0.6885, train acc 0.732, train f1 0.731 | val loss 1.6481, val acc 0.403, val f1 0.409 | lr 0.001 | time 51.5 s
+Epoch 14 | train loss 0.6200, train acc 0.765, train f1 0.764 | val loss 1.8570, val acc 0.306, val f1 0.321 | lr 0.001 | time 51.8 s
+Epoch 15 | train loss 0.6132, train acc 0.765, train f1 0.764 | val loss 1.6384, val acc 0.424, val f1 0.430 | lr 0.001 | time 51.8 s
+Epoch 16 | train loss 0.5626, train acc 0.785, train f1 0.785 | val loss 1.8382, val acc 0.441, val f1 0.434 | lr 0.001 | time 52.5 s
+Epoch 17 | train loss 0.5472, train acc 0.792, train f1 0.792 | val loss 1.7079, val acc 0.413, val f1 0.415 | lr 0.001 | time 51.4 s
+Epoch 18 | train loss 0.5248, train acc 0.806, train f1 0.806 | val loss 1.9126, val acc 0.347, val f1 0.362 | lr 0.001 | time 51.5 s
+Epoch 19 | train loss 0.5276, train acc 0.808, train f1 0.807 | val loss 1.6240, val acc 0.461, val f1 0.448 | lr 0.001 | time 53.6 s
+Epoch 20 | train loss 0.4978, train acc 0.818, train f1 0.818 | val loss 1.7189, val acc 0.411, val f1 0.412 | lr 0.0005 | time 52.0 s
+Epoch 21 | train loss 0.3928, train acc 0.859, train f1 0.859 | val loss 1.5483, val acc 0.501, val f1 0.497 | lr 0.0005 | time 52.2 s
+Epoch 22 | train loss 0.3781, train acc 0.862, train f1 0.862 | val loss 1.6997, val acc 0.409, val f1 0.419 | lr 0.0005 | time 52.2 s
+Epoch 23 | train loss 0.4007, train acc 0.848, train f1 0.848 | val loss 1.8513, val acc 0.406, val f1 0.423 | lr 0.0005 | time 53.4 s
+Epoch 24 | train loss 0.3582, train acc 0.869, train f1 0.869 | val loss 1.9051, val acc 0.437, val f1 0.425 | lr 0.0005 | time 52.3 s
+Epoch 25 | train loss 0.3493, train acc 0.872, train f1 0.871 | val loss 1.8414, val acc 0.464, val f1 0.461 | lr 0.0005 | time 51.9 s
+Epoch 26 | train loss 0.3493, train acc 0.872, train f1 0.872 | val loss 2.0047, val acc 0.411, val f1 0.414 | lr 0.0005 | time 51.6 s
+Early stopping after epoch 26: validation loss did not improve for 15 epochs.
+Best epoch 11 | train acc 0.735, train f1 0.735 | val loss 1.4330, val acc 0.438, val f1 0.440
+Selected checkpoint train | loss 0.5567, accuracy 0.796, macro f1 0.798
+Best macro-F1 epoch 21 | train acc 0.863, train f1 0.864 | val loss 1.5483, val acc 0.501, val f1 0.497
+Test evaluation skipped for this model-selection run.
+History saved to: results/ehunam/runs/lr_scheduler_screen/fold_a_seed1/plateau_moderate/lstm_seed1_20260928_094949_history.csv
+Summary saved to: results/ehunam/runs/lr_scheduler_screen/fold_a_seed1/plateau_moderate/lstm_seed1_20260928_094949_summary.json
+Best model saved to: results/ehunam/runs/lr_scheduler_screen/fold_a_seed1/plateau_moderate/lstm_seed1_20260928_094949_best_model.pt
+Best macro-F1 model saved to: results/ehunam/runs/lr_scheduler_screen/fold_a_seed1/plateau_moderate/lstm_seed1_20260928_094949_best_f1_model.pt
+
+lstm over seeds [1] | test evaluation skipped
+Seed summary saved to: results/ehunam/runs/lr_scheduler_screen/fold_a_seed1/plateau_moderate/lstm_seeds_20260928_094948_summary.json
+Seed runs saved to: results/ehunam/runs/lr_scheduler_screen/fold_a_seed1/plateau_moderate/lstm_seeds_20260928_094948_runs.csv
+
+Running lstm with seed 1
+Epoch 01 | train loss 1.6413, train acc 0.302, train f1 0.292 | val loss 1.8202, val acc 0.170, val f1 0.162 | lr 0.000999023 | time 52.7 s
+Epoch 02 | train loss 1.3452, train acc 0.452, train f1 0.448 | val loss 1.6454, val acc 0.285, val f1 0.287 | lr 0.000996097 | time 52.4 s
+Epoch 03 | train loss 1.1609, train acc 0.529, train f1 0.527 | val loss 1.6611, val acc 0.304, val f1 0.305 | lr 0.000991232 | time 52.8 s
+Epoch 04 | train loss 1.0247, train acc 0.591, train f1 0.590 | val loss 1.6254, val acc 0.304, val f1 0.308 | lr 0.000984449 | time 51.8 s
+Epoch 05 | train loss 0.9800, train acc 0.612, train f1 0.611 | val loss 1.5818, val acc 0.365, val f1 0.341 | lr 0.000975773 | time 52.2 s
+Epoch 06 | train loss 0.8942, train acc 0.646, train f1 0.646 | val loss 1.5250, val acc 0.325, val f1 0.333 | lr 0.000965239 | time 53.2 s
+Epoch 07 | train loss 0.7987, train acc 0.683, train f1 0.682 | val loss 1.5852, val acc 0.400, val f1 0.381 | lr 0.000952889 | time 52.2 s
+Epoch 08 | train loss 0.7266, train acc 0.717, train f1 0.716 | val loss 1.7261, val acc 0.331, val f1 0.330 | lr 0.000938772 | time 52.5 s
+Epoch 09 | train loss 0.6955, train acc 0.730, train f1 0.730 | val loss 1.6145, val acc 0.394, val f1 0.394 | lr 0.000922942 | time 52.3 s
+Epoch 10 | train loss 0.6762, train acc 0.739, train f1 0.739 | val loss 1.6819, val acc 0.361, val f1 0.371 | lr 0.000905463 | time 52.2 s
+Epoch 11 | train loss 0.6509, train acc 0.756, train f1 0.756 | val loss 1.4801, val acc 0.404, val f1 0.406 | lr 0.000886404 | time 52.7 s
+Epoch 12 | train loss 0.5818, train acc 0.780, train f1 0.779 | val loss 1.7629, val acc 0.351, val f1 0.357 | lr 0.000865839 | time 52.7 s
+Epoch 13 | train loss 0.5767, train acc 0.780, train f1 0.779 | val loss 1.7134, val acc 0.399, val f1 0.400 | lr 0.000843851 | time 52.7 s
+Epoch 14 | train loss 0.5518, train acc 0.794, train f1 0.793 | val loss 1.7030, val acc 0.370, val f1 0.383 | lr 0.000820525 | time 51.7 s
+Epoch 15 | train loss 0.5114, train acc 0.812, train f1 0.811 | val loss 1.6021, val acc 0.442, val f1 0.431 | lr 0.000795954 | time 53.6 s
+Epoch 16 | train loss 0.4791, train acc 0.821, train f1 0.820 | val loss 1.7989, val acc 0.427, val f1 0.417 | lr 0.000770234 | time 51.9 s
+Epoch 17 | train loss 0.4534, train acc 0.832, train f1 0.832 | val loss 1.8718, val acc 0.440, val f1 0.429 | lr 0.000743468 | time 53.0 s
+Epoch 18 | train loss 0.4369, train acc 0.840, train f1 0.839 | val loss 1.8502, val acc 0.423, val f1 0.424 | lr 0.000715761 | time 53.9 s
+Epoch 19 | train loss 0.4281, train acc 0.841, train f1 0.840 | val loss 1.6565, val acc 0.479, val f1 0.460 | lr 0.000687222 | time 52.8 s
+Epoch 20 | train loss 0.4006, train acc 0.855, train f1 0.854 | val loss 1.7015, val acc 0.464, val f1 0.465 | lr 0.000657963 | time 52.3 s
+Epoch 21 | train loss 0.3746, train acc 0.867, train f1 0.866 | val loss 1.9026, val acc 0.413, val f1 0.419 | lr 0.000628101 | time 53.2 s
+Epoch 22 | train loss 0.3589, train acc 0.871, train f1 0.871 | val loss 1.9251, val acc 0.407, val f1 0.417 | lr 0.000597754 | time 54.1 s
+Epoch 23 | train loss 0.3445, train acc 0.872, train f1 0.872 | val loss 2.1735, val acc 0.396, val f1 0.415 | lr 0.00056704 | time 53.9 s
+Epoch 24 | train loss 0.3187, train acc 0.887, train f1 0.887 | val loss 1.9333, val acc 0.420, val f1 0.415 | lr 0.000536081 | time 53.4 s
+Epoch 25 | train loss 0.3103, train acc 0.887, train f1 0.887 | val loss 1.8920, val acc 0.452, val f1 0.454 | lr 0.000505 | time 53.4 s
+Epoch 26 | train loss 0.2930, train acc 0.892, train f1 0.892 | val loss 1.9730, val acc 0.459, val f1 0.447 | lr 0.000473919 | time 53.4 s
+Early stopping after epoch 26: validation loss did not improve for 15 epochs.
+Best epoch 11 | train acc 0.756, train f1 0.756 | val loss 1.4801, val acc 0.404, val f1 0.406
+Selected checkpoint train | loss 0.5343, accuracy 0.801, macro f1 0.802
+Best macro-F1 epoch 20 | train acc 0.871, train f1 0.872 | val loss 1.7015, val acc 0.464, val f1 0.465
+Test evaluation skipped for this model-selection run.
+History saved to: results/ehunam/runs/lr_scheduler_screen/fold_a_seed1/cosine/lstm_seed1_20260928_101332_history.csv
+Summary saved to: results/ehunam/runs/lr_scheduler_screen/fold_a_seed1/cosine/lstm_seed1_20260928_101332_summary.json
+Best model saved to: results/ehunam/runs/lr_scheduler_screen/fold_a_seed1/cosine/lstm_seed1_20260928_101332_best_model.pt
+Best macro-F1 model saved to: results/ehunam/runs/lr_scheduler_screen/fold_a_seed1/cosine/lstm_seed1_20260928_101332_best_f1_model.pt
+
+lstm over seeds [1] | test evaluation skipped
+Seed summary saved to: results/ehunam/runs/lr_scheduler_screen/fold_a_seed1/cosine/lstm_seeds_20260928_101332_summary.json
+Seed runs saved to: results/ehunam/runs/lr_scheduler_screen/fold_a_seed1/cosine/lstm_seeds_20260928_101332_runs.csv
+
+Running lstm with seed 1
+Epoch 01 | train loss 1.5673, train acc 0.331, train f1 0.325 | val loss 1.6094, val acc 0.296, val f1 0.309 | lr 0.001 | time 56.9 s
+Epoch 02 | train loss 1.2002, train acc 0.502, train f1 0.494 | val loss 1.6744, val acc 0.339, val f1 0.338 | lr 0.001 | time 56.2 s
+Epoch 03 | train loss 1.0392, train acc 0.562, train f1 0.557 | val loss 1.5223, val acc 0.392, val f1 0.371 | lr 0.001 | time 56.6 s
+Epoch 04 | train loss 0.9713, train acc 0.596, train f1 0.592 | val loss 1.3535, val acc 0.479, val f1 0.464 | lr 0.001 | time 56.5 s
+Epoch 05 | train loss 0.8879, train acc 0.635, train f1 0.631 | val loss 1.3599, val acc 0.476, val f1 0.473 | lr 0.001 | time 58.1 s
+Epoch 06 | train loss 0.9077, train acc 0.630, train f1 0.625 | val loss 1.2685, val acc 0.478, val f1 0.459 | lr 0.001 | time 57.5 s
+Epoch 07 | train loss 0.8705, train acc 0.645, train f1 0.640 | val loss 1.3092, val acc 0.488, val f1 0.473 | lr 0.001 | time 57.3 s
+Epoch 08 | train loss 0.7793, train acc 0.681, train f1 0.678 | val loss 1.2959, val acc 0.523, val f1 0.517 | lr 0.001 | time 56.9 s
+Epoch 09 | train loss 0.7405, train acc 0.699, train f1 0.695 | val loss 1.2878, val acc 0.522, val f1 0.495 | lr 0.001 | time 56.4 s
+Epoch 10 | train loss 0.7003, train acc 0.716, train f1 0.714 | val loss 1.2245, val acc 0.545, val f1 0.536 | lr 0.001 | time 57.6 s
+Epoch 11 | train loss 0.6612, train acc 0.738, train f1 0.736 | val loss 1.4177, val acc 0.481, val f1 0.484 | lr 0.001 | time 56.7 s
+Epoch 12 | train loss 0.6434, train acc 0.744, train f1 0.742 | val loss 1.1525, val acc 0.608, val f1 0.593 | lr 0.001 | time 57.0 s
+Epoch 13 | train loss 0.6199, train acc 0.760, train f1 0.759 | val loss 1.2800, val acc 0.547, val f1 0.535 | lr 0.001 | time 57.8 s
+Epoch 14 | train loss 0.5817, train acc 0.772, train f1 0.771 | val loss 1.2529, val acc 0.571, val f1 0.553 | lr 0.001 | time 57.1 s
+Epoch 15 | train loss 0.5566, train acc 0.780, train f1 0.779 | val loss 1.2634, val acc 0.574, val f1 0.548 | lr 0.001 | time 57.2 s
+Epoch 16 | train loss 0.5555, train acc 0.785, train f1 0.784 | val loss 1.2822, val acc 0.564, val f1 0.563 | lr 0.001 | time 57.8 s
+Epoch 17 | train loss 0.5424, train acc 0.795, train f1 0.795 | val loss 1.2416, val acc 0.565, val f1 0.559 | lr 0.001 | time 57.7 s
+Epoch 18 | train loss 0.5115, train acc 0.804, train f1 0.803 | val loss 1.2299, val acc 0.605, val f1 0.585 | lr 0.001 | time 57.0 s
+Epoch 19 | train loss 0.5096, train acc 0.804, train f1 0.803 | val loss 1.2995, val acc 0.568, val f1 0.552 | lr 0.001 | time 57.2 s
+Epoch 20 | train loss 0.4938, train acc 0.811, train f1 0.810 | val loss 1.2396, val acc 0.591, val f1 0.582 | lr 0.001 | time 57.6 s
+Epoch 21 | train loss 0.4871, train acc 0.811, train f1 0.810 | val loss 1.3717, val acc 0.555, val f1 0.553 | lr 0.0005 | time 57.3 s
+Epoch 22 | train loss 0.3867, train acc 0.855, train f1 0.855 | val loss 1.3113, val acc 0.603, val f1 0.590 | lr 0.0005 | time 57.5 s
+Epoch 23 | train loss 0.3667, train acc 0.860, train f1 0.860 | val loss 1.2689, val acc 0.596, val f1 0.584 | lr 0.0005 | time 58.3 s
+Epoch 24 | train loss 0.3573, train acc 0.865, train f1 0.865 | val loss 1.3479, val acc 0.556, val f1 0.544 | lr 0.0005 | time 56.7 s
+Epoch 25 | train loss 0.3431, train acc 0.869, train f1 0.869 | val loss 1.1875, val acc 0.619, val f1 0.610 | lr 0.0005 | time 58.6 s
+Epoch 26 | train loss 0.3387, train acc 0.873, train f1 0.873 | val loss 1.3509, val acc 0.585, val f1 0.583 | lr 0.0005 | time 58.3 s
+Epoch 27 | train loss 0.3260, train acc 0.875, train f1 0.875 | val loss 1.4674, val acc 0.586, val f1 0.579 | lr 0.0005 | time 57.1 s
+Early stopping after epoch 27: validation loss did not improve for 15 epochs.
+Best epoch 12 | train acc 0.744, train f1 0.742 | val loss 1.1525, val acc 0.608, val f1 0.593
+Selected checkpoint train | loss 0.5715, accuracy 0.776, macro f1 0.773
+Best macro-F1 epoch 25 | train acc 0.886, train f1 0.885 | val loss 1.1875, val acc 0.619, val f1 0.610
+Test evaluation skipped for this model-selection run.
+History saved to: results/ehunam/runs/lr_scheduler_screen/fold_d_seed1/plateau_moderate/lstm_seed1_20260928_103721_history.csv
+Summary saved to: results/ehunam/runs/lr_scheduler_screen/fold_d_seed1/plateau_moderate/lstm_seed1_20260928_103721_summary.json
+Best model saved to: results/ehunam/runs/lr_scheduler_screen/fold_d_seed1/plateau_moderate/lstm_seed1_20260928_103721_best_model.pt
+Best macro-F1 model saved to: results/ehunam/runs/lr_scheduler_screen/fold_d_seed1/plateau_moderate/lstm_seed1_20260928_103721_best_f1_model.pt
+
+lstm over seeds [1] | test evaluation skipped
+Seed summary saved to: results/ehunam/runs/lr_scheduler_screen/fold_d_seed1/plateau_moderate/lstm_seeds_20260928_103721_summary.json
+Seed runs saved to: results/ehunam/runs/lr_scheduler_screen/fold_d_seed1/plateau_moderate/lstm_seeds_20260928_103721_runs.csv
+
+Running lstm with seed 1
+Epoch 01 | train loss 1.5673, train acc 0.331, train f1 0.325 | val loss 1.6094, val acc 0.296, val f1 0.309 | lr 0.000999023 | time 58.2 s
+Epoch 02 | train loss 1.1974, train acc 0.504, train f1 0.496 | val loss 1.6278, val acc 0.336, val f1 0.330 | lr 0.000996097 | time 56.0 s
+Epoch 03 | train loss 1.0454, train acc 0.567, train f1 0.561 | val loss 1.5245, val acc 0.409, val f1 0.393 | lr 0.000991232 | time 57.8 s
+Epoch 04 | train loss 0.9832, train acc 0.594, train f1 0.589 | val loss 1.2053, val acc 0.524, val f1 0.501 | lr 0.000984449 | time 55.7 s
+Epoch 05 | train loss 0.8780, train acc 0.632, train f1 0.628 | val loss 1.3256, val acc 0.458, val f1 0.453 | lr 0.000975773 | time 56.3 s
+Epoch 06 | train loss 0.8006, train acc 0.670, train f1 0.667 | val loss 1.2378, val acc 0.515, val f1 0.503 | lr 0.000965239 | time 55.9 s
+Epoch 07 | train loss 0.7643, train acc 0.685, train f1 0.682 | val loss 1.3573, val acc 0.512, val f1 0.492 | lr 0.000952889 | time 57.0 s
+Epoch 08 | train loss 0.7234, train acc 0.706, train f1 0.703 | val loss 1.3144, val acc 0.518, val f1 0.516 | lr 0.000938772 | time 56.4 s
+Epoch 09 | train loss 0.6892, train acc 0.722, train f1 0.720 | val loss 1.3998, val acc 0.504, val f1 0.492 | lr 0.000922942 | time 56.9 s
+Epoch 10 | train loss 0.6481, train acc 0.741, train f1 0.739 | val loss 1.3639, val acc 0.557, val f1 0.544 | lr 0.000905463 | time 55.6 s
+Epoch 11 | train loss 0.6206, train acc 0.755, train f1 0.753 | val loss 1.5655, val acc 0.471, val f1 0.471 | lr 0.000886404 | time 56.4 s
+Epoch 12 | train loss 0.5921, train acc 0.768, train f1 0.766 | val loss 1.3155, val acc 0.546, val f1 0.535 | lr 0.000865839 | time 58.6 s
+Epoch 13 | train loss 0.5553, train acc 0.782, train f1 0.781 | val loss 1.4398, val acc 0.519, val f1 0.509 | lr 0.000843851 | time 56.3 s
+Epoch 14 | train loss 0.5149, train acc 0.797, train f1 0.796 | val loss 1.4169, val acc 0.555, val f1 0.546 | lr 0.000820525 | time 56.0 s
+Epoch 15 | train loss 0.4975, train acc 0.807, train f1 0.806 | val loss 1.3109, val acc 0.557, val f1 0.543 | lr 0.000795954 | time 58.7 s
+Epoch 16 | train loss 0.4744, train acc 0.821, train f1 0.820 | val loss 1.2947, val acc 0.571, val f1 0.566 | lr 0.000770234 | time 58.3 s
+Epoch 17 | train loss 0.4572, train acc 0.824, train f1 0.823 | val loss 1.2914, val acc 0.576, val f1 0.566 | lr 0.000743468 | time 59.4 s
+Epoch 18 | train loss 0.4295, train acc 0.836, train f1 0.835 | val loss 1.3744, val acc 0.565, val f1 0.549 | lr 0.000715761 | time 57.4 s
+Epoch 19 | train loss 0.4111, train acc 0.846, train f1 0.846 | val loss 1.3147, val acc 0.614, val f1 0.591 | lr 0.000687222 | time 57.0 s
+Early stopping after epoch 19: validation loss did not improve for 15 epochs.
+Best epoch 04 | train acc 0.594, train f1 0.589 | val loss 1.2053, val acc 0.524, val f1 0.501
+Selected checkpoint train | loss 0.9225, accuracy 0.622, macro f1 0.612
+Best macro-F1 epoch 19 | train acc 0.878, train f1 0.878 | val loss 1.3147, val acc 0.614, val f1 0.591
+Test evaluation skipped for this model-selection run.
+History saved to: results/ehunam/runs/lr_scheduler_screen/fold_d_seed1/cosine/lstm_seed1_20260928_110409_history.csv
+Summary saved to: results/ehunam/runs/lr_scheduler_screen/fold_d_seed1/cosine/lstm_seed1_20260928_110409_summary.json
+Best model saved to: results/ehunam/runs/lr_scheduler_screen/fold_d_seed1/cosine/lstm_seed1_20260928_110409_best_model.pt
+Best macro-F1 model saved to: results/ehunam/runs/lr_scheduler_screen/fold_d_seed1/cosine/lstm_seed1_20260928_110409_best_f1_model.pt
+
+lstm over seeds [1] | test evaluation skipped
+Seed summary saved to: results/ehunam/runs/lr_scheduler_screen/fold_d_seed1/cosine/lstm_seeds_20260928_110409_summary.json
+Seed runs saved to: results/ehunam/runs/lr_scheduler_screen/fold_d_seed1/cosine/lstm_seeds_20260928_110409_runs.csv

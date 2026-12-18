@@ -1,0 +1,29 @@
+{
+  "run_id": "cfc_autoncp_seed1_20260728_102334",
+  "model_name": "cfc_autoncp",
+  "dataset_path": "data\\generated\\toy_dataset_regular_3s.npz",
+  "dataset_variant": "regular_fixed_duration",
+  "device": "cpu",
+  "seed": 1,
+  "batch_size": 32,
+  "epochs": 20,
+  "learning_rate": 0.0007,
+  "hidden_size": 64,
+  "num_layers": 1,
+  "activation": "autoncp_wiring",
+  "wiring_sparsity_level": 0.2,
+  "n_samples": 600,
+  "split_sizes": {
+    "train": 420,
+    "val": 90,
+    "test": 90
+  },
+  "best_epoch": 5,
+  "best_val_loss": 1.1276976426442464,
+  "best_val_accuracy": 1.0,
+  "best_val_f1_macro": 1.0,
+  "test_loss": 1.178159409099155,
+  "test_accuracy": 0.9888888888888889,
+  "test_f1_macro": 0.9894909688013137,
+  "checkpoint_path": "results\\runs\\regular_3s_final\\cfc_autoncp\\cfc_autoncp_seed1_20260728_102334_best_model.pt"
+}

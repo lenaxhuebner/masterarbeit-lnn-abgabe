@@ -1,0 +1,17 @@
+{
+  "sources": {
+    "results/wisdom/nfsfi_architecture_multiseed/comparison.json": "2519e18cd46bce8daa497982a261d26af835bfc543d7e2cb5ac69767240b628b",
+    "results/wisdom/time_packet_loss/aggregate.json": "2a197b568270ae5dd5ca3c6c16746911595e28caf4077dac961ed5b87e294e88",
+    "results/wisdom/loss_augmented_training/evaluation/aggregate.json": "e0a510e4bee55d8d903a3b27342e4170d3a2a185e76c9f8f8c15374b536005dc"
+  },
+  "width_cm": 15,
+  "font": "Computer Modern Roman",
+  "font_size_tex_pt": 12,
+  "evaluation": "validation only",
+  "training_seeds": [
+    1,
+    2,
+    3
+  ],
+  "spread": "sample standard deviation across training seeds (ddof=1)"
+}

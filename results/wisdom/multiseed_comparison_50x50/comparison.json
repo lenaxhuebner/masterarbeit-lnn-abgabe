@@ -1,0 +1,96 @@
+{
+  "verified": true,
+  "test_windows": 1517,
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "standard_deviation": "sample standard deviation across training seeds, ddof=1",
+  "rows": [
+    {
+      "model": "lstm",
+      "seed": 1,
+      "accuracy": 0.9479235332893869,
+      "macro_f1": 0.9478645977903534,
+      "epochs": 71,
+      "evaluated_epoch": 61
+    },
+    {
+      "model": "lstm",
+      "seed": 2,
+      "accuracy": 0.9413315754779169,
+      "macro_f1": 0.940928304288736,
+      "epochs": 65,
+      "evaluated_epoch": 55
+    },
+    {
+      "model": "lstm",
+      "seed": 3,
+      "accuracy": 0.9413315754779169,
+      "macro_f1": 0.9407790428052958,
+      "epochs": 59,
+      "evaluated_epoch": 49
+    },
+    {
+      "model": "cfc",
+      "seed": 1,
+      "accuracy": 0.9301252471984179,
+      "macro_f1": 0.9297834610556411,
+      "epochs": 56,
+      "evaluated_epoch": 46
+    },
+    {
+      "model": "cfc",
+      "seed": 2,
+      "accuracy": 0.9380355965721819,
+      "macro_f1": 0.9376758280643124,
+      "epochs": 91,
+      "evaluated_epoch": 81
+    },
+    {
+      "model": "cfc",
+      "seed": 3,
+      "accuracy": 0.944627554383652,
+      "macro_f1": 0.9441063008340745,
+      "epochs": 63,
+      "evaluated_epoch": 53
+    }
+  ],
+  "statistics": {
+    "lstm": {
+      "accuracy": {
+        "mean": 0.943528894748407,
+        "sample_std": 0.0038058686169388837,
+        "minimum": 0.9413315754779169,
+        "maximum": 0.9479235332893869
+      },
+      "macro_f1": {
+        "mean": 0.943190648294795,
+        "sample_std": 0.0040484469445556705,
+        "minimum": 0.9407790428052958,
+        "maximum": 0.9478645977903534
+      }
+    },
+    "cfc": {
+      "accuracy": {
+        "mean": 0.9375961327180841,
+        "sample_std": 0.007261134538280966,
+        "minimum": 0.9301252471984179,
+        "maximum": 0.944627554383652
+      },
+      "macro_f1": {
+        "mean": 0.937188529984676,
+        "sample_std": 0.007173843418522705,
+        "minimum": 0.9297834610556411,
+        "maximum": 0.9441063008340745
+      }
+    }
+  },
+  "reload_max_absolute_errors": {
+    "lstm_seed2": 2.980232238769531e-07,
+    "cfc_seed2": 1.1920928955078125e-07,
+    "lstm_seed3": 1.1920928955078125e-07,
+    "cfc_seed3": 1.1920928955078125e-07
+  }
+}

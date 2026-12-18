@@ -1,0 +1,790 @@
+[
+  {
+    "file": "data2/sleep2.csv",
+    "header_rejected_rows": 3,
+    "header_examples": [
+      {
+        "physical_line": 57282,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "300767955",
+          "1a:00:00:00:00:00",
+          "-68",
+          "11",
+          "-94",
+          "5",
+          "54",
+          "6",
+          "300767955875473",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      },
+      {
+        "physical_line": 70297,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "371917807",
+          "1a:00:00:00:00:00",
+          "-68",
+          "11",
+          "-94",
+          "5",
+          "54",
+          "6",
+          "371917807371977807",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      },
+      {
+        "physical_line": 114187,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "599650875",
+          "1a:00:00:00:00:00",
+          "-68",
+          "11",
+          "-94",
+          "5",
+          "54",
+          "6",
+          "599650875737371",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      }
+    ],
+    "remaining_rows": 191230,
+    "remaining_negative_dt": 0,
+    "remaining_zero_dt": 0,
+    "remaining_dt_us": {
+      "0": 140.0,
+      "50": 5391.0,
+      "95": 10000.0,
+      "99": 12133.0,
+      "100": 152001.0
+    }
+  },
+  {
+    "file": "data3/eat_2.csv",
+    "header_rejected_rows": 1,
+    "header_examples": [
+      {
+        "physical_line": 78169,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "373594108",
+          "1a:00:00:00:00:00",
+          "-79",
+          "11",
+          "-95",
+          "4",
+          "47",
+          "6",
+          "373594108816",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      }
+    ],
+    "remaining_rows": 206692,
+    "remaining_negative_dt": 0,
+    "remaining_zero_dt": 0,
+    "remaining_dt_us": {
+      "0": 140.0,
+      "50": 4001.0,
+      "95": 7697.5,
+      "99": 10914.400000000023,
+      "100": 208001.0
+    }
+  },
+  {
+    "file": "data3/empty_1.csv",
+    "header_rejected_rows": 1,
+    "header_examples": [
+      {
+        "physical_line": 174353,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "912820559",
+          "1a:00:00:00:00:00",
+          "-55",
+          "11",
+          "-95",
+          "4",
+          "43",
+          "6",
+          "912820559912880560",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      }
+    ],
+    "remaining_rows": 190713,
+    "remaining_negative_dt": 0,
+    "remaining_zero_dt": 0,
+    "remaining_dt_us": {
+      "0": 140.0,
+      "50": 5999.0,
+      "95": 7722.0,
+      "99": 11794.77999999997,
+      "100": 140000.0
+    }
+  },
+  {
+    "file": "data3/empty_2.csv",
+    "header_rejected_rows": 20,
+    "header_examples": [
+      {
+        "physical_line": 22410,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "125251545",
+          "1a:00:00:00:00:00",
+          "-55",
+          "11",
+          "-95",
+          "4",
+          "43",
+          "6",
+          "1252515455295546",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      },
+      {
+        "physical_line": 35961,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "206569921",
+          "1a:00:00:00:00:00",
+          "-55",
+          "11",
+          "-95",
+          "4",
+          "43",
+          "6",
+          "2065699216619921",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      },
+      {
+        "physical_line": 53884,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "304402372",
+          "1a:00:00:00:00:00",
+          "-55",
+          "11",
+          "-95",
+          "4",
+          "43",
+          "6",
+          "30440237272",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      },
+      {
+        "physical_line": 70895,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "405878839",
+          "1a:00:00:00:00:00",
+          "-55",
+          "11",
+          "-95",
+          "4",
+          "43",
+          "6",
+          "405878839952839",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      },
+      {
+        "physical_line": 70935,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "406252840",
+          "1a:00:00:00:00:00",
+          "-55",
+          "11",
+          "-95",
+          "4",
+          "43",
+          "6",
+          "40625284041",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      }
+    ],
+    "remaining_rows": 173335,
+    "remaining_negative_dt": 0,
+    "remaining_zero_dt": 0,
+    "remaining_dt_us": {
+      "0": 140.0,
+      "50": 6000.0,
+      "95": 8000.0,
+      "99": 13433.020000000077,
+      "100": 202000.0
+    }
+  },
+  {
+    "file": "data3/sleep_1.csv",
+    "header_rejected_rows": 10,
+    "header_examples": [
+      {
+        "physical_line": 66171,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "354673724",
+          "1a:00:00:00:00:00",
+          "-66",
+          "11",
+          "-95",
+          "4",
+          "57",
+          "6",
+          "3546737240349",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      },
+      {
+        "physical_line": 111999,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "602620064",
+          "1a:00:00:00:00:00",
+          "-66",
+          "11",
+          "-95",
+          "4",
+          "57",
+          "6",
+          "602620064602708932",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      },
+      {
+        "physical_line": 118905,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "641200718",
+          "1a:00:00:00:00:00",
+          "-66",
+          "11",
+          "-95",
+          "4",
+          "57",
+          "6",
+          "6412007188",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      },
+      {
+        "physical_line": 119691,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "646904738",
+          "1a:00:00:00:00:00",
+          "-66",
+          "11",
+          "-95",
+          "4",
+          "57",
+          "6",
+          "64690473845",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      },
+      {
+        "physical_line": 131340,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "715313934",
+          "1a:00:00:00:00:00",
+          "-66",
+          "11",
+          "-95",
+          "4",
+          "57",
+          "6",
+          "715313934392978",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      }
+    ],
+    "remaining_rows": 180364,
+    "remaining_negative_dt": 0,
+    "remaining_zero_dt": 0,
+    "remaining_dt_us": {
+      "0": 140.0,
+      "50": 5279.0,
+      "95": 10938.0,
+      "99": 17042.380000000005,
+      "100": 133080.0
+    }
+  },
+  {
+    "file": "data3/sleep_2.csv",
+    "header_rejected_rows": 22,
+    "header_examples": [
+      {
+        "physical_line": 22124,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "110398092",
+          "1a:00:00:00:00:00",
+          "-70",
+          "11",
+          "-95",
+          "4",
+          "51",
+          "6",
+          "11039809210470703",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      },
+      {
+        "physical_line": 22214,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "111142705",
+          "1a:00:00:00:00:00",
+          "-70",
+          "11",
+          "-95",
+          "4",
+          "51",
+          "6",
+          "111142705111208921",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      },
+      {
+        "physical_line": 29323,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "148528838",
+          "1a:00:00:00:00:00",
+          "-70",
+          "11",
+          "-95",
+          "4",
+          "51",
+          "6",
+          "1485288388641308",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      },
+      {
+        "physical_line": 29705,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "150736845",
+          "1a:00:00:00:00:00",
+          "-70",
+          "11",
+          "-95",
+          "4",
+          "51",
+          "6",
+          "150736845150824846",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      },
+      {
+        "physical_line": 30366,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "154861979",
+          "1a:00:00:00:00:00",
+          "-70",
+          "11",
+          "-95",
+          "4",
+          "51",
+          "6",
+          "154861979154956860",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      }
+    ],
+    "remaining_rows": 191039,
+    "remaining_negative_dt": 3,
+    "remaining_zero_dt": 0,
+    "remaining_dt_us": {
+      "0": -3022461460.0,
+      "50": 4478.0,
+      "95": 9165.449999999983,
+      "99": 15274.520000000019,
+      "100": 3022525090.0
+    }
+  },
+  {
+    "file": "data3/work_1.csv",
+    "header_rejected_rows": 13,
+    "header_examples": [
+      {
+        "physical_line": 114086,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "584752365",
+          "1a:00:00:00:00:00",
+          "-72",
+          "11",
+          "-93",
+          "4",
+          "53",
+          "6",
+          "584752365804514",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      },
+      {
+        "physical_line": 118126,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "607080476",
+          "1a:00:00:00:00:00",
+          "-71",
+          "11",
+          "-93",
+          "4",
+          "53",
+          "6",
+          "60708047670431",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      },
+      {
+        "physical_line": 122612,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "629920589",
+          "1a:00:00:00:00:00",
+          "-71",
+          "11",
+          "-92",
+          "4",
+          "53",
+          "6",
+          "6299205890",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      },
+      {
+        "physical_line": 122731,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "631280596",
+          "1a:00:00:00:00:00",
+          "-71",
+          "11",
+          "-92",
+          "4",
+          "53",
+          "6",
+          "631280596631366596",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      },
+      {
+        "physical_line": 123558,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "636488622",
+          "1a:00:00:00:00:00",
+          "-71",
+          "11",
+          "-92",
+          "4",
+          "53",
+          "6",
+          "636488622636622",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      }
+    ],
+    "remaining_rows": 190486,
+    "remaining_negative_dt": 0,
+    "remaining_zero_dt": 0,
+    "remaining_dt_us": {
+      "0": 140.0,
+      "50": 4219.0,
+      "95": 10000.0,
+      "99": 14045.0,
+      "100": 546003.0
+    }
+  },
+  {
+    "file": "data3/work_2.csv",
+    "header_rejected_rows": 38,
+    "header_examples": [
+      {
+        "physical_line": 35953,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "171076036",
+          "1a:00:00:00:00:00",
+          "-74",
+          "11",
+          "-93",
+          "4",
+          "51",
+          "6",
+          "1710760368201",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      },
+      {
+        "physical_line": 35992,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "171305673",
+          "1a:00:00:00:00:00",
+          "-73",
+          "11",
+          "-93",
+          "4",
+          "51",
+          "6",
+          "1713056731359150",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      },
+      {
+        "physical_line": 39942,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "190818365",
+          "1a:00:00:00:00:00",
+          "-72",
+          "11",
+          "-93",
+          "4",
+          "51",
+          "6",
+          "1908183658065",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      },
+      {
+        "physical_line": 71294,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "329948806",
+          "1a:00:00:00:00:00",
+          "-70",
+          "11",
+          "-93",
+          "4",
+          "51",
+          "6",
+          "32994880644806",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      },
+      {
+        "physical_line": 71390,
+        "problems": [
+          "timestamp outside uint32"
+        ],
+        "header": [
+          "CSI_DATA",
+          "330746860",
+          "1a:00:00:00:00:00",
+          "-70",
+          "11",
+          "-93",
+          "4",
+          "51",
+          "6",
+          "3307468602810",
+          "47",
+          "0",
+          "128",
+          "0"
+        ]
+      }
+    ],
+    "remaining_rows": 178394,
+    "remaining_negative_dt": 1,
+    "remaining_zero_dt": 0,
+    "remaining_dt_us": {
+      "0": -3540168107.0,
+      "50": 4000.0,
+      "95": 8485.0,
+      "99": 58001.0,
+      "100": 3540288107.0
+    }
+  }
+]

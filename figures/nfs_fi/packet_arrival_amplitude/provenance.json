@@ -1,0 +1,36 @@
+{
+  "sample": {
+    "sample_id": "domain=1|sample=0",
+    "domain": "1",
+    "label": "0",
+    "scenario": "0",
+    "source_relative_path": "Raw_Data0-15/Data_Domain1.mat",
+    "signals_relative_path": "domain_01_signals.npy",
+    "times_relative_path": "domain_01_times.npy",
+    "frame_start": "0",
+    "frame_stop": "51",
+    "frame_count": "51",
+    "duration_seconds": "1.8234055949999988",
+    "mean_interval_seconds": "0.036468111899999975",
+    "max_interval_seconds": "0.2318720970000001"
+  },
+  "subcarrier_1based": 1,
+  "mat_feature_column_0based": 19,
+  "reference_figure": "figures/nfs_fi/official_demo_packet_arrivals.pdf",
+  "uniform_interval_seconds": 0.036468112468719484,
+  "duration_seconds": 1.8234056234359741,
+  "uniform_clock": "linspace over the same sequence duration; not the training-set time constant",
+  "amplitudes": "Identical official preprocessed values, no additional normalization or interpolation",
+  "lines": "Connect measured samples; no reconstructed measurements",
+  "width_cm": 15,
+  "height_cm": 8,
+  "font": "Computer Modern Roman",
+  "font_size_tex_pt": 12,
+  "sources_sha256": {
+    "data/processed/nfs_fi/ratio_features/domain_01_samples.csv": "81281fd4f1134174474c19634782ff4921fe07f91c7480a6bfc5cdbb47fc5cb9",
+    "data/processed/nfs_fi/ratio_features/domain_01_times.npy": "76df7544bcce55dd50ac331f4b2a1b832af880a2e4dfe1781ba1ca0c812a9bc2",
+    "data/raw/nfs_fi/official_processed_demo/Domain1_for_py_dataset.mat": "51ad0d6df0a33c5b6b57a54669d007e18c82553fedaaba899f4d76c53c4d301b",
+    "scripts/visualize_nfsfi_demo.py": "fe4ee62bf138f0d5f826f5523840fd04ecf15a83cf7d05aa8acbe150d9bd4406",
+    "scripts/plot_nfsfi_arrival_amplitude.py": "baae79339ed5252e127204fcac469b2f9d5473250422eba36b77c7a9c4ce21cc"
+  }
+}

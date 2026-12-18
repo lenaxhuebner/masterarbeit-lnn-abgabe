@@ -1,0 +1,93 @@
+{
+  "group_id": "gru_seeds_20260716_120024",
+  "model_name": "gru",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "epochs": 20,
+  "learning_rate": 0.0003,
+  "hidden_size": 32,
+  "batch_size": 32,
+  "test_accuracy_mean": 0.6925925925925926,
+  "test_accuracy_std": 0.08486251286955263,
+  "test_loss_mean": 1.177425244560948,
+  "test_loss_std": 0.26077764337860715,
+  "best_val_accuracy_mean": 0.7444444444444445,
+  "best_val_accuracy_std": 0.033333333333333326,
+  "runs": [
+    {
+      "run_id": "gru_seed1_20260716_120024",
+      "model_name": "gru",
+      "dataset_path": "data/generated/toy_dataset.npz",
+      "dataset_variant": "irregular",
+      "device": "cpu",
+      "seed": 1,
+      "batch_size": 32,
+      "epochs": 20,
+      "learning_rate": 0.0003,
+      "hidden_size": 32,
+      "n_samples": 600,
+      "split_sizes": {
+        "train": 420,
+        "val": 90,
+        "test": 90
+      },
+      "best_epoch": 20,
+      "best_val_loss": 1.1967716031604343,
+      "best_val_accuracy": 0.7111111111111111,
+      "test_loss": 1.0603493147426182,
+      "test_accuracy": 0.7111111111111111,
+      "checkpoint_path": "results\\tuning\\gru\\hidden32_lr0p0003\\gru_seed1_20260716_120024_best_model.pt"
+    },
+    {
+      "run_id": "gru_seed2_20260716_120038",
+      "model_name": "gru",
+      "dataset_path": "data/generated/toy_dataset.npz",
+      "dataset_variant": "irregular",
+      "device": "cpu",
+      "seed": 2,
+      "batch_size": 32,
+      "epochs": 20,
+      "learning_rate": 0.0003,
+      "hidden_size": 32,
+      "n_samples": 600,
+      "split_sizes": {
+        "train": 420,
+        "val": 90,
+        "test": 90
+      },
+      "best_epoch": 20,
+      "best_val_loss": 1.0379334767659505,
+      "best_val_accuracy": 0.7444444444444445,
+      "test_loss": 0.9957031435436673,
+      "test_accuracy": 0.7666666666666667,
+      "checkpoint_path": "results\\tuning\\gru\\hidden32_lr0p0003\\gru_seed2_20260716_120038_best_model.pt"
+    },
+    {
+      "run_id": "gru_seed3_20260716_120050",
+      "model_name": "gru",
+      "dataset_path": "data/generated/toy_dataset.npz",
+      "dataset_variant": "irregular",
+      "device": "cpu",
+      "seed": 3,
+      "batch_size": 32,
+      "epochs": 20,
+      "learning_rate": 0.0003,
+      "hidden_size": 32,
+      "n_samples": 600,
+      "split_sizes": {
+        "train": 420,
+        "val": 90,
+        "test": 90
+      },
+      "best_epoch": 9,
+      "best_val_loss": 1.445750093460083,
+      "best_val_accuracy": 0.7777777777777778,
+      "test_loss": 1.476223275396559,
+      "test_accuracy": 0.6,
+      "checkpoint_path": "results\\tuning\\gru\\hidden32_lr0p0003\\gru_seed3_20260716_120050_best_model.pt"
+    }
+  ]
+}

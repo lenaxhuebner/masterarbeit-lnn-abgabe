@@ -1,0 +1,31 @@
+dataset,pattern,rate,delta_f1_pp,sd,control,unit
+WISDOM: ohne Verlusttraining,block,0.1,-0.03765037451865701,0.05830381575326094,constant interval; fixed weights,training seed
+WISDOM: ohne Verlusttraining,block,0.3,-0.009377668657099367,0.08161748334238773,constant interval; fixed weights,training seed
+WISDOM: ohne Verlusttraining,block,0.5,0.031211324161221448,0.08587113651226023,constant interval; fixed weights,training seed
+WISDOM: ohne Verlusttraining,block,0.7,-0.09191330079226911,0.20602204576654598,constant interval; fixed weights,training seed
+WISDOM: ohne Verlusttraining,random,0.1,0.011750692247662156,0.05346058562220623,constant interval; fixed weights,training seed
+WISDOM: ohne Verlusttraining,random,0.3,0.027209318481374253,0.11498256520320854,constant interval; fixed weights,training seed
+WISDOM: ohne Verlusttraining,random,0.5,0.04099364528336529,0.04949080433649865,constant interval; fixed weights,training seed
+WISDOM: ohne Verlusttraining,random,0.7,0.09305857012231374,0.25691893548212547,constant interval; fixed weights,training seed
+WISDOM: ohne Verlusttraining,none,0.0,0.10124907659624742,0.08509749612288624,constant interval; fixed weights,training seed
+WISDOM: mit Verlusttraining,block,0.1,-0.015505131482766258,0.05245647558266213,constant interval; fixed weights,training seed
+WISDOM: mit Verlusttraining,block,0.3,-0.12400200241361707,0.06772760881156716,constant interval; fixed weights,training seed
+WISDOM: mit Verlusttraining,block,0.5,-0.1666672614459667,0.09418490176536229,constant interval; fixed weights,training seed
+WISDOM: mit Verlusttraining,block,0.7,-0.14105414670291497,0.24601751900734867,constant interval; fixed weights,training seed
+WISDOM: mit Verlusttraining,random,0.1,-0.048417880465692315,0.0021206229659344413,constant interval; fixed weights,training seed
+WISDOM: mit Verlusttraining,random,0.3,-0.1331676902882939,0.061630628543172056,constant interval; fixed weights,training seed
+WISDOM: mit Verlusttraining,random,0.5,-0.18514170006933192,0.22327370885991682,constant interval; fixed weights,training seed
+WISDOM: mit Verlusttraining,random,0.7,0.05124909121798884,0.053855916735347314,constant interval; fixed weights,training seed
+WISDOM: mit Verlusttraining,none,0.0,0.021499628242993563,0.03130611603305414,constant interval; fixed weights,training seed
+GJWiFi E1,block,0.0,0.0,0.0,close simulated gaps; fixed weights; native jitter retained,held-out subject
+GJWiFi E1,block,0.1,-0.007731733857733181,0.051600563908094435,close simulated gaps; fixed weights; native jitter retained,held-out subject
+GJWiFi E1,block,0.2,-0.020943306425965647,0.06679601500649462,close simulated gaps; fixed weights; native jitter retained,held-out subject
+GJWiFi E1,block,0.3,-0.015861673097000706,0.09084346260253337,close simulated gaps; fixed weights; native jitter retained,held-out subject
+GJWiFi E1,block,0.4,-0.030019082405789432,0.08069677356295553,close simulated gaps; fixed weights; native jitter retained,held-out subject
+GJWiFi E1,block,0.5,0.009085651118448945,0.062246526854382395,close simulated gaps; fixed weights; native jitter retained,held-out subject
+GJWiFi E1,random,0.0,0.0,0.0,close simulated gaps; fixed weights; native jitter retained,held-out subject
+GJWiFi E1,random,0.1,0.010866874728642784,0.025502470640270253,close simulated gaps; fixed weights; native jitter retained,held-out subject
+GJWiFi E1,random,0.2,-0.0221606032220939,0.024268120260228208,close simulated gaps; fixed weights; native jitter retained,held-out subject
+GJWiFi E1,random,0.3,0.001754693291269871,0.03823654360980131,close simulated gaps; fixed weights; native jitter retained,held-out subject
+GJWiFi E1,random,0.4,-0.020210335859404127,0.03605484793685957,close simulated gaps; fixed weights; native jitter retained,held-out subject
+GJWiFi E1,random,0.5,-0.0125869029850606,0.053160335335727116,close simulated gaps; fixed weights; native jitter retained,held-out subject

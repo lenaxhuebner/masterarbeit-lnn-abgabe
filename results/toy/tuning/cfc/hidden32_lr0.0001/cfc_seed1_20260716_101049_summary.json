@@ -1,0 +1,24 @@
+{
+  "run_id": "cfc_seed1_20260716_101049",
+  "model_name": "cfc",
+  "dataset_path": "data/generated/toy_dataset.npz",
+  "dataset_variant": "irregular",
+  "device": "cpu",
+  "seed": 1,
+  "batch_size": 32,
+  "epochs": 1,
+  "learning_rate": 0.0001,
+  "hidden_size": 32,
+  "n_samples": 600,
+  "split_sizes": {
+    "train": 420,
+    "val": 90,
+    "test": 90
+  },
+  "best_epoch": 1,
+  "best_val_loss": 1.7736461321512857,
+  "best_val_accuracy": 0.2222222222222222,
+  "test_loss": 1.7898509158028497,
+  "test_accuracy": 0.12222222222222222,
+  "checkpoint_path": "results\\tuning\\cfc\\hidden32_lr0.0001\\cfc_seed1_20260716_101049_best_model.pt"
+}

@@ -1,0 +1,4 @@
+run_id,seed,num_layers,activation,training_data_fraction,full_train_size,epochs_completed,best_epoch,best_val_accuracy,best_val_f1_macro,best_val_loss,test_accuracy,test_f1_macro,test_loss,checkpoint_path
+gru_seed1_20260728_185348,1,2,gru_internal,1.0,420,20,20,1.0,1.0,0.036826849397685796,1.0,1.0,0.03665279257628653,results\runs\regular_3s_final_current_checkpoint\gru\gru_seed1_20260728_185348_best_model.pt
+gru_seed2_20260728_185401,2,2,gru_internal,1.0,420,20,20,1.0,1.0,0.045187815361552766,1.0,1.0,0.048489329550001355,results\runs\regular_3s_final_current_checkpoint\gru\gru_seed2_20260728_185401_best_model.pt
+gru_seed3_20260728_185413,3,2,gru_internal,1.0,420,20,20,1.0,1.0,0.032796565691630045,1.0,1.0,0.03373307080732452,results\runs\regular_3s_final_current_checkpoint\gru\gru_seed3_20260728_185413_best_model.pt

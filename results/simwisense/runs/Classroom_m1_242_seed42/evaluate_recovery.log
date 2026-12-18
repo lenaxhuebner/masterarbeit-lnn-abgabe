@@ -1,0 +1,17 @@
+2026-10-19 15:43:07.499768: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-10-19 15:43:07.499818: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-10-19 15:43:07.500364: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+308/308 - 3s - loss: 0.1037 - accuracy: 0.9776 - 3s/epoch - 10ms/step
+308/308 - 3s - 3s/epoch - 8ms/step
+{
+  "test_loss": 0.10366464406251907,
+  "test_accuracy": 0.9775770902633667,
+  "test_macro_f1": 0.9724928561746493,
+  "test_weighted_f1": 0.9775002115611435,
+  "tested_samples": 19712,
+  "total_test_samples": 19749,
+  "completed_epochs": 12,
+  "best_checkpoint_epoch": 8,
+  "checkpoint_sha256": "4df849d0c70c01668367ab8ea52565552cdc7141b595aa67b35ccf0767f37583",
+  "evaluation_recovered_after_history_json_error": true
+}

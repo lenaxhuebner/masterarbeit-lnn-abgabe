@@ -1,0 +1,87 @@
+{
+  "feature_control": {
+    "mode": "amplitude_sequence_zscore",
+    "input_size": 117,
+    "source_columns": [
+      19,
+      136
+    ],
+    "epsilon": 1e-08,
+    "constant_channels_zeroed": 0,
+    "max_abs_normalized_mean": 1.862645149230957e-08,
+    "max_abs_normalized_std_minus_one": 5.0579464505595695e-08,
+    "statistics": "Own valid sequence packets per subcarrier, population std; no labels or other samples",
+    "exclusions": "No RSSI, phase, time embedding. Padding -1 excluded from normalization.",
+    "causality": "Offline full-window classification; statistics unavailable before window completion"
+  },
+  "target": 1,
+  "split": "target_val",
+  "selection": "Exactly the existing amplitude-diagnostics examples: one per class near median duration/variance rank; not selected for normalized appearance",
+  "examples": [
+    {
+      "id": "domain1_row51",
+      "label": 0,
+      "packets": 81
+    },
+    {
+      "id": "domain1_row205",
+      "label": 1,
+      "packets": 45
+    },
+    {
+      "id": "domain1_row263",
+      "label": 2,
+      "packets": 78
+    },
+    {
+      "id": "domain1_row398",
+      "label": 3,
+      "packets": 62
+    },
+    {
+      "id": "domain1_row546",
+      "label": 4,
+      "packets": 61
+    },
+    {
+      "id": "domain1_row644",
+      "label": 5,
+      "packets": 99
+    },
+    {
+      "id": "domain1_row859",
+      "label": 6,
+      "packets": 75
+    },
+    {
+      "id": "domain1_row1072",
+      "label": 7,
+      "packets": 107
+    },
+    {
+      "id": "domain1_row1188",
+      "label": 8,
+      "packets": 98
+    },
+    {
+      "id": "domain1_row1276",
+      "label": 9,
+      "packets": 92
+    }
+  ],
+  "selected_channels_1based": [
+    104,
+    105,
+    113
+  ],
+  "channel_selection": "Existing source-training variance selection, unchanged from earlier amplitude figures",
+  "timing": "Native packet times; lines connect observations. Heatmap cell boundaries are time midpoints, not resampling or interpolation.",
+  "color_limit": 5.602659225463867,
+  "color_scaling": "Same symmetric scale over all examples, full value range without clipping",
+  "normalization": "Exact training feature_control: population mean/std within each recording and subcarrier, epsilon1e-8; excludes padding, no class statistics",
+  "limitations": "One validation recording per activity, target1; visual patterns are not evidence of classification/generalization",
+  "pdfs": [
+    "normalized_activity_traces.pdf",
+    "normalized_activity_heatmaps.pdf"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "torch_version": "2.12.1+cu130",
+  "device": "cpu",
+  "configuration": "small, noBN, L=2000, C=52, classes=7",
+  "input_shape": [
+    2,
+    104000
+  ],
+  "conv_output_shape": [
+    2,
+    64,
+    500
+  ],
+  "output_shape": [
+    2,
+    7
+  ],
+  "total_parameters": 93927,
+  "lstm_parameters": 66560,
+  "finite_output": true,
+  "note": "Forward pass only with zero input; no trained model or performance reproduction."
+}

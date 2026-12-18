@@ -1,0 +1,113 @@
+[
+  {
+    "file": "d1_w1.csv",
+    "sha256": "4323a1687c29fb1949211e83e9be19a79069e864e880078f0303a3862103f040",
+    "rows": 20641,
+    "columns": [
+      "type",
+      "id",
+      "mac",
+      "rssi",
+      "rate",
+      "sig_mode",
+      "mcs",
+      "bandwidth",
+      "smoothing",
+      "not_sounding",
+      "aggregation",
+      "stbc",
+      "fec_coding",
+      "sgi",
+      "noise_floor",
+      "ampdu_cnt",
+      "channel",
+      "secondary_channel",
+      "local_timestamp",
+      "ant",
+      "sig_len",
+      "rx_state",
+      "len",
+      "first_word",
+      "data",
+      "class",
+      "x",
+      "y",
+      "z"
+    ],
+    "payload_lengths": {
+      "256": 20641
+    },
+    "parse_failures": 0,
+    "classes": {
+      "1": 20641
+    },
+    "negative_stored_timestamp_count": 0,
+    "uint32_wraps": 0,
+    "remaining_nonpositive_dt": 0,
+    "dt_us": {
+      "0": 152.0,
+      "50": 9998.0,
+      "95": 10621.05,
+      "99": 12608.830000000002,
+      "100": 139986.0
+    },
+    "duration_seconds_after_unwrap": 209.798191,
+    "id_nonunit_transitions": 0
+  },
+  {
+    "file": "d2_s1.csv",
+    "sha256": "d0be6d2382941aa7ce3a11eda1e06da9c9e93b4e8053b9889a1fe280355ef605",
+    "rows": 33271,
+    "columns": [
+      "type",
+      "id",
+      "mac",
+      "rssi",
+      "rate",
+      "sig_mode",
+      "mcs",
+      "bandwidth",
+      "smoothing",
+      "not_sounding",
+      "aggregation",
+      "stbc",
+      "fec_coding",
+      "sgi",
+      "noise_floor",
+      "ampdu_cnt",
+      "channel",
+      "secondary_channel",
+      "local_timestamp",
+      "ant",
+      "sig_len",
+      "rx_state",
+      "len",
+      "first_word",
+      "data",
+      "class",
+      "x",
+      "y",
+      "z"
+    ],
+    "payload_lengths": {
+      "256": 33271
+    },
+    "parse_failures": 0,
+    "classes": {
+      "2": 30065,
+      "1": 3206
+    },
+    "negative_stored_timestamp_count": 33271,
+    "uint32_wraps": 0,
+    "remaining_nonpositive_dt": 0,
+    "dt_us": {
+      "0": 4068.0,
+      "50": 9998.0,
+      "95": 10214.0,
+      "99": 11655.309999999998,
+      "100": 80000.0
+    },
+    "duration_seconds_after_unwrap": 335.039397,
+    "id_nonunit_transitions": 0
+  }
+]

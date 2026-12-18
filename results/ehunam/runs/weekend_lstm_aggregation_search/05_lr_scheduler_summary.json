@@ -1,0 +1,62 @@
+{
+  "stage": "05_lr_scheduler",
+  "selection_metric": "mean validation macro-F1 over seeds 1-3; validation loss breaks ties",
+  "candidates": [
+    {
+      "name": "weight_decay_1e-05",
+      "best_val_f1_macro_mean": 0.5044463194435286,
+      "best_val_f1_macro_std": 0.04610415293642806,
+      "best_val_loss_mean": 1.2779296233030786,
+      "best_val_accuracy_mean": 0.5060342746801835,
+      "best_checkpoint_train_accuracy_mean": 0.7481923355025307,
+      "trainable_parameters": 33650
+    },
+    {
+      "name": "reduce_on_plateau",
+      "best_val_f1_macro_mean": 0.48242961038868115,
+      "best_val_f1_macro_std": 0.05381371385380549,
+      "best_val_loss_mean": 1.2827980543949626,
+      "best_val_accuracy_mean": 0.48491431329954143,
+      "best_checkpoint_train_accuracy_mean": 0.6867919980718247,
+      "trainable_parameters": 33650
+    }
+  ],
+  "winner": "weight_decay_1e-05",
+  "winner_settings": {
+    "model_name": "lstm",
+    "dataset_path": "data/manifests/ehunam/loso/fold_test_f.csv",
+    "feature_representation": "amplitude",
+    "training_data_fraction": 1.0,
+    "batch_size": 8,
+    "epochs": 100,
+    "early_stopping_patience": 15,
+    "evaluate_test": false,
+    "seeds": [
+      1,
+      2,
+      3
+    ],
+    "length_bucketing": true,
+    "length_bucket_size_multiplier": 10,
+    "encoder_name": "mlp",
+    "encoder_num_layers": 2,
+    "encoder_hidden_size": 32,
+    "encoder_output_size": 32,
+    "encoder_dropout": 0.0,
+    "encoder_activation": "gelu",
+    "learning_rate": 0.001,
+    "hidden_size": 39,
+    "num_layers": 2,
+    "temporal_dropout": 0.0,
+    "activation": "lstm_internal",
+    "lstm_aggregation": "last_attention_max_attention_std",
+    "lstm_classifier_hidden_size": null,
+    "lstm_classifier_dropout": 0.0,
+    "weight_decay": 1e-05,
+    "lr_scheduler": "none",
+    "lr_scheduler_factor": 0.5,
+    "lr_scheduler_patience": 4,
+    "min_learning_rate": 1e-05,
+    "results_dir": "results/ehunam/runs/weekend_lstm_aggregation_search/04_weight_decay/weight_decay_1e-05"
+  }
+}

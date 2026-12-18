@@ -1,0 +1,104 @@
+{
+  "passed": true,
+  "combinations": {
+    "2/amplitude/gru64": {
+      "finite_forward_and_gradients": true,
+      "parameters": 43078
+    },
+    "2/amplitude/gru98": {
+      "finite_forward_and_gradients": true,
+      "parameters": 67422
+    },
+    "2/amplitude/cfc_real": {
+      "finite_forward_and_gradients": true,
+      "parameters": 67654
+    },
+    "2/amplitude/cfc_constant": {
+      "finite_forward_and_gradients": true,
+      "parameters": 67654
+    },
+    "2/zscore/gru64": {
+      "finite_forward_and_gradients": true,
+      "parameters": 43078
+    },
+    "2/zscore/gru98": {
+      "finite_forward_and_gradients": true,
+      "parameters": 67422
+    },
+    "2/zscore/cfc_real": {
+      "finite_forward_and_gradients": true,
+      "parameters": 67654
+    },
+    "2/zscore/cfc_constant": {
+      "finite_forward_and_gradients": true,
+      "parameters": 67654
+    },
+    "2/differences/gru64": {
+      "finite_forward_and_gradients": true,
+      "parameters": 43078
+    },
+    "2/differences/gru98": {
+      "finite_forward_and_gradients": true,
+      "parameters": 67422
+    },
+    "2/differences/cfc_real": {
+      "finite_forward_and_gradients": true,
+      "parameters": 67654
+    },
+    "2/differences/cfc_constant": {
+      "finite_forward_and_gradients": true,
+      "parameters": 67654
+    },
+    "3/amplitude/gru64": {
+      "finite_forward_and_gradients": true,
+      "parameters": 43078
+    },
+    "3/amplitude/gru98": {
+      "finite_forward_and_gradients": true,
+      "parameters": 67422
+    },
+    "3/amplitude/cfc_real": {
+      "finite_forward_and_gradients": true,
+      "parameters": 67654
+    },
+    "3/amplitude/cfc_constant": {
+      "finite_forward_and_gradients": true,
+      "parameters": 67654
+    },
+    "3/zscore/gru64": {
+      "finite_forward_and_gradients": true,
+      "parameters": 43078
+    },
+    "3/zscore/gru98": {
+      "finite_forward_and_gradients": true,
+      "parameters": 67422
+    },
+    "3/zscore/cfc_real": {
+      "finite_forward_and_gradients": true,
+      "parameters": 67654
+    },
+    "3/zscore/cfc_constant": {
+      "finite_forward_and_gradients": true,
+      "parameters": 67654
+    },
+    "3/differences/gru64": {
+      "finite_forward_and_gradients": true,
+      "parameters": 43078
+    },
+    "3/differences/gru98": {
+      "finite_forward_and_gradients": true,
+      "parameters": 67422
+    },
+    "3/differences/cfc_real": {
+      "finite_forward_and_gradients": true,
+      "parameters": 67654
+    },
+    "3/differences/cfc_constant": {
+      "finite_forward_and_gradients": true,
+      "parameters": 67654
+    }
+  },
+  "optimizer_steps": 0,
+  "training_windows_per_combination": 8,
+  "test_evaluated": false
+}

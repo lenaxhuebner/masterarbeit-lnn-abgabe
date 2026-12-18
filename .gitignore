@@ -1,0 +1,80 @@
+# Virtuelle Umgebung
+.venv/
+
+# Python-Cache
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Interne Prüfunterlagen zur Abgabe
+/reports/submission_audit/
+/scripts/audit_submission_inventory.py
+
+# VS Code
+.vscode/
+
+# Nur große oder erzeugte Daten ignorieren
+data/raw/*
+!data/raw/README.md
+# WiMANS originals and measurements are obtained locally.
+/data/raw/wimans/upstream/
+data/processed/*
+!data/processed/README.md
+# The small synthetic datasets were already versioned under data/generated/.
+!data/processed/toy/
+
+# Alter Ablageort der EHUNAM-Rohdaten (Sicherheitsnetz)
+EHUNAM/
+
+# Automatisch erzeugte Grafiken
+
+# Lokaler Matplotlib-Cache fuer headless Plot-Erzeugung
+.matplotlib/
+
+# Lokale Modellgewichte und TensorFlow-Checkpoints (Berichte bleiben versioniert)
+/results/**/*.pt
+/results/**/*.pth
+/results/**/*.h5
+/results/**/*.keras
+/results/**/*.pb
+/results/**/checkpoints/
+/results/**/variables/
+/results/**/model-*.meta
+/results/**/initial_weights*.npz
+/results/**/torch_reference_seed*.npz
+/results/**/ltc_reference_seed*.npz
+/results/**/ncp_reference_seed*.npz
+
+# Heruntergeladene Rohdatenproben und Archive der Datensatzrecherche
+/results/dataset_search/**/*.zip
+/results/dataset_search/**/*.rar
+/results/dataset_search/**/*.npy
+/results/dataset_search/**/*.npz
+/results/dataset_search/**/*.mat
+/results/dataset_search/**/*.pcap
+/results/dataset_search/**/*.dat
+/results/dataset_search/**/*.bin
+/results/dataset_search/**/*_prefix.csv
+/results/dataset_search/**/*_prefix.txt
+/results/dataset_search/**/sample_metadata_preview.csv
+/results/dataset_search/**/3DO/d1_w1.csv
+/results/dataset_search/**/3DO/d2_s1.csv
+/results/dataset_search/**/3DO/loader_probe/csiposreg.csv
+
+# Lokale ZIP-Verzeichnisse fuer selektive Datendownloads
+/results/simwisense/setup/zip_*.bin
+
+# Prepared GitHub export (local working copy only)
+/archive/local_backups/github_export/
+
+# Originale ohne festgestellte Weiterverbreitungslizenz nur lokal beziehen.
+/third_party/wisdom/*
+!/third_party/wisdom/SOURCE.md
+!/third_party/wisdom/commit.txt
+/third_party/wimans/*
+!/third_party/wimans/SOURCE.md
+/results/dataset_search/after_wimans/round3/WISDOM/scripts/
+/results/dataset_search/after_wimans/round3/WISDOM/assignment_20261021/history_*.py
+
+# Separate local clones of external reference sources.
+/external_sources/

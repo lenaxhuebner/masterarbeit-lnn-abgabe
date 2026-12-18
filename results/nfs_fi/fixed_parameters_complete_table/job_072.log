@@ -1,0 +1,9 @@
+/home/lena/Projects/lnn_har/data/processed/wimans/env/lib/python3.9/site-packages/torch/cuda/__init__.py:546: UserWarning: Can't initialize NVML
+  warnings.warn("Can't initialize NVML")
+VERIFIED_DOMAIN 1 time_error 1.0887946375673363e-06
+VERIFIED_DOMAIN 2 time_error 1.0895967591708494e-06
+VERIFIED_DOMAIN 3 time_error 1.088296306260561e-06
+VERIFIED_DOMAIN 4 time_error 1.0879586513634631e-06
+VERIFIED_DOMAIN 5 time_error 1.0918495187738422e-06
+/home/lena/Projects/lnn_har/data/processed/wimans/env/lib/python3.9/site-packages/torch/nn/modules/rnn.py:71: UserWarning: dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.1 and num_layers=1
+  warnings.warn("dropout option adds dropout after all but last "

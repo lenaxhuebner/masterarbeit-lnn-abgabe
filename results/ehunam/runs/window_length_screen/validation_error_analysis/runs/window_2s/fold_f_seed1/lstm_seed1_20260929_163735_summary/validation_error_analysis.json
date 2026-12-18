@@ -1,0 +1,84 @@
+{
+  "title": "lstm_seed1_20260929_163735 \u2013 innere Validierung (best_f1)",
+  "run_id": "lstm_seed1_20260929_163735",
+  "summary_path": "results/ehunam/runs/window_length_screen/window_2s/fold_f_seed1/lstm_seed1_20260929_163735_summary.json",
+  "checkpoint_path": "results/ehunam/runs/window_length_screen/window_2s/fold_f_seed1/lstm_seed1_20260929_163735_best_f1_model.pt",
+  "checkpoint_kind": "best_f1",
+  "split": "validation",
+  "outer_test_evaluated": false,
+  "dataset_path": "data/manifests/ehunam/window_length_screen/2s_loso/fold_test_f.csv",
+  "outer_test_subject": "f",
+  "seed": 1,
+  "model_name": "lstm",
+  "validation_loss": 1.3081898326856376,
+  "class_names": [
+    "W",
+    "S",
+    "J",
+    "T",
+    "G",
+    "F"
+  ],
+  "accuracy": 0.5642335766423358,
+  "macro_precision": 0.5765414178067302,
+  "macro_recall": 0.5532502606578329,
+  "macro_f1": 0.5607307466697545,
+  "weighted_f1": 0.5721419587754564,
+  "samples": 1370,
+  "per_class": [
+    {
+      "class_index": 0,
+      "activity": "W",
+      "precision": 0.18090452261306533,
+      "recall": 0.18274111675126903,
+      "f1": 0.18181818181818182,
+      "support": 197,
+      "predicted_count": 199
+    },
+    {
+      "class_index": 1,
+      "activity": "S",
+      "precision": 0.788546255506608,
+      "recall": 0.7489539748953975,
+      "f1": 0.7682403433476395,
+      "support": 239,
+      "predicted_count": 227
+    },
+    {
+      "class_index": 2,
+      "activity": "J",
+      "precision": 0.3273381294964029,
+      "recall": 0.3922413793103448,
+      "f1": 0.3568627450980392,
+      "support": 232,
+      "predicted_count": 278
+    },
+    {
+      "class_index": 3,
+      "activity": "T",
+      "precision": 0.819327731092437,
+      "recall": 0.8333333333333334,
+      "f1": 0.826271186440678,
+      "support": 234,
+      "predicted_count": 238
+    },
+    {
+      "class_index": 4,
+      "activity": "G",
+      "precision": 0.8392857142857143,
+      "recall": 0.6,
+      "f1": 0.6997518610421836,
+      "support": 235,
+      "predicted_count": 168
+    },
+    {
+      "class_index": 5,
+      "activity": "F",
+      "precision": 0.5038461538461538,
+      "recall": 0.5622317596566524,
+      "f1": 0.5314401622718053,
+      "support": 233,
+      "predicted_count": 260
+    }
+  ]
+}

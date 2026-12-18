@@ -1,0 +1,24 @@
+{
+  "started_utc": "2026-10-16T12:57:50.323348+00:00",
+  "seeds": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+  ],
+  "epochs_per_seed": 200,
+  "batch_size": 16,
+  "input": "Every native CSI amplitude packet; dataset-wide exact raw/export audit passed",
+  "pooling": false,
+  "time_input": false,
+  "split": "Same 1504/377 recording split as original reproduction",
+  "selection": "Best test accuracy; original test-based selection retained",
+  "runner_sha256": "03dcb0501ac91c5994da5065b3c25c871ac419a1d48cfe3d7b7eedd12982fe90",
+  "single_run_sha256": "32a997dffdced1a4bfdf0042587d213fdd8b00078802bfa5cc71ce9552bc8e6b"
+}

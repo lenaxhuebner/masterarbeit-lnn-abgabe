@@ -1,0 +1,30 @@
+[2026-09-17T15:23:05+02:00] Starting fold_c_seed3
+
+========================================================================
+LOSO: test subject c
+========================================================================
+
+Running lstm with seed 3
+Epoch 01 | train loss 1.7040, train acc 0.233, train f1 0.228 | val loss 1.7310, val acc 0.228, val f1 0.206 | time 53.2 s
+Epoch 02 | train loss 1.6055, train acc 0.284, train f1 0.283 | val loss 1.6489, val acc 0.233, val f1 0.234 | time 52.0 s
+Epoch 03 | train loss 1.5533, train acc 0.315, train f1 0.314 | val loss 1.6917, val acc 0.250, val f1 0.235 | time 54.5 s
+Epoch 04 | train loss 1.5626, train acc 0.312, train f1 0.312 | val loss 1.6574, val acc 0.210, val f1 0.206 | time 54.0 s
+Epoch 05 | train loss 1.5589, train acc 0.315, train f1 0.315 | val loss 1.6803, val acc 0.246, val f1 0.194 | time 56.1 s
+Epoch 06 | train loss 1.5603, train acc 0.311, train f1 0.306 | val loss 1.7372, val acc 0.249, val f1 0.224 | time 52.1 s
+Epoch 07 | train loss 1.5571, train acc 0.320, train f1 0.314 | val loss 1.6871, val acc 0.228, val f1 0.218 | time 55.0 s
+Epoch 08 | train loss 1.5123, train acc 0.336, train f1 0.335 | val loss 1.6645, val acc 0.230, val f1 0.220 | time 51.5 s
+Epoch 09 | train loss 1.4951, train acc 0.343, train f1 0.342 | val loss 1.7283, val acc 0.205, val f1 0.202 | time 51.5 s
+Epoch 10 | train loss 1.4936, train acc 0.358, train f1 0.360 | val loss 1.7000, val acc 0.220, val f1 0.229 | time 56.4 s
+Early stopping after epoch 10: validation loss did not improve for 8 epochs.
+Best epoch 02 | val loss 1.6489, val acc 0.233, val f1 0.234
+Test | loss 1.6955, accuracy 0.232, macro f1 0.220
+History saved to: results/ehunam/runs/final_mlp_lstm_lr001_remaining_loso/fold_test_c/lstm_seed3_20260917_152306_history.csv
+Summary saved to: results/ehunam/runs/final_mlp_lstm_lr001_remaining_loso/fold_test_c/lstm_seed3_20260917_152306_summary.json
+Best model saved to: results/ehunam/runs/final_mlp_lstm_lr001_remaining_loso/fold_test_c/lstm_seed3_20260917_152306_best_model.pt
+
+lstm over seeds [3] | test acc 0.232 +/- 0.000, test f1 0.220 +/- 0.000
+Seed summary saved to: results/ehunam/runs/final_mlp_lstm_lr001_remaining_loso/fold_test_c/lstm_seeds_20260917_152306_summary.json
+Seed runs saved to: results/ehunam/runs/final_mlp_lstm_lr001_remaining_loso/fold_test_c/lstm_seeds_20260917_152306_runs.csv
+LOSO summary saved to: results/ehunam/runs/final_mlp_lstm_lr001_remaining_loso/loso_summary.json
+LOSO fold metrics saved to: results/ehunam/runs/final_mlp_lstm_lr001_remaining_loso/loso_folds.csv
+[2026-09-17T15:32:08+02:00] Finished fold_c_seed3

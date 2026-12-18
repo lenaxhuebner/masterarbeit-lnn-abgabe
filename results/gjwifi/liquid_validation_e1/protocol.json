@@ -1,0 +1,235 @@
+{
+  "base": "configs/gjwifi/generated/e1_mlp_cfc_validation_search_equal_budget/t04.json",
+  "training_seed": 1,
+  "source_sha256": {
+    "scripts/queue_gjwifi_liquid_validation.py": "a951e4ab36d28e70b3960685ce6d668c0570385753936bcb3d1e9ece9b7ff102",
+    "scripts/gjwifi_liquid_extension.py": "9c08c050fc3a481bd2ec8c47519cdfff2e4b883d94311a094a06ef007295a7fa",
+    "src/models/cfc.py": "d2789c09e7beac2e6a9f961062031082e240505210d4714c154b04221648a802",
+    "src/experiments/runner.py": "44d83c124f8c45c1207b9a6fd4d9c9a7e8692489855f3aa81aa3f200e5974021",
+    "src/data/gjwifi/dataset.py": "34a3b43c0adf0f9c4e298aa3c27619ffa52dff9ca51fab35d948da6659a9c80e",
+    "configs/gjwifi/generated/e1_mlp_cfc_validation_search_equal_budget/t04.json": "479235c4f1a4dfff6217a2827dec2fb58e3c6a0575b37196ca3eb028c5daae19"
+  },
+  "environment": {
+    "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+    "torch": "2.12.1+cu130",
+    "ncps": "1.0.1"
+  },
+  "split_seeds": [
+    42,
+    43,
+    44
+  ],
+  "evaluate_test": false,
+  "models": [
+    "ltc",
+    "cfc_autoncp"
+  ],
+  "time_modes": [
+    "real",
+    "constant"
+  ],
+  "training": {
+    "model_name": "cfc",
+    "dataset_path": "data/manifests/gjwifi/paper_6class/losocv/environment_1/fold_test_subject_01.csv",
+    "processed_root": "data/processed/gjwifi/paper_amplitude_hampel",
+    "normalization_mode": "recording_minmax",
+    "results_dir": "results/gjwifi/runs/hyperparameter_search/e1/mlp_cfc_all_subjects_80_20/t04",
+    "training_data_fraction": 1.0,
+    "batch_size": 64,
+    "epochs": 100,
+    "early_stopping_patience": 15,
+    "evaluate_test": false,
+    "seeds": [
+      1
+    ],
+    "length_bucketing": true,
+    "length_bucket_size_multiplier": 10,
+    "encoder_name": "mlp",
+    "encoder_num_layers": 2,
+    "encoder_hidden_size": 64,
+    "encoder_output_size": 32,
+    "encoder_dropout": 0.1,
+    "encoder_activation": "gelu",
+    "packet_loss_rate": 0.0,
+    "packet_loss_seed": 42,
+    "packet_loss_model": "iid",
+    "packet_loss_burst_length": 8,
+    "learning_rate": 0.0015,
+    "hidden_size": 128,
+    "num_layers": 1,
+    "activation": "lecun_tanh",
+    "cfc_backbone_units": 32,
+    "cfc_backbone_layers": 2,
+    "lstm_aggregation": "last_attention_max_attention_std",
+    "lstm_classifier_hidden_size": null,
+    "lstm_classifier_dropout": 0.0,
+    "loss_name": "cross_entropy",
+    "weight_decay": 0.0,
+    "lr_scheduler": "none"
+  },
+  "jobs": [
+    {
+      "manifest": "data/manifests/gjwifi/paper_6class/train_validation_all_subjects/environment_1/split_seed_42.csv",
+      "sha256": "a16d9073125ef76ea3d751b41e3dc12df92f8e84380d42b832e97b49e31c91a3",
+      "train_windows": 9282,
+      "validation_windows": 2318,
+      "positive_training_gaps": 2893648,
+      "constant_dt_seconds": 0.0031994564002850367,
+      "split_seed": 42,
+      "model": "cfc_autoncp",
+      "time_mode": "real",
+      "id": "split_42_cfc_autoncp_real"
+    },
+    {
+      "manifest": "data/manifests/gjwifi/paper_6class/train_validation_all_subjects/environment_1/split_seed_42.csv",
+      "sha256": "a16d9073125ef76ea3d751b41e3dc12df92f8e84380d42b832e97b49e31c91a3",
+      "train_windows": 9282,
+      "validation_windows": 2318,
+      "positive_training_gaps": 2893648,
+      "constant_dt_seconds": 0.0031994564002850367,
+      "split_seed": 42,
+      "model": "cfc_autoncp",
+      "time_mode": "constant",
+      "id": "split_42_cfc_autoncp_constant"
+    },
+    {
+      "manifest": "data/manifests/gjwifi/paper_6class/train_validation_all_subjects/environment_1/split_seed_42.csv",
+      "sha256": "a16d9073125ef76ea3d751b41e3dc12df92f8e84380d42b832e97b49e31c91a3",
+      "train_windows": 9282,
+      "validation_windows": 2318,
+      "positive_training_gaps": 2893648,
+      "constant_dt_seconds": 0.0031994564002850367,
+      "split_seed": 42,
+      "model": "ltc",
+      "time_mode": "real",
+      "id": "split_42_ltc_real"
+    },
+    {
+      "manifest": "data/manifests/gjwifi/paper_6class/train_validation_all_subjects/environment_1/split_seed_42.csv",
+      "sha256": "a16d9073125ef76ea3d751b41e3dc12df92f8e84380d42b832e97b49e31c91a3",
+      "train_windows": 9282,
+      "validation_windows": 2318,
+      "positive_training_gaps": 2893648,
+      "constant_dt_seconds": 0.0031994564002850367,
+      "split_seed": 42,
+      "model": "ltc",
+      "time_mode": "constant",
+      "id": "split_42_ltc_constant"
+    },
+    {
+      "manifest": "data/manifests/gjwifi/paper_6class/train_validation_all_subjects/environment_1/split_seed_43.csv",
+      "sha256": "b4dc92d36a3174ebdbcdc8057ce0f5ced6587afe7b0b4d245c0178ce929901f9",
+      "train_windows": 9264,
+      "validation_windows": 2336,
+      "positive_training_gaps": 2888182,
+      "constant_dt_seconds": 0.0031992881371958166,
+      "split_seed": 43,
+      "model": "cfc_autoncp",
+      "time_mode": "real",
+      "id": "split_43_cfc_autoncp_real"
+    },
+    {
+      "manifest": "data/manifests/gjwifi/paper_6class/train_validation_all_subjects/environment_1/split_seed_43.csv",
+      "sha256": "b4dc92d36a3174ebdbcdc8057ce0f5ced6587afe7b0b4d245c0178ce929901f9",
+      "train_windows": 9264,
+      "validation_windows": 2336,
+      "positive_training_gaps": 2888182,
+      "constant_dt_seconds": 0.0031992881371958166,
+      "split_seed": 43,
+      "model": "cfc_autoncp",
+      "time_mode": "constant",
+      "id": "split_43_cfc_autoncp_constant"
+    },
+    {
+      "manifest": "data/manifests/gjwifi/paper_6class/train_validation_all_subjects/environment_1/split_seed_43.csv",
+      "sha256": "b4dc92d36a3174ebdbcdc8057ce0f5ced6587afe7b0b4d245c0178ce929901f9",
+      "train_windows": 9264,
+      "validation_windows": 2336,
+      "positive_training_gaps": 2888182,
+      "constant_dt_seconds": 0.0031992881371958166,
+      "split_seed": 43,
+      "model": "ltc",
+      "time_mode": "real",
+      "id": "split_43_ltc_real"
+    },
+    {
+      "manifest": "data/manifests/gjwifi/paper_6class/train_validation_all_subjects/environment_1/split_seed_43.csv",
+      "sha256": "b4dc92d36a3174ebdbcdc8057ce0f5ced6587afe7b0b4d245c0178ce929901f9",
+      "train_windows": 9264,
+      "validation_windows": 2336,
+      "positive_training_gaps": 2888182,
+      "constant_dt_seconds": 0.0031992881371958166,
+      "split_seed": 43,
+      "model": "ltc",
+      "time_mode": "constant",
+      "id": "split_43_ltc_constant"
+    },
+    {
+      "manifest": "data/manifests/gjwifi/paper_6class/train_validation_all_subjects/environment_1/split_seed_44.csv",
+      "sha256": "6dcd5a4a0a0598d33693f22e6f33670bc93cd354e5b8b18f67581fe818dc4abb",
+      "train_windows": 9259,
+      "validation_windows": 2341,
+      "positive_training_gaps": 2886632,
+      "constant_dt_seconds": 0.0031992712726421828,
+      "split_seed": 44,
+      "model": "cfc_autoncp",
+      "time_mode": "real",
+      "id": "split_44_cfc_autoncp_real"
+    },
+    {
+      "manifest": "data/manifests/gjwifi/paper_6class/train_validation_all_subjects/environment_1/split_seed_44.csv",
+      "sha256": "6dcd5a4a0a0598d33693f22e6f33670bc93cd354e5b8b18f67581fe818dc4abb",
+      "train_windows": 9259,
+      "validation_windows": 2341,
+      "positive_training_gaps": 2886632,
+      "constant_dt_seconds": 0.0031992712726421828,
+      "split_seed": 44,
+      "model": "cfc_autoncp",
+      "time_mode": "constant",
+      "id": "split_44_cfc_autoncp_constant"
+    },
+    {
+      "manifest": "data/manifests/gjwifi/paper_6class/train_validation_all_subjects/environment_1/split_seed_44.csv",
+      "sha256": "6dcd5a4a0a0598d33693f22e6f33670bc93cd354e5b8b18f67581fe818dc4abb",
+      "train_windows": 9259,
+      "validation_windows": 2341,
+      "positive_training_gaps": 2886632,
+      "constant_dt_seconds": 0.0031992712726421828,
+      "split_seed": 44,
+      "model": "ltc",
+      "time_mode": "real",
+      "id": "split_44_ltc_real"
+    },
+    {
+      "manifest": "data/manifests/gjwifi/paper_6class/train_validation_all_subjects/environment_1/split_seed_44.csv",
+      "sha256": "6dcd5a4a0a0598d33693f22e6f33670bc93cd354e5b8b18f67581fe818dc4abb",
+      "train_windows": 9259,
+      "validation_windows": 2341,
+      "positive_training_gaps": 2886632,
+      "constant_dt_seconds": 0.0031992712726421828,
+      "split_seed": 44,
+      "model": "ltc",
+      "time_mode": "constant",
+      "id": "split_44_ltc_constant"
+    }
+  ],
+  "preflight": {
+    "ltc": {
+      "parameters": 114215,
+      "initial_weight_sha256": "003ef6ff2bc858889b2acbbdfdcd1429f2b156c0448b677fe8991c108cb9e5c6",
+      "passed": true
+    },
+    "cfc_autoncp": {
+      "parameters": 67163,
+      "initial_weight_sha256": "42f9060cacd02d677ea0a13b7290ff3b40257918b544fd2596a6826b72b26af5",
+      "passed": true
+    }
+  },
+  "notes": [
+    "No model-specific HPO; inherited CfC training settings.",
+    "Same hidden size, not matched parameter budgets.",
+    "AutoNCP full 128-dimensional hidden state feeds existing readout; 32 motor units.",
+    "Constant positive dt is pooled over training windows only; first dt zero.",
+    "Existing GPU jobs are left running; new jobs run serially, waiting if GPU memory is insufficient."
+  ]
+}

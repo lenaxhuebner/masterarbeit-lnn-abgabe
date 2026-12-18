@@ -1,0 +1,95 @@
+{
+  "runs": [
+    {
+      "trial": "t03",
+      "subjects": "01",
+      "mean_val_f1_macro": 0.8353335001007212,
+      "mean_val_loss": 0.40815206633843637,
+      "learning_rate": 0.001,
+      "hidden_size": 96,
+      "num_layers": 1,
+      "batch_size": 32,
+      "encoder_dropout": 0.2,
+      "temporal_dropout": 0.0,
+      "weight_decay": 1e-06
+    },
+    {
+      "trial": "t05",
+      "subjects": "01",
+      "mean_val_f1_macro": 0.8063159379051731,
+      "mean_val_loss": 0.40575069875393655,
+      "learning_rate": 0.002,
+      "hidden_size": 32,
+      "num_layers": 2,
+      "batch_size": 128,
+      "encoder_dropout": 0.2,
+      "temporal_dropout": 0.1,
+      "weight_decay": 1e-05
+    },
+    {
+      "trial": "t04",
+      "subjects": "01",
+      "mean_val_f1_macro": 0.8041841954771395,
+      "mean_val_loss": 0.4148163471675295,
+      "learning_rate": 0.0015,
+      "hidden_size": 128,
+      "num_layers": 1,
+      "batch_size": 64,
+      "encoder_dropout": 0.1,
+      "temporal_dropout": 0.0,
+      "weight_decay": 0.0
+    },
+    {
+      "trial": "baseline",
+      "subjects": "01",
+      "mean_val_f1_macro": 0.7943700818202206,
+      "mean_val_loss": 0.4674479256704898,
+      "learning_rate": 0.001,
+      "hidden_size": 39,
+      "num_layers": 2,
+      "batch_size": 64,
+      "encoder_dropout": 0.0,
+      "temporal_dropout": 0.0,
+      "weight_decay": 1e-05
+    },
+    {
+      "trial": "t02",
+      "subjects": "01",
+      "mean_val_f1_macro": 0.758556479428507,
+      "mean_val_loss": 0.49041099572261443,
+      "learning_rate": 0.0006,
+      "hidden_size": 64,
+      "num_layers": 1,
+      "batch_size": 128,
+      "encoder_dropout": 0.0,
+      "temporal_dropout": 0.0,
+      "weight_decay": 0.0001
+    },
+    {
+      "trial": "t06",
+      "subjects": "01",
+      "mean_val_f1_macro": 0.7438139712925439,
+      "mean_val_loss": 0.5258513648086083,
+      "learning_rate": 0.0003,
+      "hidden_size": 64,
+      "num_layers": 2,
+      "batch_size": 32,
+      "encoder_dropout": 0.3,
+      "temporal_dropout": 0.2,
+      "weight_decay": 0.0001
+    },
+    {
+      "trial": "t01",
+      "subjects": "01",
+      "mean_val_f1_macro": 0.690361190546312,
+      "mean_val_loss": 0.5898992189424663,
+      "learning_rate": 0.0003,
+      "hidden_size": 32,
+      "num_layers": 1,
+      "batch_size": 64,
+      "encoder_dropout": 0.1,
+      "temporal_dropout": 0.0,
+      "weight_decay": 1e-05
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "file": "data3/eat_2.csv",
+  "header_rejected_rows": 1,
+  "header_examples": [
+    {
+      "physical_line": 78169,
+      "problems": [
+        "timestamp outside uint32"
+      ],
+      "header": [
+        "CSI_DATA",
+        "373594108",
+        "1a:00:00:00:00:00",
+        "-79",
+        "11",
+        "-95",
+        "4",
+        "47",
+        "6",
+        "373594108816",
+        "47",
+        "0",
+        "128",
+        "0"
+      ]
+    }
+  ],
+  "remaining_rows": 206692,
+  "remaining_negative_dt": 0,
+  "remaining_zero_dt": 0,
+  "remaining_dt_us": {
+    "0": 140.0,
+    "50": 4001.0,
+    "95": 7697.5,
+    "99": 10914.400000000023,
+    "100": 208001.0
+  }
+}

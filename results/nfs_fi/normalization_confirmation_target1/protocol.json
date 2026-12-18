@@ -1,0 +1,42 @@
+{
+  "target": 1,
+  "seeds": [
+    10,
+    11,
+    12
+  ],
+  "reused_seed10": "/home/lena/Projects/lnn_har/results/nfs_fi/normalized_amplitude_target1_seed10",
+  "new_seeds": [
+    11,
+    12
+  ],
+  "cases": [
+    [
+      "gru",
+      "gru",
+      "no_embedding"
+    ],
+    [
+      "cfc_real",
+      "cfc",
+      "no_embedding"
+    ],
+    [
+      "cfc_constant",
+      "cfc",
+      "no_embedding_constant"
+    ]
+  ],
+  "feature_mode": "amplitude_sequence_zscore",
+  "input_size": 117,
+  "epsilon": 1e-08,
+  "normalization": "Own valid sequence mean/population std per subcarrier; flat channels zero; no labels",
+  "pt_epochs": 50,
+  "ft_epochs": 200,
+  "readout": "mean",
+  "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+  "hyperparameters": "Exactly prior model-specific PT and shared FT settings; no new search",
+  "selection": "Minimum source-validation loss then minimum target-validation loss, test after FT selection",
+  "primary_comparison": "Paired CfC real minus constant across same seeds",
+  "limitations": "Still one target; exploratory test, official preprocessing, full-window offline normalization; prior370-feature models are not an amplitude-only normalization control"
+}

@@ -1,0 +1,23 @@
+{
+  "model_name": "cfc",
+  "dataset_path": "data/manifests/ehunam/loso/fold_test_f.csv",
+  "results_dir": "results/ehunam/runs/compare_cfc_bucketing/length_bucketed",
+  "training_data_fraction": 0.2,
+  "batch_size": 8,
+  "epochs": 5,
+  "early_stopping_patience": 8,
+  "evaluate_test": true,
+  "seeds": [1],
+  "encoder_name": "mlp",
+  "encoder_hidden_size": 64,
+  "encoder_output_size": 32,
+  "encoder_dropout": 0.0,
+  "learning_rate": 0.0007,
+  "hidden_size": 27,
+  "num_layers": 2,
+  "activation": "relu",
+  "cfc_backbone_units": 64,
+  "cfc_backbone_layers": 1,
+  "length_bucketing": true,
+  "length_bucket_size_multiplier": 10
+}

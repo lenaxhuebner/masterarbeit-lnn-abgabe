@@ -1,0 +1,19 @@
+{
+  "target": 1,
+  "seed": 10,
+  "model": "cfc",
+  "reference": "cfc_real",
+  "run_name": "cfc_constant",
+  "feature_mode": "amplitude_difference",
+  "time_mode": "no_embedding_constant",
+  "input": "117 amplitude differences plus zero channel, identical to cfc_real",
+  "constant_source": "Mean positive native interval of source_train only",
+  "expected_constant_seconds": 0.02302272116005007,
+  "first_delta": 0,
+  "padding_delta": 0,
+  "pt_epochs": 50,
+  "ft_epochs": 200,
+  "unchanged": "Initialization,architecture,features,splits,batch order,learning rates,weight decay,validation selection,epochs",
+  "interpretation": "Matched time control trained from scratch, not changing inference time alone",
+  "limitations": "One target/seed, previously inspected test, official domain amplitude scaling retained"
+}

@@ -1,0 +1,74 @@
+{
+  "file": "data3/smoke_2.csv",
+  "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+  "bytes": 92151834,
+  "sha256": "0143ca08f3eafcc3ec828b2679b56f2a6b66c059479e018f3c251f9f6b579f42",
+  "counts": {
+    "physical_rows": 202195,
+    "valid_csi_rows": 202163,
+    "all_zero_csi_rows": 0,
+    "first_word_flag_nonzero": 0,
+    "rx_state_nonzero": 0,
+    "invalid_rows": 32
+  },
+  "field_counts": {
+    "15": 202163
+  },
+  "bad_examples": [
+    {
+      "line": 6266,
+      "error": "unexpected end of data",
+      "prefix": "CSI_DATA,30047365,1a:00:00:00:00:00,-65,11,-95,4,46,6,30047365,47,0,128,0,\"[0,0,0,0,0,0,0,0,-4,11,-5,11,-6,11,-7,11,-8,11,-9,12,-9,11,-10,11"
+    },
+    {
+      "line": 12470,
+      "error": "unexpected end of data",
+      "prefix": "CSI_DATA,60047497,1a:00:00:00:00:00,-64,11,-95,4,46,6,60047497,47,0,128,0,\"[0,0,0,0,0,0,0,0,-13,6,-12,5,-13,5,-15,5,-14,6,-16,6,-16,5,-16,4,"
+    },
+    {
+      "line": 18537,
+      "error": "unexpected end of data",
+      "prefix": "CSI_DATA,90066324,1a:00:00:00:00:00,-63,11,-95,4,46,6,90066324,47,0,128,0,\"[0,0,0,0,0,0,0,0,-13,-5,-13,-5,-14,-6,-13,-6,-13,-8,-15,-8,-13,-9"
+    },
+    {
+      "line": 24575,
+      "error": "unexpected end of data",
+      "prefix": "CSI_DATA,120045783,1a:00:00:00:00:00,-62,11,-95,4,46,6,120045783,47,0,128,0,\"[0,0,0,0,0,0,0,0,17,-3,17,-2,18,-2,19,-2,20,-2,21,-1,20,0,20,2,"
+    },
+    {
+      "line": 30540,
+      "error": "unexpected end of data",
+      "prefix": "CSI_DATA,150050170,1a:00:00:00:00:00,-64,11,-95,4,46,6,150050170,47,0,128,0,\"[0,0,0,0,0,0,0,0,6,12,6,12,5,13,4,15,4,16,3,16,2,16,2,16,1,16,0"
+    }
+  ],
+  "csi_integer_range": [
+    -104,
+    102
+  ],
+  "first_1000_payloads_sha256": "cecb2855c246c073c5209b258bdea592fd3a785cb09a96d4e58e939a707abe86",
+  "start_timestamp_us": 95234,
+  "end_timestamp_us": 999793779,
+  "duration_seconds": 999.698545,
+  "observed_packet_rate_hz": 202.22396142429116,
+  "seq_equals_local_timestamp": true,
+  "dt_zero": 0,
+  "dt_negative": 0,
+  "positive_dt_us": {
+    "0": 140.0,
+    "1": 153.0,
+    "50": 4362.0,
+    "95": 9465.0,
+    "99": 12000.0,
+    "100": 48001.0
+  },
+  "gaps_gt_10ms": 4748,
+  "gaps_gt_100ms": 0,
+  "gaps_gt_1s": 0,
+  "official_timestamp_index_mismatches_line_parser": 0,
+  "official_resampled_count_estimate": 149955,
+  "official_nonoverlap_windows_estimate": {
+    "500": 299,
+    "1000": 149,
+    "2000": 74
+  }
+}

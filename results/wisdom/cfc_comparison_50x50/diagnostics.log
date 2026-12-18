@@ -1,0 +1,7 @@
+2026-10-21 13:13:44.136041: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-10-21 13:13:44.136085: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-10-21 13:13:44.136655: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+lstm {"train": {"accuracy": 0.9564509564509565, "crossentropy": 0.13861310482025146}, "validation": {"accuracy": 0.9472527472527472, "crossentropy": 0.15367527306079865}}
+lstm {'1': 0.0733683414281035, '5': 0.22662507418122863, '10': 0.34369068318204027, '25': 0.5978711767376353, '50': 1.0}
+cfc {"train": {"accuracy": 0.7167277167277167, "crossentropy": 0.763828456401825}, "validation": {"accuracy": 0.726007326007326, "crossentropy": 0.7617911696434021}, "validation_constant_time_inference_only": {"constant_seconds": 0.006834087427705526, "accuracy": 0.7252747252747253, "changed_predictions": 1, "windows": 1365, "mean_absolute_probability_change": 0.000425932725192979, "note": "Inference-only diagnostic on same trained checkpoint; not a separately trained constant-time ablation"}}
+cfc {'1': 0.41051990547443873, '5': 0.8994759178027423, '10': 0.9873061045410274, '25': 0.9999507057455215, '50': 1.0}

@@ -1,0 +1,58 @@
+{
+  "rooms": [
+    "Classroom",
+    "Office"
+  ],
+  "target_positions": [
+    "m1",
+    "m2",
+    "m3"
+  ],
+  "activities": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "J",
+    "K",
+    "L",
+    "M",
+    "N",
+    "O",
+    "P",
+    "Q",
+    "R",
+    "S",
+    "T"
+  ],
+  "groups": 120,
+  "cached_groups": 20,
+  "additional_captures": 100,
+  "additional_compressed_bytes": 85419272479,
+  "samples": {
+    "train": 14400,
+    "val": 4800,
+    "test": 4800
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "models": [
+    "lstm",
+    "cfc"
+  ],
+  "split": "60/20/20 chronological blocks in author target rounds, with edge guards; balanced capped original packet windows",
+  "validation_gate": "Native timestamps checked for cross-split overlap/100ms gap within each room/activity across target positions before training",
+  "dependency": "results/simwisense/overnight_ltc",
+  "learning_rate": 0.001,
+  "max_epochs": 100,
+  "patience": 20,
+  "min_delta": 0.001
+}

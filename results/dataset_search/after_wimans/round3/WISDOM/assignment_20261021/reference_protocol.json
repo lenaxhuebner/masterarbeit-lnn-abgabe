@@ -1,0 +1,149 @@
+{
+  "status": "Verified public code/artifact reference; exact published accuracy mapping unresolved",
+  "source_commit": "577ca900e4048d7a0b914d763049841d546d9484",
+  "input_shape": [
+    50,
+    50
+  ],
+  "feature_selection_zero_based_complex_bins": [
+    [
+      6,
+      31
+    ],
+    [
+      33,
+      58
+    ]
+  ],
+  "feature_selection_end_exclusive": true,
+  "selected_raw_files": 18,
+  "classes": {
+    "empty": 0,
+    "standing": 1,
+    "sitting": 2,
+    "sittingupdown": 3,
+    "jumping": 4,
+    "walking": 5
+  },
+  "discard_first_last_packets": 1500,
+  "overlapping_windows": false,
+  "amplitude_clipping": "99th percentile of all assembled windows before split, as original code",
+  "split": {
+    "train": 0.81,
+    "validation": 0.09,
+    "test": 0.1,
+    "unit": "window",
+    "sklearn_random_state": 1,
+    "subject_disjoint": false,
+    "recording_disjoint": false
+  },
+  "training": {
+    "optimizer": "Adam (Keras defaults)",
+    "loss": "categorical_crossentropy",
+    "batch_size": 8,
+    "max_epochs": 100,
+    "early_stopping": {
+      "monitor": "val_loss",
+      "patience": 10,
+      "min_delta": 0.0001,
+      "start_from_epoch": 5,
+      "restore_best_weights": true
+    },
+    "tensorflow_initialization_seed": "not set in original code",
+    "keras_version_observed_in_five_saved_models": "2.13.1"
+  },
+  "code_output_folder": "rnn_run4",
+  "public_runs_listed": [
+    "rnn_run1",
+    "rnn_run2",
+    "rnn_run3"
+  ],
+  "recommended_reference": "har_rnn_70_35",
+  "model_variants": [
+    {
+      "name": "har_rnn_2",
+      "lstm_units": [
+        2
+      ],
+      "parameters_calculated": 642,
+      "trainable_parameters_calculated": 542
+    },
+    {
+      "name": "har_rnn_7",
+      "lstm_units": [
+        7
+      ],
+      "parameters_calculated": 1872,
+      "trainable_parameters_calculated": 1772
+    },
+    {
+      "name": "har_rnn_10",
+      "lstm_units": [
+        10
+      ],
+      "parameters_calculated": 2706,
+      "trainable_parameters_calculated": 2606
+    },
+    {
+      "name": "har_rnn_18",
+      "lstm_units": [
+        18
+      ],
+      "parameters_calculated": 5282,
+      "trainable_parameters_calculated": 5182
+    },
+    {
+      "name": "har_rnn_34",
+      "lstm_units": [
+        34
+      ],
+      "parameters_calculated": 11970,
+      "trainable_parameters_calculated": 11870
+    },
+    {
+      "name": "har_rnn_50",
+      "lstm_units": [
+        50
+      ],
+      "parameters_calculated": 20706,
+      "trainable_parameters_calculated": 20606
+    },
+    {
+      "name": "har_rnn_70_35",
+      "lstm_units": [
+        70,
+        35
+      ],
+      "parameters_calculated": 49136,
+      "trainable_parameters_calculated": 49036
+    },
+    {
+      "name": "har_rnn_90_45_20",
+      "lstm_units": [
+        90,
+        45,
+        20
+      ],
+      "parameters_calculated": 80846,
+      "trainable_parameters_calculated": 80746
+    },
+    {
+      "name": "har_rnn_140_70_35",
+      "lstm_units": [
+        140,
+        70,
+        35
+      ],
+      "parameters_calculated": 181296,
+      "trainable_parameters_calculated": 181196
+    }
+  ],
+  "subject_trial_mapping": "Not provided in checked public filenames/metadata; do not infer from ordering or file timestamp",
+  "reference_selection": {
+    "date": "2026-10-21",
+    "selected_by": "user",
+    "supersedes": "har_rnn_34",
+    "reason": "Two LSTM layers, closer in depth to the EHUNAM baseline",
+    "published_accuracy_for_exact_artifact": "not verified"
+  }
+}

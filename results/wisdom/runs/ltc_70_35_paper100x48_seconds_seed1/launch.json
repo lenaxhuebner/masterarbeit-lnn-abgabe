@@ -1,0 +1,18 @@
+{
+  "pid": 2616624,
+  "command": [
+    "/home/lena/Projects/lnn_har/results/deepseg/setup/venv/bin/python",
+    "-u",
+    "/home/lena/Projects/lnn_har/scripts/run_wisdom_original.py",
+    "train",
+    "--variant",
+    "paper_100x48",
+    "--temporal",
+    "ltc",
+    "--seed",
+    "1",
+    "--run-dir",
+    "/home/lena/Projects/lnn_har/results/wisdom/runs/ltc_70_35_paper100x48_seconds_seed1"
+  ],
+  "started_at_utc": "2026-10-21T10:10:52.128569+00:00"
+}

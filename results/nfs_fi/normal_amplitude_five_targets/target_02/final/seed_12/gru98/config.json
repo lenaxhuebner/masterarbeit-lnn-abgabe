@@ -1,0 +1,76 @@
+{
+  "model": "gru",
+  "seed": 12,
+  "split_seed": 20261027,
+  "source_train": 4417,
+  "source_val": 512,
+  "replay": 600,
+  "target_train": 240,
+  "target_val": 60,
+  "target_test": 1381,
+  "batch_size": 64,
+  "pt_epochs": 50,
+  "ft_epochs": 200,
+  "pt_lr": 0.001,
+  "ft_mlp_lr": 0.003,
+  "ft_temporal_lr": 0.0009,
+  "pt_weight_decay": 0.001,
+  "ft_weight_decay": 0.001,
+  "readout": "mean",
+  "readout_features": 64,
+  "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+  "timing_control": {
+    "mode": "no_embedding",
+    "constant_seconds": 0.02427278622154243,
+    "estimated_from": "Positive intervals of source_train only",
+    "first_delta": 0,
+    "padding_delta": 0,
+    "embedding": "All16 channels zero at valid packets; padding -1"
+  },
+  "feature_control": {
+    "mode": "amplitude",
+    "input_size": 117,
+    "source_columns": [
+      19,
+      136
+    ],
+    "epsilon": 1e-08,
+    "constant_channels_zeroed": 0,
+    "max_abs_normalized_mean": 0.0,
+    "max_abs_normalized_std_minus_one": 0.0,
+    "statistics": "Own valid sequence packets per subcarrier, population std; no labels or other samples",
+    "exclusions": "No RSSI, phase, time embedding. Padding -1 excluded from normalization.",
+    "causality": "Offline full-window classification; statistics unavailable before window completion"
+  },
+  "packet_loss_augmentation": {
+    "enabled": false,
+    "rates": [
+      0,
+      0.2,
+      0.5,
+      0.7
+    ],
+    "patterns": [
+      "iid",
+      "block"
+    ],
+    "scope": "source_train,target_train,replay only",
+    "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+    "validation": "Uncorrupted",
+    "time": "Real intervals accumulated after deletion",
+    "retain_endpoints": true
+  },
+  "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+  "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+  "test": "Withheld during hyperparameter search; no test DataLoader; selected configurations evaluated only after validation selection",
+  "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+  "architecture": "Packet MLP 117->128->64, GRU input64 hidden98, mean/last readout, projection 98->32->32, classifier32->10; padding excluded",
+  "parameter_count": 76130,
+  "common_initial_sha256": "3e09e91724d4191f25b217b8f08cf1e2cfb5d3da80a88c4b3975a224f2f889af",
+  "full_initial_sha256": "12a1a29489aa32a73f48392f1b1ddd10e7a8a387470c2afb32b7b48982131770",
+  "splits_sha256": "8127c97ef6ad4214c62be0d18d99be2b8281be941d2e379b106e3dac76e8aa6d",
+  "torch": "2.0.1+cu117",
+  "gpu": "NVIDIA GeForce RTX 3070 Ti",
+  "gpu_memory_fraction": 0.4,
+  "gru_hidden_size": 98
+}

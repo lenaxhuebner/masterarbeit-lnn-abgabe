@@ -1,0 +1,814 @@
+{
+  "settings_path": "configs/ehunam/lstm_search_16h_settings.json",
+  "selection_metric": "test_f1_macro_mean_on_subjects_a_d_f",
+  "test_subjects": [
+    "a",
+    "d",
+    "f"
+  ],
+  "stages": [
+    {
+      "field": "encoder_output_size",
+      "candidates": [
+        {
+          "name": "out32_h39_l2_b8_lr0p0007_td0",
+          "settings": {
+            "encoder_output_size": 32,
+            "hidden_size": 39,
+            "num_layers": 2,
+            "batch_size": 8,
+            "learning_rate": 0.0007,
+            "temporal_dropout": 0.0
+          },
+          "test_f1_macro_mean": 0.32790506279549403,
+          "test_f1_macro_std": 0.016855426445025124,
+          "test_accuracy_mean": 0.33908779582065485,
+          "test_loss_mean": 1.5163309969515109,
+          "trainable_parameters": 32908,
+          "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p0007_td0_seeds_1"
+        },
+        {
+          "name": "out64_h39_l2_b8_lr0p0007_td0",
+          "settings": {
+            "encoder_output_size": 64,
+            "hidden_size": 39,
+            "num_layers": 2,
+            "batch_size": 8,
+            "learning_rate": 0.0007,
+            "temporal_dropout": 0.0
+          },
+          "test_f1_macro_mean": 0.31549672679671376,
+          "test_f1_macro_std": 0.03200579191612521,
+          "test_accuracy_mean": 0.32595352409322836,
+          "test_loss_mean": 1.5722304533752698,
+          "trainable_parameters": 38956,
+          "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out64_h39_l2_b8_lr0p0007_td0_seeds_1"
+        },
+        {
+          "name": "out16_h39_l2_b8_lr0p0007_td0",
+          "settings": {
+            "encoder_output_size": 16,
+            "hidden_size": 39,
+            "num_layers": 2,
+            "batch_size": 8,
+            "learning_rate": 0.0007,
+            "temporal_dropout": 0.0
+          },
+          "test_f1_macro_mean": 0.3138091550284888,
+          "test_f1_macro_std": 0.03180166972366775,
+          "test_accuracy_mean": 0.32385492786162984,
+          "test_loss_mean": 1.5358654761424384,
+          "trainable_parameters": 29884,
+          "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out16_h39_l2_b8_lr0p0007_td0_seeds_1"
+        }
+      ],
+      "winner": {
+        "name": "out32_h39_l2_b8_lr0p0007_td0",
+        "settings": {
+          "encoder_output_size": 32,
+          "hidden_size": 39,
+          "num_layers": 2,
+          "batch_size": 8,
+          "learning_rate": 0.0007,
+          "temporal_dropout": 0.0
+        },
+        "test_f1_macro_mean": 0.32790506279549403,
+        "test_f1_macro_std": 0.016855426445025124,
+        "test_accuracy_mean": 0.33908779582065485,
+        "test_loss_mean": 1.5163309969515109,
+        "trainable_parameters": 32908,
+        "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p0007_td0_seeds_1"
+      }
+    },
+    {
+      "field": "hidden_size",
+      "candidates": [
+        {
+          "name": "out32_h39_l2_b8_lr0p0007_td0",
+          "settings": {
+            "encoder_output_size": 32,
+            "hidden_size": 39,
+            "num_layers": 2,
+            "batch_size": 8,
+            "learning_rate": 0.0007,
+            "temporal_dropout": 0.0
+          },
+          "test_f1_macro_mean": 0.32790506279549403,
+          "test_f1_macro_std": 0.016855426445025124,
+          "test_accuracy_mean": 0.33908779582065485,
+          "test_loss_mean": 1.5163309969515109,
+          "trainable_parameters": 32908,
+          "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p0007_td0_seeds_1"
+        },
+        {
+          "name": "out32_h32_l2_b8_lr0p0007_td0",
+          "settings": {
+            "encoder_output_size": 32,
+            "hidden_size": 32,
+            "num_layers": 2,
+            "batch_size": 8,
+            "learning_rate": 0.0007,
+            "temporal_dropout": 0.0
+          },
+          "test_f1_macro_mean": 0.31211862514414307,
+          "test_f1_macro_std": 0.03051514969901132,
+          "test_accuracy_mean": 0.3227652170454729,
+          "test_loss_mean": 1.5712533537927431,
+          "trainable_parameters": 25894,
+          "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h32_l2_b8_lr0p0007_td0_seeds_1"
+        },
+        {
+          "name": "out32_h64_l2_b8_lr0p0007_td0",
+          "settings": {
+            "encoder_output_size": 32,
+            "hidden_size": 64,
+            "num_layers": 2,
+            "batch_size": 8,
+            "learning_rate": 0.0007,
+            "temporal_dropout": 0.0
+          },
+          "test_f1_macro_mean": 0.28996523657400153,
+          "test_f1_macro_std": 0.003144346212074574,
+          "test_accuracy_mean": 0.2963317366007392,
+          "test_loss_mean": 1.6286304825967595,
+          "trainable_parameters": 67558,
+          "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h64_l2_b8_lr0p0007_td0_seeds_1"
+        }
+      ],
+      "winner": {
+        "name": "out32_h39_l2_b8_lr0p0007_td0",
+        "settings": {
+          "encoder_output_size": 32,
+          "hidden_size": 39,
+          "num_layers": 2,
+          "batch_size": 8,
+          "learning_rate": 0.0007,
+          "temporal_dropout": 0.0
+        },
+        "test_f1_macro_mean": 0.32790506279549403,
+        "test_f1_macro_std": 0.016855426445025124,
+        "test_accuracy_mean": 0.33908779582065485,
+        "test_loss_mean": 1.5163309969515109,
+        "trainable_parameters": 32908,
+        "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p0007_td0_seeds_1"
+      }
+    },
+    {
+      "field": "num_layers",
+      "candidates": [
+        {
+          "name": "out32_h39_l2_b8_lr0p0007_td0",
+          "settings": {
+            "encoder_output_size": 32,
+            "hidden_size": 39,
+            "num_layers": 2,
+            "batch_size": 8,
+            "learning_rate": 0.0007,
+            "temporal_dropout": 0.0
+          },
+          "test_f1_macro_mean": 0.32790506279549403,
+          "test_f1_macro_std": 0.016855426445025124,
+          "test_accuracy_mean": 0.33908779582065485,
+          "test_loss_mean": 1.5163309969515109,
+          "trainable_parameters": 32908,
+          "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p0007_td0_seeds_1"
+        },
+        {
+          "name": "out32_h39_l1_b8_lr0p0007_td0",
+          "settings": {
+            "encoder_output_size": 32,
+            "hidden_size": 39,
+            "num_layers": 1,
+            "batch_size": 8,
+            "learning_rate": 0.0007,
+            "temporal_dropout": 0.0
+          },
+          "test_f1_macro_mean": 0.31449776618046626,
+          "test_f1_macro_std": 0.042065977675281675,
+          "test_accuracy_mean": 0.3255884419582615,
+          "test_loss_mean": 1.5090217279379203,
+          "trainable_parameters": 20428,
+          "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l1_b8_lr0p0007_td0_seeds_1"
+        },
+        {
+          "name": "out32_h39_l3_b8_lr0p0007_td0",
+          "settings": {
+            "encoder_output_size": 32,
+            "hidden_size": 39,
+            "num_layers": 3,
+            "batch_size": 8,
+            "learning_rate": 0.0007,
+            "temporal_dropout": 0.0
+          },
+          "test_f1_macro_mean": 0.287324718159876,
+          "test_f1_macro_std": 0.051719409101260695,
+          "test_accuracy_mean": 0.3204372894849727,
+          "test_loss_mean": 1.5594718131076928,
+          "trainable_parameters": 45388,
+          "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l3_b8_lr0p0007_td0_seeds_1"
+        }
+      ],
+      "winner": {
+        "name": "out32_h39_l2_b8_lr0p0007_td0",
+        "settings": {
+          "encoder_output_size": 32,
+          "hidden_size": 39,
+          "num_layers": 2,
+          "batch_size": 8,
+          "learning_rate": 0.0007,
+          "temporal_dropout": 0.0
+        },
+        "test_f1_macro_mean": 0.32790506279549403,
+        "test_f1_macro_std": 0.016855426445025124,
+        "test_accuracy_mean": 0.33908779582065485,
+        "test_loss_mean": 1.5163309969515109,
+        "trainable_parameters": 32908,
+        "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p0007_td0_seeds_1"
+      }
+    },
+    {
+      "field": "batch_size",
+      "candidates": [
+        {
+          "name": "out32_h39_l2_b8_lr0p0007_td0",
+          "settings": {
+            "encoder_output_size": 32,
+            "hidden_size": 39,
+            "num_layers": 2,
+            "batch_size": 8,
+            "learning_rate": 0.0007,
+            "temporal_dropout": 0.0
+          },
+          "test_f1_macro_mean": 0.32790506279549403,
+          "test_f1_macro_std": 0.016855426445025124,
+          "test_accuracy_mean": 0.33908779582065485,
+          "test_loss_mean": 1.5163309969515109,
+          "trainable_parameters": 32908,
+          "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p0007_td0_seeds_1"
+        },
+        {
+          "name": "out32_h39_l2_b4_lr0p0007_td0",
+          "settings": {
+            "encoder_output_size": 32,
+            "hidden_size": 39,
+            "num_layers": 2,
+            "batch_size": 4,
+            "learning_rate": 0.0007,
+            "temporal_dropout": 0.0
+          },
+          "test_f1_macro_mean": 0.28133057238207043,
+          "test_f1_macro_std": 0.011533447817172849,
+          "test_accuracy_mean": 0.2997994955624284,
+          "test_loss_mean": 1.5864962849556268,
+          "trainable_parameters": 32908,
+          "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b4_lr0p0007_td0_seeds_1"
+        },
+        {
+          "name": "out32_h39_l2_b16_lr0p0007_td0",
+          "settings": {
+            "encoder_output_size": 32,
+            "hidden_size": 39,
+            "num_layers": 2,
+            "batch_size": 16,
+            "learning_rate": 0.0007,
+            "temporal_dropout": 0.0
+          },
+          "test_f1_macro_mean": 0.270286162090655,
+          "test_f1_macro_std": 0.04641481759034033,
+          "test_accuracy_mean": 0.29242416135322885,
+          "test_loss_mean": 1.6271259718650655,
+          "trainable_parameters": 32908,
+          "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b16_lr0p0007_td0_seeds_1"
+        }
+      ],
+      "winner": {
+        "name": "out32_h39_l2_b8_lr0p0007_td0",
+        "settings": {
+          "encoder_output_size": 32,
+          "hidden_size": 39,
+          "num_layers": 2,
+          "batch_size": 8,
+          "learning_rate": 0.0007,
+          "temporal_dropout": 0.0
+        },
+        "test_f1_macro_mean": 0.32790506279549403,
+        "test_f1_macro_std": 0.016855426445025124,
+        "test_accuracy_mean": 0.33908779582065485,
+        "test_loss_mean": 1.5163309969515109,
+        "trainable_parameters": 32908,
+        "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p0007_td0_seeds_1"
+      }
+    },
+    {
+      "field": "learning_rate",
+      "candidates": [
+        {
+          "name": "out32_h39_l2_b8_lr0p001_td0",
+          "settings": {
+            "encoder_output_size": 32,
+            "hidden_size": 39,
+            "num_layers": 2,
+            "batch_size": 8,
+            "learning_rate": 0.001,
+            "temporal_dropout": 0.0
+          },
+          "test_f1_macro_mean": 0.3314538404033431,
+          "test_f1_macro_std": 0.07456077062123369,
+          "test_accuracy_mean": 0.3393929796699388,
+          "test_loss_mean": 1.5577298895047982,
+          "trainable_parameters": 32908,
+          "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p001_td0_seeds_1"
+        },
+        {
+          "name": "out32_h39_l2_b8_lr0p0007_td0",
+          "settings": {
+            "encoder_output_size": 32,
+            "hidden_size": 39,
+            "num_layers": 2,
+            "batch_size": 8,
+            "learning_rate": 0.0007,
+            "temporal_dropout": 0.0
+          },
+          "test_f1_macro_mean": 0.32790506279549403,
+          "test_f1_macro_std": 0.016855426445025124,
+          "test_accuracy_mean": 0.33908779582065485,
+          "test_loss_mean": 1.5163309969515109,
+          "trainable_parameters": 32908,
+          "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p0007_td0_seeds_1"
+        },
+        {
+          "name": "out32_h39_l2_b8_lr0p0005_td0",
+          "settings": {
+            "encoder_output_size": 32,
+            "hidden_size": 39,
+            "num_layers": 2,
+            "batch_size": 8,
+            "learning_rate": 0.0005,
+            "temporal_dropout": 0.0
+          },
+          "test_f1_macro_mean": 0.31492958183734504,
+          "test_f1_macro_std": 0.01910542888422118,
+          "test_accuracy_mean": 0.324745472748058,
+          "test_loss_mean": 1.5665104887745518,
+          "trainable_parameters": 32908,
+          "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p0005_td0_seeds_1"
+        },
+        {
+          "name": "out32_h39_l2_b8_lr0p0003_td0",
+          "settings": {
+            "encoder_output_size": 32,
+            "hidden_size": 39,
+            "num_layers": 2,
+            "batch_size": 8,
+            "learning_rate": 0.0003,
+            "temporal_dropout": 0.0
+          },
+          "test_f1_macro_mean": 0.27307038025800484,
+          "test_f1_macro_std": 0.06724685849568875,
+          "test_accuracy_mean": 0.2956682867819393,
+          "test_loss_mean": 1.5737467631306457,
+          "trainable_parameters": 32908,
+          "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p0003_td0_seeds_1"
+        }
+      ],
+      "winner": {
+        "name": "out32_h39_l2_b8_lr0p001_td0",
+        "settings": {
+          "encoder_output_size": 32,
+          "hidden_size": 39,
+          "num_layers": 2,
+          "batch_size": 8,
+          "learning_rate": 0.001,
+          "temporal_dropout": 0.0
+        },
+        "test_f1_macro_mean": 0.3314538404033431,
+        "test_f1_macro_std": 0.07456077062123369,
+        "test_accuracy_mean": 0.3393929796699388,
+        "test_loss_mean": 1.5577298895047982,
+        "trainable_parameters": 32908,
+        "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p001_td0_seeds_1"
+      }
+    },
+    {
+      "field": "temporal_dropout",
+      "candidates": [
+        {
+          "name": "out32_h39_l2_b8_lr0p001_td0",
+          "settings": {
+            "encoder_output_size": 32,
+            "hidden_size": 39,
+            "num_layers": 2,
+            "batch_size": 8,
+            "learning_rate": 0.001,
+            "temporal_dropout": 0.0
+          },
+          "test_f1_macro_mean": 0.3314538404033431,
+          "test_f1_macro_std": 0.07456077062123369,
+          "test_accuracy_mean": 0.3393929796699388,
+          "test_loss_mean": 1.5577298895047982,
+          "trainable_parameters": 32908,
+          "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p001_td0_seeds_1"
+        },
+        {
+          "name": "out32_h39_l2_b8_lr0p001_td0p2",
+          "settings": {
+            "encoder_output_size": 32,
+            "hidden_size": 39,
+            "num_layers": 2,
+            "batch_size": 8,
+            "learning_rate": 0.001,
+            "temporal_dropout": 0.2
+          },
+          "test_f1_macro_mean": 0.2902958033216943,
+          "test_f1_macro_std": 0.0434366723221564,
+          "test_accuracy_mean": 0.2980139677868152,
+          "test_loss_mean": 1.5728812268437575,
+          "trainable_parameters": 32908,
+          "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p001_td0p2_seeds_1"
+        },
+        {
+          "name": "out32_h39_l2_b8_lr0p001_td0p1",
+          "settings": {
+            "encoder_output_size": 32,
+            "hidden_size": 39,
+            "num_layers": 2,
+            "batch_size": 8,
+            "learning_rate": 0.001,
+            "temporal_dropout": 0.1
+          },
+          "test_f1_macro_mean": 0.28455615228652936,
+          "test_f1_macro_std": 0.03177719849080773,
+          "test_accuracy_mean": 0.2955748218824823,
+          "test_loss_mean": 1.5978218023660933,
+          "trainable_parameters": 32908,
+          "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p001_td0p1_seeds_1"
+        },
+        {
+          "name": "out32_h39_l2_b8_lr0p001_td0p3",
+          "settings": {
+            "encoder_output_size": 32,
+            "hidden_size": 39,
+            "num_layers": 2,
+            "batch_size": 8,
+            "learning_rate": 0.001,
+            "temporal_dropout": 0.3
+          },
+          "test_f1_macro_mean": 0.19558354858873708,
+          "test_f1_macro_std": 0.07662087591511824,
+          "test_accuracy_mean": 0.22802943986724375,
+          "test_loss_mean": 1.6920154239105683,
+          "trainable_parameters": 32908,
+          "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p001_td0p3_seeds_1"
+        }
+      ],
+      "winner": {
+        "name": "out32_h39_l2_b8_lr0p001_td0",
+        "settings": {
+          "encoder_output_size": 32,
+          "hidden_size": 39,
+          "num_layers": 2,
+          "batch_size": 8,
+          "learning_rate": 0.001,
+          "temporal_dropout": 0.0
+        },
+        "test_f1_macro_mean": 0.3314538404033431,
+        "test_f1_macro_std": 0.07456077062123369,
+        "test_accuracy_mean": 0.3393929796699388,
+        "test_loss_mean": 1.5577298895047982,
+        "trainable_parameters": 32908,
+        "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p001_td0_seeds_1"
+      }
+    }
+  ],
+  "screening_ranking": [
+    {
+      "name": "out32_h39_l2_b8_lr0p001_td0",
+      "settings": {
+        "encoder_output_size": 32,
+        "hidden_size": 39,
+        "num_layers": 2,
+        "batch_size": 8,
+        "learning_rate": 0.001,
+        "temporal_dropout": 0.0
+      },
+      "test_f1_macro_mean": 0.3314538404033431,
+      "test_f1_macro_std": 0.07456077062123369,
+      "test_accuracy_mean": 0.3393929796699388,
+      "test_loss_mean": 1.5577298895047982,
+      "trainable_parameters": 32908,
+      "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p001_td0_seeds_1"
+    },
+    {
+      "name": "out32_h39_l2_b8_lr0p0007_td0",
+      "settings": {
+        "encoder_output_size": 32,
+        "hidden_size": 39,
+        "num_layers": 2,
+        "batch_size": 8,
+        "learning_rate": 0.0007,
+        "temporal_dropout": 0.0
+      },
+      "test_f1_macro_mean": 0.32790506279549403,
+      "test_f1_macro_std": 0.016855426445025124,
+      "test_accuracy_mean": 0.33908779582065485,
+      "test_loss_mean": 1.5163309969515109,
+      "trainable_parameters": 32908,
+      "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p0007_td0_seeds_1"
+    },
+    {
+      "name": "out64_h39_l2_b8_lr0p0007_td0",
+      "settings": {
+        "encoder_output_size": 64,
+        "hidden_size": 39,
+        "num_layers": 2,
+        "batch_size": 8,
+        "learning_rate": 0.0007,
+        "temporal_dropout": 0.0
+      },
+      "test_f1_macro_mean": 0.31549672679671376,
+      "test_f1_macro_std": 0.03200579191612521,
+      "test_accuracy_mean": 0.32595352409322836,
+      "test_loss_mean": 1.5722304533752698,
+      "trainable_parameters": 38956,
+      "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out64_h39_l2_b8_lr0p0007_td0_seeds_1"
+    },
+    {
+      "name": "out32_h39_l2_b8_lr0p0005_td0",
+      "settings": {
+        "encoder_output_size": 32,
+        "hidden_size": 39,
+        "num_layers": 2,
+        "batch_size": 8,
+        "learning_rate": 0.0005,
+        "temporal_dropout": 0.0
+      },
+      "test_f1_macro_mean": 0.31492958183734504,
+      "test_f1_macro_std": 0.01910542888422118,
+      "test_accuracy_mean": 0.324745472748058,
+      "test_loss_mean": 1.5665104887745518,
+      "trainable_parameters": 32908,
+      "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p0005_td0_seeds_1"
+    },
+    {
+      "name": "out32_h39_l1_b8_lr0p0007_td0",
+      "settings": {
+        "encoder_output_size": 32,
+        "hidden_size": 39,
+        "num_layers": 1,
+        "batch_size": 8,
+        "learning_rate": 0.0007,
+        "temporal_dropout": 0.0
+      },
+      "test_f1_macro_mean": 0.31449776618046626,
+      "test_f1_macro_std": 0.042065977675281675,
+      "test_accuracy_mean": 0.3255884419582615,
+      "test_loss_mean": 1.5090217279379203,
+      "trainable_parameters": 20428,
+      "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l1_b8_lr0p0007_td0_seeds_1"
+    },
+    {
+      "name": "out16_h39_l2_b8_lr0p0007_td0",
+      "settings": {
+        "encoder_output_size": 16,
+        "hidden_size": 39,
+        "num_layers": 2,
+        "batch_size": 8,
+        "learning_rate": 0.0007,
+        "temporal_dropout": 0.0
+      },
+      "test_f1_macro_mean": 0.3138091550284888,
+      "test_f1_macro_std": 0.03180166972366775,
+      "test_accuracy_mean": 0.32385492786162984,
+      "test_loss_mean": 1.5358654761424384,
+      "trainable_parameters": 29884,
+      "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out16_h39_l2_b8_lr0p0007_td0_seeds_1"
+    },
+    {
+      "name": "out32_h32_l2_b8_lr0p0007_td0",
+      "settings": {
+        "encoder_output_size": 32,
+        "hidden_size": 32,
+        "num_layers": 2,
+        "batch_size": 8,
+        "learning_rate": 0.0007,
+        "temporal_dropout": 0.0
+      },
+      "test_f1_macro_mean": 0.31211862514414307,
+      "test_f1_macro_std": 0.03051514969901132,
+      "test_accuracy_mean": 0.3227652170454729,
+      "test_loss_mean": 1.5712533537927431,
+      "trainable_parameters": 25894,
+      "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h32_l2_b8_lr0p0007_td0_seeds_1"
+    },
+    {
+      "name": "out32_h39_l2_b8_lr0p001_td0p2",
+      "settings": {
+        "encoder_output_size": 32,
+        "hidden_size": 39,
+        "num_layers": 2,
+        "batch_size": 8,
+        "learning_rate": 0.001,
+        "temporal_dropout": 0.2
+      },
+      "test_f1_macro_mean": 0.2902958033216943,
+      "test_f1_macro_std": 0.0434366723221564,
+      "test_accuracy_mean": 0.2980139677868152,
+      "test_loss_mean": 1.5728812268437575,
+      "trainable_parameters": 32908,
+      "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p001_td0p2_seeds_1"
+    },
+    {
+      "name": "out32_h64_l2_b8_lr0p0007_td0",
+      "settings": {
+        "encoder_output_size": 32,
+        "hidden_size": 64,
+        "num_layers": 2,
+        "batch_size": 8,
+        "learning_rate": 0.0007,
+        "temporal_dropout": 0.0
+      },
+      "test_f1_macro_mean": 0.28996523657400153,
+      "test_f1_macro_std": 0.003144346212074574,
+      "test_accuracy_mean": 0.2963317366007392,
+      "test_loss_mean": 1.6286304825967595,
+      "trainable_parameters": 67558,
+      "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h64_l2_b8_lr0p0007_td0_seeds_1"
+    },
+    {
+      "name": "out32_h39_l3_b8_lr0p0007_td0",
+      "settings": {
+        "encoder_output_size": 32,
+        "hidden_size": 39,
+        "num_layers": 3,
+        "batch_size": 8,
+        "learning_rate": 0.0007,
+        "temporal_dropout": 0.0
+      },
+      "test_f1_macro_mean": 0.287324718159876,
+      "test_f1_macro_std": 0.051719409101260695,
+      "test_accuracy_mean": 0.3204372894849727,
+      "test_loss_mean": 1.5594718131076928,
+      "trainable_parameters": 45388,
+      "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l3_b8_lr0p0007_td0_seeds_1"
+    },
+    {
+      "name": "out32_h39_l2_b8_lr0p001_td0p1",
+      "settings": {
+        "encoder_output_size": 32,
+        "hidden_size": 39,
+        "num_layers": 2,
+        "batch_size": 8,
+        "learning_rate": 0.001,
+        "temporal_dropout": 0.1
+      },
+      "test_f1_macro_mean": 0.28455615228652936,
+      "test_f1_macro_std": 0.03177719849080773,
+      "test_accuracy_mean": 0.2955748218824823,
+      "test_loss_mean": 1.5978218023660933,
+      "trainable_parameters": 32908,
+      "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p001_td0p1_seeds_1"
+    },
+    {
+      "name": "out32_h39_l2_b4_lr0p0007_td0",
+      "settings": {
+        "encoder_output_size": 32,
+        "hidden_size": 39,
+        "num_layers": 2,
+        "batch_size": 4,
+        "learning_rate": 0.0007,
+        "temporal_dropout": 0.0
+      },
+      "test_f1_macro_mean": 0.28133057238207043,
+      "test_f1_macro_std": 0.011533447817172849,
+      "test_accuracy_mean": 0.2997994955624284,
+      "test_loss_mean": 1.5864962849556268,
+      "trainable_parameters": 32908,
+      "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b4_lr0p0007_td0_seeds_1"
+    },
+    {
+      "name": "out32_h39_l2_b8_lr0p0003_td0",
+      "settings": {
+        "encoder_output_size": 32,
+        "hidden_size": 39,
+        "num_layers": 2,
+        "batch_size": 8,
+        "learning_rate": 0.0003,
+        "temporal_dropout": 0.0
+      },
+      "test_f1_macro_mean": 0.27307038025800484,
+      "test_f1_macro_std": 0.06724685849568875,
+      "test_accuracy_mean": 0.2956682867819393,
+      "test_loss_mean": 1.5737467631306457,
+      "trainable_parameters": 32908,
+      "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p0003_td0_seeds_1"
+    },
+    {
+      "name": "out32_h39_l2_b16_lr0p0007_td0",
+      "settings": {
+        "encoder_output_size": 32,
+        "hidden_size": 39,
+        "num_layers": 2,
+        "batch_size": 16,
+        "learning_rate": 0.0007,
+        "temporal_dropout": 0.0
+      },
+      "test_f1_macro_mean": 0.270286162090655,
+      "test_f1_macro_std": 0.04641481759034033,
+      "test_accuracy_mean": 0.29242416135322885,
+      "test_loss_mean": 1.6271259718650655,
+      "trainable_parameters": 32908,
+      "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b16_lr0p0007_td0_seeds_1"
+    },
+    {
+      "name": "out32_h39_l2_b8_lr0p001_td0p3",
+      "settings": {
+        "encoder_output_size": 32,
+        "hidden_size": 39,
+        "num_layers": 2,
+        "batch_size": 8,
+        "learning_rate": 0.001,
+        "temporal_dropout": 0.3
+      },
+      "test_f1_macro_mean": 0.19558354858873708,
+      "test_f1_macro_std": 0.07662087591511824,
+      "test_accuracy_mean": 0.22802943986724375,
+      "test_loss_mean": 1.6920154239105683,
+      "trainable_parameters": 32908,
+      "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p001_td0p3_seeds_1"
+    }
+  ],
+  "confirmed_ranking": [
+    {
+      "name": "out32_h39_l2_b8_lr0p001_td0",
+      "settings": {
+        "encoder_output_size": 32,
+        "hidden_size": 39,
+        "num_layers": 2,
+        "batch_size": 8,
+        "learning_rate": 0.001,
+        "temporal_dropout": 0.0
+      },
+      "test_f1_macro_mean": 0.3426262876889626,
+      "test_f1_macro_std": 0.06201955192456588,
+      "test_accuracy_mean": 0.35224576178062705,
+      "test_loss_mean": 1.5577298895047982,
+      "trainable_parameters": 32908,
+      "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p001_td0_seeds_1",
+      "confirmation_results_dir": "results/ehunam/runs/lstm_search_16h/confirmation/out32_h39_l2_b8_lr0p001_td0_seeds_2_3",
+      "combined_seeds": [
+        1,
+        2,
+        3
+      ],
+      "test_f1_macro_median": 0.34560962335660367
+    },
+    {
+      "name": "out32_h39_l2_b8_lr0p0007_td0",
+      "settings": {
+        "encoder_output_size": 32,
+        "hidden_size": 39,
+        "num_layers": 2,
+        "batch_size": 8,
+        "learning_rate": 0.0007,
+        "temporal_dropout": 0.0
+      },
+      "test_f1_macro_mean": 0.34094916845414747,
+      "test_f1_macro_std": 0.03264198228905673,
+      "test_accuracy_mean": 0.3539368200791351,
+      "test_loss_mean": 1.5163309969515109,
+      "trainable_parameters": 32908,
+      "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p0007_td0_seeds_1",
+      "confirmation_results_dir": "results/ehunam/runs/lstm_search_16h/confirmation/out32_h39_l2_b8_lr0p0007_td0_seeds_2_3",
+      "combined_seeds": [
+        1,
+        2,
+        3
+      ],
+      "test_f1_macro_median": 0.344494734469944
+    }
+  ],
+  "winner": {
+    "name": "out32_h39_l2_b8_lr0p001_td0",
+    "settings": {
+      "encoder_output_size": 32,
+      "hidden_size": 39,
+      "num_layers": 2,
+      "batch_size": 8,
+      "learning_rate": 0.001,
+      "temporal_dropout": 0.0
+    },
+    "test_f1_macro_mean": 0.3426262876889626,
+    "test_f1_macro_std": 0.06201955192456588,
+    "test_accuracy_mean": 0.35224576178062705,
+    "test_loss_mean": 1.5577298895047982,
+    "trainable_parameters": 32908,
+    "results_dir": "results/ehunam/runs/lstm_search_16h/screening/out32_h39_l2_b8_lr0p001_td0_seeds_1",
+    "confirmation_results_dir": "results/ehunam/runs/lstm_search_16h/confirmation/out32_h39_l2_b8_lr0p001_td0_seeds_2_3",
+    "combined_seeds": [
+      1,
+      2,
+      3
+    ],
+    "test_f1_macro_median": 0.34560962335660367
+  }
+}

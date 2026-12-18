@@ -1,0 +1,127 @@
+{
+  "experiment": "irregular_train_validation_to_strong_irregular_test",
+  "source_result_set": "irregular_3s_variable_noise0p3_parameter_budget_20k_train100pct_200epochs",
+  "source_dataset_path": "data\\generated\\toy_dataset_irregular_3s_variable_noise0p3.npz",
+  "source_split_protocol": "Existing 70% training and 15% validation splits; the source 15% test split is reported only as the in-distribution reference.",
+  "external_test_dataset_path": "data\\generated\\toy_dataset_strong_irregular_3s_variable_noise0p3.npz",
+  "external_test_size": 600,
+  "external_test_protocol": "All samples are used only for testing.",
+  "models": {
+    "cfc_autoncp": {
+      "model_name": "cfc_autoncp",
+      "label": "CfC AutoNCP",
+      "runs": [
+        {
+          "seed": 1,
+          "checkpoint_path": "results\\runs\\irregular_3s_variable_noise0p3_parameter_budget_20k_train100pct\\cfc_autoncp\\cfc_autoncp_seed1_20260730_143708_best_model.pt",
+          "source_test_accuracy": 1.0,
+          "source_test_f1_macro": 1.0,
+          "source_test_loss": 0.5230469942092896,
+          "external_test_accuracy": 0.5166666666666667,
+          "external_test_f1_macro": 0.5221740920589756,
+          "external_test_loss": 1.4421150477727254,
+          "accuracy_change": -0.4833333333333333,
+          "f1_macro_change": -0.4778259079410244
+        },
+        {
+          "seed": 2,
+          "checkpoint_path": "results\\runs\\irregular_3s_variable_noise0p3_parameter_budget_20k_train100pct\\cfc_autoncp\\cfc_autoncp_seed2_20260730_144237_best_model.pt",
+          "source_test_accuracy": 0.9555555555555556,
+          "source_test_f1_macro": 0.9594013934076046,
+          "source_test_loss": 0.5933175577057732,
+          "external_test_accuracy": 0.4583333333333333,
+          "external_test_f1_macro": 0.4356070689593374,
+          "external_test_loss": 1.5726482963562012,
+          "accuracy_change": -0.4972222222222223,
+          "f1_macro_change": -0.5237943244482672
+        },
+        {
+          "seed": 3,
+          "checkpoint_path": "results\\runs\\irregular_3s_variable_noise0p3_parameter_budget_20k_train100pct\\cfc_autoncp\\cfc_autoncp_seed3_20260730_145125_best_model.pt",
+          "source_test_accuracy": 0.9666666666666667,
+          "source_test_f1_macro": 0.9672517222920449,
+          "source_test_loss": 0.5825072990523444,
+          "external_test_accuracy": 0.66,
+          "external_test_f1_macro": 0.6574114702774975,
+          "external_test_loss": 1.150415859222412,
+          "accuracy_change": -0.30666666666666664,
+          "f1_macro_change": -0.30984025201454746
+        }
+      ],
+      "source_test_accuracy_mean": 0.9740740740740742,
+      "source_test_accuracy_std": 0.023129622216290342,
+      "source_test_f1_macro_mean": 0.9755510385665498,
+      "source_test_f1_macro_std": 0.021534175217064157,
+      "source_test_loss_mean": 0.5662906169891357,
+      "source_test_loss_std": 0.03783812371646791,
+      "external_test_accuracy_mean": 0.545,
+      "external_test_accuracy_std": 0.10377593384038733,
+      "external_test_f1_macro_mean": 0.53839754376527,
+      "external_test_f1_macro_std": 0.11178863269571154,
+      "external_test_loss_mean": 1.3883930677837795,
+      "external_test_loss_std": 0.21618185884212004,
+      "accuracy_change_mean": -0.4290740740740741,
+      "accuracy_change_std": 0.10623514178365953,
+      "f1_macro_change_mean": -0.4371534948012797,
+      "f1_macro_change_std": 0.11262668498495776
+    },
+    "lstm": {
+      "model_name": "lstm",
+      "label": "LSTM",
+      "runs": [
+        {
+          "seed": 1,
+          "checkpoint_path": "results\\runs\\irregular_3s_variable_noise0p3_parameter_budget_20k_train100pct\\lstm\\lstm_seed1_20260730_145552_best_model.pt",
+          "source_test_accuracy": 1.0,
+          "source_test_f1_macro": 1.0,
+          "source_test_loss": 0.008313968581044011,
+          "external_test_accuracy": 0.685,
+          "external_test_f1_macro": 0.6950378558237901,
+          "external_test_loss": 1.0960783211390177,
+          "accuracy_change": -0.31499999999999995,
+          "f1_macro_change": -0.3049621441762099
+        },
+        {
+          "seed": 2,
+          "checkpoint_path": "results\\runs\\irregular_3s_variable_noise0p3_parameter_budget_20k_train100pct\\lstm\\lstm_seed2_20260730_145818_best_model.pt",
+          "source_test_accuracy": 0.9777777777777777,
+          "source_test_f1_macro": 0.9818843843843844,
+          "source_test_loss": 0.083406151448273,
+          "external_test_accuracy": 0.6383333333333333,
+          "external_test_f1_macro": 0.651600824947769,
+          "external_test_loss": 1.2883044322331747,
+          "accuracy_change": -0.33944444444444444,
+          "f1_macro_change": -0.33028355943661536
+        },
+        {
+          "seed": 3,
+          "checkpoint_path": "results\\runs\\irregular_3s_variable_noise0p3_parameter_budget_20k_train100pct\\lstm\\lstm_seed3_20260730_150101_best_model.pt",
+          "source_test_accuracy": 0.9777777777777777,
+          "source_test_f1_macro": 0.9782828282828283,
+          "source_test_loss": 0.07746798253307739,
+          "external_test_accuracy": 0.63,
+          "external_test_f1_macro": 0.6225893637488537,
+          "external_test_loss": 1.4072564363479614,
+          "accuracy_change": -0.34777777777777774,
+          "f1_macro_change": -0.35569346453397466
+        }
+      ],
+      "source_test_accuracy_mean": 0.9851851851851853,
+      "source_test_accuracy_std": 0.012830005981991702,
+      "source_test_f1_macro_mean": 0.9867224042224042,
+      "source_test_f1_macro_std": 0.011638887997273861,
+      "source_test_loss_mean": 0.056396034187464805,
+      "source_test_loss_std": 0.04174600863856883,
+      "external_test_accuracy_mean": 0.6511111111111111,
+      "external_test_accuracy_std": 0.0296429368265647,
+      "external_test_f1_macro_mean": 0.656409348173471,
+      "external_test_f1_macro_std": 0.036462822472925996,
+      "external_test_loss_mean": 1.2638797299067182,
+      "external_test_loss_std": 0.15702031527496585,
+      "accuracy_change_mean": -0.334074074074074,
+      "accuracy_change_std": 0.017036030566084347,
+      "f1_macro_change_mean": -0.3303130560489333,
+      "f1_macro_change_std": 0.025365673041497287
+    }
+  }
+}

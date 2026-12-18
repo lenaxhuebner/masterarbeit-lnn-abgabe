@@ -1,0 +1,18 @@
+{
+  "gru": {
+    "explicit_masked_mean": "passed",
+    "padding_invariance": "passed",
+    "individual_sequence": "passed",
+    "length_one_matches_last": "passed",
+    "gradient_all_valid_steps": "passed",
+    "parameters": 84170
+  },
+  "cfc": {
+    "explicit_masked_mean": "passed",
+    "padding_invariance": "passed",
+    "individual_sequence": "passed",
+    "length_one_matches_last": "passed",
+    "gradient_all_valid_steps": "passed",
+    "parameters": 108746
+  }
+}

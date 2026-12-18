@@ -1,0 +1,36 @@
+Traceback (most recent call last):
+  File "/home/lena/Projects/lnn_har/scripts/queue_simwisense_mixed.py", line 85, in <module>
+    try:main()
+        ~~~~^^
+  File "/home/lena/Projects/lnn_har/scripts/queue_simwisense_mixed.py", line 49, in main
+    child([str(ROOT/'results/deepseg/setup/venv/bin/python'),'-u',
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        str(ROOT/'scripts/prepare_simwisense_mixed.py')],QUEUE/'preparation.log','preparing')
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lena/Projects/lnn_har/scripts/queue_simwisense_mixed.py", line 34, in child
+    raise RuntimeError(f'Child exited {code}; see {log_path}')
+RuntimeError: Child exited 1; see /home/lena/Projects/lnn_har/results/simwisense/mixed_queue/preparation.log
+Traceback (most recent call last):
+  File "/home/lena/Projects/lnn_har/scripts/queue_simwisense_mixed.py", line 85, in <module>
+    try:main()
+        ~~~~^^
+  File "/home/lena/Projects/lnn_har/scripts/queue_simwisense_mixed.py", line 49, in main
+    child([str(ROOT/'results/deepseg/setup/venv/bin/python'),'-u',
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        str(ROOT/'scripts/prepare_simwisense_mixed.py')],QUEUE/'preparation.log','preparing')
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lena/Projects/lnn_har/scripts/queue_simwisense_mixed.py", line 34, in child
+    raise RuntimeError(f'Child exited {code}; see {log_path}')
+RuntimeError: Child exited 1; see /home/lena/Projects/lnn_har/results/simwisense/mixed_queue/preparation.log
+Traceback (most recent call last):
+  File "/home/lena/Projects/lnn_har/scripts/queue_simwisense_mixed.py", line 85, in <module>
+    try:main()
+        ~~~~^^
+  File "/home/lena/Projects/lnn_har/scripts/queue_simwisense_mixed.py", line 49, in main
+    child([str(ROOT/'results/deepseg/setup/venv/bin/python'),'-u',
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        str(ROOT/'scripts/prepare_simwisense_mixed.py')],QUEUE/'preparation.log','preparing')
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lena/Projects/lnn_har/scripts/queue_simwisense_mixed.py", line 34, in child
+    raise RuntimeError(f'Child exited {code}; see {log_path}')
+RuntimeError: Child exited 1; see /home/lena/Projects/lnn_har/results/simwisense/mixed_queue/preparation.log

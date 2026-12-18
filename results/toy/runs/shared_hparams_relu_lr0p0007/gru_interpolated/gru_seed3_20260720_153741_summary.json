@@ -1,0 +1,28 @@
+{
+  "run_id": "gru_seed3_20260720_153741",
+  "model_name": "gru",
+  "dataset_path": "data/generated/toy_dataset_interpolated.npz",
+  "dataset_variant": "interpolated",
+  "device": "cpu",
+  "seed": 3,
+  "batch_size": 32,
+  "epochs": 20,
+  "learning_rate": 0.0007,
+  "hidden_size": 32,
+  "num_layers": 2,
+  "activation": "gru_internal",
+  "n_samples": 600,
+  "split_sizes": {
+    "train": 420,
+    "val": 90,
+    "test": 90
+  },
+  "best_epoch": 20,
+  "best_val_loss": 0.12220871133936775,
+  "best_val_accuracy": 0.9888888888888889,
+  "best_val_f1_macro": 0.9885057471264368,
+  "test_loss": 0.09666573206583659,
+  "test_accuracy": 0.9888888888888889,
+  "test_f1_macro": 0.989247311827957,
+  "checkpoint_path": "results\\runs\\shared_hparams_relu_lr0p0007\\gru_interpolated\\gru_seed3_20260720_153741_best_model.pt"
+}

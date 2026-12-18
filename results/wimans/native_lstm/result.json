@@ -1,0 +1,71 @@
+{
+  "model": "Native-packet LSTM",
+  "runs": [
+    {
+      "seed": 39,
+      "accuracy": 0.5919540229885057,
+      "seconds": 3214.856713406043,
+      "peak_gpu_bytes": 1137321472
+    },
+    {
+      "seed": 40,
+      "accuracy": 0.5932802829354553,
+      "seconds": 3184.9119367890526,
+      "peak_gpu_bytes": 1137971200
+    },
+    {
+      "seed": 41,
+      "accuracy": 0.594606542882405,
+      "seconds": 3177.2826812629355,
+      "peak_gpu_bytes": 1137688576
+    },
+    {
+      "seed": 42,
+      "accuracy": 0.5906277630415562,
+      "seconds": 3142.7302392560523,
+      "peak_gpu_bytes": 1137472000
+    },
+    {
+      "seed": 43,
+      "accuracy": 0.5906277630415562,
+      "seconds": 3153.712194813066,
+      "peak_gpu_bytes": 1136324608
+    },
+    {
+      "seed": 44,
+      "accuracy": 0.5910698496905393,
+      "seconds": 3147.6853017050307,
+      "peak_gpu_bytes": 1136931328
+    },
+    {
+      "seed": 45,
+      "accuracy": 0.5999115826702034,
+      "seconds": 3132.1134170040023,
+      "peak_gpu_bytes": 1137190912
+    },
+    {
+      "seed": 46,
+      "accuracy": 0.594606542882405,
+      "seconds": 3135.8188609710196,
+      "peak_gpu_bytes": 1137840640
+    },
+    {
+      "seed": 47,
+      "accuracy": 0.5923961096374889,
+      "seconds": 3138.8621967239305,
+      "peak_gpu_bytes": 1137126400
+    },
+    {
+      "seed": 48,
+      "accuracy": 0.5923961096374889,
+      "seconds": 3136.698971344973,
+      "peak_gpu_bytes": 1137992704
+    }
+  ],
+  "accuracy": {
+    "avg": 0.5931476569407604,
+    "std": 0.002638112952756102
+  },
+  "selection": "Best test accuracy over epochs; not independent test evaluation",
+  "total_training_seconds": 31564.672513276106
+}

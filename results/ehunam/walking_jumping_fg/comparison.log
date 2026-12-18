@@ -1,0 +1,23 @@
+{"event": "checkpoint_complete", "model": "cfc", "subject": "f", "seed": 1, "windows": 477}
+{"event": "checkpoint_complete", "model": "cfc", "subject": "f", "seed": 2, "windows": 477}
+{"event": "checkpoint_complete", "model": "cfc", "subject": "f", "seed": 3, "windows": 477}
+{"event": "checkpoint_complete", "model": "cfc", "subject": "g", "seed": 1, "windows": 473}
+{"event": "checkpoint_complete", "model": "cfc", "subject": "g", "seed": 2, "windows": 473}
+{"event": "checkpoint_complete", "model": "cfc", "subject": "g", "seed": 3, "windows": 473}
+{"event": "checkpoint_complete", "model": "cfc_autoncp", "subject": "f", "seed": 1, "windows": 477}
+{"event": "checkpoint_complete", "model": "cfc_autoncp", "subject": "f", "seed": 2, "windows": 477}
+{"event": "checkpoint_complete", "model": "cfc_autoncp", "subject": "f", "seed": 3, "windows": 477}
+{"event": "checkpoint_complete", "model": "cfc_autoncp", "subject": "g", "seed": 1, "windows": 473}
+{"event": "checkpoint_complete", "model": "cfc_autoncp", "subject": "g", "seed": 2, "windows": 473}
+{"event": "checkpoint_complete", "model": "cfc_autoncp", "subject": "g", "seed": 3, "windows": 473}
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+{"receiver": 2, "window_indices": [29, 10, 48], "groups": [{"model": "cfc", "subject": "f", "activity": "W", "receiver": 2, "unique_windows": 60, "recall": 0.6166666666666667, "cross_confusion": 0.10555555555555556, "cross_confusion_seed_values": [0.21666666666666667, 0.1, 0.0]}, {"model": "cfc", "subject": "f", "activity": "J", "receiver": 2, "unique_windows": 60, "recall": 0.3611111111111111, "cross_confusion": 0.45555555555555555, "cross_confusion_seed_values": [0.13333333333333333, 0.38333333333333336, 0.85]}, {"model": "cfc", "subject": "g", "activity": "W", "receiver": 2, "unique_windows": 60, "recall": 0.4055555555555556, "cross_confusion": 0.5277777777777778, "cross_confusion_seed_values": [0.6, 0.4, 0.5833333333333334]}, {"model": "cfc", "subject": "g", "activity": "J", "receiver": 2, "unique_windows": 59, "recall": 0.4519774011299435, "cross_confusion": 0.22033898305084745, "cross_confusion_seed_values": [0.05084745762711865, 0.5254237288135594, 0.0847457627118644]}, {"model": "cfc_autoncp", "subject": "f", "activity": "W", "receiver": 2, "unique_windows": 60, "recall": 0.39999999999999997, "cross_confusion": 0.044444444444444446, "cross_confusion_seed_values": [0.06666666666666667, 0.05, 0.016666666666666666]}, {"model": "cfc_autoncp", "subject": "f", "activity": "J", "receiver": 2, "unique_windows": 60, "recall": 0.06666666666666667, "cross_confusion": 0.13333333333333333, "cross_confusion_seed_values": [0.08333333333333333, 0.25, 0.06666666666666667]}, {"model": "cfc_autoncp", "subject": "g", "activity": "W", "receiver": 2, "unique_windows": 60, "recall": 0.1277777777777778, "cross_confusion": 0.35000000000000003, "cross_confusion_seed_values": [0.11666666666666667, 0.11666666666666667, 0.8166666666666667]}, {"model": "cfc_autoncp", "subject": "g", "activity": "J", "receiver": 2, "unique_windows": 59, "recall": 0.46327683615819204, "cross_confusion": 0.03954802259887006, "cross_confusion_seed_values": [0.11864406779661017, 0.0, 0.0]}]}

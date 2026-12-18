@@ -1,0 +1,4 @@
+run_id,seed,num_layers,activation,best_epoch,best_val_accuracy,best_val_f1_macro,best_val_loss,test_accuracy,test_f1_macro,test_loss,checkpoint_path
+gru_seed1_20260720_144023,1,2,gru_internal,17,0.8666666666666667,0.8740138512496235,0.6508734636836582,0.8333333333333334,0.7842185592185592,0.589435937669542,results\runs\shared_hparams_relu\gru\gru_seed1_20260720_144023_best_model.pt
+gru_seed2_20260720_144042,2,2,gru_internal,16,1.0,1.0,0.4199697944853041,1.0,1.0,0.4243407997820112,results\runs\shared_hparams_relu\gru\gru_seed2_20260720_144042_best_model.pt
+gru_seed3_20260720_144101,3,2,gru_internal,19,0.9666666666666667,0.9686492732469745,0.35980190965864395,0.9555555555555556,0.9545591787439615,0.3114061799314287,results\runs\shared_hparams_relu\gru\gru_seed3_20260720_144101_best_model.pt

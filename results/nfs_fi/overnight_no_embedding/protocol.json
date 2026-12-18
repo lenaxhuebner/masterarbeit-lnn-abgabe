@@ -1,0 +1,53 @@
+{
+  "target": 1,
+  "seeds": [
+    10,
+    11,
+    12
+  ],
+  "models": [
+    "gru",
+    "cfc"
+  ],
+  "jobs": [
+    {
+      "id": "s10_gru",
+      "seed": 10,
+      "model": "gru"
+    },
+    {
+      "id": "s10_cfc",
+      "seed": 10,
+      "model": "cfc"
+    },
+    {
+      "id": "s11_gru",
+      "seed": 11,
+      "model": "gru"
+    },
+    {
+      "id": "s11_cfc",
+      "seed": 11,
+      "model": "cfc"
+    },
+    {
+      "id": "s12_gru",
+      "seed": 12,
+      "model": "gru"
+    },
+    {
+      "id": "s12_cfc",
+      "seed": 12,
+      "model": "cfc"
+    }
+  ],
+  "pt_epochs": 50,
+  "ft_epochs": 200,
+  "readout": "mean",
+  "intervention": "All16 time-embedding channels zero for valid packets; padding remains -1; other354 features unchanged",
+  "direct_deltas": "Unchanged true deltas for CfC; ignored by GRU",
+  "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+  "settings": "Same model-specific PT and shared FT settings as native night jobs",
+  "scheduling": "Wait for original overnight queue lock before starting; no training interruption",
+  "limitations": "One target, 3 seeds, previously inspected test, official domain normalization retained"
+}

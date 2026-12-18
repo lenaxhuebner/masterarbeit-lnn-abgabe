@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "input_shape": [
+    64,
+    50,
+    242,
+    2
+  ],
+  "parameters": 1971604,
+  "gpu": "[PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]",
+  "training_batch": {
+    "loss": 4.491056442260742,
+    "accuracy": 0.0
+  },
+  "note": "One genuine class-A batch to check execution only, not a benchmark score"
+}

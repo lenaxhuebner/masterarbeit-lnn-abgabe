@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "representations": {
+    "amplitude": {
+      "passed": true,
+      "same_initial_weights_for_all_four_models": true,
+      "same_training_configuration": true,
+      "labels_and_timestamps_byte_identical": true,
+      "data_dir": "/home/lena/Projects/lnn_har/data/processed/wisdom/original_code_50x50",
+      "protocol_sha256": "9c004a3be64ee4c0c7adc73603afa2cf54d1ca12b27646b83077498b07bf9221"
+    },
+    "zscore": {
+      "passed": true,
+      "same_initial_weights_for_all_four_models": true,
+      "same_training_configuration": true,
+      "labels_and_timestamps_byte_identical": true,
+      "data_dir": "/home/lena/Projects/lnn_har/data/processed/wisdom/window_zscore_50x50",
+      "protocol_sha256": "2334d225f17de9d02a16a8c6ee2d9855fb7e2032ebc44db7dcd2dd20d8a020f2"
+    }
+  },
+  "baseline": "/home/lena/Projects/lnn_har/results/wisdom/nfsfi_architecture_difference_seed1",
+  "only_deliberate_difference": "Input amplitude representation",
+  "test_evaluated": false
+}

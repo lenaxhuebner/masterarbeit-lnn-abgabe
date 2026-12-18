@@ -1,0 +1,172 @@
+{
+  "nfs_fi": {
+    "repository": "https://github.com/DeepWiSe888/NFS-Fi",
+    "commit": "17b0b8dd4109e13efe2efd9fc2f35c3f0c01881c",
+    "scope": "Selected existing reference files; not a complete upstream checkout",
+    "content_changes_during_relocation": false,
+    "files_sha256": {
+      "GRU_model.py": "3cddec91a8f32788d09d2f9ad8a307bb20a50602d35d8613582a8c26b8008665",
+      "Process/function/func_form_train_test_dataset.m": "7865decd30e82513815c5d9a0ea26469d9cab27c76933e42a31cbaf670d9cec2",
+      "Process/function/func_time_embedding.m": "fb26c3145e746c6a3f73d8d64d74a6dc4ba0e5a200b176b72e1e49150e3ca4d5",
+      "domain_adaption_tools.py": "e1cced7379f1a5c9d561e7de4be0012981304655ab92d8294aa70b5ff0f8d8e4",
+      "main_demo.py": "7784cbdd4b9bad95126a9124d7ffb433dc02bfc043c0630c34533dd8baf65d93",
+      "requirements.txt": "08f2394491403319a13bc5d9afd302da5d80e478c863a03b648d9ad54c2914e4",
+      "tool_repo.py": "b9607b5ec3ec8f50133adaa32fb5db529ddd249e1082ba1f6be704c305430c21",
+      "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    "legacy_aliases": [
+      {
+        "old_path": "results/nfs_fi/official_demo/source",
+        "new_path": "third_party/nfs_fi"
+      }
+    ],
+    "distribution": "included_with_original_license",
+    "license_file": "LICENSE",
+    "license_source_url": "https://github.com/DeepWiSe888/NFS-Fi/blob/17b0b8dd4109e13efe2efd9fc2f35c3f0c01881c/LICENSE"
+  },
+  "wisdom": {
+    "repository": "https://github.com/senselab-iitm/wisdom",
+    "commit": "577ca900e4048d7a0b914d763049841d546d9484",
+    "scope": "Repository URL, pinned revision and historical file hashes; obtain originals separately.",
+    "content_changes_during_relocation": false,
+    "files_sha256": {
+      "commit.txt": "7e42b3fdea73dbdd7e8974a07bd75ce7e5a0e154a603d1934436d32abd02a7dc",
+      "readme.md": "14ea779c19dd0df056a72eff95e72fd7ce44ce84b3b79aa0b95d54cceac271be",
+      "scripts/compress_models/convert_tflite_to_cc.py": "4285694d916f8259f5242acaf6e78c3bb72d64f92521fa5dfa62e29d670dd9cd",
+      "scripts/compress_models/tf_lite_convert.py": "a6bc25c3f50489425a9e5a8ea45298ce4cacde589f7d9406c3ee96a8e422eeb1",
+      "scripts/compress_models/tf_lite_convert_utils.py": "b1124e8c6b3e570ba5c2e3fe274fb73dd03965ac77e8201ee2ca84c598246107",
+      "scripts/compress_models/tinyml_opt.py": "7c8a8d5f61119c85d330881ad197144c7a210eaa30f4ee7f6f61dafc8944d11c",
+      "scripts/data_related/preprocess.py": "085f10b3b0149e7f32b1bf79ccfed5e775bd677f28bc4595add314cdc18db081",
+      "scripts/data_related/util.py": "9c331cf483f5dcb0ec0a798f87ab571c7133b28f7f27b825a9e5dd88e1ce1f38",
+      "scripts/scripts_readme.md": "cc7db89bef71e359a87d3d4ac99950523eaf90b159a29d92d56f23cbc2d30950",
+      "scripts/train_models/train_cnn_models.py": "27a2dbde91598978b167dd97ef40200987c084a8e59e675d9cf82d4a4d2be4e7",
+      "scripts/train_models/train_fc_models.py": "2345e87901e717b4a09f3e6a36dbc3ed63c184924db5f40e3cad3ad7adc80430",
+      "scripts/train_models/train_rnn_models.py": "c071c16bd0e3608ade728bc17d201b908fd51c327d7a962e1eafedf30bb6811c"
+    },
+    "distribution": "external",
+    "license_status": "No redistribution license identified in the pinned revision; originals are not bundled.",
+    "local_setup_paths": [
+      {
+        "old_path": "results/dataset_search/after_wimans/round3/WISDOM/scripts",
+        "new_path": "third_party/wisdom/scripts"
+      },
+      {
+        "old_path": "results/dataset_search/after_wimans/round3/WISDOM/readme.md",
+        "new_path": "third_party/wisdom/readme.md"
+      },
+      {
+        "old_path": "results/dataset_search/after_wimans/round3/WISDOM/commit.txt",
+        "new_path": "third_party/wisdom/commit.txt"
+      }
+    ],
+    "legacy_aliases": []
+  },
+  "wimans": {
+    "repository": "https://github.com/huangshk/WiMANS",
+    "commit": "c36f94f20a5834fed22c6c208bb893ae4ae3f4e4",
+    "scope": "Repository URL, pinned revision and historical file hashes; obtain originals separately.",
+    "content_changes_during_relocation": false,
+    "files_sha256": {
+      ".gitignore": "61aeae8f997030d87fc29521fd47a32812ed58cbd53db0b86714d78ecb92007a",
+      "README.md": "99866b0659599730ab10ff730a65e8fa8851970b438f218f683267f7b30cbea9",
+      "benchmark/video/load_data.py": "41111b8fcbd808a14603563a6bacae15d7b48641d901c05e13ad71ba36849bda",
+      "benchmark/video/model/__init__.py": "cae4640a0a8f82aac7efe86df665fbd7df95428d402bc3b9841bd3b4f7f4da86",
+      "benchmark/video/model/mvit_v1.py": "7306568d54783829b26f7ccac9dc5a3419501cf56334f9960be820b44516e975",
+      "benchmark/video/model/mvit_v2.py": "32c233725c0d9dc2114b9205bcf9a1771eaf9e7561682b1720fdc8696855d83f",
+      "benchmark/video/model/resnet.py": "575a52d027515c3254bda1a272de3b9981cb018a1e6dc9f09e93acee0beabc6e",
+      "benchmark/video/model/s3d.py": "f8daa7c94581562b9f2a4d7de1b0d4cb5036885905adb962bf6cbd0049735f0d",
+      "benchmark/video/model/swin_s.py": "762dcd74b92d86b73704fd5bc8e30b2f627089032fb47a831ec307b2a666b07c",
+      "benchmark/video/model/swin_t.py": "5733558465041830f21dbe27c7bb5159a1112928f01d45c7be1c2a1e8bbd177d",
+      "benchmark/video/preprocess.py": "d2389071c26cc0149c48ca8b6756d57bb7f6a8e568c10ed54999f12f4b56f658",
+      "benchmark/video/preset.py": "5f7b904f53c3e5cd036d6dc527b00638a2ea1c6c0f20ced9bda4c79aab2d318f",
+      "benchmark/video/run.py": "4fd8a3d819629bffa49472b0ec109e40fe5076e7637f991171b16a770b1392ee",
+      "benchmark/video/train.py": "d3aa65eb1cdf9fd748f60ee10f16c13fce886582b4f5ce16c5ad9fb611efc309",
+      "benchmark/wifi_csi/load_data.py": "c16204415ca16e8a7f4feedebe57a76252a4a76e38ad3afe143131b010c49729",
+      "benchmark/wifi_csi/model/__init__.py": "e186187e7a71b50a47a8f6b21193ef1d00cea35ca885579ab9e40a595725a0cc",
+      "benchmark/wifi_csi/model/ablstm.py": "22944a2b5c0023920f2ac0cacf702bec4b0932f61f29ee53ac3d176a0c58b86f",
+      "benchmark/wifi_csi/model/cnn_1d.py": "f47214fb7581605876a0ad9be1d09fcf233d805d4120f5a67899207a6656a127",
+      "benchmark/wifi_csi/model/cnn_2d.py": "f60691be04c69c13880a142d882d1089b0e11374ce1ad9b70bf3bc8742e390b3",
+      "benchmark/wifi_csi/model/cnn_lstm.py": "430c0b4c0c0e001450a8c1e69423bef6d35091de6c0a678a8adb5ca610c38d17",
+      "benchmark/wifi_csi/model/lstm.py": "86e738f74c97689fce6e3001d2812990db1341603923f9ae78d3d88929eb4c23",
+      "benchmark/wifi_csi/model/mlp.py": "18591167793cde552d0d53e291b0b921ce911ecef38f7f0731f96000682f9618",
+      "benchmark/wifi_csi/model/strf.py": "0cf26e4a0b559155fcab563ecf375214b5af237cd5f9c218b6ad173d5c37aca5",
+      "benchmark/wifi_csi/model/that.py": "901a3f2bca58d55856ef3acf3de052d811ea4396519e4792e449f2bbd96ac0da",
+      "benchmark/wifi_csi/preprocess.py": "20d036839898aed442a840794cad601c8244b90db8983b30857dfdb7616ef449",
+      "benchmark/wifi_csi/preset.py": "acb1796479b1013a6da2e646d4fbf6fe0a75ba0f1ea8674646bb3e7f96610c8c",
+      "benchmark/wifi_csi/run.py": "0817c05034b78e31ce99c63a57e3ca4bb47823d1ec50ef862f977ecd5eb99bc3",
+      "benchmark/wifi_csi/train.py": "de8e2dca10f4da3bfcea0dc01f17d986ba827e5b8676a9b678b76837ec9ca6d1",
+      "dataset/README.md": "71d2c3848835b8b291054f9e89ea2432df2e806e31df3ffa7e59008b19d71920",
+      "dataset/annotation.csv": "d95c1efc8b3951e7f1e3a3a3b065d32523132a364e7572f5060dfde6439c6da0",
+      "environment.yaml": "96f56a378137178c42b97a01420709eb13b81c917ef985813adfb2bc722a4ce4",
+      "visualize/video_act_30_25.gif": "37b2aba98898566698fb7dc6d30ef77b6941e4da6fbf2dfadaf1e17d3d80d946",
+      "visualize/video_act_49_41.gif": "d8f798069712417aa1fe6b431f255e4e3cc9b115c15a8c95b02a308df91a5cba",
+      "visualize/video_act_88_30.gif": "5ceefbe8cb63995e2bbca9b68c0c2e3fe41f40cc52845f98b6a940d646b4ae32",
+      "visualize/visualize.ipynb": "cf0f2ad3f29f2099b294fdf044d23941c15ec39ea0ec982df2823ab44dcf736a",
+      "visualize/wifi_csi_act_30_25.gif": "98de320952eb8ea21d9421346f96a0ba837b3171b85d40021f34db95bd55591a",
+      "visualize/wifi_csi_act_49_41.gif": "3a302d93f7f5cf5c9c058e672a4aafd24fef3e62d64983c21a452dd7877d37a2",
+      "visualize/wifi_csi_act_88_30.gif": "c22c08ad11c0565005e92ed826df161507adfa953b03c89ca8aa6902340e8b46"
+    },
+    "optional_upstream_visual_assets_sha256": {},
+    "distribution": "external",
+    "license_status": "No redistribution license identified in the pinned revision; originals are not bundled.",
+    "local_setup_paths": [
+      {
+        "old_path": "data/raw/wimans/upstream",
+        "new_path": "third_party/wimans"
+      }
+    ],
+    "legacy_aliases": []
+  },
+  "simwisense": {
+    "repository": "https://github.com/kfoysalhaque/SiMWiSense",
+    "commit": "b15c2548c22c7bbdf8fc78c60397c4d75aa9a237",
+    "scope": "Existing upstream source files and annotations; no measurement data moved",
+    "content_changes_during_relocation": false,
+    "files_sha256": {
+      "Matlab_code/CSI_extractor_SimWiSense.m": "c318f603028925113d09ea9b9dbb1d5d330f8a03f6ec76884ae6ddf9e3aca98a",
+      "Matlab_code/csi2batches_SimWiSense.m": "b7e2c570e3c9f8dd7a5a5abd8073bc4ac6aa53e200ae8fdc5845b5d405208ec6",
+      "Matlab_code/csi2batches_SimWiSense_fine_grained.m": "34d9deb23e07efc4455e8d79a6fc2287608b22a46752650ce62a0295b82e31af",
+      "Matlab_code/index_finder.m": "cbdbd307011d0b76d74247cdbe3f3e1a58f7e6aac06d9e3e59e8bc84f56b45ae",
+      "Matlab_code/plotcsi.m": "f49fa8a516f95b36a7179ba1eb27116bf12d9533b0be9a82ddfd773d7ce36e90",
+      "Matlab_code/readpcap.m": "67928b52d9a6d87cbcfda9a50bee9eb0a5fab711c4391b25534da4982c14a664",
+      "Matlab_code/unpack_float.c": "39944b19a83a1d75cd6988b12c8a9ab897688aa293a9f9c36ec5cb6ef57678da",
+      "Python_Code/TrainTest.py": "1f0f9631cf4e0463a738c2b42a1a54249779d047fc4b623e28c4a8dafe16ec5e",
+      "Python_Code/baseline_coarse.py": "ddc1cde08ebe563b2cfe33cd7093cab9aeac9ecee8f9991c04cdccbcb6693438",
+      "Python_Code/baseline_fine_grained.py": "79ff527be79850cd6cef2dbe87dde33dfefe422aad79e932a4632c73c982f747",
+      "Python_Code/baseline_proximity.py": "0d78a13d8bbd29c452b4e0450f65faa064cab717531feb808cbc7fd94b3e9807",
+      "Python_Code/create_csv.py": "b4768183c98656ea42cb77ff6293a8b89e46a64efab9a7eb074d8df8acada67f",
+      "Python_Code/csv_main.py": "dbab91b7eca9733b99a725a132479a36dccc8352463bdfa0f1a347a3bf0f0096",
+      "Python_Code/dataGenerator.py": "d3b28300bd4823bf97e92a006b73f29345e004f9cfc2ced99447b5a5cb6d4a62",
+      "Python_Code/extract_results.py": "871a394815a5020c97e406de626e9727396ad367469abb305feebe2b56ff9f66",
+      "Python_Code/main.py": "3a513d0b571a8add0ea91012a8539f888255f84353881d2548044918075873d5",
+      "Python_Code/metalearn.py": "1bc30722c7be2f53f4a1674b060557fc87d634731c5b841c25aa88359ca14519",
+      "Python_Code/models.py": "970a55333fc6364febe468af9e004bfb6449da39fda310203f77037ed22bbb20",
+      "Python_Code/utils.py": "ee30c507ea4f3a6f190555ecbffaae07a3688059aca27a91fab44d9825c23d54",
+      "README.md": "1db4030f1c35432bc9a74f9ffe817bf444417d1920043df5b38720d295e26960",
+      "commit.txt": "702ba3da44b739382a722aea27fb79931871b60ae2c56c72202d713d35a30818",
+      "LICENSE": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    },
+    "optional_upstream_visual_assets_sha256": {},
+    "legacy_aliases": [
+      {
+        "old_path": "results/dataset_search/after_wimans/round3/SiMWiSense/Python_Code",
+        "new_path": "third_party/simwisense/Python_Code"
+      },
+      {
+        "old_path": "results/dataset_search/after_wimans/round3/SiMWiSense/Matlab_code",
+        "new_path": "third_party/simwisense/Matlab_code"
+      },
+      {
+        "old_path": "results/dataset_search/after_wimans/round3/SiMWiSense/README.md",
+        "new_path": "third_party/simwisense/README.md"
+      },
+      {
+        "old_path": "results/dataset_search/after_wimans/round3/SiMWiSense/commit.txt",
+        "new_path": "third_party/simwisense/commit.txt"
+      }
+    ],
+    "distribution": "included_with_original_license",
+    "license_file": "LICENSE",
+    "license_source_url": "https://github.com/kfoysalhaque/SiMWiSense/blob/b15c2548c22c7bbdf8fc78c60397c4d75aa9a237/LICENSE"
+  }
+}

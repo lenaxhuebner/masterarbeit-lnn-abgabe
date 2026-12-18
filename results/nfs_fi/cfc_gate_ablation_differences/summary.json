@@ -1,0 +1,2676 @@
+{
+  "completed": 18,
+  "planned": 18,
+  "results": [
+    {
+      "seed": 10,
+      "mode": "cfc_full",
+      "factor": 1.0,
+      "result": {
+        "test_accuracy": 0.9328287606433302,
+        "test_macro_f1": 0.9284281157373524,
+        "test_loss": 0.24767845450718107,
+        "test_samples": 1057,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "best_pt_epoch": 48,
+        "best_ft_epoch": 200,
+        "confusion_counts": [
+          [
+            62,
+            3,
+            0,
+            4,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            5,
+            75,
+            0,
+            2,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            75,
+            6,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            92,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            113,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            0,
+            135,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            110,
+            6,
+            3,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            132,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            16,
+            84,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            1,
+            108
+          ]
+        ],
+        "selection_file": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/selection.json",
+        "test_after_selection": true
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_full_lr1p0"
+    },
+    {
+      "seed": 10,
+      "mode": "cfc_no_time",
+      "factor": 1.0,
+      "result": {
+        "test_accuracy": 0.9148533585619678,
+        "test_macro_f1": 0.9117439307567841,
+        "test_loss": 0.29858503447688745,
+        "test_samples": 1057,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "best_pt_epoch": 50,
+        "best_ft_epoch": 123,
+        "confusion_counts": [
+          [
+            66,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            79,
+            0,
+            0,
+            0,
+            2,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            3,
+            1,
+            67,
+            12,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            87,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0,
+            111,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            2,
+            8,
+            0,
+            126,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            115,
+            3,
+            3,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            132,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            3,
+            10,
+            88,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            14,
+            1,
+            1,
+            96
+          ]
+        ],
+        "selection_file": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/selection.json",
+        "test_after_selection": true
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_no_time_lr1p0"
+    },
+    {
+      "seed": 10,
+      "mode": "cfc_fixed_half",
+      "factor": 3.0,
+      "result": {
+        "test_accuracy": 0.923368022705771,
+        "test_macro_f1": 0.9203392416951008,
+        "test_loss": 0.2562934723572564,
+        "test_samples": 1057,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "best_pt_epoch": 45,
+        "best_ft_epoch": 90,
+        "confusion_counts": [
+          [
+            61,
+            5,
+            1,
+            2,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            79,
+            0,
+            0,
+            1,
+            1,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            76,
+            5,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            8,
+            87,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            112,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            6,
+            2,
+            127,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            114,
+            3,
+            1,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            128,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5,
+            12,
+            83,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            109
+          ]
+        ],
+        "selection_file": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/selection.json",
+        "test_after_selection": true
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_fixed_half_lr3p0"
+    },
+    {
+      "seed": 10,
+      "mode": "cfc_no_time_matched",
+      "factor": 1.0,
+      "result": {
+        "test_accuracy": 0.9299905392620624,
+        "test_macro_f1": 0.9262388903058106,
+        "test_loss": 0.2629806027168808,
+        "test_samples": 1057,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "best_pt_epoch": 46,
+        "best_ft_epoch": 192,
+        "confusion_counts": [
+          [
+            64,
+            3,
+            0,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            80,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            70,
+            10,
+            0,
+            2,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            92,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            2,
+            0,
+            0,
+            108,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            2,
+            0,
+            133,
+            0,
+            0,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            107,
+            4,
+            5,
+            7
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            131,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            9,
+            90,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            1,
+            0,
+            108
+          ]
+        ],
+        "selection_file": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/selection.json",
+        "test_after_selection": true
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_no_time_matched_lr1p0"
+    },
+    {
+      "seed": 10,
+      "mode": "cfc_fixed_half_matched",
+      "factor": 1.0,
+      "result": {
+        "test_accuracy": 0.9044465468306528,
+        "test_macro_f1": 0.9004335390188191,
+        "test_loss": 0.3459591365638722,
+        "test_samples": 1057,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "best_pt_epoch": 48,
+        "best_ft_epoch": 171,
+        "confusion_counts": [
+          [
+            60,
+            5,
+            0,
+            3,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            72,
+            0,
+            3,
+            0,
+            7,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            70,
+            13,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            92,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            3,
+            0,
+            109,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            5,
+            0,
+            129,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            95,
+            2,
+            5,
+            19
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            127,
+            4,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            6,
+            91,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            111
+          ]
+        ],
+        "selection_file": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/selection.json",
+        "test_after_selection": true
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_fixed_half_matched_lr1p0"
+    },
+    {
+      "seed": 10,
+      "mode": "gru98",
+      "factor": 0.3,
+      "result": {
+        "test_accuracy": 0.8940397350993378,
+        "test_macro_f1": 0.8880635424637395,
+        "test_loss": 0.3703426706993225,
+        "test_samples": 1057,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "best_pt_epoch": 39,
+        "best_ft_epoch": 200,
+        "confusion_counts": [
+          [
+            62,
+            2,
+            0,
+            2,
+            1,
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            61,
+            2,
+            4,
+            1,
+            3,
+            1,
+            8,
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            68,
+            13,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            89,
+            0,
+            3,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            112,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            1,
+            1,
+            0,
+            132,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            98,
+            3,
+            8,
+            11
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            130,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            3,
+            16,
+            81,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            112
+          ]
+        ],
+        "selection_file": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/selection.json",
+        "test_after_selection": true
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/gru98_lr0p3"
+    },
+    {
+      "seed": 11,
+      "mode": "cfc_full",
+      "factor": 1.0,
+      "result": {
+        "test_accuracy": 0.945127719962157,
+        "test_macro_f1": 0.9399421351373503,
+        "test_loss": 0.1921883076041683,
+        "test_samples": 1057,
+        "best_pt_epoch": 50,
+        "best_ft_epoch": 197,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            63,
+            2,
+            1,
+            3,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            81,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            73,
+            11,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            7,
+            88,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            113,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            3,
+            1,
+            0,
+            0,
+            133,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            117,
+            2,
+            0,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            131,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            9,
+            88,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            112
+          ]
+        ],
+        "seconds": 484.36435288900975
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/final/seed_11/cfc_full"
+    },
+    {
+      "seed": 11,
+      "mode": "cfc_no_time",
+      "factor": 1.0,
+      "result": {
+        "test_accuracy": 0.9167455061494797,
+        "test_macro_f1": 0.912754281586037,
+        "test_loss": 0.25815410544089584,
+        "test_samples": 1057,
+        "best_pt_epoch": 50,
+        "best_ft_epoch": 102,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            62,
+            2,
+            1,
+            2,
+            1,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            9,
+            75,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            76,
+            6,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            10,
+            84,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            113,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            4,
+            1,
+            2,
+            0,
+            130,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            2,
+            117,
+            1,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            8,
+            125,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            9,
+            5,
+            87,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            11,
+            0,
+            1,
+            100
+          ]
+        ],
+        "seconds": 434.4595988029614
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/final/seed_11/cfc_no_time"
+    },
+    {
+      "seed": 11,
+      "mode": "cfc_fixed_half",
+      "factor": 3.0,
+      "result": {
+        "test_accuracy": 0.89120151371807,
+        "test_macro_f1": 0.8866573186398075,
+        "test_loss": 0.3433458486478511,
+        "test_samples": 1057,
+        "best_pt_epoch": 47,
+        "best_ft_epoch": 53,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            63,
+            5,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            78,
+            2,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            71,
+            13,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            7,
+            87,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            2,
+            0,
+            110,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            9,
+            2,
+            5,
+            0,
+            121,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            5,
+            0,
+            2,
+            103,
+            5,
+            2,
+            6
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            133,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            0,
+            0,
+            0,
+            0,
+            4,
+            22,
+            71,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            4,
+            1,
+            0,
+            105
+          ]
+        ],
+        "seconds": 367.57734860898927
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/final/seed_11/cfc_fixed_half"
+    },
+    {
+      "seed": 11,
+      "mode": "cfc_no_time_matched",
+      "factor": 1.0,
+      "result": {
+        "test_accuracy": 0.9318826868495743,
+        "test_macro_f1": 0.9259148846302414,
+        "test_loss": 0.20959435860109193,
+        "test_samples": 1057,
+        "best_pt_epoch": 50,
+        "best_ft_epoch": 192,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            62,
+            3,
+            0,
+            3,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            69,
+            2,
+            1,
+            0,
+            1,
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            77,
+            7,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            91,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            109,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            136,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            110,
+            3,
+            2,
+            8
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            130,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            10,
+            90,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            111
+          ]
+        ],
+        "seconds": 442.0562785019865
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/final/seed_11/cfc_no_time_matched"
+    },
+    {
+      "seed": 11,
+      "mode": "cfc_fixed_half_matched",
+      "factor": 1.0,
+      "result": {
+        "test_accuracy": 0.9139072847682119,
+        "test_macro_f1": 0.9097107333673357,
+        "test_loss": 0.2850606886417999,
+        "test_samples": 1057,
+        "best_pt_epoch": 50,
+        "best_ft_epoch": 199,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            66,
+            1,
+            1,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            13,
+            66,
+            1,
+            2,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            79,
+            6,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            89,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            0,
+            111,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            3,
+            4,
+            0,
+            124,
+            1,
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            99,
+            10,
+            4,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            132,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            10,
+            90,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            110
+          ]
+        ],
+        "seconds": 376.2456877110526
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/final/seed_11/cfc_fixed_half_matched"
+    },
+    {
+      "seed": 11,
+      "mode": "gru98",
+      "factor": 0.3,
+      "result": {
+        "test_accuracy": 0.8997161778618732,
+        "test_macro_f1": 0.8921508370099038,
+        "test_loss": 0.2971059580174052,
+        "test_samples": 1057,
+        "best_pt_epoch": 48,
+        "best_ft_epoch": 135,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            62,
+            6,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            68,
+            1,
+            3,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            3,
+            71,
+            7,
+            0,
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            8,
+            82,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0,
+            0,
+            111,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            4,
+            1,
+            2,
+            1,
+            128,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            107,
+            4,
+            6,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            128,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            11,
+            88,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            1,
+            2,
+            106
+          ]
+        ],
+        "seconds": 47.29822956304997
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/final/seed_11/gru98"
+    },
+    {
+      "seed": 12,
+      "mode": "cfc_full",
+      "factor": 1.0,
+      "result": {
+        "test_accuracy": 0.9252601702932829,
+        "test_macro_f1": 0.9210899948099927,
+        "test_loss": 0.2592172906112874,
+        "test_samples": 1057,
+        "best_pt_epoch": 47,
+        "best_ft_epoch": 180,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            63,
+            4,
+            0,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            10,
+            74,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            77,
+            3,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            90,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            112,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            4,
+            5,
+            4,
+            0,
+            125,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            104,
+            9,
+            5,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            132,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            10,
+            91,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            110
+          ]
+        ],
+        "seconds": 494.12266850599553
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/final/seed_12/cfc_full"
+    },
+    {
+      "seed": 12,
+      "mode": "cfc_no_time",
+      "factor": 1.0,
+      "result": {
+        "test_accuracy": 0.9205298013245033,
+        "test_macro_f1": 0.9144079407031658,
+        "test_loss": 0.2585632244905663,
+        "test_samples": 1057,
+        "best_pt_epoch": 50,
+        "best_ft_epoch": 181,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            61,
+            5,
+            0,
+            2,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            9,
+            72,
+            0,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            69,
+            13,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            4,
+            91,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            113,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            10,
+            0,
+            126,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            108,
+            5,
+            3,
+            6
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            130,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            9,
+            92,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            111
+          ]
+        ],
+        "seconds": 437.9099239350762
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/final/seed_12/cfc_no_time"
+    },
+    {
+      "seed": 12,
+      "mode": "cfc_fixed_half",
+      "factor": 3.0,
+      "result": {
+        "test_accuracy": 0.9176915799432356,
+        "test_macro_f1": 0.9129045522534275,
+        "test_loss": 0.2583217089158697,
+        "test_samples": 1057,
+        "best_pt_epoch": 43,
+        "best_ft_epoch": 129,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            64,
+            5,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            9,
+            73,
+            1,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            71,
+            8,
+            1,
+            1,
+            0,
+            0,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            88,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            113,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            8,
+            1,
+            126,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            105,
+            7,
+            6,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            129,
+            2,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            7,
+            92,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            109
+          ]
+        ],
+        "seconds": 364.0669090610463
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/final/seed_12/cfc_fixed_half"
+    },
+    {
+      "seed": 12,
+      "mode": "cfc_no_time_matched",
+      "factor": 1.0,
+      "result": {
+        "test_accuracy": 0.912961210974456,
+        "test_macro_f1": 0.909430954600985,
+        "test_loss": 0.2806042708675029,
+        "test_samples": 1057,
+        "best_pt_epoch": 50,
+        "best_ft_epoch": 191,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            67,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            78,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            4,
+            2,
+            68,
+            9,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            3,
+            91,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            113,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            3,
+            1,
+            5,
+            0,
+            127,
+            0,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            101,
+            6,
+            5,
+            9
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            133,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            22,
+            76,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            111
+          ]
+        ],
+        "seconds": 436.930392612936
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/final/seed_12/cfc_no_time_matched"
+    },
+    {
+      "seed": 12,
+      "mode": "cfc_fixed_half_matched",
+      "factor": 1.0,
+      "result": {
+        "test_accuracy": 0.9205298013245033,
+        "test_macro_f1": 0.918069683543689,
+        "test_loss": 0.2523794602902294,
+        "test_samples": 1057,
+        "best_pt_epoch": 50,
+        "best_ft_epoch": 181,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            66,
+            0,
+            0,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            70,
+            0,
+            4,
+            6,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            72,
+            8,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            6,
+            89,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            113,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            5,
+            2,
+            127,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            108,
+            8,
+            3,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            132,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            15,
+            86,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            110
+          ]
+        ],
+        "seconds": 370.05124851397704
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/final/seed_12/cfc_fixed_half_matched"
+    },
+    {
+      "seed": 12,
+      "mode": "gru98",
+      "factor": 0.3,
+      "result": {
+        "test_accuracy": 0.8949858088930936,
+        "test_macro_f1": 0.886575639346973,
+        "test_loss": 0.3487381385419035,
+        "test_samples": 1057,
+        "best_pt_epoch": 41,
+        "best_ft_epoch": 185,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            62,
+            1,
+            0,
+            3,
+            0,
+            3,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            8,
+            67,
+            2,
+            0,
+            0,
+            5,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            2,
+            65,
+            14,
+            1,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            13,
+            76,
+            0,
+            5,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            110,
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            2,
+            0,
+            133,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            108,
+            2,
+            7,
+            6
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            129,
+            3,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            2,
+            8,
+            87,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            1,
+            0,
+            109
+          ]
+        ],
+        "seconds": 48.148578880005516
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/final/seed_12/gru98"
+    }
+  ],
+  "per_condition": {
+    "cfc_full": {
+      "n": 3,
+      "test_accuracy": {
+        "mean": 0.9344055502995899,
+        "sample_std": 0.01002719211326688
+      },
+      "test_macro_f1": {
+        "mean": 0.9298200818948984,
+        "sample_std": 0.00950284042107468
+      }
+    },
+    "cfc_no_time": {
+      "n": 3,
+      "test_accuracy": {
+        "mean": 0.9173762220119835,
+        "sample_std": 0.002890303181933701
+      },
+      "test_macro_f1": {
+        "mean": 0.9129687176819955,
+        "sample_std": 0.0013448882399822895
+      }
+    },
+    "cfc_fixed_half": {
+      "n": 3,
+      "test_accuracy": {
+        "mean": 0.9107537054556922,
+        "sample_std": 0.01716891528075206
+      },
+      "test_macro_f1": {
+        "mean": 0.9066337041961119,
+        "sample_std": 0.017694932514540136
+      }
+    },
+    "cfc_no_time_matched": {
+      "n": 3,
+      "test_accuracy": {
+        "mean": 0.924944812362031,
+        "sample_std": 0.01042113632409858
+      },
+      "test_macro_f1": {
+        "mean": 0.9205282431790124,
+        "sample_std": 0.009611899149359738
+      }
+    },
+    "cfc_fixed_half_matched": {
+      "n": 3,
+      "test_accuracy": {
+        "mean": 0.9129612109744561,
+        "sample_std": 0.008083258037197278
+      },
+      "test_macro_f1": {
+        "mean": 0.9094046519766147,
+        "sample_std": 0.008822055474141747
+      }
+    },
+    "gru98": {
+      "n": 3,
+      "test_accuracy": {
+        "mean": 0.8962472406181016,
+        "sample_std": 0.003041201753703211
+      },
+      "test_macro_f1": {
+        "mean": 0.8889300062735388,
+        "sample_std": 0.0028868281721391303
+      }
+    }
+  },
+  "paired_component_minus_full": [
+    {
+      "seed": 10,
+      "contrast": "cfc_no_time_minus_full",
+      "test_accuracy": -0.01797540208136239,
+      "test_macro_f1": -0.01668418498056834
+    },
+    {
+      "seed": 10,
+      "contrast": "cfc_fixed_half_minus_full",
+      "test_accuracy": -0.009460737937559194,
+      "test_macro_f1": -0.00808887404225156
+    },
+    {
+      "seed": 10,
+      "contrast": "cfc_no_time_matched_minus_full",
+      "test_accuracy": -0.0028382213812677692,
+      "test_macro_f1": -0.0021892254315417636
+    },
+    {
+      "seed": 10,
+      "contrast": "cfc_fixed_half_matched_minus_full",
+      "test_accuracy": -0.02838221381267736,
+      "test_macro_f1": -0.027994576718533337
+    },
+    {
+      "seed": 10,
+      "contrast": "gru98_minus_full",
+      "test_accuracy": -0.03878902554399244,
+      "test_macro_f1": -0.04036457327361287
+    },
+    {
+      "seed": 11,
+      "contrast": "cfc_no_time_minus_full",
+      "test_accuracy": -0.02838221381267736,
+      "test_macro_f1": -0.027187853551313257
+    },
+    {
+      "seed": 11,
+      "contrast": "cfc_fixed_half_minus_full",
+      "test_accuracy": -0.05392620624408706,
+      "test_macro_f1": -0.0532848164975428
+    },
+    {
+      "seed": 11,
+      "contrast": "cfc_no_time_matched_minus_full",
+      "test_accuracy": -0.013245033112582738,
+      "test_macro_f1": -0.014027250507108846
+    },
+    {
+      "seed": 11,
+      "contrast": "cfc_fixed_half_matched_minus_full",
+      "test_accuracy": -0.03122043519394513,
+      "test_macro_f1": -0.0302314017700146
+    },
+    {
+      "seed": 11,
+      "contrast": "gru98_minus_full",
+      "test_accuracy": -0.045411542100283864,
+      "test_macro_f1": -0.047791298127446424
+    },
+    {
+      "seed": 12,
+      "contrast": "cfc_no_time_minus_full",
+      "test_accuracy": -0.004730368968779541,
+      "test_macro_f1": -0.0066820541068268735
+    },
+    {
+      "seed": 12,
+      "contrast": "cfc_fixed_half_minus_full",
+      "test_accuracy": -0.007568590350047311,
+      "test_macro_f1": -0.00818544255656517
+    },
+    {
+      "seed": 12,
+      "contrast": "cfc_no_time_matched_minus_full",
+      "test_accuracy": -0.012298959318826852,
+      "test_macro_f1": -0.011659040209007654
+    },
+    {
+      "seed": 12,
+      "contrast": "cfc_fixed_half_matched_minus_full",
+      "test_accuracy": -0.004730368968779541,
+      "test_macro_f1": -0.0030203112663036435
+    },
+    {
+      "seed": 12,
+      "contrast": "gru98_minus_full",
+      "test_accuracy": -0.030274361400189242,
+      "test_macro_f1": -0.03451435546301962
+    }
+  ],
+  "selection": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/selection.json",
+  "note": "Seed10 used for validation search; seeds11/12 fixed repeats. Three seeds, one target; exploratory known test."
+}

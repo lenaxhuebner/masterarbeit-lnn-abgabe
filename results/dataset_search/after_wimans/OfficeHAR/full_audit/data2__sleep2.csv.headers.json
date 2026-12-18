@@ -1,0 +1,82 @@
+{
+  "file": "data2/sleep2.csv",
+  "header_rejected_rows": 3,
+  "header_examples": [
+    {
+      "physical_line": 57282,
+      "problems": [
+        "timestamp outside uint32"
+      ],
+      "header": [
+        "CSI_DATA",
+        "300767955",
+        "1a:00:00:00:00:00",
+        "-68",
+        "11",
+        "-94",
+        "5",
+        "54",
+        "6",
+        "300767955875473",
+        "47",
+        "0",
+        "128",
+        "0"
+      ]
+    },
+    {
+      "physical_line": 70297,
+      "problems": [
+        "timestamp outside uint32"
+      ],
+      "header": [
+        "CSI_DATA",
+        "371917807",
+        "1a:00:00:00:00:00",
+        "-68",
+        "11",
+        "-94",
+        "5",
+        "54",
+        "6",
+        "371917807371977807",
+        "47",
+        "0",
+        "128",
+        "0"
+      ]
+    },
+    {
+      "physical_line": 114187,
+      "problems": [
+        "timestamp outside uint32"
+      ],
+      "header": [
+        "CSI_DATA",
+        "599650875",
+        "1a:00:00:00:00:00",
+        "-68",
+        "11",
+        "-94",
+        "5",
+        "54",
+        "6",
+        "599650875737371",
+        "47",
+        "0",
+        "128",
+        "0"
+      ]
+    }
+  ],
+  "remaining_rows": 191230,
+  "remaining_negative_dt": 0,
+  "remaining_zero_dt": 0,
+  "remaining_dt_us": {
+    "0": 140.0,
+    "50": 5391.0,
+    "95": 10000.0,
+    "99": 12133.0,
+    "100": 152001.0
+  }
+}

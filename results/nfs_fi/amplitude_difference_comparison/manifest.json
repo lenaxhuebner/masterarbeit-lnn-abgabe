@@ -1,0 +1,82 @@
+{
+  "feature_control": {
+    "mode": "amplitude_difference",
+    "input_size": 118,
+    "source_columns": [
+      19,
+      136
+    ],
+    "amplitude_features": 117,
+    "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+    "extra_channel": "Zero dummy channel",
+    "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+    "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+    "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+    "causality": "Only current and previous packet amplitude needed"
+  },
+  "target": 1,
+  "split": "target_val",
+  "selected_channels_1based": [
+    104,
+    105,
+    113
+  ],
+  "examples": [
+    {
+      "id": "domain1_row51",
+      "label": 0,
+      "packets": 81
+    },
+    {
+      "id": "domain1_row205",
+      "label": 1,
+      "packets": 45
+    },
+    {
+      "id": "domain1_row263",
+      "label": 2,
+      "packets": 78
+    },
+    {
+      "id": "domain1_row398",
+      "label": 3,
+      "packets": 62
+    },
+    {
+      "id": "domain1_row546",
+      "label": 4,
+      "packets": 61
+    }
+  ],
+  "selection": "Same first five activity examples and source-training-selected channels as amplitude_before_after_traces.pdf; not selected by outcome",
+  "raw": "Published domain-scaled amplitude, no extra zscore; not unprocessed CSI",
+  "difference": "Exact experimental feature function verified independently: current minus previous amplitude, first vector zero, no division by dt; dummy channel not plotted",
+  "timing": "Columns1/2: native coordinates. Column3: exactly same differences as column2 on constant time coordinates. Packet count and order unchanged; no interpolation or extra smoothing.",
+  "constant_seconds": 0.02302272116005007,
+  "constant_source": "Positive source_train mean, verified against experiment config; stored as float32 before plotting",
+  "columns": [
+    "Amplitude, native time",
+    "Adjacent amplitude difference, native time",
+    "Same adjacent difference, constant time"
+  ],
+  "scales": {
+    "raw": [
+      -0.020874314941465855,
+      0.6209167437627912
+    ],
+    "difference": [
+      -0.35834207385778427,
+      0.35834207385778427
+    ],
+    "scope": "Fixed across displayed activities, computed over same ten reference examples as other figures; differences symmetric around zero"
+  },
+  "x_axis": {
+    "max_seconds": 2.0188824361836306,
+    "scope": "Common limit based only on the five displayed activities, including their constant-time versions"
+  },
+  "pdf": "figures/nfs_fi/amplitude_difference_comparison/amplitude_vs_difference_traces.pdf",
+  "width_cm": 16,
+  "height_cm": 13.5,
+  "font": "Computer Modern Roman 12 pt",
+  "independent_transform_check": "Passed for all ten reference examples"
+}

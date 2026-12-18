@@ -1,0 +1,97 @@
+{
+  "jobs": [
+    {
+      "target": 1,
+      "seed": 10
+    },
+    {
+      "target": 2,
+      "seed": 10
+    },
+    {
+      "target": 3,
+      "seed": 10
+    },
+    {
+      "target": 4,
+      "seed": 10
+    },
+    {
+      "target": 5,
+      "seed": 10
+    },
+    {
+      "target": 1,
+      "seed": 11
+    },
+    {
+      "target": 2,
+      "seed": 11
+    },
+    {
+      "target": 3,
+      "seed": 11
+    },
+    {
+      "target": 4,
+      "seed": 11
+    },
+    {
+      "target": 5,
+      "seed": 11
+    },
+    {
+      "target": 1,
+      "seed": 12
+    },
+    {
+      "target": 2,
+      "seed": 12
+    },
+    {
+      "target": 3,
+      "seed": 12
+    },
+    {
+      "target": 4,
+      "seed": 12
+    },
+    {
+      "target": 5,
+      "seed": 12
+    }
+  ],
+  "planned_training_runs": 15,
+  "hidden": 98,
+  "input_features": 118,
+  "parameter_count": 76258,
+  "cfc_parameter_count": 76490,
+  "original_gru_parameter_count": 51914,
+  "relative_count_difference": -0.0030330762191136096,
+  "size_choice": "Nearest total parameter count over integer GRU widths1..512; chosen without training or validation/test scores",
+  "architecture": "Keep packet MLP118->128->64 and projection output32->32/classifier32->10. Replace GRU64->64 with GRU64->98 and projection98->32.",
+  "features": "117 adjacent amplitude differences plus zero channel; first vector zero; no additional normalization, RSSI, phase, time embedding or loss augmentation",
+  "timing": "GRU receives no direct deltas, as existing reference",
+  "training": {
+    "pt_epochs": 50,
+    "ft_epochs": 200,
+    "pt_lr": 0.001,
+    "pt_weight_decay": 0.01,
+    "ft_mlp_lr": 0.003,
+    "ft_temporal_lr": 0.0009,
+    "ft_weight_decay": 0.001,
+    "readout": "mean"
+  },
+  "selection": "Best source-validation PT checkpoint, then best target-validation FT checkpoint; test once at end",
+  "aggregation": "Seed mean/sample SD within each target, then equal weight across five target means; paired seed/target accuracy differences",
+  "limitations": "Size control only; original model-specific learning rates retained, no equal-budget new hyperparameter search. Known exploratory tests; same data/splits, different-sized recurrent/projection initialization.",
+  "sha256": {
+    "scripts/queue_nfsfi_parameter_matched_gru.py": "7dd55733a543919e171ac981db7d572e4d38c80de9c2b3b87000d55107a8619c",
+    "scripts/run_nfsfi_validation_comparison.py": "6652efc5f0c88c8f5d1f334357521f3bd56ad13c27dc4df337b73396e9c42735",
+    "results/nfs_fi/overnight_mean_time/target_01/splits.json": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+    "results/nfs_fi/overnight_mean_time/target_02/splits.json": "8127c97ef6ad4214c62be0d18d99be2b8281be941d2e379b106e3dac76e8aa6d",
+    "results/nfs_fi/overnight_mean_time/target_03/splits.json": "9032ef548fe6ccc6ac0beca784db98841fd471cef0e577c45cc53d10f4521644",
+    "results/nfs_fi/overnight_mean_time/target_04/splits.json": "bb9e00f6a39516fad48d3d8042f7890f39b3c97d35d6b03e189052978376782f",
+    "results/nfs_fi/overnight_mean_time/target_05/splits.json": "f06d57da9086ec3ecc7378101f2a7ecc56b6f0271a93f7237076768fc293bec4"
+  }
+}

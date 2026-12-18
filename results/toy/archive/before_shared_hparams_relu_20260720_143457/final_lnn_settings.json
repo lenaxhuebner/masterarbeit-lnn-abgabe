@@ -1,0 +1,18 @@
+{
+  "model_name": "lnn",
+  "dataset_path": "data/generated/toy_dataset.npz",
+  "dataset_variant": "irregular",
+  "hidden_size": 128,
+  "learning_rate": 0.0005,
+  "batch_size": 32,
+  "epochs": 20,
+  "seeds": [1, 2, 3],
+  "selection_source": "results/toy/tuning/lnn/lnn_tuning_summary.csv",
+  "test_accuracy_mean": 1.0,
+  "test_accuracy_std": 0.0,
+  "test_loss_mean": 0.11508789343966379,
+  "test_loss_std": 0.06555945101008116,
+  "best_val_accuracy_mean": 1.0,
+  "best_val_accuracy_std": 0.0,
+  "note": "Final LNN setting selected from the grid search over hidden_size and learning_rate."
+}

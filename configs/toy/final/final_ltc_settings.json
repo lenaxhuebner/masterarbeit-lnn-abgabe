@@ -1,0 +1,30 @@
+{
+  "model_name": "ltc",
+  "dataset_path": "data/processed/toy/toy_dataset.npz",
+  "dataset_variant": "irregular",
+  "hidden_size": 32,
+  "num_layers": 2,
+  "activation": "ltc_internal",
+  "learning_rate": 0.0007,
+  "batch_size": 32,
+  "epochs": 100,
+  "early_stopping_patience": 15,
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "ode_unfolds": 6,
+  "selection_source": "results/toy/runs/regular_3s_variable_noise0p3_ltc_100epochs_early_stopping/ltc_seeds_20260729_121953_summary.json",
+  "test_accuracy_mean": 0.9148148148148149,
+  "test_accuracy_std": 0.03394500514782104,
+  "test_f1_macro_mean": 0.9151912082490665,
+  "test_f1_macro_std": 0.029515005584495876,
+  "test_loss_mean": 0.2687316363608396,
+  "test_loss_std": 0.07475400446667478,
+  "best_val_accuracy_mean": 0.9074074074074074,
+  "best_val_accuracy_std": 0.04206598774666873,
+  "best_val_f1_macro_mean": 0.8997463811748201,
+  "best_val_f1_macro_std": 0.05385476416817911,
+  "note": "Official ncps LTC with the shared comparison settings. LTC converged substantially more slowly than the other models, so training uses at most 100 epochs with early stopping (patience 15). All three validation losses continued improving until late in training, and the selected checkpoints came from epochs 97, 99, and 90. LTC has no configurable ReLU backbone activation; its internal nonlinear ODE dynamics are used instead. ode_unfolds=6 is kept at the ncps default."
+}

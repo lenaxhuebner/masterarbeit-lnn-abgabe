@@ -1,0 +1,89 @@
+{
+  "group_id": "gru_interpolated_seeds_20260715_110041",
+  "model_name": "gru_interpolated",
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "epochs": 20,
+  "learning_rate": 0.0001,
+  "batch_size": 32,
+  "test_accuracy_mean": 0.5555555555555556,
+  "test_accuracy_std": 0.022222222222222202,
+  "test_loss_mean": 1.576267173555162,
+  "test_loss_std": 0.11162691537644083,
+  "best_val_accuracy_mean": 0.5148148148148147,
+  "best_val_accuracy_std": 0.061195228303178924,
+  "runs": [
+    {
+      "run_id": "gru_interpolated_seed1_20260715_110041",
+      "model_name": "gru_interpolated",
+      "dataset_path": "data/generated/toy_dataset.npz",
+      "dataset_variant": "interpolated",
+      "device": "cpu",
+      "seed": 1,
+      "batch_size": 32,
+      "epochs": 20,
+      "learning_rate": 0.0001,
+      "n_samples": 600,
+      "split_sizes": {
+        "train": 420,
+        "val": 90,
+        "test": 90
+      },
+      "best_epoch": 16,
+      "best_val_loss": 1.526753822962443,
+      "best_val_accuracy": 0.5444444444444444,
+      "test_loss": 1.4496572785907322,
+      "test_accuracy": 0.5555555555555556,
+      "checkpoint_path": "results\\gru_interpolated_seed1_20260715_110041_best_model.pt"
+    },
+    {
+      "run_id": "gru_interpolated_seed2_20260715_110057",
+      "model_name": "gru_interpolated",
+      "dataset_path": "data/generated/toy_dataset.npz",
+      "dataset_variant": "interpolated",
+      "device": "cpu",
+      "seed": 2,
+      "batch_size": 32,
+      "epochs": 20,
+      "learning_rate": 0.0001,
+      "n_samples": 600,
+      "split_sizes": {
+        "train": 420,
+        "val": 90,
+        "test": 90
+      },
+      "best_epoch": 8,
+      "best_val_loss": 1.684427989853753,
+      "best_val_accuracy": 0.4444444444444444,
+      "test_loss": 1.6605010271072387,
+      "test_accuracy": 0.5333333333333333,
+      "checkpoint_path": "results\\gru_interpolated_seed2_20260715_110057_best_model.pt"
+    },
+    {
+      "run_id": "gru_interpolated_seed3_20260715_110134",
+      "model_name": "gru_interpolated",
+      "dataset_path": "data/generated/toy_dataset.npz",
+      "dataset_variant": "interpolated",
+      "device": "cpu",
+      "seed": 3,
+      "batch_size": 32,
+      "epochs": 20,
+      "learning_rate": 0.0001,
+      "n_samples": 600,
+      "split_sizes": {
+        "train": 420,
+        "val": 90,
+        "test": 90
+      },
+      "best_epoch": 11,
+      "best_val_loss": 1.6294377750820583,
+      "best_val_accuracy": 0.5555555555555556,
+      "test_loss": 1.6186432149675158,
+      "test_accuracy": 0.5777777777777777,
+      "checkpoint_path": "results\\gru_interpolated_seed3_20260715_110134_best_model.pt"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+--- original/networkCNN_Seg120.py
++++ compat/networkCNN_Seg120.py
+@@ -1,4 +1,5 @@
+-import tensorflow as tf
++import tensorflow.compat.v1 as tf
++tf.disable_v2_behavior()
+ import nn
+ import math
+ init_kernel = tf.random_normal_initializer(mean=0, stddev=0.05)

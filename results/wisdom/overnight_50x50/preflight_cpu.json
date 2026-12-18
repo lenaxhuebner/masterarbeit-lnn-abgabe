@@ -1,0 +1,135 @@
+{
+  "cfc_ncp_seed1": {
+    "passed": true,
+    "parity": {
+      "cell0_output": 1.043081283569336e-07,
+      "cell0_state": 1.7881393432617188e-07,
+      "cell0_input_gradient": 2.384185791015625e-07,
+      "cell0_hidden_gradient": 2.384185791015625e-07,
+      "cell0_dt_gradient": 4.76837158203125e-07,
+      "sequence_output": 1.4156103134155273e-07
+    },
+    "pooling_error": 0.0,
+    "parameters": 26765,
+    "identical_initial_weights": true,
+    "dynamic_length_equivalence": true
+  },
+  "ltc_seed1": {
+    "passed": true,
+    "parity": {
+      "cell0_output": 2.384185791015625e-07,
+      "cell0_state": 2.384185791015625e-07,
+      "cell0_input_gradient": 1.1920928955078125e-07,
+      "cell0_hidden_gradient": 3.5762786865234375e-07,
+      "cell0_dt_gradient": 0.00372314453125,
+      "cell1_output": 7.152557373046875e-07,
+      "cell1_state": 7.152557373046875e-07,
+      "cell1_input_gradient": 8.195638656616211e-08,
+      "cell1_hidden_gradient": 2.384185791015625e-07,
+      "cell1_dt_gradient": 0.001190185546875,
+      "sequence_output": 1.7881393432617188e-07
+    },
+    "pooling_error": 5.960464477539063e-08,
+    "parameters": 61556,
+    "identical_initial_weights": true,
+    "dynamic_length_equivalence": true
+  },
+  "cfc_ncp_seed2": {
+    "passed": true,
+    "parity": {
+      "cell0_output": 1.1920928955078125e-07,
+      "cell0_state": 2.384185791015625e-07,
+      "cell0_input_gradient": 2.384185791015625e-07,
+      "cell0_hidden_gradient": 2.2351741790771484e-07,
+      "cell0_dt_gradient": 1.7881393432617188e-07,
+      "sequence_output": 1.043081283569336e-07
+    },
+    "pooling_error": 0.0,
+    "parameters": 26765,
+    "identical_initial_weights": true,
+    "dynamic_length_equivalence": true
+  },
+  "ltc_seed2": {
+    "passed": true,
+    "parity": {
+      "cell0_output": 4.76837158203125e-07,
+      "cell0_state": 4.76837158203125e-07,
+      "cell0_input_gradient": 9.685754776000977e-08,
+      "cell0_hidden_gradient": 4.76837158203125e-07,
+      "cell0_dt_gradient": 0.004150390625,
+      "cell1_output": 2.980232238769531e-07,
+      "cell1_state": 2.980232238769531e-07,
+      "cell1_input_gradient": 5.494803190231323e-08,
+      "cell1_hidden_gradient": 2.384185791015625e-07,
+      "cell1_dt_gradient": 0.00037384033203125,
+      "sequence_output": 1.4901161193847656e-07
+    },
+    "pooling_error": 8.940696716308594e-08,
+    "parameters": 61556,
+    "identical_initial_weights": true,
+    "dynamic_length_equivalence": true
+  },
+  "cfc_ncp_seed3": {
+    "passed": true,
+    "parity": {
+      "cell0_output": 1.4901161193847656e-07,
+      "cell0_state": 1.7881393432617188e-07,
+      "cell0_input_gradient": 2.384185791015625e-07,
+      "cell0_hidden_gradient": 3.5762786865234375e-07,
+      "cell0_dt_gradient": 2.384185791015625e-07,
+      "sequence_output": 1.4901161193847656e-07
+    },
+    "pooling_error": 0.0,
+    "parameters": 26765,
+    "identical_initial_weights": true,
+    "dynamic_length_equivalence": true
+  },
+  "ltc_seed3": {
+    "passed": true,
+    "parity": {
+      "cell0_output": 3.5762786865234375e-07,
+      "cell0_state": 3.5762786865234375e-07,
+      "cell0_input_gradient": 1.1920928955078125e-07,
+      "cell0_hidden_gradient": 5.960464477539062e-07,
+      "cell0_dt_gradient": 0.00310516357421875,
+      "cell1_output": 4.76837158203125e-07,
+      "cell1_state": 4.76837158203125e-07,
+      "cell1_input_gradient": 1.0058283805847168e-07,
+      "cell1_hidden_gradient": 1.7881393432617188e-07,
+      "cell1_dt_gradient": 0.00031280517578125,
+      "sequence_output": 1.7881393432617188e-07
+    },
+    "pooling_error": 5.960464477539063e-08,
+    "parameters": 61556,
+    "identical_initial_weights": true,
+    "dynamic_length_equivalence": true
+  },
+  "cfc_seed4": {
+    "passed": true,
+    "parity": {
+      "cell0_output": 2.086162567138672e-07,
+      "cell0_input_gradient": 3.5762786865234375e-07,
+      "cell0_hidden_gradient": 4.76837158203125e-07,
+      "cell0_dt_gradient": 9.5367431640625e-07,
+      "cell1_output": 2.8312206268310547e-07,
+      "cell1_input_gradient": 2.980232238769531e-07,
+      "cell1_hidden_gradient": 3.2782554626464844e-07,
+      "cell1_dt_gradient": 3.2782554626464844e-07,
+      "stacked_sequence": 3.427267074584961e-07
+    }
+  },
+  "cfc_seed5": {
+    "passed": true,
+    "parity": {
+      "cell0_output": 2.086162567138672e-07,
+      "cell0_input_gradient": 5.289912223815918e-07,
+      "cell0_hidden_gradient": 3.5762786865234375e-07,
+      "cell0_dt_gradient": 3.5762786865234375e-07,
+      "cell1_output": 2.2351741790771484e-07,
+      "cell1_input_gradient": 3.5762786865234375e-07,
+      "cell1_hidden_gradient": 3.501772880554199e-07,
+      "cell1_dt_gradient": 5.960464477539062e-07,
+      "stacked_sequence": 3.948807716369629e-07
+    }
+  }
+}

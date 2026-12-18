@@ -1,0 +1,44 @@
+{
+  "name": "seconds_lr0003",
+  "learning_rate": 0.0003,
+  "time_mode": "seconds",
+  "seconds": 338.0314416370238,
+  "selected": {
+    "epoch": 45,
+    "loss": 0.5183834728162,
+    "accuracy": 0.7762208067940553,
+    "val_loss": 0.5553884205458134,
+    "val_accuracy": 0.7826887661141805,
+    "gradient_norm_median": 5.54635214805603,
+    "gradient_norm_max": 20.809242248535156,
+    "seconds": 6.620731229952071
+  },
+  "validation": {
+    "loss": 0.5553884205458134,
+    "accuracy": 0.7826887661141805,
+    "samples": 543,
+    "macro_f1": 0.7966384764994512
+  },
+  "diagnostics": {
+    "loss": 0.7059494256973267,
+    "local_sensitivity_note": "Absolute input-gradient mass on a fixed balanced20-sample source-validation subset; not proof of recurrent memory.",
+    "gradient_norms": {
+      "mlp": 8.416088104248047,
+      "gru": 2.2554714679718018,
+      "fc": 0.8737760782241821,
+      "classifier": 0.6972644925117493
+    },
+    "last10_packet_gradient_fraction": 0.9837620739497746,
+    "last_quarter_gradient_fraction": 0.9987756270556837,
+    "time_gradient_abs_mean": 4.6254241169663146e-05,
+    "gate": {
+      "mean": 0.4921865463256836,
+      "minimum": 0.005221970845013857,
+      "maximum": 0.9938585162162781,
+      "saturation_fraction": 0.0007391364136413642,
+      "mean_abs_time_contribution": 0.026148507371544838,
+      "mean_abs_offset": 1.2697229385375977
+    },
+    "padding_and_individual_sequence_checks": "passed"
+  }
+}

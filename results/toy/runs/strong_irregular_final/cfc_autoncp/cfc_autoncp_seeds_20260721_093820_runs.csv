@@ -1,0 +1,4 @@
+run_id,seed,num_layers,activation,best_epoch,best_val_accuracy,best_val_f1_macro,best_val_loss,test_accuracy,test_f1_macro,test_loss,checkpoint_path
+cfc_autoncp_seed1_20260721_093820,1,1,autoncp_wiring,18,0.7111111111111111,0.7270865335381465,1.0701434135437011,0.7888888888888889,0.7218855218855218,0.9962544904814826,results\runs\strong_irregular_final\cfc_autoncp\cfc_autoncp_seed1_20260721_093820_best_model.pt
+cfc_autoncp_seed2_20260721_093948,2,1,autoncp_wiring,14,0.8666666666666667,0.8425213675213675,0.9368403924836053,0.8222222222222222,0.8340106951871658,0.9330325947867499,results\runs\strong_irregular_final\cfc_autoncp\cfc_autoncp_seed2_20260721_093948_best_model.pt
+cfc_autoncp_seed3_20260721_094256,3,1,autoncp_wiring,17,0.9555555555555556,0.9526143790849674,0.7306345833672417,0.9444444444444444,0.9441441441441442,0.7268749713897705,results\runs\strong_irregular_final\cfc_autoncp\cfc_autoncp_seed3_20260721_094256_best_model.pt

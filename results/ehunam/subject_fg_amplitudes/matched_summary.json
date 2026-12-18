@@ -1,0 +1,37 @@
+{
+  "groups": [
+    {
+      "model": "cfc",
+      "subject": "f",
+      "training_seeds": 3,
+      "unique_test_windows": 59,
+      "recall_mean": 0.7457627118644067,
+      "recall_seed_sample_std": 0.16345170781343996
+    },
+    {
+      "model": "cfc",
+      "subject": "g",
+      "training_seeds": 3,
+      "unique_test_windows": 60,
+      "recall_mean": 0.10555555555555556,
+      "recall_seed_sample_std": 0.16859989894992797
+    },
+    {
+      "model": "cfc_autoncp",
+      "subject": "f",
+      "training_seeds": 3,
+      "unique_test_windows": 59,
+      "recall_mean": 0.18644067796610167,
+      "recall_seed_sample_std": 0.13237711315096024
+    },
+    {
+      "model": "cfc_autoncp",
+      "subject": "g",
+      "training_seeds": 3,
+      "unique_test_windows": 60,
+      "recall_mean": 0.11666666666666665,
+      "recall_seed_sample_std": 0.20207259421636903
+    }
+  ],
+  "note": "Walking only, set06 receiver1; recall, not Macro-F1. One physical recording per subject. Training seeds reuse identical windows."
+}

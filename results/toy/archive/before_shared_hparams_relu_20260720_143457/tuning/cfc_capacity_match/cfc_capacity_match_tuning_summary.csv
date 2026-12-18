@@ -1,0 +1,2 @@
+rank,model_name,dataset_path,hidden_size,learning_rate,seeds,test_accuracy_mean,test_accuracy_std,test_loss_mean,test_loss_std,best_val_accuracy_mean,best_val_accuracy_std,result_group
+1,cfc,data/generated/toy_dataset.npz,128,0.0005,"1,2,3",0.9074074074074074,0.0944988949790598,0.3174241537297213,0.21308789619238033,0.9111111111111111,0.07698003589195009,cfc_seeds_20260716_113835

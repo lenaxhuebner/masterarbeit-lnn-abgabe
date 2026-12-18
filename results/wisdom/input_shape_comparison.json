@@ -1,0 +1,34 @@
+{
+  "runs": [
+    {
+      "run": "har_rnn_70_35_original_seed1",
+      "input_shape": [
+        50,
+        50
+      ],
+      "parameters": 49136,
+      "accuracy": 0.9400131839156229,
+      "macro_f1": 0.9393348069001034,
+      "test_windows": 1517,
+      "epochs": 38,
+      "restored_epoch": 28,
+      "seconds": 152.88140356598888
+    },
+    {
+      "run": "har_rnn_70_35_paper100x48_seed1",
+      "input_shape": [
+        100,
+        48
+      ],
+      "parameters": 48568,
+      "accuracy": 0.9511873350923483,
+      "macro_f1": 0.9523921722000174,
+      "test_windows": 758,
+      "epochs": 79,
+      "restored_epoch": 69,
+      "seconds": 248.16518887598068
+    }
+  ],
+  "accuracy_difference_percentage_points": 1.1174151176725378,
+  "interpretation": "Descriptive single-seed comparison; different test windows, window length and carrier selection changed together; not a paired or isolated-effect test"
+}

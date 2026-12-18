@@ -1,0 +1,5 @@
+experiment,subject,summary_path,trainable_parameters,test_accuracy,test_f1_macro,test_f1_weighted,test_loss
+mlp_lstm,1,results/gjwifi/runs/model_comparison/e1/mlp_lstm/subject_01/lstm_seed1_20261014_090747_summary.json,32754,0.6603448275862069,0.503952335346448,0.6497061511076263,1.2062856213799837
+mlp_lstm,3,results/gjwifi/runs/model_comparison/e1/mlp_lstm/subject_03/lstm_seed1_20261014_092139_summary.json,32754,0.7689655172413793,0.6641478334971072,0.7648923333774145,0.7183738468102469
+mlp_lstm,4,results/gjwifi/runs/model_comparison/e1/mlp_lstm/subject_04/lstm_seed1_20261014_091314_summary.json,32754,0.5491379310344827,0.3717202332113397,0.5347751617586809,2.203906881398168
+mlp_lstm,10,results/gjwifi/runs/model_comparison/e1/mlp_lstm/subject_10/lstm_seed1_20261014_091724_summary.json,32754,0.7422413793103448,0.6472596724526488,0.7335722384377138,0.8949084076388129

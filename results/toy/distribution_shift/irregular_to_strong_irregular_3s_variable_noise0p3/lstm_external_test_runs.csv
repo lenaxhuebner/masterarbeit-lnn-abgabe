@@ -1,0 +1,4 @@
+seed,checkpoint_path,source_test_accuracy,source_test_f1_macro,source_test_loss,external_test_accuracy,external_test_f1_macro,external_test_loss,accuracy_change,f1_macro_change
+1,results\runs\irregular_3s_variable_noise0p3_parameter_budget_20k_train100pct\lstm\lstm_seed1_20260730_145552_best_model.pt,1.0,1.0,0.008313968581044011,0.685,0.6950378558237901,1.0960783211390177,-0.31499999999999995,-0.3049621441762099
+2,results\runs\irregular_3s_variable_noise0p3_parameter_budget_20k_train100pct\lstm\lstm_seed2_20260730_145818_best_model.pt,0.9777777777777777,0.9818843843843844,0.083406151448273,0.6383333333333333,0.651600824947769,1.2883044322331747,-0.33944444444444444,-0.33028355943661536
+3,results\runs\irregular_3s_variable_noise0p3_parameter_budget_20k_train100pct\lstm\lstm_seed3_20260730_150101_best_model.pt,0.9777777777777777,0.9782828282828283,0.07746798253307739,0.63,0.6225893637488537,1.4072564363479614,-0.34777777777777774,-0.35569346453397466

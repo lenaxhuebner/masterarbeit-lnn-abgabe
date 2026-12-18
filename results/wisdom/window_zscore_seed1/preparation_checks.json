@@ -1,0 +1,40 @@
+{
+  "splits": {
+    "train": {
+      "windows": 12285,
+      "max_abs_channel_mean": 3.0994415283203126e-08,
+      "max_abs_variable_channel_std_minus_one": 4.591690561106532e-08,
+      "constant_window_channels_zeroed": 5,
+      "labels_and_provenance_byte_identical": true
+    },
+    "validation": {
+      "windows": 1365,
+      "max_abs_channel_mean": 2.652406692504883e-08,
+      "max_abs_variable_channel_std_minus_one": 4.37304488176693e-08,
+      "constant_window_channels_zeroed": 0,
+      "labels_and_provenance_byte_identical": true
+    },
+    "test": {
+      "windows": 1517,
+      "max_abs_channel_mean": 2.939719706773758e-08,
+      "max_abs_variable_channel_std_minus_one": 4.27328323837628e-08,
+      "constant_window_channels_zeroed": 3,
+      "labels_and_provenance_byte_identical": true
+    }
+  },
+  "positive_affine_invariance_max_abs_error": 0.0,
+  "data_dir": "/home/lena/Projects/lnn_har/data/processed/wisdom/window_zscore_50x50",
+  "normalization": {
+    "mode": "amplitude_sequence_zscore",
+    "epsilon": 1e-08,
+    "source_manifest_sha256": "5af6eff0487dadf0357834b4b7840dbbd1371844e97b614b6fa33ada8a19a1cf",
+    "source_data_dir": "/home/lena/Projects/lnn_har/data/processed/wisdom/original_code_50x50",
+    "axis": "50 packets within each own window, separately for each of 50 channels",
+    "std": "population (ddof=0); std<=1e-8 gives all zeros",
+    "fitted_global_statistics": false,
+    "labels_used": false,
+    "timestamps_and_packet_order": "unchanged",
+    "original_clipping": "Retained; original percentile used full dataset before split",
+    "causality": "Offline full-window statistics; not online packet-causal"
+  }
+}

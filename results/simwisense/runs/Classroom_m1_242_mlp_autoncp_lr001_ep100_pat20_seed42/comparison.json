@@ -1,0 +1,11 @@
+{
+  "model_name": "autoncp",
+  "cnn_test_accuracy": 0.9775770902633667,
+  "model_test_accuracy": 0.22285917207792208,
+  "accuracy_difference_percentage_points": -75.47179181854446,
+  "cnn_macro_f1": 0.9724928561746493,
+  "model_macro_f1": 0.14224748910175328,
+  "exact_same_test_rows_verified": true,
+  "exact_same_source_file_hashes_verified": true,
+  "limitation": "One seed, one target person/monitor/room. Own model replaces original CNN; frameworks differ."
+}

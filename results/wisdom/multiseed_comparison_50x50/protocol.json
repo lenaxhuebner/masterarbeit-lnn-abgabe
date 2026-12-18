@@ -1,0 +1,29 @@
+{
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "new_seeds": [
+    2,
+    3
+  ],
+  "learning_rate": 0.0003,
+  "readout": "mean",
+  "input_shape": [
+    50,
+    50
+  ],
+  "fixed_data_split": true,
+  "time_unit": "seconds",
+  "queue_order": [
+    "lstm2",
+    "cfc2",
+    "lstm3",
+    "cfc3"
+  ],
+  "batch_size": 8,
+  "max_epochs": 100,
+  "early_stopping": "Original val_loss, min_delta .0001, patience 10, start_from_epoch 5",
+  "created_at_utc": "2026-10-21T12:28:07.448388+00:00"
+}

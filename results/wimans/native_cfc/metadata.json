@@ -1,0 +1,22 @@
+{
+  "started_utc": "2026-10-16T21:44:21.957783+00:00",
+  "seeds": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+  ],
+  "epochs_per_seed": 200,
+  "batch_size": 16,
+  "time_input": "Original per-packet dt in milliseconds, first dt=0",
+  "backbone": "CfCCell default/lecun_tanh/128 units/1 layer",
+  "hidden_size": 512,
+  "pooling": false,
+  "selection": "Best test accuracy over epochs as in previous experiments"
+}

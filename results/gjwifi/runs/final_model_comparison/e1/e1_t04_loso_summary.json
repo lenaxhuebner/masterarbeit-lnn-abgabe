@@ -1,0 +1,30 @@
+[
+  {
+    "experiment": "mlp_lstm_t04",
+    "fold_count": 10,
+    "subjects": "1 2 3 4 5 6 7 8 9 10",
+    "trainable_parameters": 94055,
+    "test_accuracy_mean": 0.6954310344827586,
+    "test_accuracy_std": 0.04220334122831587,
+    "test_f1_macro_mean": 0.5522484221328126,
+    "test_f1_macro_std": 0.06011998742965148,
+    "test_f1_weighted_mean": 0.6789693339533941,
+    "test_f1_weighted_std": 0.04047806346950289,
+    "test_loss_mean": 1.2225101861155367,
+    "test_loss_std": 0.3857557668921126
+  },
+  {
+    "experiment": "mlp_cfc_t04",
+    "fold_count": 10,
+    "subjects": "1 2 3 4 5 6 7 8 9 10",
+    "trainable_parameters": 34215,
+    "test_accuracy_mean": 0.6855172413793102,
+    "test_accuracy_std": 0.036707000480354746,
+    "test_f1_macro_mean": 0.5354534003777905,
+    "test_f1_macro_std": 0.047354357694913585,
+    "test_f1_weighted_mean": 0.6689478217670695,
+    "test_f1_weighted_std": 0.03676434974604712,
+    "test_loss_mean": 1.1529870202658892,
+    "test_loss_std": 0.16010402625621775
+  }
+]

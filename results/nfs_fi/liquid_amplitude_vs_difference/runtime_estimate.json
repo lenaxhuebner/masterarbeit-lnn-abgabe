@@ -1,0 +1,26 @@
+{
+  "benchmark": "GPU forward/backward, second iteration,200 packets per sample; currently concurrent with prior study",
+  "ncp_batch64_seconds": 0.32032889500260353,
+  "ncp_batch128_seconds": 0.3417677329853177,
+  "ltc_batch64_seconds": 0.8758961469866335,
+  "ltc_batch128_seconds": 1.2602301050210372,
+  "source_train_batches_per_epoch": 74,
+  "source_val_batches": 9,
+  "target_train_batches": 4,
+  "estimated_batch_max_packets": {
+    "source_train": 173.18,
+    "source_val": 168.13,
+    "target_train": 132.33,
+    "target_val": 129,
+    "replay": 183.45
+  },
+  "training_runs": {
+    "ncp": 10,
+    "ltc": 10
+  },
+  "estimated_total_hours": [
+    14,
+    20
+  ],
+  "caveat": "Extrapolation, not full-epoch measurement. Includes serial20 training runs,50PT/200FT each, but waiting for prior queue is additional."
+}

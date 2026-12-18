@@ -1,0 +1,66 @@
+[
+  {
+    "sample": "act_1_2",
+    "packets": 2748,
+    "time_fields": [
+      "timestamp_low",
+      "bfee_count",
+      "Nrx",
+      "Ntx",
+      "rssi_a",
+      "rssi_b",
+      "rssi_c",
+      "noise",
+      "agc",
+      "perm",
+      "rate",
+      "csi"
+    ],
+    "amp_shape": [
+      2748,
+      3,
+      3,
+      30
+    ],
+    "exact_export_matches_raw_amplitude": true,
+    "raw_sha256": "7c8df56bd3632ea2feec73a024cbb777129f4b189519bee36d016da0e2c79858",
+    "nonpositive_timestamp_differences": 0,
+    "raw_timestamp_difference_min_median_max": [
+      151,
+      1000.0,
+      7568
+    ]
+  },
+  {
+    "sample": "act_19_2",
+    "packets": 2777,
+    "time_fields": [
+      "timestamp_low",
+      "bfee_count",
+      "Nrx",
+      "Ntx",
+      "rssi_a",
+      "rssi_b",
+      "rssi_c",
+      "noise",
+      "agc",
+      "perm",
+      "rate",
+      "csi"
+    ],
+    "amp_shape": [
+      2777,
+      3,
+      3,
+      30
+    ],
+    "exact_export_matches_raw_amplitude": true,
+    "raw_sha256": "a86241611772c7561d273e603f4ee0dec2e47e989b8e5dd7bd72e7738b2235a6",
+    "nonpositive_timestamp_differences": 0,
+    "raw_timestamp_difference_min_median_max": [
+      118,
+      860.0,
+      13143
+    ]
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "training_seeds": [
+    1,
+    2,
+    3
+  ],
+  "new_evaluation_seeds": [
+    2,
+    3
+  ],
+  "subjects": [
+    3,
+    4,
+    10
+  ],
+  "controls": [
+    "identity",
+    "repeat_split",
+    "repeat_zero"
+  ],
+  "models": [
+    "lstm128",
+    "lstm63",
+    "cfc128"
+  ],
+  "new_metric_rows": 594,
+  "combined_metric_rows": 891,
+  "workers": [
+    {
+      "seed": 2,
+      "subject": 3
+    },
+    {
+      "seed": 2,
+      "subject": 4
+    },
+    {
+      "seed": 2,
+      "subject": 10
+    },
+    {
+      "seed": 3,
+      "subject": 3
+    },
+    {
+      "seed": 3,
+      "subject": 4
+    },
+    {
+      "seed": 3,
+      "subject": 10
+    }
+  ],
+  "seed1_references": [
+    {
+      "subject": 3,
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/update_order_controls/e1_pilot_seed1/evaluation/subject_03.json",
+      "sha256": "cebf388c68e2f53cef05d642143a308f571a6738b57a936847cde1d136887308"
+    },
+    {
+      "subject": 4,
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/update_order_controls/e1_pilot_seed1/evaluation/subject_04.json",
+      "sha256": "f9672799c5c996a9be64e15e97a52b51e21561aa01d7f51c9712ea59c1698839"
+    },
+    {
+      "subject": 10,
+      "path": "/home/lena/Projects/lnn_har/results/gjwifi/update_order_controls/e1_pilot_seed1/evaluation/subject_10.json",
+      "sha256": "a3bd6fa5452fd5e5fc408f84461f3880cd305f40ab041b58fe5bc8a38e33dd22"
+    }
+  ],
+  "preflight": "Repetition counts, value identity/order, duration/arrival anchors, fixed endpoints, permutations and deterministic seeds passed",
+  "protocol": "Frozen checkpoints. Only repetition controls, no new shuffle or training. Same loss masks, transforms and timing as seed1; exact transform hashes and sample IDs/labels checked against seed1.",
+  "averaging": "Masks within person/training seed; seeds within person; equal mean of three persons. Paired per-person/seed changes and seed-level spread also reported.",
+  "limitations": "Exploratory three selected persons. Shared tests and overlapping fold training. Repetition changes recurrent updates AND aggregation. split repeats can place arriving amplitude earlier inside preceding gap; zero repeats use zero-time updates.",
+  "source_sha256": {
+    "scripts/evaluate_gjwifi_repetition_seeds.py": "26ba8f3bacb4b0589bb130fcc735ef2dfe44efb3c97b0a1d5aef1c9b50c5b0a1",
+    "scripts/evaluate_gjwifi_update_order_controls.py": "5f0fc98a9c0c47beab52e6d6f7dee394855f03669fe8639d1b39931a83b68588",
+    "scripts/evaluate_gjwifi_packet_loss.py": "5afcaefc19e7c3bf195f09ebccf7ab0af1ed93dcc9285439902b687614abc66a",
+    "src/models/cfc.py": "d2789c09e7beac2e6a9f961062031082e240505210d4714c154b04221648a802",
+    "src/models/lstm.py": "c53c78662c77f0347cfdfa04767be9a282dfc6a41f3c6bd0e1a0733af4eadf18",
+    "src/data/gjwifi/dataset.py": "34a3b43c0adf0f9c4e298aa3c27619ffa52dff9ca51fab35d948da6659a9c80e",
+    "data/manifests/gjwifi/paper_6class/losocv/environment_1/fold_test_subject_03.csv": "38e3f7082c4bfbb3888625199c28cd2a882b3e7b0d85e85b35d1877c26cfa28b",
+    "data/manifests/gjwifi/paper_6class/losocv/environment_1/fold_test_subject_04.csv": "b473768588666dfb066acc20f2b310130f0258af84805d93101ca2d5478a47bc",
+    "data/manifests/gjwifi/paper_6class/losocv/environment_1/fold_test_subject_10.csv": "4cc9ca926f5b64e4011c7ab69300aae8fb1b809af79e8034d56fa8f7f02c4769"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "target": 1,
+  "seeds": [
+    10,
+    11,
+    12
+  ],
+  "training_runs": 12,
+  "factor": 1,
+  "architectures": {
+    "single_backbone128": {
+      "gate": "single",
+      "backbone": 128,
+      "hidden": 64,
+      "parameters": 51722
+    },
+    "single_backbone256": {
+      "gate": "single",
+      "backbone": 256,
+      "hidden": 64,
+      "parameters": 76426
+    },
+    "single_no_backbone64": {
+      "gate": "single_no_backbone",
+      "backbone": 128,
+      "hidden": 64,
+      "parameters": 35210
+    },
+    "single_no_backbone184": {
+      "gate": "single_no_backbone",
+      "backbone": 128,
+      "hidden": 184,
+      "parameters": 76610
+    }
+  },
+  "representation": "117 adjacent amplitude differences plus zero channel; first vector0, no time division or extra zscore",
+  "shared": "Original packet MLP118->128->64; projection/state->32->32->10; masked mean; same split and replay protocol",
+  "equations": {
+    "single": "h=tanh(ff1(backbone(concat(x,h_previous))))",
+    "single_no_backbone": "h=tanh(W*concat(x,h_previous)+b)"
+  },
+  "removed": "Both gate heads and second candidate structurally deleted; no inactive heads counted",
+  "learning": {
+    "pt_lr": 0.0001,
+    "ft_mlp_lr": 0.003,
+    "ft_temporal_lr": 0.0009,
+    "pt_weight_decay": 0.001,
+    "ft_weight_decay": 0.001
+  },
+  "epochs": {
+    "pretraining": 50,
+    "finetuning": 200
+  },
+  "selection": "No LR search. Fixed factor1. PT checkpoint by source validation loss; FT checkpoint by target validation loss; evaluate test only after training.",
+  "matching": "Nearest architecture widths to full CfC76490. Single B256 has76426. No-backbone H184 has76610; enlarged state and changed projection are additional confounds. B128/H64 comparisons preserve shared outer-layer initialization.",
+  "baseline_reference": "Per-seed untrained same-architecture outer-layer hashes, not additional trained baselines",
+  "limitations": "Known exploratory target1 test, three seeds on same test. Capacity matching changes architecture. Actual times ignored by all new cells.",
+  "gpu_memory_fraction": 0.28,
+  "min_free_gpu_mib": 2048,
+  "sha256": {
+    "scripts/queue_nfsfi_single_candidate_controls.py": "ffcff3c63b948553398ef8aa938969fc7a3dc676d26cd354592f30353f5f3750",
+    "scripts/run_nfsfi_validation_comparison.py": "3e86537bd93c749725efd1a72b33c44e8eb152c96447c4ec64730c5d6af27615",
+    "scripts/nfsfi_cfc_gate_ablation.py": "1062dfc4c98ebabf64b0a7eeec646b37a5496f8926dc231760fab8f2c6e252d1",
+    "results/nfs_fi/overnight_mean_time/target_01/splits.json": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa"
+  }
+}

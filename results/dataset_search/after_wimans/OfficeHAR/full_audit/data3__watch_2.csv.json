@@ -1,0 +1,78 @@
+{
+  "file": "data3/watch_2.csv",
+  "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+  "bytes": 92150110,
+  "sha256": "c9fbc538438af4ab83f54ef59c6df5e2374f543c975800ee7e4e050fa38f9d5f",
+  "counts": {
+    "physical_rows": 191417,
+    "valid_csi_rows": 191384,
+    "all_zero_csi_rows": 0,
+    "first_word_flag_nonzero": 0,
+    "rx_state_nonzero": 0,
+    "invalid_rows": 33
+  },
+  "field_counts": {
+    "15": 191384,
+    "4": 1,
+    "8": 1,
+    "11": 1,
+    "10": 1
+  },
+  "bad_examples": [
+    {
+      "line": 6080,
+      "error": "unexpected end of data",
+      "prefix": "CSI_DATA,31357932,1a:00:00:00:00:00,-59,11,-95,4,46,6,31357932,47,0,128,0,\"[0,0,0,0,0,0,0,0,24,-12,23,-9,26,-11,27,-8,28,-6,31,-6,30,-2,29,-"
+    },
+    {
+      "line": 11874,
+      "error": "unexpected end of data",
+      "prefix": "CSI_DATA,61356124,1a:00:00:00:00:00,-59,11,-95,4,46,6,61356124,47,0,128,0,\"[0,0,0,0,0,0,0,0,-25,-12,-22,-13,-22,-14,-22,-16,-22,-20,-22,-21,"
+    },
+    {
+      "line": 17669,
+      "error": "unexpected end of data",
+      "prefix": "CSI_DATA,91368219,1a:00:00:00:00:00,-59,11,-95,4,46,6,91368219,47,0,128,0,\"[0,0,0,0,0,0,0,0,-16,22,-16,19,-19,21,-21,20,-24,19,-25,18,-26,16"
+    },
+    {
+      "line": 23445,
+      "error": "unexpected end of data",
+      "prefix": "CSI_DATA,121360127,1a:00:00:00:00:00,-58,11,-95,4,46,6,121360127,47,0,128,0,\"[0,0,0,0,0,0,0,0,2,-28,4,-26,6,-27,8,-29,9,-30,11,-32,11,-30,12"
+    },
+    {
+      "line": 29187,
+      "error": "unexpected end of data",
+      "prefix": "CSI_DATA,151369132,1a:00:00:00:00:00,-58,11,-95,4,46,6,151369132,47,0,128,0,\"[0,0,0,0,0,0,0,0,28,-7,27,-4,30,-4,32,-5,30,-4,35,-3,32,-1,33,0"
+    }
+  ],
+  "csi_integer_range": [
+    -103,
+    106
+  ],
+  "first_1000_payloads_sha256": "5f5508b7d21dfc9dcd88ef2455cd3134a15220ff2d34e66f807bbed37cca08a0",
+  "start_timestamp_us": 92848,
+  "end_timestamp_us": 999788468,
+  "duration_seconds": 999.69562,
+  "observed_packet_rate_hz": 191.4422711985074,
+  "seq_equals_local_timestamp": true,
+  "dt_zero": 0,
+  "dt_negative": 0,
+  "positive_dt_us": {
+    "0": 139.0,
+    "1": 161.0,
+    "50": 5600.0,
+    "95": 9711.899999999994,
+    "99": 12000.0,
+    "100": 50091.0
+  },
+  "gaps_gt_10ms": 5616,
+  "gaps_gt_100ms": 0,
+  "gaps_gt_1s": 0,
+  "official_timestamp_index_mismatches_line_parser": 0,
+  "official_resampled_count_estimate": 149955,
+  "official_nonoverlap_windows_estimate": {
+    "500": 299,
+    "1000": 149,
+    "2000": 74
+  }
+}

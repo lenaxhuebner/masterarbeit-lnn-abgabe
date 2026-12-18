@@ -1,0 +1,63 @@
+{
+  "runs": [
+    {
+      "model": "LSTM 70\u219235",
+      "run": "har_rnn_70_35_paper100x48_seed1",
+      "accuracy": 0.9511873350923483,
+      "macro_f1": 0.9523921722000174,
+      "epochs": 79,
+      "best_epoch": 69,
+      "evaluated_epoch": 69,
+      "weights_match_best": true,
+      "parameters_total": 48568,
+      "trainable_parameters_declared": 48472,
+      "seconds": 248.16518887598068,
+      "test_windows": 758
+    },
+    {
+      "model": "CfC 70\u219235",
+      "run": "cfc_70_35_paper100x48_seconds_seed1",
+      "accuracy": 0.7110817941952506,
+      "macro_f1": 0.6997087444358119,
+      "epochs": 17,
+      "best_epoch": 7,
+      "evaluated_epoch": 7,
+      "weights_match_best": true,
+      "parameters_total": 42108,
+      "trainable_parameters_declared": 42012,
+      "seconds": 233.9503819689853,
+      "test_windows": 758
+    },
+    {
+      "model": "CfC-NCP 70",
+      "run": "cfc_ncp_70_paper100x48_seconds_seed1",
+      "accuracy": 0.7150395778364116,
+      "macro_f1": 0.6776322387412127,
+      "epochs": 33,
+      "best_epoch": 23,
+      "evaluated_epoch": 23,
+      "weights_match_best": true,
+      "parameters_total": 26367,
+      "trainable_parameters_declared": 21092,
+      "seconds": 448.21735210705083,
+      "test_windows": 758
+    },
+    {
+      "model": "LTC 70\u219235",
+      "run": "ltc_70_35_paper100x48_seconds_seed1",
+      "accuracy": 0.9102902374670184,
+      "macro_f1": 0.9114019261115677,
+      "epochs": 82,
+      "best_epoch": 72,
+      "evaluated_epoch": 72,
+      "weights_match_best": true,
+      "parameters_total": 60844,
+      "trainable_parameters_declared": 48813,
+      "seconds": 3245.09230569005,
+      "test_windows": 758
+    }
+  ],
+  "same_prepared_manifest_sha256": "2e1019e85b66cfd9f48775cb3e56c746b5a3bb7359531f528fe9b7c4e0893926",
+  "same_test_labels_and_order_verified": true,
+  "scope": "One seed per model, same 100x48 inputs and split; temporal models, parameter counts and time inputs differ; no claim of tuned/budget-matched comparison"
+}

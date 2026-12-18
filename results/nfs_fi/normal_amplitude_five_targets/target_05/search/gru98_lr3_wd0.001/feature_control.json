@@ -1,0 +1,15 @@
+{
+  "mode": "amplitude",
+  "input_size": 117,
+  "source_columns": [
+    19,
+    136
+  ],
+  "epsilon": 1e-08,
+  "constant_channels_zeroed": 0,
+  "max_abs_normalized_mean": 0.0,
+  "max_abs_normalized_std_minus_one": 0.0,
+  "statistics": "Own valid sequence packets per subcarrier, population std; no labels or other samples",
+  "exclusions": "No RSSI, phase, time embedding. Padding -1 excluded from normalization.",
+  "causality": "Offline full-window classification; statistics unavailable before window completion"
+}

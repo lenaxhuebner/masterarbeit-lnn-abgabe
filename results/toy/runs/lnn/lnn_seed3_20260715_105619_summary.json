@@ -1,0 +1,22 @@
+{
+  "run_id": "lnn_seed3_20260715_105619",
+  "model_name": "lnn",
+  "dataset_path": "data/generated/toy_dataset.npz",
+  "device": "cpu",
+  "seed": 3,
+  "batch_size": 32,
+  "epochs": 20,
+  "learning_rate": 0.0001,
+  "n_samples": 600,
+  "split_sizes": {
+    "train": 420,
+    "val": 90,
+    "test": 90
+  },
+  "best_epoch": 15,
+  "best_val_loss": 1.1949713230133057,
+  "best_val_accuracy": 0.8111111111111111,
+  "test_loss": 1.265288273493449,
+  "test_accuracy": 0.7666666666666667,
+  "checkpoint_path": "results\\lnn_seed3_20260715_105619_best_model.pt"
+}

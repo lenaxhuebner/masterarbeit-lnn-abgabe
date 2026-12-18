@@ -1,0 +1,15 @@
+{
+  "mode": "amplitude_sequence_zscore",
+  "input_size": 117,
+  "source_columns": [
+    19,
+    136
+  ],
+  "epsilon": 1e-08,
+  "constant_channels_zeroed": 0,
+  "max_abs_normalized_mean": 1.862645149230957e-08,
+  "max_abs_normalized_std_minus_one": 5.0579464505595695e-08,
+  "statistics": "Own valid sequence packets per subcarrier, population std; no labels or other samples",
+  "exclusions": "No RSSI, phase, time embedding. Padding -1 excluded from normalization.",
+  "causality": "Offline full-window classification; statistics unavailable before window completion"
+}

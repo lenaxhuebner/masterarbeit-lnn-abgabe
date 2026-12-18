@@ -1,0 +1,47 @@
+{
+  "recordings": 1881,
+  "packets": 5488488,
+  "interval_count": 5486607,
+  "interval_ms_percentiles": {
+    "min": 0.11099999999999999,
+    "p1": 0.16499999999997073,
+    "p5": 0.4879999999998219,
+    "p25": 0.9390000000002452,
+    "median": 0.9990000000001942,
+    "p75": 1.046999999999798,
+    "p95": 1.552999999999971,
+    "p99": 2.268000000000152,
+    "p99_9": 6.319394000000197,
+    "max": 38.42600000000007
+  },
+  "percent_intervals_over_ms": {
+    "1": 47.821340219920984,
+    "1.5": 5.78198875917302,
+    "2": 2.2284264209191584,
+    "5": 0.233550534966328,
+    "10": 0.018882343860240035
+  },
+  "packets_per_recording_min_median_max": [
+    2551.0,
+    2932.0,
+    2991.0
+  ],
+  "duration_seconds_min_median_max": [
+    2.895086,
+    2.9991079999999997,
+    4.113373
+  ],
+  "per_recording_median_interval_ms_min_median_max": [
+    0.20100000000000673,
+    0.9999999999998899,
+    1.0119999999997908
+  ],
+  "mean_packets_per_recording": 2917.8564593301435,
+  "missing_fraction_relative_to_nominal_3000_percent": 2.7381180223285506,
+  "loss_interpretation": "Packet-count deficit relative to paper nominal 3000 transmitted packets; timestamp gaps alone are not individual loss labels",
+  "paper_packet_loss_percent": {
+    "5GHz_all_rooms": 2.31,
+    "2.4GHz_all_rooms": 4.52
+  },
+  "paper_source": "https://arxiv.org/html/2402.09430v2"
+}

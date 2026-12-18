@@ -1,0 +1,4 @@
+run_id,seed,best_epoch,best_val_accuracy,best_val_loss,test_accuracy,test_loss,checkpoint_path
+cfc_seed1_20260716_113835,1,11,0.8666666666666667,0.3877919415632884,0.9111111111111111,0.2590357681115468,results\tuning\cfc_capacity_match\hidden128_lr0p0005\cfc_seed1_20260716_113835_best_model.pt
+cfc_seed2_20260716_113918,2,9,1.0,0.17353202601273854,1.0,0.13961702088514963,results\tuning\cfc_capacity_match\hidden128_lr0p0005\cfc_seed2_20260716_113918_best_model.pt
+cfc_seed3_20260716_114002,3,20,0.8666666666666667,0.4548915021949344,0.8111111111111111,0.5536196721924675,results\tuning\cfc_capacity_match\hidden128_lr0p0005\cfc_seed3_20260716_114002_best_model.pt

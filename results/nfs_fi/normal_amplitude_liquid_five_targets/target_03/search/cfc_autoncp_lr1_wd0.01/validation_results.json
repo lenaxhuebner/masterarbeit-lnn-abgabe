@@ -1,0 +1,24 @@
+{
+  "best_pretraining": {
+    "phase": "pretraining",
+    "epoch": 50,
+    "loss": 0.0894916452770258,
+    "accuracy": 0.97217996087807,
+    "val_loss": 0.13211855320329952,
+    "val_accuracy": 0.9548872180451128,
+    "seconds": 12.600766100920737
+  },
+  "best_finetuning": {
+    "phase": "finetuning",
+    "epoch": 87,
+    "loss": 0.2704874098300934,
+    "accuracy": 0.9833333333333333,
+    "val_loss": 0.1774493008852005,
+    "val_accuracy": 0.9666666666666667,
+    "seconds": 1.6046648930059746
+  },
+  "completed_pt_epochs": 50,
+  "completed_ft_epochs": 200,
+  "test_evaluated": false,
+  "seconds": 942.2295569160488
+}

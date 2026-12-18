@@ -1,0 +1,39 @@
+{
+  "target": 1,
+  "seed": 10,
+  "cases": [
+    [
+      "cfc_real",
+      "no_embedding"
+    ],
+    [
+      "cfc_constant",
+      "no_embedding_constant"
+    ]
+  ],
+  "pt_epochs": 50,
+  "ft_epochs": 200,
+  "features": "sign(A_t-A_previous),117 subcarriers plus zero dummy channel118",
+  "threshold": 0,
+  "threshold_tuning": false,
+  "first_vector": 0,
+  "excluded": "Amplitude magnitude, difference magnitude, RSSI, phase,16-time-embedding, extra GRU time channel",
+  "unchanged": "Activity labels, sample IDs, packet counts, native timestamps, fixed split",
+  "padding": "-1 outside valid lengths; genuine -1 sign values are valid packets and never padding-inferred",
+  "time": "True direct deltas versus mean positive source-training delta; first and padding0",
+  "architecture": "118->128->64 MLP, CfC64, backbone128, mean pooling, original projection/classifier",
+  "pt": {
+    "lr": 0.0001,
+    "weight_decay": 0.001
+  },
+  "ft": {
+    "mlp_lr": 0.003,
+    "temporal_lr": 0.0009,
+    "weight_decay": 0.001,
+    "replay_per_class": 60
+  },
+  "augmentation": false,
+  "selection": "Minimum respective validation loss; target test after FT checkpoint selection",
+  "initial_weights": "Full-state and shared-state hashes must match between real and constant models",
+  "limitations": "One target/seed, explored test, original preprocessing, sign may magnify noise. Difference need not become larger."
+}

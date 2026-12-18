@@ -1,0 +1,112 @@
+{
+  "model_name": "lstm",
+  "split": "outer_loso_test",
+  "aggregation": "pooled_predictions_across_subjects_and_seeds",
+  "runs": [
+    "lstm_seed1_20260930_155535",
+    "lstm_seed2_20260930_161943",
+    "lstm_seed3_20260930_163705",
+    "lstm_seed1_20260930_165726",
+    "lstm_seed2_20260930_172411",
+    "lstm_seed3_20260930_175834",
+    "lstm_seed1_20260930_181914",
+    "lstm_seed2_20260930_184323",
+    "lstm_seed3_20260930_190643",
+    "lstm_seed1_20260930_194205",
+    "lstm_seed2_20260930_200834",
+    "lstm_seed3_20260930_203749",
+    "lstm_seed1_20260930_205927",
+    "lstm_seed2_20260930_213644",
+    "lstm_seed3_20260930_220530",
+    "lstm_seed1_20260930_223928",
+    "lstm_seed2_20260930_225817",
+    "lstm_seed3_20260930_232129",
+    "lstm_seed1_20260930_234120",
+    "lstm_seed2_20261001_000812",
+    "lstm_seed3_20261001_002918"
+  ],
+  "test_subjects": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g"
+  ],
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "accuracy": 0.5919664268585132,
+  "macro_precision": 0.591403701535265,
+  "macro_recall": 0.5916628463991175,
+  "macro_f1": 0.5910124313465607,
+  "weighted_f1": 0.5913012733661471,
+  "samples": 50040,
+  "per_class": [
+    {
+      "class_index": 0,
+      "activity": "W",
+      "precision": 0.4607567038080078,
+      "recall": 0.4539751477862227,
+      "f1": 0.45734078755469126,
+      "support": 8289,
+      "predicted_count": 8167
+    },
+    {
+      "class_index": 1,
+      "activity": "S",
+      "precision": 0.7183683746695203,
+      "recall": 0.6898803046789989,
+      "f1": 0.7038361909460958,
+      "support": 8271,
+      "predicted_count": 7943
+    },
+    {
+      "class_index": 2,
+      "activity": "J",
+      "precision": 0.5492076175256358,
+      "recall": 0.4950186052094587,
+      "f1": 0.5207070707070707,
+      "support": 8331,
+      "predicted_count": 7509
+    },
+    {
+      "class_index": 3,
+      "activity": "T",
+      "precision": 0.7490254528777803,
+      "recall": 0.7673244068592906,
+      "f1": 0.7580645161290323,
+      "support": 8514,
+      "predicted_count": 8722
+    },
+    {
+      "class_index": 4,
+      "activity": "G",
+      "precision": 0.631808522536629,
+      "recall": 0.685475063705861,
+      "f1": 0.65754859736934,
+      "support": 8241,
+      "predicted_count": 8941
+    },
+    {
+      "class_index": 5,
+      "activity": "F",
+      "precision": 0.4392555377940169,
+      "recall": 0.4583035501548725,
+      "f1": 0.44857742537313433,
+      "support": 8394,
+      "predicted_count": 8758
+    }
+  ],
+  "class_names": [
+    "W",
+    "S",
+    "J",
+    "T",
+    "G",
+    "F"
+  ]
+}

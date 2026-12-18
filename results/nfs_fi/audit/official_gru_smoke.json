@@ -1,0 +1,23 @@
+{
+  "test": "CPU forward pass, synthetic input only; no training or accuracy reproduction",
+  "input_shape": [
+    4,
+    88,
+    370
+  ],
+  "output_shape": [
+    4,
+    10
+  ],
+  "returned_feature_shape": [
+    4,
+    64
+  ],
+  "finite": true,
+  "parameter_count": 84170,
+  "warnings": [
+    "dropout option adds dropout after all but last recurrent layer, so non-zero dropout expects num_layers greater than 1, but got dropout=0.1 and num_layers=1",
+    "input's size at dim=0 does not match num_features. You can silence this warning by not passing in num_features, which is not used because affine=False",
+    "input's size at dim=1 does not match num_features. You can silence this warning by not passing in num_features, which is not used because affine=False"
+  ]
+}

@@ -1,0 +1,208 @@
+{
+  "outputs": [
+    {
+      "variant": "gru_clean",
+      "pattern": "clean",
+      "rate": 0,
+      "path": "figures/nfs_fi/confusion_matrices/target1_seed10/gru_clean/clean_00.pdf",
+      "mask_repetitions": 1,
+      "unique_sequences": 1057,
+      "accuracy": 0.9262062440870388
+    },
+    {
+      "variant": "gru_augmented",
+      "pattern": "clean",
+      "rate": 0,
+      "path": "figures/nfs_fi/confusion_matrices/target1_seed10/gru_augmented/clean_00.pdf",
+      "mask_repetitions": 1,
+      "unique_sequences": 1057,
+      "accuracy": 0.9536423841059603
+    },
+    {
+      "variant": "cfc_clean",
+      "pattern": "clean",
+      "rate": 0,
+      "path": "figures/nfs_fi/confusion_matrices/target1_seed10/cfc_clean/clean_00.pdf",
+      "mask_repetitions": 1,
+      "unique_sequences": 1057,
+      "accuracy": 0.9337748344370861
+    },
+    {
+      "variant": "cfc_augmented",
+      "pattern": "clean",
+      "rate": 0,
+      "path": "figures/nfs_fi/confusion_matrices/target1_seed10/cfc_augmented/clean_00.pdf",
+      "mask_repetitions": 1,
+      "unique_sequences": 1057,
+      "accuracy": 0.9366130558183539
+    },
+    {
+      "variant": "gru_clean",
+      "pattern": "iid",
+      "rate": 50,
+      "path": "figures/nfs_fi/confusion_matrices/target1_seed10/gru_clean/iid_50.pdf",
+      "mask_repetitions": 3,
+      "unique_sequences": 1057,
+      "accuracy": 0.9221065909807632
+    },
+    {
+      "variant": "gru_augmented",
+      "pattern": "iid",
+      "rate": 50,
+      "path": "figures/nfs_fi/confusion_matrices/target1_seed10/gru_augmented/iid_50.pdf",
+      "mask_repetitions": 3,
+      "unique_sequences": 1057,
+      "accuracy": 0.945758435824661
+    },
+    {
+      "variant": "cfc_clean",
+      "pattern": "iid",
+      "rate": 50,
+      "path": "figures/nfs_fi/confusion_matrices/target1_seed10/cfc_clean/iid_50.pdf",
+      "mask_repetitions": 3,
+      "unique_sequences": 1057,
+      "accuracy": 0.93440555029959
+    },
+    {
+      "variant": "cfc_augmented",
+      "pattern": "iid",
+      "rate": 50,
+      "path": "figures/nfs_fi/confusion_matrices/target1_seed10/cfc_augmented/iid_50.pdf",
+      "mask_repetitions": 3,
+      "unique_sequences": 1057,
+      "accuracy": 0.9369284137496058
+    },
+    {
+      "variant": "gru_clean",
+      "pattern": "iid",
+      "rate": 90,
+      "path": "figures/nfs_fi/confusion_matrices/target1_seed10/gru_clean/iid_90.pdf",
+      "mask_repetitions": 3,
+      "unique_sequences": 1057,
+      "accuracy": 0.8202459791863765
+    },
+    {
+      "variant": "gru_augmented",
+      "pattern": "iid",
+      "rate": 90,
+      "path": "figures/nfs_fi/confusion_matrices/target1_seed10/gru_augmented/iid_90.pdf",
+      "mask_repetitions": 3,
+      "unique_sequences": 1057,
+      "accuracy": 0.8874172185430463
+    },
+    {
+      "variant": "cfc_clean",
+      "pattern": "iid",
+      "rate": 90,
+      "path": "figures/nfs_fi/confusion_matrices/target1_seed10/cfc_clean/iid_90.pdf",
+      "mask_repetitions": 3,
+      "unique_sequences": 1057,
+      "accuracy": 0.8114159571113213
+    },
+    {
+      "variant": "cfc_augmented",
+      "pattern": "iid",
+      "rate": 90,
+      "path": "figures/nfs_fi/confusion_matrices/target1_seed10/cfc_augmented/iid_90.pdf",
+      "mask_repetitions": 3,
+      "unique_sequences": 1057,
+      "accuracy": 0.8867865026805424
+    },
+    {
+      "variant": "gru_clean",
+      "pattern": "block",
+      "rate": 50,
+      "path": "figures/nfs_fi/confusion_matrices/target1_seed10/gru_clean/block_50.pdf",
+      "mask_repetitions": 3,
+      "unique_sequences": 1057,
+      "accuracy": 0.8782718385367392
+    },
+    {
+      "variant": "gru_augmented",
+      "pattern": "block",
+      "rate": 50,
+      "path": "figures/nfs_fi/confusion_matrices/target1_seed10/gru_augmented/block_50.pdf",
+      "mask_repetitions": 3,
+      "unique_sequences": 1057,
+      "accuracy": 0.9183222958057395
+    },
+    {
+      "variant": "cfc_clean",
+      "pattern": "block",
+      "rate": 50,
+      "path": "figures/nfs_fi/confusion_matrices/target1_seed10/cfc_clean/block_50.pdf",
+      "mask_repetitions": 3,
+      "unique_sequences": 1057,
+      "accuracy": 0.8852097130242825
+    },
+    {
+      "variant": "cfc_augmented",
+      "pattern": "block",
+      "rate": 50,
+      "path": "figures/nfs_fi/confusion_matrices/target1_seed10/cfc_augmented/block_50.pdf",
+      "mask_repetitions": 3,
+      "unique_sequences": 1057,
+      "accuracy": 0.91359192683696
+    },
+    {
+      "variant": "gru_clean",
+      "pattern": "block",
+      "rate": 90,
+      "path": "figures/nfs_fi/confusion_matrices/target1_seed10/gru_clean/block_90.pdf",
+      "mask_repetitions": 3,
+      "unique_sequences": 1057,
+      "accuracy": 0.6969410280668559
+    },
+    {
+      "variant": "gru_augmented",
+      "pattern": "block",
+      "rate": 90,
+      "path": "figures/nfs_fi/confusion_matrices/target1_seed10/gru_augmented/block_90.pdf",
+      "mask_repetitions": 3,
+      "unique_sequences": 1057,
+      "accuracy": 0.7694733522548092
+    },
+    {
+      "variant": "cfc_clean",
+      "pattern": "block",
+      "rate": 90,
+      "path": "figures/nfs_fi/confusion_matrices/target1_seed10/cfc_clean/block_90.pdf",
+      "mask_repetitions": 3,
+      "unique_sequences": 1057,
+      "accuracy": 0.6777041942604857
+    },
+    {
+      "variant": "cfc_augmented",
+      "pattern": "block",
+      "rate": 90,
+      "path": "figures/nfs_fi/confusion_matrices/target1_seed10/cfc_augmented/block_90.pdf",
+      "mask_repetitions": 3,
+      "unique_sequences": 1057,
+      "accuracy": 0.7767265846736046
+    }
+  ],
+  "source_sha256": {
+    "results/nfs_fi/packet_loss_training_target1_seed10/evaluation/clean_00_m0.npz": "2f9934b7e01940dfcdfd6c03b7dd2290f0c3227cfc93c3e817d28cea684a00ed",
+    "results/nfs_fi/packet_loss_training_target1_seed10/evaluation/iid_50_m101.npz": "9fe1a63d3a48112941f0d732648354e2371c60cc9e6159db190e54995a5b0cb3",
+    "results/nfs_fi/packet_loss_training_target1_seed10/evaluation/iid_50_m102.npz": "4c0fea342b3a5b3db786677486b3fcc95cc71e6e6ca26b8ebce3b5abfc0258a3",
+    "results/nfs_fi/packet_loss_training_target1_seed10/evaluation/iid_50_m103.npz": "c13dae6d58383923b37c3787a12f7af7b712de3194f7f4d70c7e542e7467c969",
+    "results/nfs_fi/packet_loss_training_target1_seed10/evaluation/iid_90_m101.npz": "2fa8acbecd5e3480c94fd87cb0f909c449e9d328ce5a3d2d37abdd49067eb556",
+    "results/nfs_fi/packet_loss_training_target1_seed10/evaluation/iid_90_m102.npz": "f0b9f1b226395de12abdfcfd5d63b9ac1a297f2f70ee087839f7d27336f50d92",
+    "results/nfs_fi/packet_loss_training_target1_seed10/evaluation/iid_90_m103.npz": "73579b487455f8a1e1f308f5d956627ca326b4c8b82bb9ba24bd59c3dd0b6bf2",
+    "results/nfs_fi/packet_loss_training_target1_seed10/evaluation/block_50_m101.npz": "23e0099d0e4c2ff4ab5dea15b34096d8724271880954137e4e4965f1e96dc0ae",
+    "results/nfs_fi/packet_loss_training_target1_seed10/evaluation/block_50_m102.npz": "2934bb56c0729de1bbc9e98744d30fcc72ed7158cc422c2a4494c1b8ea1ee850",
+    "results/nfs_fi/packet_loss_training_target1_seed10/evaluation/block_50_m103.npz": "9db04e0221da2020931781ece76e6f5834ca5ddb245270da3f3bdd49e05f0f41",
+    "results/nfs_fi/packet_loss_training_target1_seed10/evaluation/block_90_m101.npz": "c79ef4ea983cf7b0bca5f09874197cc0a355be30884e9a7c7073ece495e2b2f2",
+    "results/nfs_fi/packet_loss_training_target1_seed10/evaluation/block_90_m102.npz": "53cdbd237f8b7934b1273ba3ab8b9b88858d3348df1eafb9b2aec3b916737b02",
+    "results/nfs_fi/packet_loss_training_target1_seed10/evaluation/block_90_m103.npz": "5ae40a57166a8282604116c6fcd7cd101a68886322b3f8a00c79a25ec78e2223"
+  },
+  "rows": "True activities",
+  "columns": "Predicted activities",
+  "normalization": "Each row sums100percent before display rounding",
+  "cell_text": "Rounded integer percent, <1 for positive entries below1percent, zeros blank",
+  "repetitions": "Same1057 test recordings evaluated under three masks for loss conditions;3171 mask evaluations are not independent recordings",
+  "scope": "One training seed and target; clean versus loss-augmented training; known exploratory test",
+  "font": "Computer Modern Roman12pt",
+  "width_cm": 16,
+  "format": "PDF only"
+}

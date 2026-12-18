@@ -1,0 +1,52 @@
+{
+  "jobs": [
+    {
+      "seed": 1,
+      "mode": "measured"
+    },
+    {
+      "seed": 1,
+      "mode": "constant"
+    },
+    {
+      "seed": 2,
+      "mode": "measured"
+    },
+    {
+      "seed": 2,
+      "mode": "constant"
+    },
+    {
+      "seed": 3,
+      "mode": "measured"
+    },
+    {
+      "seed": 3,
+      "mode": "constant"
+    }
+  ],
+  "learning_rate": 0.0003,
+  "rates": [
+    0.0,
+    0.1,
+    0.3,
+    0.5,
+    0.7
+  ],
+  "input_shape": [
+    50,
+    50
+  ],
+  "no_padding": true,
+  "batch_size": 8,
+  "max_epochs": 100,
+  "validation_mask_seed": 202,
+  "evaluation_mask_seeds": [
+    101,
+    102,
+    103
+  ],
+  "scope": "validation only",
+  "checkpoint_selection": "fixed mixed-loss validation crossentropy; always restore best weights",
+  "created_at_utc": "2026-10-22T09:41:36.539647+00:00"
+}

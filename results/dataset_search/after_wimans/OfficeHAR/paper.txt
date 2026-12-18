@@ -1,0 +1,520 @@
+    WiFi Sensing-Based Human Activity Recognition
+    for Smart Home Applications Using Commodity
+                    Access Points
+                    Gad Gad∗ , Iqra Batool∗ , Mostafa Fouda† , Shikhar Verma‡ , Zubair Md Fadlullah∗
+                          ∗ Department of Computer Science, Western University, London, ON, Canada
+                † Department of Electrical and Computer Engineering, Idaho State University, Pocatello, ID, USA
+                              ‡ School of Informatics, Kochi University of Technology, Kochi, Japan
+
+           Emails: ggad@uwo.ca, ibatool2@uwo.ca, mfouda@ieee.org, shikhar.verma@ieee.org, zfadlullah@ieee.org
+
+
+   Abstract—The ubiquitous presence of WiFi-enabled devices in           The main contributions of this work are:
+residential households creates a foundation for deploying WiFi           1) CSI resource-efficient time-invariant feature represen-
+sensing in smart home applications. This technology offers ad-
+vantages such as preserving users’ privacy, efficient resource con-          tation method. We propose a rolling-variance transform
+sumption, and sidestepping conventional sensing limitations, such            that extracts time-invariant activity signatures from CSI
+as a restricted field of view and occlusion. However, WiFi sensing           amplitude alone, eliminating the need for phase informa-
+comes with its own technical challenges, including hardware-                 tion.
+level noise and sensitivity to temporal and environmental changes,       2) Multi-task labeled datasets. Open-source classification
+leading to shifts in data distribution across time, environments,
+and subjects, ultimately degrading the performance of machine                CSI datasets from commodity WiFi microcontrollers
+learning (ML) models. To mitigate distribution drift and train               (ESP32-C6) across two environments (home, office) and
+robust WiFi sensing models, previous work employed data-                     three classification tasks: human presence detection, hu-
+cleaning and processing methods, such as phase sanitization.                 man activity recognition, and indoor localization.
+These techniques are resource-intensive, slowing the entire WiFi
+sensing pipeline. This work presents a lightweight time-invariant        The remainder of the paper is organised as follows. Sec-
+feature representation method for WiFi sensing data. To evaluate      tion III presents the CSI signal model and hardware setup. Sec-
+our proposed method, we train ML models on self-collected,            tion IV describes the datasets. Section V details the proposed
+labeled Channel State Information (CSI) data from commodity           two-phase method. Section VI covers experimental setup and
+WiFi-enabled devices across multiple smart home applications,         dataset analysis. Section VII presents results and discussion.
+including room occupancy detection, human activity recognition,
+and indoor localization. Results show an improvement of up to                              II. R ELATED W ORK
+1.6x accuracy compared with previous methods with significantly
+less preprocessing time (250x).                                          In this section, previous work on WiFi sensing is reviewed.
+   Index Terms—WiFi sensing, channel state information, human         The authors in [2] address cross-participant, different-day
+activity recognition, rolling variance, deep learning.                generalization using clustering and transfer learning. A deep
+                                                                      learning-based Human Activity Recognition (HAR) system, EI,
+                       I. I NTRODUCTION                               was proposed in [3] that uses transfer learning to adapt to
+   WiFi Channel State Information (CSI) has emerged as a              different persons and days. Recent studies also support the
+promising modality for contactless sensing in smart home              broader role of wireless sensing in smart environments and fu-
+applications. Unlike camera- or wearable-based systems, CSI           ture communication systems. Gad et al. [4] study WiFi-sensing
+sensing is privacy-preserving, requires no additional hardware        for environmental awareness and security in smart devices.
+beyond commodity WiFi devices, and is robust to occlusion             Beyond single-link sensing systems, [5] reviews multi-access
+and lighting conditions                                               point coordination in emerging wireless local area networks
+   However, CSI signals are susceptible to hardware-induced           (WLANs), highlighting how coordinated wireless infrastructure
+phase noise, sampling rate drift, and environmental changes           can support more advanced sensing-aware services. In addi-
+that cause distribution shift between training and deployment,        tion, the authors in [6] discuss how Integrated Sensing and
+degrading classifier performance over time.                           Communication (ISAC) can improve generalizable learning in
+   Prior work has addressed the phase-noise problem through           sixth-generation (6G) networks, while Hasan et al. [7] show
+sanitization techniques such as SHARP [1], which recovers a           a communication-aided sensing system that supports indoor
+clean phase signal via sparse delay-domain reconstruction. In         people counting using deep learning. These works indicate a
+this paper, we show that phase information is not necessary:          growing shift toward sensing systems that are more generaliz-
+a simple rolling-variance transform applied to CSI amplitude          able, infrastructure-aware, and communication-efficient. In this
+captures the temporal fluctuation energy caused by human              direction, [8] proposes a communication-efficient and privacy-
+activity, suppresses slow environmental drift, and consistently       preserving federated learning framework based on knowledge
+outperforms phase-based representations.                              distillation for HAR systems. The work in [9] addresses the
+                                                                                                 6 Guard                 26 neg. freq. (kept)                           26 pos. freq. (kept)                  5 Guard
+
+
+                                                                                  Buf. idx   0             56     11                            25        32       39                            53      58        63
+
+
+
+
+                                                                                  OFDM k               −26       −21                            −7      −1+1
+                                                                                                                                                         DC        +7                          +21       +26
+
+                                                                                  first_word_invalid
+                                                                                                                                                                                        Data (48)    Pilot (4)
+                                                                                                                                                                                        Guard/DC Σ kept = 52
+
+
+
+
+                                                                                 Fig. 2. ESP32 HT20 LLTF subcarrier mask. Removing 12 subcarriers
+                                                                                 (Guards+DC), and retaining 52 subcarriers (data+pilot), down from 64 sub-
+                                                                                 carriers.
+                                                                                                                           TABLE I
+            (a) Home environment.         (b) Office environment.                                          DATASET OVERVIEW AND COLLECTION SUMMARY
+Fig. 1. Floor plan layouts of the two data collection environments. (a) Home:    Dataset                        Env.        Task         # Cls            Split          Recorded              Packets           Dur.
+a bedroom with a bed, desk, and two seating positions. (b) Office: a workspace   Home HAR (train)               Home        HAR             7        Session holdout     Oct 2025                2.7 M        232 min
+with six numbered desk positions (1–6).                                          Home HAR (test)                Home        HAR             7          ∼3.5 mo gap       Feb 2026                2.7 M        233 min
+                                                                                 Home Occ. (train)              Home        Occ.            3         Temporal split     Feb 2026                1.1 M        100 min
+                                                                                 Home Occ. (test)               Home        Occ.            3          same-session      Feb 2026                0.6 M         50 min
+                                                                                 Office HAR                     Office      HAR             4             % split        Oct 2025                0.8 M         66 min
+                                                                                 Office Loc. (train)            Office      Loc.            4          File holdout      Oct 2025                0.9 M         67 min
+location and subject dependence in WiFi sensing based HAR                        Office Loc. (test)             Office      Loc.            4          File holdout      Oct 2025                0.7 M         57 min
+using a state machine optimized by reinforcement learning. It
+is worth mentioning that the placement of the WiFi sensing Rx
+and Tx is different between the work in [9] and our work. In                     the remaining 12—six lower guard-band, one DC null, and
+[9], the authors place the one Tx and the four Rx on both ends                   five upper guard-band subcarriers—are excluded by a boolean
+of the room, which means that all performed activities occur                     mask. Additionally, the ESP32-C6 hardware may invalidate the
+at the middle of the wireless link. On the other hand, in this                   first four bytes (buffer indices 0–1) due to a known limitation
+study, we use one Rx and one Tx, and they are both placed                        (first_word_invalid flag).
+on one desk. The authors in [1] propose phase sanitization                          We collected four datasets spanning two environments
+as a preprocessing step to mitigate environment dependence                       (home, office) and three sensing tasks: Room Occupancy
+and improve generalization. However, the proposed method                         Detection (OD), Human Activity Recognition (HAR), and
+is resource-intensive. In this work, we propose a lightweight                    Localization. Tables I summarizes the key characteristics.
+CSI preprocessing method and compare it with the phase                              The Home HAR dataset includes seven activities with similar
+sanitization proposed in [1] over four labeled CSI datasets.                     body postures: Watching, Reading, Eating, Drinking, Smoking,
+                                                                                 Sleeping, and Empty, which makes WiFi-based classification
+                         III. S YSTEM M ODEL
+                                                                                 challenging. The other datasets are relatively easier because
+   Channel State Information (CSI) represents the complex                        they involve fewer classes or clearer spatial differences. Office
+channel response between transmitter and receiver in OFDM                        Localization includes four labels: Empty, One, Two, and Five,
+systems. For subcarrier k at time n, the CSI matrix is Hk [n] ∈                  where the numbered labels represent 1×1 m circular zones in
+CNr ×Nt . The measured channel frequency response (CFR)                          the office, as shown in Figure 1. Home Occupancy includes
+includes hardware-induced phase offsets:                                         Empty, Present, and Sleep, while Office HAR includes Empty,
+                      H̄m (n) = Hm (n) ejϕoffs,m ,                        (1)    Work, Sleep, and Eat. During data collection, we also observed
+                                                                                 that the ESP32 Channel State Information (CSI) sampling rate
+where ϕoffs,m = −2πm(τSFO + τPDD )/T + ϕCFO + ϕPPO + ϕPA                         varied across recordings. Therefore, a uniform resampling step
+combines sampling frequency offset (τSFO ), packet detection                     was applied as a common data cleaning step for all compared
+delay (τPDD ), carrier frequency offset (ϕCFO ), packet phase                    methods, as shown in Figure 3.
+offset (ϕPPO ), and power amplifier distortion (ϕPA ).
+   The channel can be modeled as a sum of L propagation                                                                                V. M ETHODS
+paths:                                                                              In this section we present a CSI data preprocessing method
+                       L
+                      X                                                          targeting enhancing the performance of ML models. First, we
+           Hm (n) =       Ap (n) e−j2π(fc +m/T )τp (n)    (2)                    explain SHARP-based phase sanitization, which we use to
+                          p=1
+                                                                                 compare with out proposed rolling-variance method in fol-
+                                                                                 lowing ML/DL experiments. The authors in [1] used a multi-
+             IV. DATA C OLLECTION AND DATASETS                                   antenna setup (4 rx, 4 tx antennas) using Asus RTAC86U IEEE
+   Our data collection system employs two ESP32-C6 micro-                        802.11ac Wi-Fi routers enabeld by the Nexmon project [10],
+controllers operating in 802.11n mode at fc = 2.412 GHz                          [11]. On the other hand, in our experiments, we use an ESP32
+with HT20 configuration. The ESP-IDF CSI driver reports                          c6 both as a sender and a receiver (1 rx, 1 tx antennas).
+64 complex-valued subcarrier coefficients per LLTF packet
+(128 bytes: imaginary followed by real, per subcarrier). Of                      A. SHARP Inspired Phase Sanitization
+these, 52 correspond to valid LLTF data and pilot tones (OFDM                      After collecting the channel frequency response (CFR) sam-
+indices −26 to −1 and +1 to +26, spaced at ∆f = 312.5 kHz);                      ples across K subcarriers at packet index n, we represent the
+                                                                                  L paths
+             (a) Signal Model
+                                                                                                                             ϕoffs = − 2πm (τSFO + τPDD ) + ϕCFO + ϕPPO
+                                                                                                                                        T
+
+
+                                                                           Indoor Environment
+
+                                    >                       s(t)             LoS: A1 e−j2πf τ1                  Hm (n)
+                                                                                                                                 >                             ×
+                                                                                                                                                                            Measured CSI
+                                ESP32-C6                                     Wall: A2 e−j2πf τ2                             ESP32-C6                                          H̄m (n)
+                                                                                       .
+                          TX Access Point (AP)                                         .                                      RX (STA)
+                                                                            NLoS: AL e.−j2πf τL
+                                                                                                                                                         ejϕoffs
+
+
+
+                                                                                    Ó         Activity
+
+
+
+
+             (b) Data Pipeline
+
+                                 > CSI                                 ø Host                    õ CSV                       Z Select                              Â Resample            802.11n HT20
+                                                                                                                                                                                       fc = 2.412 GHz
+                                64 sub., 128 B                     UART 115 200                 ts, RSSI, CSI                64→52 LLTF                             fs = 150 Hz
+
+
+
+
+               (c) Processing
+                                                                                            Feature Representations
+
+
+                                                 SHARP Sanitize                             Rolling Variance                           Raw Amplitude
+                                                     Phase → Amplitude                  W ∈ {20, 200, 2000}                                   52 subcarriers
+
+
+
+
+                                                                                  Windowing → feature vectors
+
+
+                                                                                             ML Classifiers                                         Deep Learning
+                                                                                        RandomForest / XGBoost                                MLP, 1D-CNN, 1D-Conv-LSTM
+
+
+                                                                                                                         Learning Pipelines
+
+
+       Fig. 3. End-to-end system overview. ESP32 CSI collection → 52-subcarrier selection → resampling → feature representation → classifier.
+
+
+channel vector as                                                                                                B. Proposed rolling variance feature representation
+                             h(n) = Tr(n),                                                          (3)
+                                                                                                                   We propose rolling variance as a lightweight alternative to
+where T ∈ CK×P0 is a delay-domain dictionary with entries                                                        phase sanitization for CSI preprocessing. The key insight is
+                                                                                                                 that human activity modulates the temporal variability of CSI
+                          Tk,p = e−j2πfk tp ,                                                       (4)          amplitude rather than its absolute level. By computing a local
+                                                                                                                 variance over a sliding window, we acheive the following:
+and r(n) ∈ CP0 contains the complex gains of the candidate
+                                                                                                                      1) Suppress slow-varying environmental trends that cause
+propagation paths.
+                                                                                                                         domain drift,
+  SHARP [1] sanitizes the measured phase by exploiting the                                                            2) Amplify the transient fluctuations caused by human mo-
+sparse structure of indoor multipath channels in the delay                                                               tion,
+domain. Instead of directly correcting the raw subcarrier phases,                                                     3) Avoid the computational overhead and instability of
+SHARP first reconstructs a sparse set of delay-domain path                                                               sparse delay-domain reconstruction required by phase
+coefficients by solving an ℓ1 -regularized inverse problem:                                                              sanitization.
+                                                                   2
+           r̂(n) = arg min ∥h(n) − Tr∥2 + λ ∥r∥1 .                                                  (5)            For a CSI amplitude time series x[n] on a single subcarrier,
+                             r
+                                                                                                                 the rolling variance with window W is
+  The path with the largest recovered magnitude,
+                                                                                                                                                       n                                     n
+                                                                                                                                                                                                               !2
+                         ∗
+                       p = arg max |r̂p (n)|,                                                                          2       1                       X                           1         X
+                                                 p
+                                                                                                    (6)               σW [n] =                                        x[i]2 −                           x[i]        (7)
+                                                                                                                               W                                                   W
+                                                                                                                                                 i=n−W +1                                  i=n−W +1
+is then used as a phase reference. Since hardware-induced
+phase offsets are largely common across the recovered channel                                                       The rolling variance acts as a high-pass envelope detector:
+response, referencing the CFR to this dominant path through                                                      slow baseline drift (period ≫ W/fs ) is suppressed because
+conjugate multiplication reduces packet-dependent phase dis-                                                     it contributes negligibly to within-window variance, while
+tortions and produces the sanitized CFR Ĥ(n).                                                                   activity-induced fluctuations are amplified. We evaluate three
+   In our implementation, the delay grid is defined using                                                        window sizes: W = 20 (≈133 ms at 150 Hz) to capture subtle
+∆t = 100 ns, tmin = −300 ns, and tmax = 500 ns, which gives                                                      motions, W = 200 (≈1.33 s) to capture sustained posture
+P0 = 9 delay bins. To reduce computational cost, we apply                                                        changes, and W = 2000 (≈13.3 s) to test the effect of extreme
+the reconstruction using every second subcarrier, resulting in                                                   smoothing. Fig. 4 shows real rolling-variance profiles from the
+Ksel = 26 selected subcarriers.                                                                                  Office HAR dataset.
+                             (a) Raw CSI amplitudes across 52 subcarriers                                                     TABLE II
+            20
+                                                                                                   DATASET CHARACTERIZATION ( AMPLITUDE , W = 500, STRIDE = 100,
+                                                                                                   150 H Z ). M ETRICS COMPUTED AFTER PCA-50. S IL . (↑), F ISHER (↑)
+            15
+
+
+
+Amplitude
+                                                                                                                                     Dataset                        # Cls                                   Sil.         Fisher
+            10
+                                                                                                                                     Home HAR                                  7                     −0.155               0.164
+                                                                                                                                     Home Occ.                                 3                      0.412               0.594
+             5                                                                                                                       Office HAR                                4                      0.407               4.030
+                                                                                                                                     Office Loc.                               4                      0.800              23.446
+                                     (b) Rolling variance, W = 20
+                                                                                                                                     Iris                                 3                           0.513                6.632
+             4                                                                                                                       MNIST                               10                           0.063                0.334
+                                                                                                                                     CIFAR-10                            10                          −0.058                0.088
+             3
+                                                                                                                                     CIFAR-100                          100                          −0.073                0.031
+   2
+  σW [n]     2
+
+
+             1                                                                                                                        Home HAR                                                                           Home Occupation
+                                                                                                         3000
+                                                                                                                 Sil = -0.16                                                                               Sil = 0.41
+             0                                                                                                   FDR = 0.16                                                                                FDR = 0.59
+
+                                                                                                         2000                                                                                        200
+                                     (c) Rolling variance, W = 200
+             3                                                                                           1000
+                                                                                                                                                                                                       0
+
+
+                                                                                      PC2 (1.1%)                                                                                       PC2 (8.9%)
+                                                                                                            0
+             2                                                                                                                                                                                      −200
+   2
+  σW [n]
+                                                                                                                                                                       drink
+                                                                                                   −1000                                                               eat
+                                                                                                                                                                       empty
+                                                                                                                                                                       sleep                        −400
+             1                                                                                     −2000                                                               smoke                                                                                   empty
+                                                                                                                                                                       watch                                                                                   sleep
+                                                                                                                                                                       work                                                                                    work
+
+                                                                                                                −4000 −2000      0        2000    4000     6000        8000                                   −2000      −1000       0         1000      2000
+             0                                                                                                                        PC1 (96.1%)                                                                                PC1 (82.7%)
+                                    (d) Rolling variance, W = 2000                                                                    Office HAR                                                                         Office Localization
+                                                                                                          500    Sil = 0.41                                                                                Sil = 0.80
+                                                                                                                 FDR = 4.03                                                                          200   FDR = 23.45
+             3                                                                                            400
+
+                                                                                                                                                                                                     100
+                                                                                                          300
+   2
+  σW [n]     2                                                                                                                                                                                         0
+
+
+                                                                                          PC2 (1.6%)                                                                                   PC2 (1.5%)
+                                                                                                          200
+
+                                                                                                          100                                                                                       −100
+             1
+                                                                                                            0
+                                                                                                                                                                                                    −200
+
+                                                                                                         −100
+                                                                                                                                                                       eat                                                                                     empty
+             0                                                                                                                                                         empty
+                                                                                                                                                                                                    −300
+                                                                                                                                                                                                                                                               five
+                 0          1000         2000           3000          4000     5000                      −200                                                          watch                                                                                   one
+                                            Time sample n                                                                                                              work                         −400                                                       two
+
+                                                                                                                 −2000   −1000        0       1000       2000      3000                                     −1500 −1000 −500          0     500       1000     1500
+                                                                                                                                      PC1 (96.4%)                                                                                PC1 (96.6%)
+                      Fig. 4. Raw and rolling-variance profiles of CSI data.                                                               Iris                                                                                   MNIST
+                                                                                                          1.5
+                                                                                                                 Sil = 0.50                                                                                Sil = 0.06
+                                                                                                                 FDR = 6.63                                                                                FDR = 0.33
+                                                                                                                                                                                                    1000
+                     VI. DATASET A NALYSIS AND E XPERIMENTS                                               1.0
+
+
+                                                                                                                                                                                                     500
+A. Dataset Characterization                                                                               0.5
+
+
+
+                                                                                            PC2 (5.3%)                                                                             PC2 (7.1%)
+                                                                                                                                                                                                       0                                                            0
+                                                                                                          0.0
+  Table II profiles each CSI dataset alongside reference bench-                                                                                                                                                                                                     1
+                                                                                                                                                                                                                                                                    2
+                                                                                                                                                                                                                                                                    3
+marks using Silhouette score (cluster cohesion, [−1, +1]) and                                            −0.5                                                                                       −500                                                            4
+                                                                                                                                                                                                                                                                    5
+                                                                                                                                                                                                                                                                    6
+Fisher Discriminant Ratio (tr(SB )/ tr(SW )), computed after                                             −1.0
+                                                                                                                                                                  setosa
+                                                                                                                                                                  versicolor
+                                                                                                                                                                                                −1000                                                               7
+                                                                                                                                                                                                                                                                    8
+                                                                                                                                                                  virginica                                                                                         9
+PCA-50 projection. Fig. 5 visualises the 2D projections.
+                                                                                                                  −3     −2      −1       0       1       2        3           4                           −1000 −500      0       500    1000    1500       2000   2500
+  Office Localization is the easiest task (Sil. 0.80,                                                                                 PC1 (92.5%)                                                                                PC1 (9.6%)
+
+
+Fisher 23.45), while Home HAR is the hardest (Sil. −0.16,                             Fig. 5. 2D PCA projections of all CSI and reference datasets, coloured by
+Fisher 0.16), with class overlap comparable to CIFAR-10/100.                          class label.
+This spread implies that simpler classifiers suffice for well-
+separated tasks, while fine-grained activity recognition requires                     {500, 1000, 2000} to study the joint effect of variance window
+deeper models.                                                                        size and temporal context on classification performance.
+
+B. Experiment Pipelines                                                                                                              VII. R ESULTS AND D ISCUSSION
+   After the common features preprocessing blocks: feature                               First, we compare the proposed rolling variance-based fea-
+selection and resampling, four feature pipelines, amplitude, am-                      ture representation method with SHARP’s phase sanitization
+plitude+phase, amplitude+sanitised phase, and rolling variance,                       and report the accuracy of ML models trained on data prepro-
+are compared. We evaluate two families of classifiers: Machine                        cessing using both methods. Second, having established that
+Learning and Deep Learning on the collected datasets. Specif-                         ML models combined with the proposed method achieve better
+ically, we compare the ML models: RandomForest (100 trees)                            performance compared with other preprocessing methods, we
+and XGBoost (500 estimators), and the DL models: MLP, 1D-                             focus our attention on choosing the best learning paradigms.
+CNN, and 1D-Conv-LSTM, all trained with rolling-variance                              We compare three different DL architectures: Multi-Layer Per-
+features using W ∈ {20, 200, 2000} and window lengths L ∈                             ceptron (MLP), Convolutional Neural Network (CNN), and 1-
+                     Roll. Var.        Amp.+San.         Amplitude           Amp.+Phase               are considered: MLP, which accepts flattened input data, 1D-
+                                        9
+                                                                                                      CNN, and 1D-Conv-LSTM, both of which accepts sequential
+                                       0.9
+             1
+                                             1   1   1
+                                                          3
+                                                         0.9                  0 .8
+                                                                                  9    0.9    0.9     input data. We apply each of the three model architectures to
+                                                                2    0.8      0.9         1       1
+                                                               0.8   0.8
+                                                                        2
+                                                                         3         1
+                                                                                                      three variance window sizes: W ∈ {20, 200, 2000} crossed
+            0.8                                                                                       with three CSI window lengths: L ∈ {500, 1000, 2000}, yield-
+
+ Accuracy
+            0.6     6
+                   0.4
+                                                                                                      ing 27 different configurations per dataset. Table IV shows the
+                                   9
+                                                                                                      full DL results (best window length L per configuration. The
+            0.4           9
+                         0.2   0.2
+                                0.3
+                                                                                                      best overall model is the 1D-CNN, which achieves the best
+            0.2                                                                                       accuracy on Home HAR (52%).
+             0                                                                                        C. Resource Consumption
+                  Home HAR Home Occ. Office HAR Office Loc.
+                                                                                                         Table V profiles the computational cost of the proposed
+     Fig. 6. Best ML accuracy per feature pipeline across all four datasets.
+                                                                                                      rolling variance CSI processing vs SHARP-based phase san-
+                                                                                                      itization. and compares the training and inference times for
+dimensional Convolutional Layer(Conv1D)+ Long Short-Term
+                                                                                                      four representative models on the Home HAR dataset. Rolling
+Memory (LSTM). Third, we evaluate the resource consump-
+                                                                                                      variance is consistently faster regardless of window size W .
+tion for each preprocessing method, showing the significant
+                                                                                                      SHARP-based phase sanitization is over 250x slower, highlight-
+computation overhead of phase sanitization compared to our
+                                                                                                      ing the light footprint of rolling variance as a CSI processing
+lightweight method. We also compare the training time across
+                                                                                                      method. Notably, XGBoost is the slowest, and DL models
+the considered learning paradigms (ML/DL).
+                                                                                                      achieve moderate training times. All models achieve sub-second
+A. Feature Representation                                                                             inference.
+   We evaluate our proposed rolling variance-based feature                                            D. Discussion
+representation method against SHARP phase sanitization [1]                                               Our results show that the proposed rolling variance-based
+and unprocessed data (raw amplitude and raw amplitude + raw                                           CSI processing method achieves a 1.6x accuracy improvement
+phase). In this first experiment, only two ML models are con-                                         over other methods (46.3% vs 29.2%) on the hardest dataset
+sidered: Random Forests and XGBOOST, as they are powerful                                             (Home HAR).
+models that usually outperform other ML models. The rolling                                              We make the following observations on WiFi sensing model
+variance window length was fixed at 20, but three CSI window                                          training:
+length are considered: 500, 1000, and 2000. Table III shows the
+                                                                                                         1) Architecture-wise, the performance comparison shows
+accuracy of ML models across the four CSI datasets. Only the
+                                                                                                             that 1D-CNN and 1D-Conv-LSTM consistently outper-
+best accuracy across the three considered CSI window lengths
+                                                                                                             form MLP by exploiting temporal structure.
+is shown. On the hardest dataset, Home HAR, rolling vari-
+                                                                                                         2) Increasing model capacity yields accuracy gains on
+ance yields a 1.6x accuracy improvement over other methods
+                                                                                                             harder tasks: ML → DL improves Home HAR from 46.3
+(46.3% vs 29.2%) and +10% improvement on the Office HAR
+                                                                                                             to 52.9%. On easier tasks (Home Occ., Office datasets),
+dataset (93.3% vs 83.3%). For the datasets Home Occupancy
+                                                                                                             simpler models perform well.
+and Office Localization, our proposed method perform slighly
+worse than other methods ( 2% accuracy loss). Surprisingly,                                                            VIII. C ODE AVAILABILITY
+SHARP-based sanitization does not provide consistent gain                                                The collected datasets are made available, as well as
+over raw amplitude despite the strong theoretical foundation                                          the code, and can be accessed on the project page:
+and the impressive gains reported by the authors. However,                                            https://gadm21.github.io/WifiSensingESP32HAR/
+the SHAPR sanitization method was proposed for devices with
+MIMO support, since the ESP32 device used in this study                                                                     IX. L IMITATIONS
+has only one antenna, it is possible that this discrepancy in                                            WiFi sensing is still an emerging technology, and its full
+hardware properties causes phase sanitization to almost provide                                       potential has not yet been realized. This work has several
+no performance advantage over raw amplitude.                                                          limitations. Although the CSI datasets cover two environments,
+   Figure 6 shows the performance comparison between the                                              each experiment evaluates one environment at a time. The main
+proposed rolling variance-based processing and SHARP-based                                            focus is temporal variation using lightweight CSI preprocess-
+phase sanitization [1]. Rolling variance outperforms all phase-                                       ing. Cross-environment and cross-subject generalization are not
+based pipelines on Home HAR (+17.1% over amplitude) and                                               examined here and are left for future work.
+Office HAR (+10.0%), while performing comparably on the
+easier tasks. Notably, SHARP-based sanitization provides no                                                                 X. C ONCLUSION
+consistent gain over raw amplitude.                                                                      We presented a robust, resource-efficient WiFi sensing data
+                                                                                                      processing method based on a rolling-variance feature trans-
+B. Learning Paradigm Selection                                                                        form applied to CSI amplitude. To evaluate the performance of
+   In this section, we test DL models’ performance, focusing on                                       this method, four WiFi sensing labeled datasets are collected
+rolling variance processing only. Three DL model architectures                                        spanning two environments and three challenging smart home
+                                                               TABLE III
+                  ML RESULTS : BEST ACCURACY ACROSS WINDOW LENGTHS L ∈ {500, 1000, 2000} PER DATASET, PIPELINE , AND MODEL
+
+           Home HAR (7 cls)                            Home Occ. (3 cls)                             Office HAR (4 cls)                        Office Loc. (4 cls)
+Pipeline        Mdl     L∗     Acc          Pipeline         Mdl        L∗     Acc           Pipeline         Mdl      L∗    Acc       Pipeline        Mdl      L∗     Acc
+Amplitude       RF      2k     .269         Amplitude        RF         500    1.00          Amplitude        RF       500   .815      Amplitude       RF       500   .906
+Amplitude       XGB     1k     .292         Amplitude        XGB        500    1.00          Amplitude        XGB      2k    .833      Amplitude       XGB      1k    .904
+Amp.+Phase      RF      2k     .289         Amp.+Phase       RF         500    1.00          Amp.+Phase       RF       500   .811      Amp.+Phase      RF       500   .906
+Amp.+Phase      XGB     1k     .304         Amp.+Phase       XGB        500    1.00          Amp.+Phase       XGB      500   .819      Amp.+Phase      XGB      500   .844
+Amp.+San.       RF      2k     .285         Amp.+San.        RF         500    1.00          Amp.+San.        RF       500   .815      Amp.+San.       RF       500   .906
+Amp.+San.       XGB     500    .274         Amp.+San.        XGB        500    1.00          Amp.+San.        XGB      500   .824      Amp.+San.       XGB      500   .844
+Roll. Var.      RF      500    .463         Roll. Var.       RF         2k     .978          Roll. Var.       RF       2k    .933      Roll. Var.      RF       500   .891
+Roll. Var.      XGB     2k     .446         Roll. Var.       XGB        500    .987          Roll. Var.       XGB      1k    .908      Roll. Var.      XGB      500   .868
+
+
+                                                                   TABLE IV
+                DL RESULTS ( ROLLING - VARIANCE ): BEST ACCURACY ACROSS L ∈ {500, 1000, 2000} PER DATASET, W , AND ARCHITECTURE
+
+                                                              Home HAR                Home Occ.           Office HAR         Office Loc.
+                                                                  ∗                    ∗                    ∗
+                               W              Arch.           L         Acc           L        Acc        L         Acc      L∗       Acc
+                                           1D-CNN             1k        .529          1k      .993        1k        .942     2k       .957
+                               20       1D-Conv-LSTM          500       .510          2k      1.00        500       .933     1k       .967
+                                            MLP               1k        .351          500     .958        500       .836     1k       .890
+                                           1D-CNN             2k        .513          2k      1.00        500       .941     1k       .957
+                               200      1D-Conv-LSTM          2k        .525          1k      1.00        500       .933     500      .889
+                                            MLP               1k        .350          500     .989        500       .882     1k       .924
+                                           1D-CNN             500       .355          1k      .996        500       .824     1k       .934
+                               2000     1D-Conv-LSTM          500       .468          500     .994        500       .924     500      .916
+                                            MLP               500       .143          500     .989        500       .483     1k       .935
+
+
+                             TABLE V                                                         [2] J. K. Brinke and N. Meratnia, “Scaling activity recognition using channel
+R ESOURCE BENCHMARK FOR DATA PREPROCESSING AND ML/DL MODELS                                      state information through convolutional neural networks and transfer
+   TRAINING AND INFERENCE . P REPROCESSING USES 10,000 PACKETS .                                 learning,” in Proceedings of the First International Workshop on Chal-
+      L EARNING USES H OME HAR WITH W = 20, AND L = 300.                                         lenges in Artificial Intelligence and Machine Learning for Internet of
+                                                                                                 Things, 2019, pp. 56–62.
+              Preprocessing benchmark                                                        [3] W. Jiang, C. Miao, F. Ma, S. Yao, Y. Wang, Y. Yuan et al., “Towards
+              Method                           Wall (s)                                          environment independent device free human activity recognition,” in
+                                                                                                 Proceedings of the 24th Annual International Conference on Mobile
+              Rolling variance (W = 20)           0.031                                          Computing and Networking, 2018, pp. 289–304.
+              Rolling variance (W = 200)          0.027
+              Rolling variance (W = 2000)         0.027
+                                                                                             [4] G. Gad, I. Batool, M. M. Fouda, M. I. Ibrahem, and Z. M. Fadlullah,
+              SHARP sanitization                  3.508                                          “Enhanced environmental awareness and security for smart devices using
+                                                                                                 wifi-sensing,” in 2025 7th International Congress on Human-Computer
+              Learning benchmark                                                                 Interaction, Optimization and Robotic Applications (ICHORA). IEEE,
+              Model                           Train (s)     Infer (s)                            2025, pp. 1–6.
+                                                                                             [5] S. Verma, T. K. Rodrigues, Y. Kawamoto, M. M. Fouda, and N. Kato,
+              Random Forest                      20.38          0.36                             “A survey on multi-ap coordination approaches over emerging wlans:
+              XGBoost                          1795.80          0.34
+                                                                                                 Future directions and open challenges,” IEEE Communications Surveys
+              1D-CNN                            185.12          0.89
+              MLP                               245.90          0.39                             & Tutorials, vol. 26, no. 2, pp. 858–889, 2023.
+                                                                                             [6] E. Hasan, E. Mahalal, M. Ismail, Z.-Y. Wu, M. M. Fouda, and N. Kato,
+                                                                                                 “How can integrated sensing and communication enable generalizable
+tasks. Our proposed method showed superior performance                                           learning in 6g networks?” IEEE Network, 2025.
+                                                                                             [7] E. Hasan, E. Mahalal, M. Ismail, Z.-Y. Wu, M. M. Fouda, and Z. M.
+compared to previous resource-intensive phase sanitization and                                   Fadlullah, “Communication-aided terahertz sensing: A novel indoor peo-
+baseline methods, achieving up to 1.6x higher accuracy at                                        ple counting system via deep learning,” in 2024 IEEE Virtual Conference
+a 250x computational discount. Our analysis highlight the                                        on Communications (VCC). IEEE, 2024, pp. 1–6.
+                                                                                             [8] G. Gad, Z. M. Fadlullah, K. Rabie, and M. M. Fouda, “Communication-
+importance of choosing the variance window length to strike a                                    efficient privacy-preserving federated learning via knowledge distillation
+balance between smoothing out environment-dependent noise                                        for human activity recognition systems,” in ICC 2023-IEEE International
+while maintaining the discriminative temporal structure. Com-                                    Conference on Communications. IEEE, 2023, pp. 1572–1578.
+                                                                                             [9] Y. Ma, S. Arshad, S. Muniraju, E. Torkildson, E. Rantala, K. Doppler,
+pared to ML models, the moderate training cost of DL models,                                     and G. Zhou, “Location-and person-independent activity recognition
+combined with their superior performance, makes them a better                                    with WiFi, deep neural networks, and reinforcement learning,” ACM
+choice for WiFi sensing applications deployment on edge                                          Transactions on Internet of Things, vol. 2, no. 1, pp. 1–25, 2021.
+                                                                                            [10] J. Schäfer, B. R. Barrsiwal, M. Kokhkharova, H. Adil, and J. Liebehen-
+devices.                                                                                         schel, “Human activity recognition using csi information with nexmon,”
+                              R EFERENCES                                                        Applied Sciences, vol. 11, no. 19, p. 8860, 2021.
+                                                                                            [11] T. Li, C. Shi, P. Li, and P. Chen, “A novel gesture recognition system
+ [1] F. Meneghello, D. Garlisi, N. D. Fabbro, I. Tinnirello, and M. Rossi,                       based on CSI extracted from a smartphone with Nexmon firmware,”
+     “SHARP: Environment and person independent activity recognition with                        Sensors, vol. 21, no. 1, p. 222, 2020.
+     commodity IEEE 802.11 access points,” IEEE Transactions on Mobile
+     Computing, vol. 22, no. 10, pp. 6160–6175, 2023.
+

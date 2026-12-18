@@ -1,0 +1,20 @@
+{
+  "stage": "completed",
+  "epochs": 64,
+  "seconds": 654.9708215428982,
+  "early_stopping_best_epoch": 54,
+  "evaluated_epoch": 54,
+  "weights_match_early_stopping_best": true,
+  "scope": "validation only",
+  "selection": "mixed_validation_loss",
+  "mixed_validation": {
+    "accuracy": 0.9311355311355312,
+    "macro_f1": 0.9319569408685392,
+    "crossentropy": 0.19457198679447174
+  },
+  "clean_validation": {
+    "accuracy": 0.9362637362637363,
+    "macro_f1": 0.9370251221222284,
+    "crossentropy": 0.18925997614860535
+  }
+}

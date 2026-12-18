@@ -1,0 +1,4 @@
+run_id,seed,num_layers,activation,best_epoch,best_val_accuracy,best_val_f1_macro,best_val_loss,test_accuracy,test_f1_macro,test_loss,checkpoint_path
+lnn_seed1_20260728_102743,1,2,relu,10,1.0,1.0,0.6809967411888971,1.0,1.0,0.7173958818117777,results\runs\regular_3s_final\lnn\lnn_seed1_20260728_102743_best_model.pt
+lnn_seed2_20260728_102802,2,2,relu,8,1.0,1.0,0.2546401103337606,1.0,1.0,0.2708830846680535,results\runs\regular_3s_final\lnn\lnn_seed2_20260728_102802_best_model.pt
+lnn_seed3_20260728_102820,3,2,relu,13,1.0,1.0,0.19322468903329637,0.9888888888888889,0.9898617511520738,0.23165833552678425,results\runs\regular_3s_final\lnn\lnn_seed3_20260728_102820_best_model.pt

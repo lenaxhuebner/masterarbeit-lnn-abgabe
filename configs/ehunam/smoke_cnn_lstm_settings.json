@@ -1,0 +1,19 @@
+{
+  "model_name": "lstm",
+  "dataset_path": "data/manifests/ehunam/loso/fold_test_f.csv",
+  "results_dir": "results/ehunam/runs/smoke_cnn_lstm",
+  "training_data_fraction": 0.1,
+  "batch_size": 8,
+  "epochs": 3,
+  "early_stopping_patience": 3,
+  "seeds": [
+    1
+  ],
+  "encoder_name": "cnn",
+  "encoder_output_size": 32,
+  "encoder_dropout": 0.0,
+  "learning_rate": 0.0001,
+  "hidden_size": 32,
+  "num_layers": 1,
+  "activation": "lstm_internal"
+}

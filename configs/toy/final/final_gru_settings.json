@@ -1,0 +1,28 @@
+{
+  "model_name": "gru",
+  "dataset_path": "data/processed/toy/toy_dataset.npz",
+  "dataset_variant": "irregular_treated_as_regular",
+  "hidden_size": 32,
+  "num_layers": 2,
+  "activation": "gru_internal",
+  "learning_rate": 0.0007,
+  "batch_size": 32,
+  "epochs": 20,
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "selection_source": "results\\runs\\shared_hparams_relu_lr0p0007\\gru\\gru_seeds_20260720_153604_summary.json",
+  "test_accuracy_mean": 0.9814814814814815,
+  "test_accuracy_std": 0.023129622216290346,
+  "test_f1_macro_mean": 0.9807592049527534,
+  "test_f1_macro_std": 0.024608414762027044,
+  "test_loss_mean": 0.30288978064501726,
+  "test_loss_std": 0.09348363819765364,
+  "best_val_accuracy_mean": 0.974074074074074,
+  "best_val_accuracy_std": 0.027962349760262045,
+  "best_val_f1_macro_mean": 0.9755906700351145,
+  "best_val_f1_macro_std": 0.026984918926770882,
+  "note": "Shared hyperparameter run with hidden_size=32, num_layers=2 and learning_rate=7e-4. PyTorch GRU uses its internal gate activations; therefore activation is stored as gru_internal."
+}

@@ -1,0 +1,20 @@
+{
+  "seed": 5,
+  "features": 50,
+  "torch": "2.12.1+cu130",
+  "ncps": "1.0.1",
+  "source": "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/ncps/torch/cfc_cell.py",
+  "hidden_sizes": [
+    70,
+    35
+  ],
+  "backbone_units": 64,
+  "backbone_layers": 1,
+  "mode": "default",
+  "activation": "lecun_tanh",
+  "dropout": 0.0,
+  "time_unit": "seconds",
+  "first_delta": 0,
+  "parameters_cells_and_classifier": 42044,
+  "note": "Exact PyTorch source used by src/models/cfc.py; TF adapter checked with shared weights and gradients"
+}

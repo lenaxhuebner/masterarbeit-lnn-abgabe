@@ -1,0 +1,78 @@
+{
+  "file": "data1/drink.csv",
+  "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+  "bytes": 91906394,
+  "sha256": "c41b280ee745ba224e68e847a93be80efcd0003b435ea5fcefa5a5f2aa42127e",
+  "counts": {
+    "physical_rows": 210093,
+    "valid_csi_rows": 210060,
+    "all_zero_csi_rows": 0,
+    "first_word_flag_nonzero": 0,
+    "rx_state_nonzero": 0,
+    "invalid_rows": 33
+  },
+  "field_counts": {
+    "15": 210060,
+    "4": 2,
+    "9": 1,
+    "12": 1,
+    "10": 1
+  },
+  "bad_examples": [
+    {
+      "line": 6165,
+      "error": "unexpected end of data",
+      "prefix": "CSI_DATA,30461479,1a:00:00:00:00:00,-62,11,-93,4,43,6,30461479,47,0,128,0,\"[0,0,0,0,0,0,0,0,12,-2,12,-1,1E (30745) task_wdt: Task watchdog g"
+    },
+    {
+      "line": 12573,
+      "error": "unexpected end of data",
+      "prefix": "CSI_DATA,60463596,1a:00:00:00:00:00,-63,11,-93,4,43,6,60463596,47,0,128,0,\"[0,0,0,0,0,0,0,0,9,7,9,7,9,8,8,10,8,10,7,11,7,12,7,12,6,11,5,11,5"
+    },
+    {
+      "line": 19084,
+      "error": "unexpected end of data",
+      "prefix": "CSI_DATA,90461714,1a:00:00:00:00:00,-63,11,-93,4,43,6,90461714,47,0,128,0,\"[0,0,0,0,0,0,0,0,-2,-10,-2,-11,-1,-11,-1,-12,-1,-12,0,-12,0,-12,0"
+    },
+    {
+      "line": 25515,
+      "error": "unexpected end of data",
+      "prefix": "CSI_DATA,120455831,1a:00:00:00:00:00,-63,11,-93,4,43,6,120455831,47,0,128,0,\"[0,0,0,0,0,0,0,0,-1,-11,-1,-11,-1,-11,0,-12,0,-12,0,-13,1,-13,1"
+    },
+    {
+      "line": 31974,
+      "error": "unexpected end of data",
+      "prefix": "CSI_DATA,150465735,1a:00:00:00:00:00,-64,11,-93,4,43,6,150465735,47,0,128,0,\"[0,0,0,0,0,0,0,0,8,-5,8,-5,9,-6,10,-6,10,-6,11,-6,11,-6,E (1507"
+    }
+  ],
+  "csi_integer_range": [
+    -60,
+    47
+  ],
+  "first_1000_payloads_sha256": "7b55dc6ba387850daee06dc5c2de40d0ec5ca61328e723dd747e9f214d3fc24a",
+  "start_timestamp_us": 513009,
+  "end_timestamp_us": 999923228,
+  "duration_seconds": 999.410219,
+  "observed_packet_rate_hz": 210.1839625075917,
+  "seq_equals_local_timestamp": true,
+  "dt_zero": 0,
+  "dt_negative": 0,
+  "positive_dt_us": {
+    "0": 140.0,
+    "1": 2000.0,
+    "50": 4000.0,
+    "95": 6069.0,
+    "99": 10000.0,
+    "100": 50081.0
+  },
+  "gaps_gt_10ms": 1012,
+  "gaps_gt_100ms": 0,
+  "gaps_gt_1s": 0,
+  "official_timestamp_index_mismatches_line_parser": 0,
+  "official_resampled_count_estimate": 149912,
+  "official_nonoverlap_windows_estimate": {
+    "500": 299,
+    "1000": 149,
+    "2000": 74
+  }
+}

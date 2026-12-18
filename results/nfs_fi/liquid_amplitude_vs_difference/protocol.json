@@ -1,0 +1,213 @@
+{
+  "target": 1,
+  "seeds": [
+    10,
+    11,
+    12
+  ],
+  "training_runs": 20,
+  "search_runs": 12,
+  "repeat_runs": 8,
+  "architectures": {
+    "ncp_amplitude": {
+      "kind": "cfc_autoncp",
+      "feature": "amplitude",
+      "input_size": 117
+    },
+    "ncp_difference": {
+      "kind": "cfc_autoncp",
+      "feature": "amplitude_difference",
+      "input_size": 118
+    },
+    "ltc_amplitude": {
+      "kind": "ltc",
+      "feature": "amplitude",
+      "input_size": 117
+    },
+    "ltc_difference": {
+      "kind": "ltc",
+      "feature": "amplitude_difference",
+      "input_size": 118
+    }
+  },
+  "model_details": {
+    "ncp_amplitude": {
+      "configuration": {
+        "cell": "ncps.torch.WiredCfCCell",
+        "state_size": 128,
+        "output_size": 64,
+        "wiring": "AutoNCP",
+        "wiring_seed": 22222,
+        "sparsity_level": 0.2,
+        "layer_sizes": [
+          39,
+          25,
+          64
+        ],
+        "time_unit": "native seconds",
+        "first_delta": 0,
+        "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+        "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+      },
+      "parameters": {
+        "registered_parameters": 83903,
+        "trainable_parameters": 72590,
+        "fixed_parameters": 11313,
+        "masked_trainable_coefficients": 2054,
+        "structurally_unmasked_trainable_parameters": 70536,
+        "note": "Masked ff weights are excluded from the unmasked count. Input-dependent zero gradients or an always-zero input channel are not subtracted. Not parameter-matched to dense CfC/GRU."
+      }
+    },
+    "ncp_difference": {
+      "configuration": {
+        "cell": "ncps.torch.WiredCfCCell",
+        "state_size": 128,
+        "output_size": 64,
+        "wiring": "AutoNCP",
+        "wiring_seed": 22222,
+        "sparsity_level": 0.2,
+        "layer_sizes": [
+          39,
+          25,
+          64
+        ],
+        "time_unit": "native seconds",
+        "first_delta": 0,
+        "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+        "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+      },
+      "parameters": {
+        "registered_parameters": 84031,
+        "trainable_parameters": 72718,
+        "fixed_parameters": 11313,
+        "masked_trainable_coefficients": 2054,
+        "structurally_unmasked_trainable_parameters": 70664,
+        "note": "Masked ff weights are excluded from the unmasked count. Input-dependent zero gradients or an always-zero input channel are not subtracted. Not parameter-matched to dense CfC/GRU."
+      }
+    },
+    "ltc_amplitude": {
+      "configuration": {
+        "cell": "ncps.torch.LTCCell",
+        "state_size": 64,
+        "output_size": 64,
+        "wiring": "FullyConnected",
+        "ode_unfolds": 6,
+        "implicit_param_constraints": true,
+        "input_mapping": "affine",
+        "output_mapping": null,
+        "time_unit": "native seconds",
+        "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+        "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+        "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+      },
+      "parameters": {
+        "registered_parameters": 68106,
+        "trainable_parameters": 59914,
+        "fixed_parameters": 8192,
+        "masked_trainable_coefficients": 0,
+        "structurally_unmasked_trainable_parameters": 59914,
+        "note": "Masked ff weights are excluded from the unmasked count. Input-dependent zero gradients or an always-zero input channel are not subtracted. Not parameter-matched to dense CfC/GRU."
+      }
+    },
+    "ltc_difference": {
+      "configuration": {
+        "cell": "ncps.torch.LTCCell",
+        "state_size": 64,
+        "output_size": 64,
+        "wiring": "FullyConnected",
+        "ode_unfolds": 6,
+        "implicit_param_constraints": true,
+        "input_mapping": "affine",
+        "output_mapping": null,
+        "time_unit": "native seconds",
+        "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+        "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+        "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+      },
+      "parameters": {
+        "registered_parameters": 68234,
+        "trainable_parameters": 60042,
+        "fixed_parameters": 8192,
+        "masked_trainable_coefficients": 0,
+        "structurally_unmasked_trainable_parameters": 60042,
+        "note": "Masked ff weights are excluded from the unmasked count. Input-dependent zero gradients or an always-zero input channel are not subtracted. Not parameter-matched to dense CfC/GRU."
+      }
+    }
+  },
+  "predecessor": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences",
+  "search_seed": 10,
+  "factors": [
+    0.3,
+    1.0,
+    3.0
+  ],
+  "search": [
+    {
+      "mode": "ncp_amplitude",
+      "factor": 0.3
+    },
+    {
+      "mode": "ncp_amplitude",
+      "factor": 1.0
+    },
+    {
+      "mode": "ncp_amplitude",
+      "factor": 3.0
+    },
+    {
+      "mode": "ncp_difference",
+      "factor": 0.3
+    },
+    {
+      "mode": "ncp_difference",
+      "factor": 1.0
+    },
+    {
+      "mode": "ncp_difference",
+      "factor": 3.0
+    },
+    {
+      "mode": "ltc_amplitude",
+      "factor": 0.3
+    },
+    {
+      "mode": "ltc_amplitude",
+      "factor": 1.0
+    },
+    {
+      "mode": "ltc_amplitude",
+      "factor": 3.0
+    },
+    {
+      "mode": "ltc_difference",
+      "factor": 0.3
+    },
+    {
+      "mode": "ltc_difference",
+      "factor": 1.0
+    },
+    {
+      "mode": "ltc_difference",
+      "factor": 3.0
+    }
+  ],
+  "features": "Published117 amplitude values without extra zscore versus117 adjacent amplitude differences plus zero channel. No RSSI, phase, time embedding or loss augmentation.",
+  "time": "Native measured intervals in seconds, unchanged. First0; LTC internally clamps intervals to1e-6 to avoid division by zero.",
+  "shared": "Packet MLP input->128->64, mean of64 recurrent output features over valid packets, original64->32->32->10 classifier. NCP128 total neurons with64 motor features; LTC64 states.",
+  "learning_rates": "Same3 multipliers0.3/1/3 on all base LRs for all four conditions: PT0.0001, FT MLP0.003, temporal0.0009. PT/FT WD0.001 fixed.",
+  "fixed": {
+    "pt_epochs": 50,
+    "ft_epochs": 200,
+    "readout": "mean",
+    "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json"
+  },
+  "selection": "Per condition minimum target-validation loss after source-validation PT checkpoint selection; ties lower factor. No target-test DataLoader during search.",
+  "final": "Lock all four choices before any new test evaluation; evaluate selected seed10 checkpoints, repeat fixed choices on seeds11/12.",
+  "limitations": "Exploratory known target1 test and small60-example validation. Seed10 used for selection. Equal candidate/epoch budget, not equal compute or parameter count. Bounded LR grid. NCP masks fixed seed22222 across training seeds. Difference representation has an extra zero channel as in preceding experiments.",
+  "sha256": {
+    "scripts/queue_nfsfi_liquid_representations.py": "f566c6b3b43075af2b3f88e463bf065a0d439cbd5ce386621fa08d64c923d983",
+    "scripts/run_nfsfi_validation_comparison.py": "053aaf58fd1105aefb3b7e3a05bcb87062d21a1c94a99df67e9e0499251db1e8",
+    "scripts/nfsfi_liquid_models.py": "f35867a0085a0b2f64d6a1a1ed62aad536a9d74c5c39577a6d4813e23d417d25",
+    "results/nfs_fi/overnight_mean_time/target_01/splits.json": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa"
+  }
+}

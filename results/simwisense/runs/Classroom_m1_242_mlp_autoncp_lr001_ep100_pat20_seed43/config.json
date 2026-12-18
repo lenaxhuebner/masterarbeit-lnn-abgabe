@@ -1,0 +1,272 @@
+{
+  "model": "Existing project CSIMLPEncoder + AutoNCPCfCClassifier",
+  "model_name": "autoncp",
+  "seed": 43,
+  "temporal_settings": {
+    "hidden_size": 128,
+    "sparsity_level": 0.2,
+    "wiring_seed": 22222,
+    "aggregation": "last motor logits; no attention readout"
+  },
+  "architecture_source": "configs/gjwifi/e1_mlp_lstm_t04_loso_seed1_settings.json",
+  "architecture_settings": {
+    "model_name": "lstm",
+    "dataset_path": "data/manifests/gjwifi/paper_6class/losocv/environment_1/fold_test_subject_01.csv",
+    "processed_root": "data/processed/gjwifi/paper_amplitude_hampel",
+    "normalization_mode": "recording_minmax",
+    "results_dir": "results/gjwifi/runs/final_model_comparison/e1/mlp_lstm_t04",
+    "training_data_fraction": 1.0,
+    "batch_size": 64,
+    "epochs": 100,
+    "early_stopping_patience": 15,
+    "evaluate_test": true,
+    "seeds": [
+      1
+    ],
+    "length_bucketing": true,
+    "length_bucket_size_multiplier": 10,
+    "encoder_name": "mlp",
+    "encoder_num_layers": 2,
+    "encoder_hidden_size": 64,
+    "encoder_output_size": 32,
+    "encoder_dropout": 0.1,
+    "encoder_activation": "gelu",
+    "packet_loss_rate": 0.0,
+    "packet_loss_seed": 42,
+    "packet_loss_model": "iid",
+    "packet_loss_burst_length": 8,
+    "learning_rate": 0.0015,
+    "hidden_size": 128,
+    "num_layers": 1,
+    "temporal_dropout": 0.0,
+    "activation": "lstm_internal",
+    "lstm_aggregation": "last_attention_max_attention_std",
+    "lstm_classifier_hidden_size": null,
+    "lstm_classifier_dropout": 0.0,
+    "lstm_bidirectional": false,
+    "loss_name": "cross_entropy",
+    "weight_decay": 0.0,
+    "lr_scheduler": "none"
+  },
+  "input_shape": [
+    50,
+    484
+  ],
+  "components": "242 interleaved real/imag pairs per packet",
+  "classes": 20,
+  "parameter_count": 94677,
+  "batch_size": 64,
+  "max_epochs": 100,
+  "learning_rate": 0.001,
+  "optimizer": "torch.optim.Adam, betas=(0.9,0.999), eps=1e-7",
+  "normalization": "No added normalization; same float32 inputs as CNN",
+  "checkpoint": "minimum validation loss",
+  "early_stopping": {
+    "min_delta": 0.001,
+    "patience": 20
+  },
+  "reduce_lr": {
+    "min_delta": 0.0001,
+    "patience": 15,
+    "factor": 0.5,
+    "min_lr": 0.0001
+  },
+  "samples": {
+    "train": 46431,
+    "val": 11531,
+    "test": 19749
+  },
+  "evaluated_full_batches": {
+    "train": 46400,
+    "val": 11520,
+    "test": 19712
+  },
+  "split_manifests": {
+    "train": {
+      "path": "results/simwisense/runs/Classroom_m1_242_seed42/train/train_set.csv",
+      "sha256": "8178e4991bb3a432b6df209676f7f480a7a38512a9642426e18134264667eceb"
+    },
+    "val": {
+      "path": "results/simwisense/runs/Classroom_m1_242_seed42/val/val_set.csv",
+      "sha256": "8368fc5ba525b1544d4305d1188ed9ba0b8e60efe735945efa88c22489e61b29"
+    },
+    "test": {
+      "path": "results/simwisense/runs/Classroom_m1_242_seed42/test/test_set.csv",
+      "sha256": "84fc31727234dd3b2a1be6b61a2395e2fcf40c8b51de808d5b13b10d8c5739b0"
+    }
+  },
+  "source_files": [
+    {
+      "file": "data/processed/simwisense/Classroom/m1/A_Train.npz",
+      "sha256": "f8c5005361b4e6f18c4c01fed0b80f33e626a5604cba8611bcbe8d2a357386c3"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/A_Test.npz",
+      "sha256": "09d50fca0381e7cf7462d8e2c1addae4a50b056bed28f437bd7a3ee1fcc2e127"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/B_Train.npz",
+      "sha256": "4d3a412da997e029185ec042ac4734aa777157f5c085a9e1ba6b98e6206817c0"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/B_Test.npz",
+      "sha256": "f9f424ebd36db924035925fdf29f19d0388e70ad775b7d59a671665eea1a1d6e"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/C_Train.npz",
+      "sha256": "6ca9092a9387a470e36d37b877e8f89e4f9031bf98cc13fa0e439c2829516038"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/C_Test.npz",
+      "sha256": "03b890a27ba8920bab6d15b4b57f4ee85d5f962638e677e25536264f374479ed"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/D_Train.npz",
+      "sha256": "55046099c2d67ca227030abd433fd324ea7e6269a315a049a8279bba0291ec31"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/D_Test.npz",
+      "sha256": "b82874baa2bf976072b5830c9513cbbe57eda2b3c69bbfe87e5b8e2f7b3cbf2b"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/E_Train.npz",
+      "sha256": "08c83fefa7be8d52a44d2bea9429810f87d44fe7e31973e243bf2e3f15876d78"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/E_Test.npz",
+      "sha256": "6df32b1f6d856681ddcdc9086e99b1c5c592c0fbe2a5473590575510667c6694"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/F_Train.npz",
+      "sha256": "0b8e1aed90442687276e89b280a4d03b75db35e98b6c6ab36b5a5eab508f7e98"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/F_Test.npz",
+      "sha256": "b36aceaaf30fee0756ece8591da899ef4fc23368d94432f55023647134e8e388"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/G_Train.npz",
+      "sha256": "b7f96acf698c7a7c9fed800a7f829041ec4d44e32ddbcebe0db1e4b4c3cb081c"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/G_Test.npz",
+      "sha256": "e152a76e8b778e69487757e071f4f063d69f2894d0b5ea7e47b3fd268dbf8a46"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/H_Train.npz",
+      "sha256": "21dfd6ff13e54bb6b487ebb8d44b0f88745feb38fbd8846daf9cf3396af0d81d"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/H_Test.npz",
+      "sha256": "ef06aa54d191418fd66352081ae4c169d65c546822091a52543beb2c8fa726bb"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/I_Train.npz",
+      "sha256": "f8a09f19d49caf6daf0420111e26462ad5265392970965b2ec18b8561d7f0909"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/I_Test.npz",
+      "sha256": "bb9f1e181262e7adae56440c390e399c9784ff4cd4c0f935913ff24ec49ab321"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/J_Train.npz",
+      "sha256": "7d21bad964da3006608d3909e93328c8d3b97872a072873129242c04b49a7b72"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/J_Test.npz",
+      "sha256": "91df42b3555b522b72e89a0301a6c19ddeb6bca39b7cc99c98406718c44953a1"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/K_Train.npz",
+      "sha256": "1b3583a9302be1b5067df7646dadb670334264d039a9b89eb57539370c4a1271"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/K_Test.npz",
+      "sha256": "6f79e52c145a7f81f32ce28f246684f9baca96471081cf23fbf3ac70060a6553"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/L_Train.npz",
+      "sha256": "6f6c807bee7e2073e560550fb38a998818f188e67e54e8c2f11fe355c2621472"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/L_Test.npz",
+      "sha256": "8c22d90b6af273d844df3d9b27256923d6a3ef4186faacf27b34812ab76d9e44"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/M_Train.npz",
+      "sha256": "3cacfa3417598bad5698d3fce35bb96ca2927639802bd118d7e9c65d0a804e81"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/M_Test.npz",
+      "sha256": "44eaa578074043145368bd81950e12b88cbc7833b5691cf67e5e8450699128a0"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/N_Train.npz",
+      "sha256": "29ffc7fc89868f5af62843313328746729759e10d01e7708286fe331797bc9a5"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/N_Test.npz",
+      "sha256": "5f9e0c268f83db93c9e3489b5591e0af32e6956646bae8edc546bfd74e3d9c9d"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/O_Train.npz",
+      "sha256": "179a5b9bab6d2105e865ca460a958e2316e51e49a7d55328f13f5d87ba43dba7"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/O_Test.npz",
+      "sha256": "9f0d3a948287d9402117e0a15658fe0496997606e698decc80252c242290bd1f"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/P_Train.npz",
+      "sha256": "d8cf5b44b2c17dcdf5e5ed8d3549bed35b861c6f290dc8155cf4d4905a62eb4f"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/P_Test.npz",
+      "sha256": "24d043461c5da51fa23706fdbb47806a1da41927b76f2cabb398eb45ea8561a0"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/Q_Train.npz",
+      "sha256": "a77253ea76a8f107ca2c035fe8bd39b73e48bb273b66fb027bbdbd441d91892f"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/Q_Test.npz",
+      "sha256": "b92d48975653a03ab387dd92aa7c4cf7acf4227d13d448889d572adcbab8331e"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/R_Train.npz",
+      "sha256": "3390bb2935aa48f203c9200b786d0b75345c6274417c07a72fe1ea26ead35643"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/R_Test.npz",
+      "sha256": "94064c8a39029a82223f61168d020319c15efefaacc7837493e76ced0b9c0f42"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/S_Train.npz",
+      "sha256": "597d36d09670aca3035cd5fe078140dd4eb31debb967997468198ddc8f7a5006"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/S_Test.npz",
+      "sha256": "4cc9ae4597a5b85b3e9594373b81b074e3365938ce2d7cddcd4b845518a4a631"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/T_Train.npz",
+      "sha256": "f289b3547db696cdfc508ec30ed8937b6155a72dbaa349456a8524675d671240"
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/T_Test.npz",
+      "sha256": "2aee026399921f5973c74960a2a6a3e4a36d8cc25015af51af235f4b133b7914"
+    }
+  ],
+  "timestamps": "PCAP seconds, first delta=0; ignored by LSTM, used without rescaling by continuous models; LTC clamps elapsed time to 1e-6 seconds",
+  "torch_version": "2.12.1+cu130",
+  "device": "NVIDIA GeForce RTX 3070 Ti",
+  "training_note": "Learning rate, epoch limit and early stopping recorded explicitly; CNN ReduceLR rules retained. PyTorch model/optimizer and RNG differ from TensorFlow",
+  "benchmark_source": "results/simwisense/runs/Classroom_m1_242_seed42",
+  "model_source_hashes": {
+    "src/models/lstm.py": "c53c78662c77f0347cfdfa04767be9a282dfc6a41f3c6bd0e1a0733af4eadf18",
+    "src/models/cfc.py": "d2789c09e7beac2e6a9f961062031082e240505210d4714c154b04221648a802",
+    "src/models/ltc.py": "43afb465a5271fc4b097c6d4faa511b7dd91c7d6fc7f62b8cd695c9dd986daf8",
+    "src/models/encoder_temporal.py": "a5c3917756e9f38b55ca7cc2af59403213bf02544dd826594868e4ddefcfc6f5",
+    "src/models/encoders/csi_mlp.py": "fb7a219f5524b0a2ab2ec541239ad19a417fcb70dd1f597562b666cc0406931f"
+  }
+}

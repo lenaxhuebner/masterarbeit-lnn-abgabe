@@ -1,0 +1,260 @@
+{
+  "completed": 4,
+  "planned": 4,
+  "seed": 1,
+  "rows": [
+    {
+      "case": "gru64",
+      "evaluation_split": "validation",
+      "epochs": 33,
+      "seconds": 124.9315234290043,
+      "early_stopping_best_epoch": 23,
+      "validation_loss": 0.539366454519195,
+      "validation_accuracy_sample_weighted": 0.8073260073260073,
+      "validation_macro_f1": 0.8078353399673692,
+      "confusion_matrix": [
+        [
+          179,
+          8,
+          0,
+          5,
+          10,
+          1
+        ],
+        [
+          6,
+          178,
+          4,
+          11,
+          6,
+          2
+        ],
+        [
+          0,
+          1,
+          234,
+          12,
+          7,
+          0
+        ],
+        [
+          6,
+          3,
+          20,
+          165,
+          27,
+          11
+        ],
+        [
+          13,
+          8,
+          3,
+          17,
+          162,
+          20
+        ],
+        [
+          9,
+          1,
+          2,
+          17,
+          33,
+          184
+        ]
+      ],
+      "parameters": 43078,
+      "peak_gpu_allocated_bytes": 62417920,
+      "test_evaluated": false
+    },
+    {
+      "case": "gru98",
+      "evaluation_split": "validation",
+      "epochs": 34,
+      "seconds": 132.1586448300004,
+      "early_stopping_best_epoch": 24,
+      "validation_loss": 0.5067454327593793,
+      "validation_accuracy_sample_weighted": 0.8212454212454212,
+      "validation_macro_f1": 0.8194608731243203,
+      "confusion_matrix": [
+        [
+          188,
+          6,
+          0,
+          5,
+          4,
+          0
+        ],
+        [
+          5,
+          183,
+          5,
+          8,
+          5,
+          1
+        ],
+        [
+          0,
+          2,
+          238,
+          10,
+          4,
+          0
+        ],
+        [
+          15,
+          3,
+          10,
+          168,
+          25,
+          11
+        ],
+        [
+          18,
+          7,
+          5,
+          20,
+          150,
+          23
+        ],
+        [
+          9,
+          4,
+          0,
+          21,
+          18,
+          194
+        ]
+      ],
+      "parameters": 67422,
+      "peak_gpu_allocated_bytes": 75246080,
+      "test_evaluated": false
+    },
+    {
+      "case": "cfc_real",
+      "evaluation_split": "validation",
+      "epochs": 36,
+      "seconds": 1119.1149571360002,
+      "early_stopping_best_epoch": 26,
+      "validation_loss": 0.6091474931318681,
+      "validation_accuracy_sample_weighted": 0.7941391941391941,
+      "validation_macro_f1": 0.7944649590971463,
+      "confusion_matrix": [
+        [
+          163,
+          10,
+          1,
+          13,
+          13,
+          3
+        ],
+        [
+          0,
+          189,
+          1,
+          9,
+          6,
+          2
+        ],
+        [
+          0,
+          7,
+          226,
+          11,
+          9,
+          1
+        ],
+        [
+          7,
+          12,
+          11,
+          162,
+          24,
+          16
+        ],
+        [
+          7,
+          5,
+          3,
+          23,
+          148,
+          37
+        ],
+        [
+          5,
+          4,
+          2,
+          19,
+          20,
+          196
+        ]
+      ],
+      "parameters": 67654,
+      "peak_gpu_allocated_bytes": 26474496,
+      "test_evaluated": false
+    },
+    {
+      "case": "cfc_constant",
+      "evaluation_split": "validation",
+      "epochs": 31,
+      "seconds": 967.4810209439966,
+      "early_stopping_best_epoch": 21,
+      "validation_loss": 0.5721906473348429,
+      "validation_accuracy_sample_weighted": 0.8036630036630037,
+      "validation_macro_f1": 0.8023285205050579,
+      "confusion_matrix": [
+        [
+          161,
+          16,
+          0,
+          7,
+          19,
+          0
+        ],
+        [
+          3,
+          181,
+          5,
+          10,
+          6,
+          2
+        ],
+        [
+          0,
+          1,
+          239,
+          9,
+          5,
+          0
+        ],
+        [
+          2,
+          4,
+          13,
+          170,
+          25,
+          18
+        ],
+        [
+          10,
+          6,
+          12,
+          16,
+          150,
+          29
+        ],
+        [
+          8,
+          3,
+          4,
+          14,
+          21,
+          196
+        ]
+      ],
+      "parameters": 67654,
+      "peak_gpu_allocated_bytes": 26474496,
+      "test_evaluated": false
+    }
+  ],
+  "scope": "Validation only; NFS-Fi architecture, WISDOM difference cache and training budget"
+}

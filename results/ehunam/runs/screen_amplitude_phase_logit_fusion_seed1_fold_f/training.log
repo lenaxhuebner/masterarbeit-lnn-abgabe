@@ -1,0 +1,20 @@
+[2026-09-25T09:38:38+02:00] Selecting checkpoint-fusion weight on validation data
+{
+  "amplitude": {
+    "loss": 1.1184293031692505,
+    "accuracy": 0.5953048467636108,
+    "f1_macro": 0.597392314419058
+  },
+  "phase": {
+    "loss": 1.3810391426086426,
+    "accuracy": 0.42221444845199585,
+    "f1_macro": 0.42066287044949685
+  },
+  "fused": {
+    "loss": 1.1184293031692505,
+    "accuracy": 0.5953048467636108,
+    "f1_macro": 0.597392314419058
+  }
+}
+Selected amplitude weight: 1.00
+Saved result to: results/ehunam/runs/screen_amplitude_phase_logit_fusion_seed1_fold_f/fusion_summary.json

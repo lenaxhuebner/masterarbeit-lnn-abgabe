@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/lena/Projects/lnn_har/scripts/compare_ehunam_subjects_fg.py", line 203, in <module>
+    if args.infer:infer()
+                  ~~~~~^^
+  File "/home/lena/Projects/lnn_har/scripts/compare_ehunam_subjects_fg.py", line 188, in infer
+    per_window += [dict(window_id=i,predicted_class=int(v)) for i,v in zip(batch['sample_id'],pred)]
+                                                                           ~~~~~^^^^^^^^^^^^^
+KeyError: 'sample_id'

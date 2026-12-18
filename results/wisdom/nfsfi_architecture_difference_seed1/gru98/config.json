@@ -1,0 +1,36 @@
+{
+  "case": "gru98",
+  "model": "gru",
+  "hidden": 98,
+  "seed": 1,
+  "parameters": 67422,
+  "training": {
+    "optimizer": "Adam",
+    "learning_rate": 0.0003,
+    "weight_decay": 0,
+    "epsilon": 1e-07,
+    "batch_size": 8,
+    "max_epochs": 100,
+    "early_stopping": {
+      "monitor": "validation_loss",
+      "start_epoch": 6,
+      "patience": 10,
+      "min_delta": 0.0001,
+      "restore_best": true
+    }
+  },
+  "data_dir": "/home/lena/Projects/lnn_har/data/processed/wisdom/amplitude_difference_50x50",
+  "data_manifest_sha256": "f9f68eb992d32528afb89a41766fb63e7b56b629a44aa2f0b1f60fef8a5d6948",
+  "time_mode": "none",
+  "training_mean_seconds": 0.006834088295831153,
+  "source_sha256": {
+    "scripts/run_wisdom_nfsfi_architecture.py": "585981ea8fe65123d19a42e95d7d4014d3a88eb03c00a3176e43fd87f2f56318",
+    "scripts/run_nfsfi_validation_comparison.py": "3e86537bd93c749725efd1a72b33c44e8eb152c96447c4ec64730c5d6af27615",
+    "results/nfs_fi/official_demo/source/GRU_model.py": "3cddec91a8f32788d09d2f9ad8a307bb20a50602d35d8613582a8c26b8008665"
+  },
+  "initial_sha256": "aced85120988b7e55ff1ddbcf62b9ca2c9faf9e4e1ab76c188c0ef7216e30dfa",
+  "common_initial_sha256": "b42e7030cbbf1f50d6822264bbc7e0bfce2e70250931a00747119bec41fac0fe",
+  "evaluation_split": "validation",
+  "gpu": "NVIDIA GeForce RTX 3070 Ti",
+  "torch": "2.0.1+cu117"
+}

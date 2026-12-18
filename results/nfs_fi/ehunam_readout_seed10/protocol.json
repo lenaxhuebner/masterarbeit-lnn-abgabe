@@ -1,0 +1,30 @@
+{
+  "seed": 10,
+  "pt_epochs": 50,
+  "ft_epochs": 200,
+  "readout": "last_attention_max_attention_std",
+  "reference_implementation": [
+    "src/models/lstm.py:LSTMClassifier._summarize_sequence",
+    "src/models/cfc.py:CfCClassifier._summarize_sequence"
+  ],
+  "source_config": "configs/ehunam/final_mlp_cfc_fixed_lr_loso_seeds123_settings.json",
+  "cases": [
+    {
+      "name": "gru_summary",
+      "model": "gru",
+      "pt_lr": 0.001,
+      "pt_weight_decay": 0.01
+    },
+    {
+      "name": "cfc_summary",
+      "model": "cfc",
+      "pt_lr": 0.0001,
+      "pt_weight_decay": 0.001
+    }
+  ],
+  "summary": "Concatenate last valid, attention-weighted mean, masked maximum, sqrt(attention-weighted population variance + 1e-8)",
+  "head": "256->32->32->10; retains original projection after widening first linear",
+  "finetuning": "Unchanged 240train/60val/1057test; replay600; MLP lr .003, recurrent+attention lr .0009; wd .001; projection/classifier frozen",
+  "selection": "Minimum source-validation loss for PT, minimum target-validation loss for FT; no test threshold",
+  "limitations": "One seed/target; official normalization before split retained; previous target test inspected; model-specific tuning budgets; wider head adds parameters"
+}

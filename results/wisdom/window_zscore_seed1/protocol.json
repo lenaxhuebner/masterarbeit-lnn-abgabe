@@ -1,0 +1,48 @@
+{
+  "cases": [
+    [
+      "lstm",
+      "lstm",
+      "measured"
+    ],
+    [
+      "cfc_real",
+      "cfc",
+      "measured"
+    ],
+    [
+      "cfc_constant",
+      "cfc",
+      "constant"
+    ]
+  ],
+  "seed": 1,
+  "data_dir": "/home/lena/Projects/lnn_har/data/processed/wisdom/window_zscore_50x50",
+  "input_shape": [
+    50,
+    50
+  ],
+  "learning_rate": 0.0003,
+  "readout": "mean",
+  "batch_size": 8,
+  "max_epochs": 100,
+  "early_stopping": "Original val_loss rules, patience10, min_delta1e-4, start_epoch5",
+  "checkpoint_selection": "Validation loss; no test evaluation",
+  "time_scale": "seconds; constant uses training mean",
+  "normalized_input": "Own window/channel mean0 and population std1; epsilon1e-8; constant channels zero",
+  "source_manifest_sha256": "a25e865725e011f0e42d2174792fffff5af28f12ec4fc6643a4e71d027e6a370",
+  "runner_sha256": "3da0f05dca7550bbe05823922e78c356ab2aeaaa98df262e99a008566053d180",
+  "original_trainer_sha256": "6627b7b6244c38d4950f855ee4b48b1f802f38525ce48ad20af2c1b1cfb8c25f",
+  "initial_weights": {
+    "lstm": {
+      "path": "/home/lena/Projects/lnn_har/results/wisdom/runs/har_rnn_70_35_original50x50_mean_lr3e4_seed1/initial_weights.npz",
+      "sha256": "c4106cb4cd631dfbb1319bb8783e5137a2d6d99c4c5df5f679997b3078facebc"
+    },
+    "cfc": {
+      "path": "/home/lena/Projects/lnn_har/results/wisdom/runs/cfc_70_35_original50x50_mean_seconds_lr3e4_seed1/initial_weights.npz",
+      "sha256": "c42124cf89656761bbb6ff81e39fb08f3f2c1d84ca3ca8c063469757873fccf0"
+    }
+  },
+  "gpu_policy": "Wait for healthy driver and at least3072MiB free, recheck every30s",
+  "limitations": "One seed; original recording-overlapping split and original global clipping retained"
+}

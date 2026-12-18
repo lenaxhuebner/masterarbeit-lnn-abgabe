@@ -1,0 +1,18 @@
+{
+  "run_id": "cfc_seed42_20260714_133420",
+  "model_name": "cfc",
+  "dataset_path": "data/generated/toy_dataset.npz",
+  "device": "cpu",
+  "seed": 42,
+  "batch_size": 32,
+  "epochs": 20,
+  "learning_rate": 0.001,
+  "n_samples": 600,
+  "split_sizes": {
+    "train": 420,
+    "val": 90,
+    "test": 90
+  },
+  "test_loss": 1.2633184591929119,
+  "test_accuracy": 0.5777777777777777
+}

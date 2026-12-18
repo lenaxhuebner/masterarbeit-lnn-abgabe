@@ -1,0 +1,31 @@
+{
+  "run_id": "lnn_train25pct_seed3_20260728_120312",
+  "model_name": "lnn",
+  "dataset_path": "data\\generated\\toy_dataset_regular_3s.npz",
+  "dataset_variant": "regular_fixed_duration",
+  "device": "cpu",
+  "seed": 3,
+  "batch_size": 32,
+  "epochs": 20,
+  "learning_rate": 0.0007,
+  "hidden_size": 32,
+  "num_layers": 2,
+  "activation": "relu",
+  "wiring_sparsity_level": null,
+  "training_data_fraction": 0.25,
+  "n_samples": 600,
+  "full_train_size": 420,
+  "split_sizes": {
+    "train": 104,
+    "val": 90,
+    "test": 90
+  },
+  "best_epoch": 18,
+  "best_val_loss": 1.6228884935379029,
+  "best_val_accuracy": 0.5666666666666667,
+  "best_val_f1_macro": 0.49667749932750266,
+  "test_loss": 1.5977010356055366,
+  "test_accuracy": 0.6888888888888889,
+  "test_f1_macro": 0.5558736559139784,
+  "checkpoint_path": "results\\archive\\train25pct\\runs\\regular_3s_train25pct\\lnn\\lnn_train25pct_seed3_20260728_120312_best_model.pt"
+}

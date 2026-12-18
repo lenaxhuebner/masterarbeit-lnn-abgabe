@@ -1,0 +1,53 @@
+{
+  "target_parameters": 20000,
+  "tolerance_fraction": 0.06,
+  "training_data_fraction": 1.0,
+  "dataset_path": "data/processed/toy/frequency/toy_dataset_sine_frequency_strong_irregular_3s.npz",
+  "results_dir": "results/toy/runs/frequency/sine_frequency_strong_irregular_3s_parameter_budget",
+  "batch_size": 32,
+  "epochs": 200,
+  "early_stopping_patience": 40,
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "models": [
+    {
+      "model_name": "cfc",
+      "hidden_size": 27,
+      "num_layers": 2,
+      "activation": "relu",
+      "learning_rate": 0.0007,
+      "cfc_backbone_units": 64,
+      "cfc_backbone_layers": 1,
+      "trainable_parameters": 19584
+    },
+    {
+      "model_name": "cfc_autoncp",
+      "hidden_size": 82,
+      "num_layers": 1,
+      "activation": "autoncp_wiring",
+      "learning_rate": 0.0007,
+      "wiring_sparsity_level": 0.2,
+      "trainable_parameters": 18960
+    },
+    {
+      "model_name": "lstm",
+      "hidden_size": 39,
+      "num_layers": 2,
+      "activation": "lstm_internal",
+      "learning_rate": 0.0007,
+      "trainable_parameters": 19272
+    },
+    {
+      "model_name": "ltc",
+      "hidden_size": 39,
+      "num_layers": 2,
+      "activation": "ltc_internal",
+      "learning_rate": 0.0007,
+      "ode_unfolds": 6,
+      "trainable_parameters": 19118
+    }
+  ]
+}

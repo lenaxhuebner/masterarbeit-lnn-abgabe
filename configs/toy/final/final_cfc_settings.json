@@ -1,0 +1,28 @@
+{
+  "model_name": "cfc",
+  "dataset_path": "data/processed/toy/toy_dataset.npz",
+  "dataset_variant": "irregular",
+  "hidden_size": 32,
+  "num_layers": 2,
+  "activation": "relu",
+  "learning_rate": 0.0007,
+  "batch_size": 32,
+  "epochs": 20,
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "selection_source": "results\\runs\\shared_hparams_relu_lr0p0007\\cfc\\cfc_seeds_20260720_153111_summary.json",
+  "test_accuracy_mean": 0.9407407407407407,
+  "test_accuracy_std": 0.04625924443258075,
+  "test_f1_macro_mean": 0.9369091053873664,
+  "test_f1_macro_std": 0.048959637280070946,
+  "test_loss_mean": 0.29093650402846155,
+  "test_loss_std": 0.14624750059904468,
+  "best_val_accuracy_mean": 0.9259259259259259,
+  "best_val_accuracy_std": 0.06789001029564207,
+  "best_val_f1_macro_mean": 0.9222547108512021,
+  "best_val_f1_macro_std": 0.08070248027598066,
+  "note": "Shared hyperparameter run with hidden_size=32, num_layers=2, activation=relu and learning_rate=7e-4. CfC uses relu as backbone activation."
+}

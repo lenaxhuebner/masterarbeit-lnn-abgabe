@@ -1,0 +1,730 @@
+{
+  "sha": "17842b883e1655c5fd7268c6d6b6de5160b56ad9",
+  "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/trees/17842b883e1655c5fd7268c6d6b6de5160b56ad9",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "301aab3e5697fc975e02b3196aa15ef60695e466",
+      "size": 102,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/301aab3e5697fc975e02b3196aa15ef60695e466"
+    },
+    {
+      "path": "docs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4b52f91df643a0f08defcb135c6d0dd24a63f242",
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/trees/4b52f91df643a0f08defcb135c6d0dd24a63f242"
+    },
+    {
+      "path": "docs/.claude",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0d7324a9c521f6e2c55a69982f795ef4e1b967b8",
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/trees/0d7324a9c521f6e2c55a69982f795ef4e1b967b8"
+    },
+    {
+      "path": "docs/.claude/launch.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a046a97cae6820bc5b49da8ebe4d9ce57ef0e9be",
+      "size": 196,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/a046a97cae6820bc5b49da8ebe4d9ce57ef0e9be"
+    },
+    {
+      "path": "docs/IEEE_2026__wifi_sensing_.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "eb5f6f25e1bf076cd17696b5c5b9f64427aa6ccf",
+      "size": 7143097,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/eb5f6f25e1bf076cd17696b5c5b9f64427aa6ccf"
+    },
+    {
+      "path": "docs/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "153aab8c972e46fd4ddebf35c475d3bd3ef29fc2",
+      "size": 172,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/153aab8c972e46fd4ddebf35c475d3bd3ef29fc2"
+    },
+    {
+      "path": "docs/huggingface_readmes",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2c40620974c9c134784bc76591294782f075660d",
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/trees/2c40620974c9c134784bc76591294782f075660d"
+    },
+    {
+      "path": "docs/huggingface_readmes/HomeHAR_README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1348fc97b21b96dc27a9bd5a2a19be6d9a3daa86",
+      "size": 4526,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/1348fc97b21b96dc27a9bd5a2a19be6d9a3daa86"
+    },
+    {
+      "path": "docs/huggingface_readmes/HomeOccupation_README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da86925cea1556e441d810afc356b38ffa583141",
+      "size": 4811,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/da86925cea1556e441d810afc356b38ffa583141"
+    },
+    {
+      "path": "docs/huggingface_readmes/OfficeHAR_README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dabab28603e2735234ff4fe68eb07af8b98405bb",
+      "size": 4395,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/dabab28603e2735234ff4fe68eb07af8b98405bb"
+    },
+    {
+      "path": "docs/huggingface_readmes/OfficeLocalization_README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b6d1b9abd473f5b94e0f9161d044838fa6a8d6a8",
+      "size": 5322,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/b6d1b9abd473f5b94e0f9161d044838fa6a8d6a8"
+    },
+    {
+      "path": "docs/index.html",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91080f4849625fe14adc027ef8ac1fb3b28423e5",
+      "size": 59901,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/91080f4849625fe14adc027ef8ac1fb3b28423e5"
+    },
+    {
+      "path": "docs/script.js",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "df28805749a59dc53eff025dc11395673213ee4a",
+      "size": 66263,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/df28805749a59dc53eff025dc11395673213ee4a"
+    },
+    {
+      "path": "docs/styles.css",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "185891baf02142345f6373b660a32dbbe7753e9f",
+      "size": 80860,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/185891baf02142345f6373b660a32dbbe7753e9f"
+    },
+    {
+      "path": "src",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "746c5037b6b01db1fbf854b6dbc8b36da063a39d",
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/trees/746c5037b6b01db1fbf854b6dbc8b36da063a39d"
+    },
+    {
+      "path": "src/live",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "09ac06ba456b10647f7d12ab81e5dbdf731319f3",
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/trees/09ac06ba456b10647f7d12ab81e5dbdf731319f3"
+    },
+    {
+      "path": "src/live/collect_csi.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "029ddd945eba904ebdc317078e78fb2fef2151a4",
+      "size": 6955,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/029ddd945eba904ebdc317078e78fb2fef2151a4"
+    },
+    {
+      "path": "src/live/csi_studio.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e3b9fcb4079cbf99effabc1aa90d0e2a48669193",
+      "size": 85061,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/e3b9fcb4079cbf99effabc1aa90d0e2a48669193"
+    },
+    {
+      "path": "src/live/day1",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5e7d3e1574e61eb30a92d22cc7cc933a7da18146",
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/trees/5e7d3e1574e61eb30a92d22cc7cc933a7da18146"
+    },
+    {
+      "path": "src/live/day1/session_20260413_212155.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "364cc39f4e8ae1faff29acbac9e5ecbac3c0b073",
+      "size": 180820,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/364cc39f4e8ae1faff29acbac9e5ecbac3c0b073"
+    },
+    {
+      "path": "src/live/day1/session_20260413_235748.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f6045be70446813c718cc8c08bc04893bf1d2eff",
+      "size": 57895,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/f6045be70446813c718cc8c08bc04893bf1d2eff"
+    },
+    {
+      "path": "src/live/day1/session_20260414_004755.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14a463876a2abd9a74b27e803cfd056a08f146cc",
+      "size": 2967,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/14a463876a2abd9a74b27e803cfd056a08f146cc"
+    },
+    {
+      "path": "src/live/day1/session_20260414_012014.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4fafc5e6e061b775571a67fb685d555e44b0e0a0",
+      "size": 93713,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/4fafc5e6e061b775571a67fb685d555e44b0e0a0"
+    },
+    {
+      "path": "src/live/day1/session_20260414_024448.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab010d7888c5ab7db251a76eed622df34101cc63",
+      "size": 133532,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/ab010d7888c5ab7db251a76eed622df34101cc63"
+    },
+    {
+      "path": "src/live/day1/session_20260414_045631.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "60450484f1aac4f9f3c7d741a221cb65b92f7682",
+      "size": 78413,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/60450484f1aac4f9f3c7d741a221cb65b92f7682"
+    },
+    {
+      "path": "src/live/day1/session_20260414_060232.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5a0b77c4d121bdbb42aad4d7c6c4cd17caad519a",
+      "size": 10968,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/5a0b77c4d121bdbb42aad4d7c6c4cd17caad519a"
+    },
+    {
+      "path": "src/live/day1/session_20260414_061429.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3ed486fbad60d99f8f30f27b2284cf2d21e57142",
+      "size": 269,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/3ed486fbad60d99f8f30f27b2284cf2d21e57142"
+    },
+    {
+      "path": "src/live/day1/session_20260414_061636.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4fe26bc293328cd3ee0ed7424b6482010adb496b",
+      "size": 2554,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/4fe26bc293328cd3ee0ed7424b6482010adb496b"
+    },
+    {
+      "path": "src/live/day1/session_20260414_065354.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0016ebb819cf6e7229f680cfe206338fb6ef726f",
+      "size": 269,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/0016ebb819cf6e7229f680cfe206338fb6ef726f"
+    },
+    {
+      "path": "src/live/day1/session_20260414_065538.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83c4a0b499d53ee8265013fbe03a959293ff6057",
+      "size": 269,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/83c4a0b499d53ee8265013fbe03a959293ff6057"
+    },
+    {
+      "path": "src/live/day1/session_20260414_065752.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2f7b9d102c9b39b7febbaf3bf6db95ecd59bc149",
+      "size": 269,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/2f7b9d102c9b39b7febbaf3bf6db95ecd59bc149"
+    },
+    {
+      "path": "src/live/day1/session_20260414_065937.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "262d17d5aeca021944ec137475ffa72fce7fd042",
+      "size": 269,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/262d17d5aeca021944ec137475ffa72fce7fd042"
+    },
+    {
+      "path": "src/live/day1/session_20260414_070127.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c3e4b42ec0a47ea30df1bbb964083afef3966140",
+      "size": 269,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/c3e4b42ec0a47ea30df1bbb964083afef3966140"
+    },
+    {
+      "path": "src/live/day1/session_20260414_070305.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "683776a2d43b9dcdefdcb64d1010fc87e26e12a6",
+      "size": 269,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/683776a2d43b9dcdefdcb64d1010fc87e26e12a6"
+    },
+    {
+      "path": "src/live/day1/session_20260414_190225.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b478e12771650c090a7bb411ce61613d8017d67b",
+      "size": 269,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/b478e12771650c090a7bb411ce61613d8017d67b"
+    },
+    {
+      "path": "src/live/day2",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "696a61ebccdfe53b3964b5c4ee3986f2e2310a7d",
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/trees/696a61ebccdfe53b3964b5c4ee3986f2e2310a7d"
+    },
+    {
+      "path": "src/live/day2/session_20260414_192100.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b08f989f0947132e3aefe8fab385c7eabfcd160",
+      "size": 52261,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/0b08f989f0947132e3aefe8fab385c7eabfcd160"
+    },
+    {
+      "path": "src/live/day2/session_20260414_205829.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "950e6ba350d77504cf0b1c0fa708e6363ce502b4",
+      "size": 81902,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/950e6ba350d77504cf0b1c0fa708e6363ce502b4"
+    },
+    {
+      "path": "src/live/day2/session_20260414_220144.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6247488a636ddf422e1d7765a341f7529f32b7f7",
+      "size": 55426,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/6247488a636ddf422e1d7765a341f7529f32b7f7"
+    },
+    {
+      "path": "src/live/day2/session_20260415_020627.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e83999c2a7b3dd2835306bfee7106fd780b81507",
+      "size": 275,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/e83999c2a7b3dd2835306bfee7106fd780b81507"
+    },
+    {
+      "path": "src/live/list_ports.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae250a24732052a89d45ef49f46932af5f594d6d",
+      "size": 247,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/ae250a24732052a89d45ef49f46932af5f594d6d"
+    },
+    {
+      "path": "src/live/utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "497e8f9e523e2026ab1b6cdc337763852af9fc4e",
+      "size": 102435,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/497e8f9e523e2026ab1b6cdc337763852af9fc4e"
+    },
+    {
+      "path": "src/live/viewshape.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0b6e9e47d692b198749d3c2eceeef4fd99ac90c5",
+      "size": 34735,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/0b6e9e47d692b198749d3c2eceeef4fd99ac90c5"
+    },
+    {
+      "path": "src/train",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f629a51b9b602bc7934cc4b2f1f7f2866b24c5e1",
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/trees/f629a51b9b602bc7934cc4b2f1f7f2866b24c5e1"
+    },
+    {
+      "path": "src/train/apply_cfr_equations.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0266037ed6c292104beb034d70fd92746af67d5e",
+      "size": 17267,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/0266037ed6c292104beb034d70fd92746af67d5e"
+    },
+    {
+      "path": "src/train/benchmark_resources.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0498d84d94cd948211bec2b66959173f7a8106c1",
+      "size": 14338,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/0498d84d94cd948211bec2b66959173f7a8106c1"
+    },
+    {
+      "path": "src/train/dataset_stats.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14c661ddc949f5db1a9abc38d23ab7590c54fe54",
+      "size": 11473,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/14c661ddc949f5db1a9abc38d23ab7590c54fe54"
+    },
+    {
+      "path": "src/train/dl.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "986fbee1ba7359a0ebcb89e41c6f3abfa91a8720",
+      "size": 71442,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/986fbee1ba7359a0ebcb89e41c6f3abfa91a8720"
+    },
+    {
+      "path": "src/train/dl_results",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e5feb7cb1adde1b7d19bee38c3ad16692c56d0a0",
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/trees/e5feb7cb1adde1b7d19bee38c3ad16692c56d0a0"
+    },
+    {
+      "path": "src/train/dl_results/dl_results_aggregated.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5359c4584be5e17c62f6bc3da9bda402505cae87",
+      "size": 24305,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/5359c4584be5e17c62f6bc3da9bda402505cae87"
+    },
+    {
+      "path": "src/train/dl_results/dl_results_per_seed.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee36498827819927de17bc15833179d1f9e76ab5",
+      "size": 19782,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/ee36498827819927de17bc15833179d1f9e76ab5"
+    },
+    {
+      "path": "src/train/future",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "12e9fb16b228819ef455f154d674de5a6981a4ab",
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/trees/12e9fb16b228819ef455f154d674de5a6981a4ab"
+    },
+    {
+      "path": "src/train/future/drift.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "700e344c150427655ebd2e1d89e523d3edcddc23",
+      "size": 105940,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/700e344c150427655ebd2e1d89e523d3edcddc23"
+    },
+    {
+      "path": "src/train/future/fl.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e23d698ef4e13f5702f6b945821588b69d69c3c1",
+      "size": 30647,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/e23d698ef4e13f5702f6b945821588b69d69c3c1"
+    },
+    {
+      "path": "src/train/future/plot_doppler.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ca9f55d07a5233d3d1ebbe23a17ba12e23f919e4",
+      "size": 1984,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/ca9f55d07a5233d3d1ebbe23a17ba12e23f919e4"
+    },
+    {
+      "path": "src/train/future/sanitize.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "20c340de3385db2d2fcafbaa95a075cce0cb62eb",
+      "size": 4282,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/20c340de3385db2d2fcafbaa95a075cce0cb62eb"
+    },
+    {
+      "path": "src/train/future/test_pipeline.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7dbef313b423247e205b926ac0bc29b7fe6897d9",
+      "size": 5499,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/7dbef313b423247e205b926ac0bc29b7fe6897d9"
+    },
+    {
+      "path": "src/train/future/train.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8924fdd57e1ae13413426edb59dc6e42d67bc8d7",
+      "size": 24515,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/8924fdd57e1ae13413426edb59dc6e42d67bc8d7"
+    },
+    {
+      "path": "src/train/gen_pca_plots.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6da412f03530401ff729843ed3489d112dbf86b3",
+      "size": 16737,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/6da412f03530401ff729843ed3489d112dbf86b3"
+    },
+    {
+      "path": "src/train/gen_rolling_var_fig.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0957a1362aa8c0fa3e3b8390495f0b487fd7d46f",
+      "size": 4179,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/0957a1362aa8c0fa3e3b8390495f0b487fd7d46f"
+    },
+    {
+      "path": "src/train/hf_download_train.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6d80cb5a43969b4683bb55727aea5ac96e8c13ac",
+      "size": 6915,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/6d80cb5a43969b4683bb55727aea5ac96e8c13ac"
+    },
+    {
+      "path": "src/train/ml_results",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1f61f7f1fd2ddc92c04fc30b026b88dbfa13d097",
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/trees/1f61f7f1fd2ddc92c04fc30b026b88dbfa13d097"
+    },
+    {
+      "path": "src/train/ml_results/ml_pipeline_results_aggregated.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "342f74f503bd8fd81dccf481cf8d69d25d54c9f9",
+      "size": 21932,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/342f74f503bd8fd81dccf481cf8d69d25d54c9f9"
+    },
+    {
+      "path": "src/train/ml_results/ml_pipeline_results_per_seed.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49ec36bef2ac9040931f6e983cc2df44152750e7",
+      "size": 20611,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/49ec36bef2ac9040931f6e983cc2df44152750e7"
+    },
+    {
+      "path": "src/train/pca_model.pkl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2755fd45243ab7beda6f478fb3ce7cbbfa91925",
+      "size": 946456,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/b2755fd45243ab7beda6f478fb3ce7cbbfa91925"
+    },
+    {
+      "path": "src/train/pca_results",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f3cae05b079b5589cc434cba0e23d6e6fedf79b5",
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/trees/f3cae05b079b5589cc434cba0e23d6e6fedf79b5"
+    },
+    {
+      "path": "src/train/pca_results/pca_test_results.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3a3c99cb56d2474743926cdceddd1a27ed63a360",
+      "size": 1914,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/3a3c99cb56d2474743926cdceddd1a27ed63a360"
+    },
+    {
+      "path": "src/train/pca_test.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b8e596f9f954754650e090b35764e98d69bee3b",
+      "size": 12607,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/7b8e596f9f954754650e090b35764e98d69bee3b"
+    },
+    {
+      "path": "src/train/pca_train.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0736ac86c94d31527b93bbcdf344e8f672369342",
+      "size": 26206,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/0736ac86c94d31527b93bbcdf344e8f672369342"
+    },
+    {
+      "path": "src/train/stats_results",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7c7dd55663bc038458b94215f7fa6d4a42bd5374",
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/trees/7c7dd55663bc038458b94215f7fa6d4a42bd5374"
+    },
+    {
+      "path": "src/train/stats_results/dataset_characterization.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e507f1a1d23584834e691c8a05133e845d40e78",
+      "size": 395,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/5e507f1a1d23584834e691c8a05133e845d40e78"
+    },
+    {
+      "path": "src/train/stats_results/learning_benchmark.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16d86fe0124022068fceb82b13adb6969154ef19",
+      "size": 318,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/16d86fe0124022068fceb82b13adb6969154ef19"
+    },
+    {
+      "path": "src/train/stats_results/pca_2d_scatter.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a0a2c735e9451cd759df6d8b3c8f63cad3acebd9",
+      "size": 403948,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/a0a2c735e9451cd759df6d8b3c8f63cad3acebd9"
+    },
+    {
+      "path": "src/train/stats_results/pca_2d_scatter.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9545aed0e6557bb9ddc0766c37126f7e55b6a95e",
+      "size": 1490096,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/9545aed0e6557bb9ddc0766c37126f7e55b6a95e"
+    },
+    {
+      "path": "src/train/stats_results/pca_home_har.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "795b0b822574c2ad63a845f6f7c260a33eefc608",
+      "size": 103311,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/795b0b822574c2ad63a845f6f7c260a33eefc608"
+    },
+    {
+      "path": "src/train/stats_results/pca_home_har.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "194d617fc5abf5242541057697f3a7fa557c13bc",
+      "size": 328893,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/194d617fc5abf5242541057697f3a7fa557c13bc"
+    },
+    {
+      "path": "src/train/stats_results/pca_home_occupation.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c67b57f2a0b90e3b39480913c174c6c69cc07f5",
+      "size": 109547,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/0c67b57f2a0b90e3b39480913c174c6c69cc07f5"
+    },
+    {
+      "path": "src/train/stats_results/pca_home_occupation.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc56bad91f64bb333415d02259cd09cece115df7",
+      "size": 279018,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/dc56bad91f64bb333415d02259cd09cece115df7"
+    },
+    {
+      "path": "src/train/stats_results/pca_iris.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "71822859dda8dec2ed3dba161f9b3da6fe75b7df",
+      "size": 41845,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/71822859dda8dec2ed3dba161f9b3da6fe75b7df"
+    },
+    {
+      "path": "src/train/stats_results/pca_iris.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "987fd7609f964d74e0df8375db73b3721f0a6962",
+      "size": 114039,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/987fd7609f964d74e0df8375db73b3721f0a6962"
+    },
+    {
+      "path": "src/train/stats_results/pca_mnist.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9783e5d8628642bf6fbe16601a599d5fd2bf2ad1",
+      "size": 117284,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/9783e5d8628642bf6fbe16601a599d5fd2bf2ad1"
+    },
+    {
+      "path": "src/train/stats_results/pca_mnist.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "771fa307387bb44e9087297a2dbc69a08ed1a133",
+      "size": 918441,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/771fa307387bb44e9087297a2dbc69a08ed1a133"
+    },
+    {
+      "path": "src/train/stats_results/pca_office_har.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5c967818d6a422424bee6d9117d8e674e470016a",
+      "size": 87277,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/5c967818d6a422424bee6d9117d8e674e470016a"
+    },
+    {
+      "path": "src/train/stats_results/pca_office_har.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "98e3f42d0b1c8bf7240892cf9d7bf14a629c2415",
+      "size": 319935,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/98e3f42d0b1c8bf7240892cf9d7bf14a629c2415"
+    },
+    {
+      "path": "src/train/stats_results/pca_office_localization.pdf",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0c3b671e7d0ebae78b04f0d01e57a8d502b9c892",
+      "size": 125383,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/0c3b671e7d0ebae78b04f0d01e57a8d502b9c892"
+    },
+    {
+      "path": "src/train/stats_results/pca_office_localization.png",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5724d08348680b7bffe32c8cc5685c1097b7eba5",
+      "size": 321796,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/5724d08348680b7bffe32c8cc5685c1097b7eba5"
+    },
+    {
+      "path": "src/train/stats_results/preprocessing_benchmark.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0266f3227166323324e80c5ba459d3ff625514a2",
+      "size": 202,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/0266f3227166323324e80c5ba459d3ff625514a2"
+    },
+    {
+      "path": "src/train/stats_results/raw_52_subcarriers.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "396fd4d7971a1a9b87eb19d5ef7b7b70a683a2c0",
+      "size": 3963925,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/396fd4d7971a1a9b87eb19d5ef7b7b70a683a2c0"
+    },
+    {
+      "path": "src/train/stats_results/rolling_var_data.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af649f7b614a4dcac0de8eec3f85573489bbdf8f",
+      "size": 25798,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/af649f7b614a4dcac0de8eec3f85573489bbdf8f"
+    },
+    {
+      "path": "src/train/stats_results/rolling_variances_52x3.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a81f950de2a4649f612fb9bfcbe573c748a08fe",
+      "size": 14496869,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/0a81f950de2a4649f612fb9bfcbe573c748a08fe"
+    },
+    {
+      "path": "src/train/utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "055bd0c3c400694a9ce8a8a98e8f6dd5802298b7",
+      "size": 128332,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/055bd0c3c400694a9ce8a8a98e8f6dd5802298b7"
+    },
+    {
+      "path": "src/train/visualization.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23165921e4ba065d98c3f78a6830769dac1806e1",
+      "size": 5302580,
+      "url": "https://api.github.com/repos/gadm21/WifiSensingESP32HAR/git/blobs/23165921e4ba065d98c3f78a6830769dac1806e1"
+    }
+  ],
+  "truncated": false
+}

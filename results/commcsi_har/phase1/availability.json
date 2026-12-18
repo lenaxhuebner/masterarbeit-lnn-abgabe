@@ -1,0 +1,153 @@
+{
+  "checked_on": "2026-11-10",
+  "timezone": "Europe/Berlin",
+  "phase": 1,
+  "status": "awaiting_original_measurements",
+  "public_data_download_verified": false,
+  "public_download_url": null,
+  "conclusion": "No original measurements or official download link found in the checked sources; availability on request is unknown.",
+  "repository": {
+    "url": "https://github.com/nesl/FuseFi",
+    "commit": "b69e93062aa0d6e9a424876423df8a0cb77e3ee5",
+    "tree_truncated": false,
+    "files": [
+      {
+        "path": "README.md",
+        "git_blob_sha": "c5d0c0aa636b35d161167377a2cef98fd383b3d4",
+        "bytes": 2706
+      },
+      {
+        "path": "docs/_config.yml",
+        "git_blob_sha": "cc331b8fa6ed610b7eb7b4662845bebc5dce48ed",
+        "bytes": 284
+      },
+      {
+        "path": "docs/_layouts/default.html",
+        "git_blob_sha": "8d2ad5429bd4a76536dcb3025bd81922e4609363",
+        "bytes": 3905
+      },
+      {
+        "path": "docs/assets/fig1.jpg",
+        "git_blob_sha": "7f690fd5a3b3973e8acd7f49c3cd6af598b5562b",
+        "bytes": 1338781
+      },
+      {
+        "path": "docs/assets/fig2.jpg",
+        "git_blob_sha": "f6b220cf882388d9a610d5947ca9ebbad828c1dc",
+        "bytes": 184151
+      },
+      {
+        "path": "docs/assets/fig3.jpg",
+        "git_blob_sha": "08288d832e5f1ffbe4a481cf00fa8a32ba543de2",
+        "bytes": 1539280
+      },
+      {
+        "path": "docs/index.md",
+        "git_blob_sha": "3ea3da223218ddf2b1b586f0e3aad1e48f877a3d",
+        "bytes": 4131
+      },
+      {
+        "path": "environment.yml",
+        "git_blob_sha": "ca238e010034f58daaf3af6291caaa8931e3d543",
+        "bytes": 266
+      },
+      {
+        "path": "requirements.txt",
+        "git_blob_sha": "2def21f7093bccd421fec8f714ee4191b7cf5c03",
+        "bytes": 160
+      },
+      {
+        "path": "src/models.py",
+        "git_blob_sha": "b78e6ad31119b7d3e4b73a9a2bb68c1effa5204e",
+        "bytes": 6151
+      },
+      {
+        "path": "src/tanenc_classification.py",
+        "git_blob_sha": "d6625f08ffa291cab3a1686d9b9195060db61014",
+        "bytes": 14429
+      },
+      {
+        "path": "src/testbed_dataset.py",
+        "git_blob_sha": "0cded435e71b69be5e1da94b409fc2f1201de676",
+        "bytes": 4578
+      },
+      {
+        "path": "src/utils.py",
+        "git_blob_sha": "7fe87407dd1db44b21b7a9e8dac39717e36c3f0d",
+        "bytes": 12550
+      }
+    ],
+    "releases": [],
+    "issues_all_states": []
+  },
+  "sources": [
+    {
+      "url": "https://arxiv.org/abs/2512.22143v2",
+      "role": "publication_metadata"
+    },
+    {
+      "url": "https://arxiv.org/html/2512.22143v2",
+      "role": "publication_sections_IV_and_V"
+    },
+    {
+      "url": "https://github.com/nesl/FuseFi/blob/b69e93062aa0d6e9a424876423df8a0cb77e3ee5/README.md",
+      "role": "official_code_or_documentation"
+    },
+    {
+      "url": "https://github.com/nesl/FuseFi/blob/b69e93062aa0d6e9a424876423df8a0cb77e3ee5/docs/index.md",
+      "role": "official_code_or_documentation"
+    },
+    {
+      "url": "https://github.com/nesl/FuseFi/blob/b69e93062aa0d6e9a424876423df8a0cb77e3ee5/src/testbed_dataset.py",
+      "role": "official_code_or_documentation"
+    },
+    {
+      "url": "https://github.com/nesl/FuseFi/blob/b69e93062aa0d6e9a424876423df8a0cb77e3ee5/src/utils.py",
+      "role": "official_code_or_documentation"
+    },
+    {
+      "url": "https://github.com/nesl/FuseFi/blob/b69e93062aa0d6e9a424876423df8a0cb77e3ee5/src/models.py",
+      "role": "official_code_or_documentation"
+    },
+    {
+      "url": "https://github.com/nesl/FuseFi/blob/b69e93062aa0d6e9a424876423df8a0cb77e3ee5/src/tanenc_classification.py",
+      "role": "official_code_or_documentation"
+    }
+  ],
+  "local_check": {
+    "scope": [
+      "data/raw directory listing",
+      "project file paths",
+      "text references in README.md, src, configs, scripts, data/raw/README.md, data/processed/README.md"
+    ],
+    "matching_dataset_found": false,
+    "limitations": "Not a content-level scan of every unrelated MAT file or a search outside the project."
+  },
+  "timestamp_contract": {
+    "expected_unit_in_code": "seconds",
+    "verified_on_measurements": false,
+    "burst_filter_seconds": 0.01,
+    "collate_time_divisor": 4,
+    "optional_additional_training_max_normalization": true
+  },
+  "unverified": [
+    "Measurement shapes and counts",
+    "Timestamp units, monotonicity, duplicates and physical resolution",
+    "Recording/subject identities and exact outer split",
+    "Pre-filter packet arrivals",
+    "QoS-only subset construction",
+    "Availability on request"
+  ],
+  "next_phases_implemented": false,
+  "training_runs": 0,
+  "synthetic_measurements_generated": false,
+  "figures_generated": [],
+  "planned_training_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "planned_first_delta_seconds": 0
+}

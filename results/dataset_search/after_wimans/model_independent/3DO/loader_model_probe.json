@@ -1,0 +1,41 @@
+{
+  "cache_checks": [
+    {
+      "file": "d1_w1",
+      "cache_shape": [
+        20641,
+        52
+      ],
+      "rows_equal": true,
+      "sampled_rows": 100,
+      "matches_official_pairing": true,
+      "matches_adjacent_pairing": false
+    },
+    {
+      "file": "d2_s1",
+      "cache_shape": [
+        33271,
+        52
+      ],
+      "rows_equal": true,
+      "sampled_rows": 100,
+      "matches_official_pairing": true,
+      "matches_adjacent_pairing": false
+    }
+  ],
+  "official_loader_length": 20290,
+  "official_window_shape": [
+    1,
+    52,
+    351
+  ],
+  "label": 0,
+  "model_parameters": 42911,
+  "logits_shape": [
+    1,
+    3
+  ],
+  "finite_output": true,
+  "device": "cpu",
+  "note": "Two raw recordings; 100 rows per cache checked. Forward pass only, no training."
+}

@@ -1,0 +1,47 @@
+{
+  "target": 1,
+  "seeds": [
+    10,
+    11,
+    12
+  ],
+  "model": "GRU64",
+  "parameters": 51786,
+  "training_runs": 3,
+  "feature_mode": "amplitude",
+  "inputs": "117 published domain-scaled amplitudes; no extra zscore, differences, dummy channel, time embedding or loss augmentation",
+  "changed": {
+    "pt_lr": {
+      "old": 0.001,
+      "new": 0.0001
+    },
+    "pt_weight_decay": {
+      "old": 0.01,
+      "new": 0.001
+    }
+  },
+  "unchanged": {
+    "pt_epochs": 50,
+    "ft_epochs": 200,
+    "ft_mlp_lr": 0.003,
+    "ft_temporal_lr": 0.0009,
+    "ft_weight_decay": 0.001,
+    "readout": "mean",
+    "batch_size": 64,
+    "replay_batch_size": 128
+  },
+  "selection": "Fixed CfC training parameters; no new LR search. Source-validation PT checkpoint, target-validation FT checkpoint. Test once after selection.",
+  "comparison": "Paired against reference GRU runs on identical splits and seeds; verify identical initial weights and input/time metadata.",
+  "limitations": "Known exploratory target1 test; both PT LR and weight decay change together; cannot separate their individual effects. Same test across seeds.",
+  "gpu_memory_fraction": 0.28,
+  "min_free_gpu_mib": 2048,
+  "sha256": {
+    "scripts/queue_nfsfi_gru_cfc_training_parameters.py": "511151c0e05cc3af65450ff246f7623af7b901215a6cbbcc42318786c5edddc7",
+    "scripts/run_nfsfi_validation_comparison.py": "3e86537bd93c749725efd1a72b33c44e8eb152c96447c4ec64730c5d6af27615",
+    "results/nfs_fi/overnight_mean_time/target_01/splits.json": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+    "scripts/queue_nfsfi_gru64_normal_amplitude_cfc_parameters.py": "35c150571d9e13fe935e366ac3dffcef592d2e34353ea1afedd70f3a993a65c1",
+    "results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_10/gru_no_time/config.json": "d5cf01d142748a8787b7c90438f4ffef58f4201e21fb72e344f9b71ebde252d7",
+    "results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_11/gru_no_time/config.json": "b13c79d1b66eb656f43cf35516252ba57db15ccf3bc3bc45f9d07a712ec6e3ab",
+    "results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_12/gru_no_time/config.json": "631ad43d40fd5a5d1d6448671b3e3fb899fa6d3224ac18b9da428eb6e255ca7c"
+  }
+}

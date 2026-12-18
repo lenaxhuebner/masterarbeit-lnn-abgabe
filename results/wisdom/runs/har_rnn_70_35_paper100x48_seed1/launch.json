@@ -1,0 +1,16 @@
+{
+  "pid": 2589039,
+  "command": [
+    "/home/lena/Projects/lnn_har/results/deepseg/setup/venv/bin/python",
+    "-u",
+    "/home/lena/Projects/lnn_har/scripts/run_wisdom_original.py",
+    "train",
+    "--variant",
+    "paper_100x48",
+    "--run-dir",
+    "/home/lena/Projects/lnn_har/results/wisdom/runs/har_rnn_70_35_paper100x48_seed1",
+    "--seed",
+    "1"
+  ],
+  "log": "/home/lena/Projects/lnn_har/results/wisdom/runs/har_rnn_70_35_paper100x48_seed1/train.log"
+}

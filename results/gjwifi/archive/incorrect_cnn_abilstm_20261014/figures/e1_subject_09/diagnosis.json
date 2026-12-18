@@ -1,0 +1,47 @@
+{
+  "outer_loso_test": {
+    "samples": 1160,
+    "accuracy": 0.2267241379310345,
+    "macro_f1": 0.1925586089361433,
+    "weighted_f1": 0.19014494546345073,
+    "predicted_pen_windows": 724,
+    "pen_prediction_fraction": 0.6241379310344828
+  },
+  "best_validation_f1_checkpoint_on_outer_test": {
+    "accuracy": 0.175,
+    "macro_f1": 0.149,
+    "weighted_f1": 0.125,
+    "predicted_pen_windows": 811
+  },
+  "subject_09_when_in_training_fold_subject_08": {
+    "held_out_recording_validation_samples": 238,
+    "accuracy": 0.845,
+    "macro_f1": 0.812,
+    "weighted_f1": 0.843,
+    "training_samples": 922,
+    "training_accuracy": 0.941
+  },
+  "data_integrity": {
+    "windows": 1160,
+    "recordings": 300,
+    "timestamp_wraps": 0,
+    "non_increasing_timestamps_dropped": 0,
+    "timestamp_reconstructed_recordings": 0,
+    "values_outside_train_minmax_percent": 0.003,
+    "conclusion": "no evidence of corrupt labels, timestamps, or gross amplitude range violation"
+  },
+  "session_confounding": {
+    "session_5_activities": [
+      12
+    ],
+    "session_5_class": "picking_up_a_pen",
+    "subject_09_sessions_nearest_training_session": {
+      "1": 5,
+      "2": 5,
+      "3": 5,
+      "4": 4,
+      "5": 5
+    }
+  },
+  "conclusion": "subject/session-specific channel signature shift; excluded-subject model maps much of subject 09 to the session-5-only pen class"
+}

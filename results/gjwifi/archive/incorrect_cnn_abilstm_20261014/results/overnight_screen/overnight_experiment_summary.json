@@ -1,0 +1,624 @@
+{
+  "folds": [
+    {
+      "experiment": "recording_minmax_cnn_cross_entropy",
+      "subject": 1,
+      "summary_path": "results/gjwifi/runs/paper_6class/recording_minmax/e1_subject01_cnn_abilstm/lstm_seed1_20261013_163959_summary.json",
+      "test_accuracy": 0.6396551724137931,
+      "test_f1_macro": 0.48217245654852753,
+      "test_f1_weighted": 0.6310113540070561,
+      "test_loss": 1.3897431159841602
+    },
+    {
+      "experiment": "recording_minmax_cnn_cross_entropy",
+      "subject": 2,
+      "summary_path": "results/gjwifi/runs/paper_6class/recording_minmax/e1_subject02_cnn_abilstm/lstm_seed1_20261013_165609_summary.json",
+      "test_accuracy": 0.7362068965517241,
+      "test_f1_macro": 0.6164938822215914,
+      "test_f1_weighted": 0.7226331674889829,
+      "test_loss": 0.8395452195200427
+    },
+    {
+      "experiment": "recording_minmax_cnn_cross_entropy",
+      "subject": 3,
+      "summary_path": "results/gjwifi/runs/paper_6class/recording_minmax/e1_subject03_cnn_abilstm/lstm_seed1_20261013_170127_summary.json",
+      "test_accuracy": 0.7094827586206897,
+      "test_f1_macro": 0.5743586611959616,
+      "test_f1_weighted": 0.7007455529529999,
+      "test_loss": 1.025153079169706
+    },
+    {
+      "experiment": "recording_minmax_cnn_cross_entropy",
+      "subject": 4,
+      "summary_path": "results/gjwifi/runs/paper_6class/recording_minmax/e1_subject04_cnn_abilstm/lstm_seed1_20261013_164500_summary.json",
+      "test_accuracy": 0.6043103448275862,
+      "test_f1_macro": 0.4369647532824768,
+      "test_f1_weighted": 0.6059324032120942,
+      "test_loss": 2.064498947406637
+    },
+    {
+      "experiment": "recording_minmax_cnn_cross_entropy",
+      "subject": 5,
+      "summary_path": "results/gjwifi/runs/paper_6class/recording_minmax/e1_subject05_cnn_abilstm/lstm_seed1_20261013_170716_summary.json",
+      "test_accuracy": 0.6905172413793104,
+      "test_f1_macro": 0.5618754191862153,
+      "test_f1_weighted": 0.6611461058365564,
+      "test_loss": 1.2547018378190216
+    },
+    {
+      "experiment": "recording_minmax_cnn_cross_entropy",
+      "subject": 6,
+      "summary_path": "results/gjwifi/runs/paper_6class/recording_minmax/e1_subject06_cnn_abilstm/lstm_seed1_20261013_171348_summary.json",
+      "test_accuracy": 0.6068965517241379,
+      "test_f1_macro": 0.4654258187545513,
+      "test_f1_weighted": 0.6007151374200539,
+      "test_loss": 1.5442140431239688
+    },
+    {
+      "experiment": "recording_minmax_cnn_cross_entropy",
+      "subject": 7,
+      "summary_path": "results/gjwifi/runs/paper_6class/recording_minmax/e1_subject07_cnn_abilstm/lstm_seed1_20261013_171815_summary.json",
+      "test_accuracy": 0.6431034482758621,
+      "test_f1_macro": 0.47455310690351044,
+      "test_f1_weighted": 0.6020577951591434,
+      "test_loss": 1.522240113389903
+    },
+    {
+      "experiment": "recording_minmax_cnn_cross_entropy",
+      "subject": 8,
+      "summary_path": "results/gjwifi/runs/paper_6class/recording_minmax/e1_subject08_cnn_abilstm/lstm_seed1_20261013_172432_summary.json",
+      "test_accuracy": 0.6810344827586207,
+      "test_f1_macro": 0.5555860707882782,
+      "test_f1_weighted": 0.6827887024957765,
+      "test_loss": 1.083812347773848
+    },
+    {
+      "experiment": "recording_minmax_cnn_cross_entropy",
+      "subject": 9,
+      "summary_path": "results/gjwifi/runs/paper_6class/recording_minmax/e1_subject09_cnn_abilstm/lstm_seed1_20261013_163319_summary.json",
+      "test_accuracy": 0.6922413793103448,
+      "test_f1_macro": 0.5377589307066567,
+      "test_f1_weighted": 0.6766771561198752,
+      "test_loss": 1.2545711780416555
+    },
+    {
+      "experiment": "recording_minmax_cnn_cross_entropy",
+      "subject": 10,
+      "summary_path": "results/gjwifi/runs/paper_6class/recording_minmax/e1_subject10_cnn_abilstm/lstm_seed1_20261013_172745_summary.json",
+      "test_accuracy": 0.6560344827586206,
+      "test_f1_macro": 0.5158320813734746,
+      "test_f1_weighted": 0.6500059968257826,
+      "test_loss": 1.3302416053311579
+    },
+    {
+      "experiment": "recording_minmax_focal1",
+      "subject": 1,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_focal1/subject_01/lstm_seed1_20261013_173324_summary.json",
+      "test_accuracy": 0.5982758620689655,
+      "test_f1_macro": 0.4148392612741041,
+      "test_f1_weighted": 0.5793338249857289,
+      "test_loss": 1.3852027054490714
+    },
+    {
+      "experiment": "recording_minmax_focal1",
+      "subject": 2,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_focal1/subject_02/lstm_seed1_20261013_173948_summary.json",
+      "test_accuracy": 0.721551724137931,
+      "test_f1_macro": 0.5793378742773013,
+      "test_f1_weighted": 0.7039997496479543,
+      "test_loss": 0.6711162316388097
+    },
+    {
+      "experiment": "recording_minmax_focal1",
+      "subject": 3,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_focal1/subject_03/lstm_seed1_20261013_174434_summary.json",
+      "test_accuracy": 0.6939655172413793,
+      "test_f1_macro": 0.5603830170625199,
+      "test_f1_weighted": 0.6902462758357619,
+      "test_loss": 0.5679857241696324
+    },
+    {
+      "experiment": "recording_minmax_focal1",
+      "subject": 4,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_focal1/subject_04/lstm_seed1_20261013_174659_summary.json",
+      "test_accuracy": 0.6172413793103448,
+      "test_f1_macro": 0.4637384492961624,
+      "test_f1_weighted": 0.62567630324544,
+      "test_loss": 1.3402121297244367
+    },
+    {
+      "experiment": "recording_minmax_focal1",
+      "subject": 5,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_focal1/subject_05/lstm_seed1_20261013_175203_summary.json",
+      "test_accuracy": 0.6887931034482758,
+      "test_f1_macro": 0.5618948160388125,
+      "test_f1_weighted": 0.6526113446534932,
+      "test_loss": 1.039897861552238
+    },
+    {
+      "experiment": "recording_minmax_focal1",
+      "subject": 6,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_focal1/subject_06/lstm_seed1_20261013_175805_summary.json",
+      "test_accuracy": 0.596551724137931,
+      "test_f1_macro": 0.45070336127977867,
+      "test_f1_weighted": 0.594826761867444,
+      "test_loss": 1.0778661760790595
+    },
+    {
+      "experiment": "recording_minmax_focal1",
+      "subject": 7,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_focal1/subject_07/lstm_seed1_20261013_180136_summary.json",
+      "test_accuracy": 0.6232758620689656,
+      "test_f1_macro": 0.41459252447145145,
+      "test_f1_weighted": 0.5726407092139388,
+      "test_loss": 0.7693297780793289
+    },
+    {
+      "experiment": "recording_minmax_focal1",
+      "subject": 8,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_focal1/subject_08/lstm_seed1_20261013_180326_summary.json",
+      "test_accuracy": 0.6844827586206896,
+      "test_f1_macro": 0.5373160625657811,
+      "test_f1_weighted": 0.6697469470665512,
+      "test_loss": 1.1518407569877032
+    },
+    {
+      "experiment": "recording_minmax_focal1",
+      "subject": 9,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_focal1/subject_09/lstm_seed1_20261013_180828_summary.json",
+      "test_accuracy": 0.6974137931034483,
+      "test_f1_macro": 0.5463770542297942,
+      "test_f1_weighted": 0.6860334826908224,
+      "test_loss": 0.7959448910992721
+    },
+    {
+      "experiment": "recording_minmax_focal1",
+      "subject": 10,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_focal1/subject_10/lstm_seed1_20261013_181322_summary.json",
+      "test_accuracy": 0.6801724137931034,
+      "test_f1_macro": 0.5598533404992813,
+      "test_f1_weighted": 0.6752549050613397,
+      "test_loss": 0.8178962941827446
+    },
+    {
+      "experiment": "recording_minmax_head64",
+      "subject": 1,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_head64/subject_01/lstm_seed1_20261013_181743_summary.json",
+      "test_accuracy": 0.6172413793103448,
+      "test_f1_macro": 0.467210243998137,
+      "test_f1_weighted": 0.6054109249550768,
+      "test_loss": 1.6003986638167809
+    },
+    {
+      "experiment": "recording_minmax_head64",
+      "subject": 2,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_head64/subject_02/lstm_seed1_20261013_182154_summary.json",
+      "test_accuracy": 0.7387931034482759,
+      "test_f1_macro": 0.6150205865036497,
+      "test_f1_weighted": 0.727047522100993,
+      "test_loss": 0.8144213923092546
+    },
+    {
+      "experiment": "recording_minmax_head64",
+      "subject": 3,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_head64/subject_03/lstm_seed1_20261013_182535_summary.json",
+      "test_accuracy": 0.7612068965517241,
+      "test_f1_macro": 0.6568331481724815,
+      "test_f1_weighted": 0.7566591599263013,
+      "test_loss": 0.8095129656505065
+    },
+    {
+      "experiment": "recording_minmax_head64",
+      "subject": 4,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_head64/subject_04/lstm_seed1_20261013_182948_summary.json",
+      "test_accuracy": 0.5948275862068966,
+      "test_f1_macro": 0.41729666929495907,
+      "test_f1_weighted": 0.5951435757229112,
+      "test_loss": 2.0102617198023305
+    },
+    {
+      "experiment": "recording_minmax_head64",
+      "subject": 5,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_head64/subject_05/lstm_seed1_20261013_183346_summary.json",
+      "test_accuracy": 0.6939655172413793,
+      "test_f1_macro": 0.556583445800769,
+      "test_f1_weighted": 0.6497577953319029,
+      "test_loss": 1.4743954241774566
+    },
+    {
+      "experiment": "recording_minmax_head64",
+      "subject": 6,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_head64/subject_06/lstm_seed1_20261013_183748_summary.json",
+      "test_accuracy": 0.6336206896551724,
+      "test_f1_macro": 0.5394203941327848,
+      "test_f1_weighted": 0.6451318082215145,
+      "test_loss": 1.3347066665517873
+    },
+    {
+      "experiment": "recording_minmax_head64",
+      "subject": 7,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_head64/subject_07/lstm_seed1_20261013_184113_summary.json",
+      "test_accuracy": 0.6646551724137931,
+      "test_f1_macro": 0.529782751462671,
+      "test_f1_weighted": 0.6483262935865014,
+      "test_loss": 1.0485398868034626
+    },
+    {
+      "experiment": "recording_minmax_head64",
+      "subject": 8,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_head64/subject_08/lstm_seed1_20261013_184511_summary.json",
+      "test_accuracy": 0.6879310344827586,
+      "test_f1_macro": 0.5621524655821711,
+      "test_f1_weighted": 0.6891242460100738,
+      "test_loss": 1.1677590888122031
+    },
+    {
+      "experiment": "recording_minmax_head64",
+      "subject": 9,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_head64/subject_09/lstm_seed1_20261013_184919_summary.json",
+      "test_accuracy": 0.6758620689655173,
+      "test_f1_macro": 0.5118851961775647,
+      "test_f1_weighted": 0.6609029310077154,
+      "test_loss": 1.3237904162242495
+    },
+    {
+      "experiment": "recording_minmax_head64",
+      "subject": 10,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_head64/subject_10/lstm_seed1_20261013_185400_summary.json",
+      "test_accuracy": 0.6939655172413793,
+      "test_f1_macro": 0.575689949641303,
+      "test_f1_weighted": 0.693140326326059,
+      "test_loss": 1.0378769336075617
+    },
+    {
+      "experiment": "recording_minmax_head64_focal1",
+      "subject": 1,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_head64_focal1/subject_01/lstm_seed1_20261013_185832_summary.json",
+      "test_accuracy": 0.6224137931034482,
+      "test_f1_macro": 0.453936202521285,
+      "test_f1_weighted": 0.6094940739954284,
+      "test_loss": 1.09943543631455
+    },
+    {
+      "experiment": "recording_minmax_head64_focal1",
+      "subject": 2,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_head64_focal1/subject_02/lstm_seed1_20261013_190253_summary.json",
+      "test_accuracy": 0.7370689655172413,
+      "test_f1_macro": 0.6282999784873116,
+      "test_f1_weighted": 0.7319326439298036,
+      "test_loss": 0.6784180517854361
+    },
+    {
+      "experiment": "recording_minmax_head64_focal1",
+      "subject": 3,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_head64_focal1/subject_03/lstm_seed1_20261013_190639_summary.json",
+      "test_accuracy": 0.696551724137931,
+      "test_f1_macro": 0.5645440639795561,
+      "test_f1_weighted": 0.6844809410606212,
+      "test_loss": 0.8137761205918524
+    },
+    {
+      "experiment": "recording_minmax_head64_focal1",
+      "subject": 4,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_head64_focal1/subject_04/lstm_seed1_20261013_191136_summary.json",
+      "test_accuracy": 0.5956896551724138,
+      "test_f1_macro": 0.4155112959140163,
+      "test_f1_weighted": 0.5876976717465827,
+      "test_loss": 1.810793033139459
+    },
+    {
+      "experiment": "recording_minmax_head64_focal1",
+      "subject": 5,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_head64_focal1/subject_05/lstm_seed1_20261013_191547_summary.json",
+      "test_accuracy": 0.7267241379310345,
+      "test_f1_macro": 0.5977886820517353,
+      "test_f1_weighted": 0.6834370306536176,
+      "test_loss": 1.187544907863611
+    },
+    {
+      "experiment": "recording_minmax_head64_focal1",
+      "subject": 6,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_head64_focal1/subject_06/lstm_seed1_20261013_191952_summary.json",
+      "test_accuracy": 0.6172413793103448,
+      "test_f1_macro": 0.4891551075557093,
+      "test_f1_weighted": 0.6124310966246981,
+      "test_loss": 1.2677737556654831
+    },
+    {
+      "experiment": "recording_minmax_head64_focal1",
+      "subject": 7,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_head64_focal1/subject_07/lstm_seed1_20261013_192502_summary.json",
+      "test_accuracy": 0.6405172413793103,
+      "test_f1_macro": 0.4900877677503727,
+      "test_f1_weighted": 0.6165089133646572,
+      "test_loss": 1.3008564274886558
+    },
+    {
+      "experiment": "recording_minmax_head64_focal1",
+      "subject": 8,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_head64_focal1/subject_08/lstm_seed1_20261013_193016_summary.json",
+      "test_accuracy": 0.6767241379310345,
+      "test_f1_macro": 0.5560314211434308,
+      "test_f1_weighted": 0.6823373051329441,
+      "test_loss": 1.0765374662547276
+    },
+    {
+      "experiment": "recording_minmax_head64_focal1",
+      "subject": 9,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_head64_focal1/subject_09/lstm_seed1_20261013_193413_summary.json",
+      "test_accuracy": 0.7120689655172414,
+      "test_f1_macro": 0.56902118531215,
+      "test_f1_weighted": 0.6967631934677871,
+      "test_loss": 0.738871712725738
+    },
+    {
+      "experiment": "recording_minmax_head64_focal1",
+      "subject": 10,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_head64_focal1/subject_10/lstm_seed1_20261013_193822_summary.json",
+      "test_accuracy": 0.656896551724138,
+      "test_f1_macro": 0.5246583083470941,
+      "test_f1_weighted": 0.6515365426196724,
+      "test_loss": 0.8483770070404842
+    },
+    {
+      "experiment": "recording_minmax_mlp",
+      "subject": 1,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_mlp/subject_01/lstm_seed1_20261013_194207_summary.json",
+      "test_accuracy": 0.6267241379310344,
+      "test_f1_macro": 0.4718073255502089,
+      "test_f1_weighted": 0.6245793497645712,
+      "test_loss": 1.2598696133186078
+    },
+    {
+      "experiment": "recording_minmax_mlp",
+      "subject": 2,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_mlp/subject_02/lstm_seed1_20261013_194438_summary.json",
+      "test_accuracy": 0.7060344827586207,
+      "test_f1_macro": 0.5445745258846986,
+      "test_f1_weighted": 0.6946513883982568,
+      "test_loss": 0.9285430973973767
+    },
+    {
+      "experiment": "recording_minmax_mlp",
+      "subject": 3,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_mlp/subject_03/lstm_seed1_20261013_194655_summary.json",
+      "test_accuracy": 0.6724137931034483,
+      "test_f1_macro": 0.49670845753067105,
+      "test_f1_weighted": 0.649713442199017,
+      "test_loss": 1.2233928028108745
+    },
+    {
+      "experiment": "recording_minmax_mlp",
+      "subject": 4,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_mlp/subject_04/lstm_seed1_20261013_194949_summary.json",
+      "test_accuracy": 0.5801724137931035,
+      "test_f1_macro": 0.41258799506294347,
+      "test_f1_weighted": 0.5889938925581969,
+      "test_loss": 1.6264064755933039
+    },
+    {
+      "experiment": "recording_minmax_mlp",
+      "subject": 5,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_mlp/subject_05/lstm_seed1_20261013_195311_summary.json",
+      "test_accuracy": 0.7137931034482758,
+      "test_f1_macro": 0.5885459856648009,
+      "test_f1_weighted": 0.6949785860022005,
+      "test_loss": 1.0361083198547492
+    },
+    {
+      "experiment": "recording_minmax_mlp",
+      "subject": 6,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_mlp/subject_06/lstm_seed1_20261013_195644_summary.json",
+      "test_accuracy": 0.5784482758620689,
+      "test_f1_macro": 0.4476921048664275,
+      "test_f1_weighted": 0.5828519181721739,
+      "test_loss": 1.769266072634993
+    },
+    {
+      "experiment": "recording_minmax_mlp",
+      "subject": 7,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_mlp/subject_07/lstm_seed1_20261013_200002_summary.json",
+      "test_accuracy": 0.7068965517241379,
+      "test_f1_macro": 0.5594713847573459,
+      "test_f1_weighted": 0.6864115185968468,
+      "test_loss": 1.0375385415965113
+    },
+    {
+      "experiment": "recording_minmax_mlp",
+      "subject": 8,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_mlp/subject_08/lstm_seed1_20261013_200323_summary.json",
+      "test_accuracy": 0.6681034482758621,
+      "test_f1_macro": 0.547577024026171,
+      "test_f1_weighted": 0.6726120372621204,
+      "test_loss": 1.092722905915359
+    },
+    {
+      "experiment": "recording_minmax_mlp",
+      "subject": 9,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_mlp/subject_09/lstm_seed1_20261013_200541_summary.json",
+      "test_accuracy": 0.6767241379310345,
+      "test_f1_macro": 0.5822256597747867,
+      "test_f1_weighted": 0.6740150731807791,
+      "test_loss": 0.9993476423723945
+    },
+    {
+      "experiment": "recording_minmax_mlp",
+      "subject": 10,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/recording_minmax_mlp/subject_10/lstm_seed1_20261013_200839_summary.json",
+      "test_accuracy": 0.675,
+      "test_f1_macro": 0.5397958658411252,
+      "test_f1_weighted": 0.6592445356804625,
+      "test_loss": 1.293116299448342
+    },
+    {
+      "experiment": "window_minmax_cnn",
+      "subject": 1,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/window_minmax_cnn/subject_01/lstm_seed1_20261013_201127_summary.json",
+      "test_accuracy": 0.5887931034482758,
+      "test_f1_macro": 0.4261457389383431,
+      "test_f1_weighted": 0.584219172658601,
+      "test_loss": 1.5894468110183189
+    },
+    {
+      "experiment": "window_minmax_cnn",
+      "subject": 2,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/window_minmax_cnn/subject_02/lstm_seed1_20261013_201606_summary.json",
+      "test_accuracy": 0.6560344827586206,
+      "test_f1_macro": 0.4976652443099941,
+      "test_f1_weighted": 0.6290481791601139,
+      "test_loss": 1.1383760867447688
+    },
+    {
+      "experiment": "window_minmax_cnn",
+      "subject": 3,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/window_minmax_cnn/subject_03/lstm_seed1_20261013_202117_summary.json",
+      "test_accuracy": 0.6793103448275862,
+      "test_f1_macro": 0.5471866533745097,
+      "test_f1_weighted": 0.6661059214556393,
+      "test_loss": 0.969287208236497
+    },
+    {
+      "experiment": "window_minmax_cnn",
+      "subject": 4,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/window_minmax_cnn/subject_04/lstm_seed1_20261013_202644_summary.json",
+      "test_accuracy": 0.5974137931034482,
+      "test_f1_macro": 0.4664945861840691,
+      "test_f1_weighted": 0.5924489610702148,
+      "test_loss": 1.2101943090044218
+    },
+    {
+      "experiment": "window_minmax_cnn",
+      "subject": 5,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/window_minmax_cnn/subject_05/lstm_seed1_20261013_203209_summary.json",
+      "test_accuracy": 0.6887931034482758,
+      "test_f1_macro": 0.5699515306606363,
+      "test_f1_weighted": 0.6629716774063209,
+      "test_loss": 0.9070821501057723
+    },
+    {
+      "experiment": "window_minmax_cnn",
+      "subject": 6,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/window_minmax_cnn/subject_06/lstm_seed1_20261013_203649_summary.json",
+      "test_accuracy": 0.603448275862069,
+      "test_f1_macro": 0.4872348472552299,
+      "test_f1_weighted": 0.5911316731912312,
+      "test_loss": 1.1913725261030526
+    },
+    {
+      "experiment": "window_minmax_cnn",
+      "subject": 7,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/window_minmax_cnn/subject_07/lstm_seed1_20261013_204129_summary.json",
+      "test_accuracy": 0.6681034482758621,
+      "test_f1_macro": 0.5507709562451695,
+      "test_f1_weighted": 0.6544175876679297,
+      "test_loss": 1.0136991484411833
+    },
+    {
+      "experiment": "window_minmax_cnn",
+      "subject": 8,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/window_minmax_cnn/subject_08/lstm_seed1_20261013_204609_summary.json",
+      "test_accuracy": 0.678448275862069,
+      "test_f1_macro": 0.5657845495401829,
+      "test_f1_weighted": 0.6809358293159061,
+      "test_loss": 0.9656865876296471
+    },
+    {
+      "experiment": "window_minmax_cnn",
+      "subject": 9,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/window_minmax_cnn/subject_09/lstm_seed1_20261013_205039_summary.json",
+      "test_accuracy": 0.6853448275862069,
+      "test_f1_macro": 0.5640107222573733,
+      "test_f1_weighted": 0.6734878934129386,
+      "test_loss": 1.0621412215561703
+    },
+    {
+      "experiment": "window_minmax_cnn",
+      "subject": 10,
+      "summary_path": "results/gjwifi/runs/paper_6class/overnight_screen/window_minmax_cnn/subject_10/lstm_seed1_20261013_205524_summary.json",
+      "test_accuracy": 0.6775862068965517,
+      "test_f1_macro": 0.593119957304352,
+      "test_f1_weighted": 0.6785653610287383,
+      "test_loss": 0.9768149770539383
+    }
+  ],
+  "experiments": [
+    {
+      "experiment": "recording_minmax_cnn_cross_entropy",
+      "fold_count": 10,
+      "subjects": "1 2 3 4 5 6 7 8 9 10",
+      "test_accuracy_mean": 0.665948275862069,
+      "test_accuracy_std": 0.043399843010834056,
+      "test_f1_macro_mean": 0.5221021180961244,
+      "test_f1_macro_std": 0.0567097397785422,
+      "test_f1_weighted_mean": 0.6533713371518322,
+      "test_f1_weighted_std": 0.04304778849809582,
+      "test_loss_mean": 1.33087214875601,
+      "test_loss_std": 0.3385162937829796
+    },
+    {
+      "experiment": "recording_minmax_focal1",
+      "fold_count": 10,
+      "subjects": "1 2 3 4 5 6 7 8 9 10",
+      "test_accuracy_mean": 0.6601724137931034,
+      "test_accuracy_std": 0.04617557696494951,
+      "test_f1_macro_mean": 0.5089035760994987,
+      "test_f1_macro_std": 0.06531668803412481,
+      "test_f1_weighted_mean": 0.6450370304268475,
+      "test_f1_weighted_std": 0.04857560515617171,
+      "test_loss_mean": 0.9617292548962296,
+      "test_loss_std": 0.2794835277276144
+    },
+    {
+      "experiment": "recording_minmax_head64",
+      "fold_count": 10,
+      "subjects": "1 2 3 4 5 6 7 8 9 10",
+      "test_accuracy_mean": 0.6762068965517242,
+      "test_accuracy_std": 0.051593385182947774,
+      "test_f1_macro_mean": 0.543187485076649,
+      "test_f1_macro_std": 0.06869062159909567,
+      "test_f1_weighted_mean": 0.6670644583189049,
+      "test_f1_weighted_std": 0.05048121775266436,
+      "test_loss_mean": 1.2621663157755594,
+      "test_loss_std": 0.3709408392435275
+    },
+    {
+      "experiment": "recording_minmax_head64_focal1",
+      "fold_count": 10,
+      "subjects": "1 2 3 4 5 6 7 8 9 10",
+      "test_accuracy_mean": 0.6681896551724138,
+      "test_accuracy_std": 0.04923186222785517,
+      "test_f1_macro_mean": 0.5289034013062661,
+      "test_f1_macro_std": 0.06651894958574767,
+      "test_f1_weighted_mean": 0.6556619412595812,
+      "test_f1_weighted_std": 0.0471281901134526,
+      "test_loss_mean": 1.0822383918869998,
+      "test_loss_std": 0.3386511586114235
+    },
+    {
+      "experiment": "recording_minmax_mlp",
+      "fold_count": 10,
+      "subjects": "1 2 3 4 5 6 7 8 9 10",
+      "test_accuracy_mean": 0.6604310344827586,
+      "test_accuracy_std": 0.04951450448150938,
+      "test_f1_macro_mean": 0.519098632895918,
+      "test_f1_macro_std": 0.05916786541389718,
+      "test_f1_weighted_mean": 0.6528051741814626,
+      "test_f1_weighted_std": 0.04125034595193115,
+      "test_loss_mean": 1.226631177094251,
+      "test_loss_std": 0.27694949174231365
+    },
+    {
+      "experiment": "window_minmax_cnn",
+      "fold_count": 10,
+      "subjects": "1 2 3 4 5 6 7 8 9 10",
+      "test_accuracy_mean": 0.6523275862068966,
+      "test_accuracy_std": 0.039682337022678635,
+      "test_f1_macro_mean": 0.526836478606986,
+      "test_f1_macro_std": 0.054095894142221566,
+      "test_f1_weighted_mean": 0.6413332256367634,
+      "test_f1_weighted_std": 0.03882215142497051,
+      "test_loss_mean": 1.102410102589377,
+      "test_loss_std": 0.19940562808634635
+    }
+  ]
+}

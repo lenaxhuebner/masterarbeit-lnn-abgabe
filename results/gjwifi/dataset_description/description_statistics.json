@@ -1,0 +1,78 @@
+{
+  "scope": "GJWiFi environment 1, validation of fold_test_subject_01; test excluded",
+  "manifest": "data/manifests/gjwifi/paper_6class/losocv/environment_1/fold_test_subject_01.csv",
+  "example_subject": 2,
+  "channels_zero_based": [
+    0,
+    14,
+    29
+  ],
+  "channel_selection": "Fixed antenna1 subcarriers1/15/30, not signal-selected",
+  "example_selection": "First available subject with all six classes and native validation timestamps; within each class window nearest median packet count, ties lexicographic ID",
+  "amplitude_processing": "Existing Hampel-filtered CSI amplitudes, then per-recording and per-channel MinMax matching model loader; no extra smoothing/interpolation",
+  "native_validation_windows": 1922,
+  "excluded_reconstructed_windows": 171,
+  "timing": "Unique adjacent packet pairs inside native validation windows, deduplicated across overlapping windows. Not full recording coverage. No transitions across windows/recordings added.",
+  "unique_packet_intervals": 554111,
+  "histogram_count": 554111,
+  "nominal_interval_ms": 3.125,
+  "interval_ms": {
+    "min": 0.16999244689941406,
+    "median": 3.1249523162841797,
+    "mean": 3.2111893676293697,
+    "p95": 3.2179998233914375,
+    "p99": 6.257057189941406,
+    "max": 106.14395141601562
+  },
+  "fraction_above_twice_nominal": 0.0138293590995306,
+  "examples": [
+    {
+      "label": 0,
+      "activity": "Keine Bewegung",
+      "id": "E1_S02_C02_A03_T05|window=01",
+      "recording": "E1_S02_C02_A03_T05",
+      "packets": 302,
+      "duration_seconds": 0.9967930316925049
+    },
+    {
+      "label": 1,
+      "activity": "Fallen",
+      "id": "E1_S02_C01_A02_T10|window=03",
+      "recording": "E1_S02_C01_A02_T10",
+      "packets": 310,
+      "duration_seconds": 0.9968969821929932
+    },
+    {
+      "label": 2,
+      "activity": "Gehen",
+      "id": "E1_S02_C03_A08_T08|window=01",
+      "recording": "E1_S02_C03_A08_T08",
+      "packets": 305,
+      "duration_seconds": 0.9968770146369934
+    },
+    {
+      "label": 3,
+      "activity": "Drehen",
+      "id": "E1_S02_C03_A09_T01|window=03",
+      "recording": "E1_S02_C03_A09_T01",
+      "packets": 306,
+      "duration_seconds": 0.9968230724334717
+    },
+    {
+      "label": 4,
+      "activity": "Hinsetzen/Aufstehen",
+      "id": "E1_S02_C04_A10_T02|window=00",
+      "recording": "E1_S02_C04_A10_T02",
+      "packets": 297,
+      "duration_seconds": 0.9998959898948669
+    },
+    {
+      "label": 5,
+      "activity": "Stift aufheben",
+      "id": "E1_S02_C05_A12_T03|window=01",
+      "recording": "E1_S02_C05_A12_T03",
+      "packets": 307,
+      "duration_seconds": 0.9967789649963379
+    }
+  ]
+}

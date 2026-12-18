@@ -1,0 +1,48 @@
+{
+  "recording": "N",
+  "archive_entry": "Data/fine_grained/Classroom/80MHz/3mo/m1/CSI_pcap/N.pcap",
+  "raw_sha256": "4cf73ab1d515152a43c809ce16168e6126d195c2e2491deae75185da8c10011b",
+  "raw_bytes": 506179324,
+  "compressed_bytes": 378892642,
+  "zip_crc_verified": true,
+  "packets": 460163,
+  "duration_s": 819.2127208709717,
+  "median_dt_s": 0.00167083740234375,
+  "p99_dt_s": 0.0038900375366210938,
+  "max_dt_s": 5.195984840393066,
+  "nonpositive_dt": 0,
+  "decoder_reference_first_100_packets": "not repeated",
+  "boundary_rule": "round proportional boundaries; see original MATLAB fractional-index issue",
+  "splits": [
+    {
+      "split": "Train",
+      "samples": 1969,
+      "shape": [
+        1969,
+        50,
+        242,
+        2
+      ],
+      "first_packet": 3026,
+      "last_packet": 101475,
+      "first_time": 1525530110.323533,
+      "last_time": 1525530283.829675,
+      "bytes": 85609322
+    },
+    {
+      "split": "Test",
+      "samples": 669,
+      "shape": [
+        669,
+        50,
+        242,
+        2
+      ],
+      "first_packet": 101955,
+      "last_packet": 135404,
+      "first_time": 1525530284.67435,
+      "last_time": 1525530344.039877,
+      "bytes": 29055787
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+--- original/2test_8_parameterPredictSeg_scaler.py
++++ compat/2test_8_parameterPredictSeg_scaler.py
+@@ -2,7 +2,8 @@
+ import time
+ 
+ import numpy as np
+-import tensorflow as tf
++import tensorflow.compat.v1 as tf
++tf.disable_v2_behavior()
+ import sys
+ from sklearn import metrics
+ import math

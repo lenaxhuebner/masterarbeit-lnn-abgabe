@@ -1,0 +1,2962 @@
+{
+  "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+  "files": [
+    {
+      "file": "data1/drink.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 91906394,
+      "sha256": "c41b280ee745ba224e68e847a93be80efcd0003b435ea5fcefa5a5f2aa42127e",
+      "counts": {
+        "physical_rows": 210093,
+        "valid_csi_rows": 210060,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 33
+      },
+      "field_counts": {
+        "15": 210060,
+        "4": 2,
+        "9": 1,
+        "12": 1,
+        "10": 1
+      },
+      "bad_examples": [
+        {
+          "line": 6165,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,30461479,1a:00:00:00:00:00,-62,11,-93,4,43,6,30461479,47,0,128,0,\"[0,0,0,0,0,0,0,0,12,-2,12,-1,1E (30745) task_wdt: Task watchdog g"
+        },
+        {
+          "line": 12573,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,60463596,1a:00:00:00:00:00,-63,11,-93,4,43,6,60463596,47,0,128,0,\"[0,0,0,0,0,0,0,0,9,7,9,7,9,8,8,10,8,10,7,11,7,12,7,12,6,11,5,11,5"
+        },
+        {
+          "line": 19084,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,90461714,1a:00:00:00:00:00,-63,11,-93,4,43,6,90461714,47,0,128,0,\"[0,0,0,0,0,0,0,0,-2,-10,-2,-11,-1,-11,-1,-12,-1,-12,0,-12,0,-12,0"
+        },
+        {
+          "line": 25515,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,120455831,1a:00:00:00:00:00,-63,11,-93,4,43,6,120455831,47,0,128,0,\"[0,0,0,0,0,0,0,0,-1,-11,-1,-11,-1,-11,0,-12,0,-12,0,-13,1,-13,1"
+        },
+        {
+          "line": 31974,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,150465735,1a:00:00:00:00:00,-64,11,-93,4,43,6,150465735,47,0,128,0,\"[0,0,0,0,0,0,0,0,8,-5,8,-5,9,-6,10,-6,10,-6,11,-6,11,-6,E (1507"
+        }
+      ],
+      "csi_integer_range": [
+        -60,
+        47
+      ],
+      "first_1000_payloads_sha256": "7b55dc6ba387850daee06dc5c2de40d0ec5ca61328e723dd747e9f214d3fc24a",
+      "start_timestamp_us": 513009,
+      "end_timestamp_us": 999923228,
+      "duration_seconds": 999.410219,
+      "observed_packet_rate_hz": 210.1839625075917,
+      "seq_equals_local_timestamp": true,
+      "dt_zero": 0,
+      "dt_negative": 0,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 2000.0,
+        "50": 4000.0,
+        "95": 6069.0,
+        "99": 10000.0,
+        "100": 50081.0
+      },
+      "gaps_gt_10ms": 1012,
+      "gaps_gt_100ms": 0,
+      "gaps_gt_1s": 0,
+      "official_timestamp_index_mismatches_line_parser": 0,
+      "official_resampled_count_estimate": 149912,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data1/eat.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 92223942,
+      "sha256": "aa566338ed02aa4f5cf981eab13e94c8cde340992099e493352c14e0ff5b2227",
+      "counts": {
+        "physical_rows": 198353,
+        "valid_csi_rows": 198322,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 31
+      },
+      "field_counts": {
+        "15": 198322,
+        "4": 1,
+        "2": 1,
+        "3": 1,
+        "10": 1
+      },
+      "bad_examples": [
+        {
+          "line": 5914,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,30456753,1a:00:00:00:00:00,-61,11,-93,4,46,6,30456753,47,0,128,0,\"[0,0,0,0,0,0,0,0,-17,1,-16,-1,-17,0,-19,-1,-18,-1,-20,-2,-20,-2,-"
+        },
+        {
+          "line": 11812,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,60462876,1a:00:00:00:00:00,-61,11,-93,4,46,6,60462876,47,0,128,0,\"[0,0,0,0,0,0,0,0,-E (60745) task_wdt: Task watchdog got triggered"
+        },
+        {
+          "line": 17715,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,90458998,1a:00:00:00:00:00,-62,11,-93,4,46,6,90458998,47,0,128,0,\"[0,0,0,0,0,0,0,0,-9,-11,-9,-11,-9,-11,-10,-13,-9,-15,-10,-15,-9,-"
+        },
+        {
+          "line": 23680,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,120455118,1a:00:00:00:00:00,-62,11,-93,4,46,6,120455118,47,0,128,0,\"[0,0,0,0,0,0,0,0,5,-14,6,-14,7,-13,10,-14,10,-14,11,-15,12,-12,"
+        },
+        {
+          "line": 29591,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,150461240,1a:00:00:00:00:00,-61,11,-93,4,46,6,150461240,47,0,128,0,\"[0,0,0,0,0,0,0,0,9,-12,10,-10,11,-11,13,-11,13E (150745) task_w"
+        }
+      ],
+      "csi_integer_range": [
+        -70,
+        58
+      ],
+      "first_1000_payloads_sha256": "8397b8119e6a9b922464bb9f1c1d24471e797cfde1395e6fc18bf58114678096",
+      "start_timestamp_us": 511576,
+      "end_timestamp_us": 1003200600,
+      "duration_seconds": 1002.689024,
+      "observed_packet_rate_hz": 197.7901375731026,
+      "seq_equals_local_timestamp": true,
+      "dt_zero": 0,
+      "dt_negative": 0,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 1744.0,
+        "50": 5174.0,
+        "95": 6834.0,
+        "99": 10000.0,
+        "100": 54000.0
+      },
+      "gaps_gt_10ms": 1859,
+      "gaps_gt_100ms": 0,
+      "gaps_gt_1s": 0,
+      "official_timestamp_index_mismatches_line_parser": 0,
+      "official_resampled_count_estimate": 150404,
+      "official_nonoverlap_windows_estimate": {
+        "500": 300,
+        "1000": 150,
+        "2000": 75
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data1/empty.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 91723934,
+      "sha256": "27da6f61fc614149dd5e50e8af06c0423304c36b6ec31cf145947909f7dbb400",
+      "counts": {
+        "physical_rows": 190531,
+        "valid_csi_rows": 190523,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 8
+      },
+      "field_counts": {
+        "15": 190523
+      },
+      "bad_examples": [
+        {
+          "line": 6103,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,32225632,1a:00:00:00:00:00,-54,11,-96,4,43,6,32225632,47,0,128,0,\"[0,0,0,0,0,0,0,0,-10,25,-9,24,-13,25,-13,26,-16,26,-16,26,-19,26,"
+        },
+        {
+          "line": 11857,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,62243745,1a:00:00:00:00:00,-54,11,-96,4,43,6,62243745,47,0,128,0,\"[0,0,0,0,0,0,0,0,19,20,19,19,19,22,17,24,18,26,19,26,17,28,15,27,"
+        },
+        {
+          "line": 26421,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,138590032,1a:00:00:00:00:00,-54,11,-96,4,43,6,138590032,47,0,128,0,\"[0,0,0,0,0,0,0,0,20,-16,20,-16,25,-15,25,-16,25,-15,28,-17,27,-"
+        },
+        {
+          "line": 89710,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,471381250,1a:00:00:00:00:00,-54,11,-96,4,43,6,471381250,47,0,128,0,\"[0,0,0,0,0,0,0,0,0,26,-3,25,-5,29,-7,29,-7,28,-10,31,-11,28,-15"
+        },
+        {
+          "line": 130946,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,687574026,1a:00:00:00:00:00,-54,11,-96,4,43,6,687574026,47,0,128,0,\"[0,0,0,0,0,0,0,0,-25,-9,-24,-11,-26,-14,-23,-18,-24,-21,-23,-21"
+        }
+      ],
+      "csi_integer_range": [
+        -102,
+        92
+      ],
+      "first_1000_payloads_sha256": "fa5969df81e26f48935d62541f84ede08772df91121830669d7a78095406f2ae",
+      "start_timestamp_us": 513784,
+      "end_timestamp_us": 999942481,
+      "duration_seconds": 999.428697,
+      "observed_packet_rate_hz": 190.6319085812682,
+      "seq_equals_local_timestamp": true,
+      "dt_zero": 0,
+      "dt_negative": 0,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 143.0,
+        "50": 5215.0,
+        "95": 10000.0,
+        "99": 30904.790000000008,
+        "100": 79384.0
+      },
+      "gaps_gt_10ms": 8825,
+      "gaps_gt_100ms": 0,
+      "gaps_gt_1s": 0,
+      "official_timestamp_index_mismatches_line_parser": 0,
+      "official_resampled_count_estimate": 149915,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data1/sleep.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 84151109,
+      "sha256": "b879625d0a351fe7c05902d091e7bf6facfd9f13c672ebadbdf19c5a916eddc0",
+      "counts": {
+        "physical_rows": 200034,
+        "valid_csi_rows": 200009,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 25
+      },
+      "field_counts": {
+        "15": 200009,
+        "9": 1,
+        "10": 2,
+        "4": 1,
+        "3": 1
+      },
+      "bad_examples": [
+        {
+          "line": 6431,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,30465644,1a:00:00:00:00:00,-74,11,-93,4,55,6,30465644,47,0,128,0,\"[0,0,E (30746) task_wdt: Task watchdog got triggered. The followi"
+        },
+        {
+          "line": 14369,
+          "error": "field_count=9",
+          "prefix": "CSI_DATA,68799728,1a:00:00:00:00:00,-76,11,-93,4,55,E (69086) task_wdt: Task watchdog got triggered. The following tasks/users did not reset"
+        },
+        {
+          "line": 21032,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,98797791,1a:00:00:00:00:00,-76,11,-93,4,55,6,98797791,47,0,128,0,\"[0,0,0,0,0,0,0,0,10,3,10,3,11,3,11,4,11,4,11,5,11,4,10,5,9,5,10,6"
+        },
+        {
+          "line": 27679,
+          "error": "',' expected after '\"'",
+          "prefix": "CSI_DATA,128795853,1a:00:00:00:00:00,-76,11,-93,4,55,6,128795853,47,0,128,0,\"[0,0,0,0,0,0,0,0,-4,8,-5,9,-6,9,-7,9,-8,8,-8,8,-8,7,-8,6,-8,5,-"
+        },
+        {
+          "line": 34284,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,158793915,1a:00:00:00:00:00,-76,11,-93,4,55,6,158793915,47,0,128,0,\"[0,0,0,0,0,0,0,0,-5,-8,-5,-9,-4,-10,-3,-11,-3,-11,-3,-11,-2,-10"
+        }
+      ],
+      "csi_integer_range": [
+        -59,
+        60
+      ],
+      "first_1000_payloads_sha256": "da0319034912f20d7fe9d325b26f9ebbc505b959f2dd4dd379215f58df20e324",
+      "start_timestamp_us": 512193,
+      "end_timestamp_us": 915955751,
+      "duration_seconds": 915.443558,
+      "observed_packet_rate_hz": 218.4831585215,
+      "seq_equals_local_timestamp": true,
+      "dt_zero": 0,
+      "dt_negative": 0,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 2000.0,
+        "50": 4000.0,
+        "95": 6102.0,
+        "99": 10000.0,
+        "100": 56000.0
+      },
+      "gaps_gt_10ms": 1090,
+      "gaps_gt_100ms": 0,
+      "gaps_gt_1s": 0,
+      "official_timestamp_index_mismatches_line_parser": 0,
+      "official_resampled_count_estimate": 137317,
+      "official_nonoverlap_windows_estimate": {
+        "500": 274,
+        "1000": 137,
+        "2000": 68
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data1/smoke.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 91926280,
+      "sha256": "9be7f87eadaebe5356336dd114ce6880fee9d3a569a336c75f23c8a667660e91",
+      "counts": {
+        "physical_rows": 198442,
+        "valid_csi_rows": 198410,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 32
+      },
+      "field_counts": {
+        "15": 198410,
+        "10": 3,
+        "3": 1,
+        "6": 1
+      },
+      "bad_examples": [
+        {
+          "line": 5925,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,30457181,1a:00:00:00:00:00,-61,11,-92,4,45,6,30457181,47,0,128,0,\"[0,0,0,0,0,0,0,0,-16,-7,-15,-7,-16,-8,-17,-9,-15,-10,-16,-12,-16,"
+        },
+        {
+          "line": 11907,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,60459295,1a:00:00:00:00:00,-59,11,-92,4,45,6,60459295,47,0,128,0,\"[0,0,0,0,0,0,0,0,-17,-10,-17,-10,-18,-12,-19,-12,-17,E (60745) ta"
+        },
+        {
+          "line": 17858,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,90459410,1a:00:00:00:00:00,-59,11,-92,4,45,6,90459410,47,0,128,0,\"[0,0,0,0,0,0,0,0,-1,19,-2,19,-2,22,-3,22,-5,23,-4,E (90745) task_"
+        },
+        {
+          "line": 23711,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,120453523,1a:00:00:00:00:00,-60,11,-92,4,45,6,120453523,47,0,128,0,\"[0,0,0,0,0,0,0,0,13,-13,15,-13,17,-12,19,-13,18,-11,21,-13,20,-"
+        },
+        {
+          "line": 29569,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,150453636,1a:00:00:00:00:00,-59,11,-92,4,45,6,150453636,47,0,128,0,\"[0,0,0,0,0,0,0,0,10,-16,11,-16,13,-16,16,-17,16,-14,19,-16,19,-"
+        }
+      ],
+      "csi_integer_range": [
+        -128,
+        127
+      ],
+      "first_1000_payloads_sha256": "93f86ee8aa8477675dc46127e7e42ddb8ae43189127042e9f2b887c1b95d344b",
+      "start_timestamp_us": 512866,
+      "end_timestamp_us": 999961046,
+      "duration_seconds": 999.44818,
+      "observed_packet_rate_hz": 198.5195470564567,
+      "seq_equals_local_timestamp": true,
+      "dt_zero": 0,
+      "dt_negative": 0,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 2000.0,
+        "50": 5012.0,
+        "95": 6338.0,
+        "99": 10000.0,
+        "100": 56001.0
+      },
+      "gaps_gt_10ms": 1716,
+      "gaps_gt_100ms": 0,
+      "gaps_gt_1s": 0,
+      "official_timestamp_index_mismatches_line_parser": 0,
+      "official_resampled_count_estimate": 149918,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data1/watch.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 91938206,
+      "sha256": "3d9222a4c876d8acd3a6b178ca94efe2930b717087fece256430a7a05c328cdd",
+      "counts": {
+        "physical_rows": 190183,
+        "valid_csi_rows": 190151,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 32
+      },
+      "field_counts": {
+        "15": 190151,
+        "10": 1,
+        "4": 1,
+        "3": 1
+      },
+      "bad_examples": [
+        {
+          "line": 5735,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,30459872,1a:00:00:00:00:00,-52,11,-94,4,42,6,30459872,47,0,128,0,\"[0,0,0,0,0,0,0,0,19,19,18,20,18,21,18,23,17,25,19,28,16,28,15,27,"
+        },
+        {
+          "line": 11448,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,60461037,1a:00:00:00:00:00,-52,11,-94,4,42,6,60461037,47,0,128,0,\"[0,0,0,0,0,0,0,0,10,26,9,25,8,27,6,28,4,29,5,32,1,32,0,31,0,33,-1"
+        },
+        {
+          "line": 17172,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,90458117,1a:00:00:00:00:00,-52,11,-96,4,42,6,90458117,47,0,128,0,\"[0,0,0,0,0,0,0,0,2,-27,5,-25,6,-28,9,-29,9,-29,10,-30,10,-29,13,-"
+        },
+        {
+          "line": 22872,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,120456239,1a:00:00:00:00:00,-52,11,-96,4,42,6,120456239,47,0,128,0,\"[0,0,0,0,0,0,0,0,-3,26,-5,25,-7,27,-7,28,-8,29,-8,31,-9,30,-10,"
+        },
+        {
+          "line": 28583,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,150456359,1a:00:00:00:00:00,-52,11,-96,4,42,6,150456359,47,0,128,0,\"[0,0,0,0,0,0,0,0,23,13,22,15,21,17,22,19,22,21,23,23,20,24,19,2"
+        }
+      ],
+      "csi_integer_range": [
+        -87,
+        76
+      ],
+      "first_1000_payloads_sha256": "917f882c047940cd17099befd4b4538352b91c9be22f94f900e5262e9eac1e99",
+      "start_timestamp_us": 506525,
+      "end_timestamp_us": 999967738,
+      "duration_seconds": 999.461213,
+      "observed_packet_rate_hz": 190.2535061157996,
+      "seq_equals_local_timestamp": true,
+      "dt_zero": 0,
+      "dt_negative": 0,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 1574.47,
+        "50": 6000.0,
+        "95": 7108.0,
+        "99": 11290.530000000028,
+        "100": 56000.0
+      },
+      "gaps_gt_10ms": 2428,
+      "gaps_gt_100ms": 0,
+      "gaps_gt_1s": 0,
+      "official_timestamp_index_mismatches_line_parser": 0,
+      "official_resampled_count_estimate": 149920,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data1/work.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 91875822,
+      "sha256": "2137e84ea5a67234d2c478df1450b34f67815794a938c27e4aeae18a7f2e42e6",
+      "counts": {
+        "physical_rows": 190959,
+        "valid_csi_rows": 190942,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 17
+      },
+      "field_counts": {
+        "15": 190942,
+        "2": 1
+      },
+      "bad_examples": [
+        {
+          "line": 9730,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,50908725,1a:00:00:00:00:00,-56,11,-96,4,44,6,50908725,47,0,128,0,\"[0,0,0,0,0,0,0,0,3,22,1,22,2,24,1,25,-1,26,1,27,-2,27,-4,26,-5,29"
+        },
+        {
+          "line": 15478,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,80894223,1a:00:00:00:00:00,-55,11,-96,4,44,6,80894223,47,0,128,0,\"[0,0,0,0,0,0,0,0,-22,-11,-21,-12,-24,-13,-25,-16,-24,-17,-25,-18,"
+        },
+        {
+          "line": 22790,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,119154375,1a:00:00:00:00:00,-55,11,-96,4,44,6,119154375,47,0,128,0,\"[0,0,0,0,0,0,0,0,-23,15,-22,14,-23,15,-26,14,-27,12,-30,14,-30,"
+        },
+        {
+          "line": 28501,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,149156493,1a:00:00:00:00:00,-55,11,-96,4,44,6,149156493,47,0,128,0,\"[0,0,0,0,0,0,0,0,-17,22,-16,20,-20,21,-21,22,-23,21,-24,23,-24,"
+        },
+        {
+          "line": 39580,
+          "error": "field_count=2",
+          "prefix": "CSI_DATA,2E (207795) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:\n"
+        }
+      ],
+      "csi_integer_range": [
+        -99,
+        98
+      ],
+      "first_1000_payloads_sha256": "f7367f0291cc1cc96d510b92f65cd2c3bfe37b338a5680a6b1de98d677b034f6",
+      "start_timestamp_us": 513390,
+      "end_timestamp_us": 999931698,
+      "duration_seconds": 999.418308,
+      "observed_packet_rate_hz": 191.05313407966906,
+      "seq_equals_local_timestamp": true,
+      "dt_zero": 0,
+      "dt_negative": 0,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 144.0,
+        "50": 5702.0,
+        "95": 9898.0,
+        "99": 15864.20000000004,
+        "100": 77847.0
+      },
+      "gaps_gt_10ms": 5548,
+      "gaps_gt_100ms": 0,
+      "gaps_gt_1s": 0,
+      "official_timestamp_index_mismatches_line_parser": 0,
+      "official_resampled_count_estimate": 149913,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data2/drink2.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 91936918,
+      "sha256": "5172c6ff183fb95b998a411138b0adfe3424ede6fadb9acc969cb6d1b8fa3efe",
+      "counts": {
+        "physical_rows": 188363,
+        "valid_csi_rows": 188332,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 31
+      },
+      "field_counts": {
+        "15": 188332,
+        "10": 1,
+        "3": 1,
+        "6": 1,
+        "7": 1,
+        "11": 1
+      },
+      "bad_examples": [
+        {
+          "line": 5716,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,30460256,1a:00:00:00:00:00,-62,11,-94,11,51,6,30460256,47,0,128,0,\"[0,0,0,0,0,0,0,0,14,30,13,31,13,33,10,35,9,36,9,39,7,39,7,37,8,3"
+        },
+        {
+          "line": 11421,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,60460138,1a:00:00:00:00:00,-63,11,-94,11,51,6,60460138,47,0,128,0,\"[0,0,0,0,0,0,0,0,-1,30,-3,30,-6,31,-8,32,-11,33,-12,35,-15,33,-1"
+        },
+        {
+          "line": 22938,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,120472328,1a:00:00:00:00:00,-74,11,-94,11,51,6,120472328,47,0,128,0,\"[0,0,0,0,0,0,0,0,3,-9,4,-8,4,-8,5,-8,6,-8,6,-8,7,-8,8,-7,8,-7,"
+        },
+        {
+          "line": 28949,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,150464423,1a:00:00:00:00:00,-61,11,-94,11,51,6,150464423,47,0,128,0,\"[0,0,0,0,0,0,0,0,-6,37,-11,36,-16,39,-18,40,-23,38,-2E (150756"
+        },
+        {
+          "line": 34586,
+          "error": "field_count=10",
+          "prefix": "CSI_DATA,180466518,1a:00:00:00:00:00,-62,11,-94,11,51,6,18046651E (180756) task_wdt: Task watchdog got triggered. The following tasks/users "
+        }
+      ],
+      "csi_integer_range": [
+        -128,
+        127
+      ],
+      "first_1000_payloads_sha256": "1de64793e3b9cd43ef1271d219e065c9a36903ca1465907ef3a56df015ee1e5e",
+      "start_timestamp_us": 355742,
+      "end_timestamp_us": 999952911,
+      "duration_seconds": 999.597169,
+      "observed_packet_rate_hz": 188.40789654137166,
+      "seq_equals_local_timestamp": true,
+      "dt_zero": 0,
+      "dt_negative": 0,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 771.3,
+        "50": 6000.0,
+        "95": 8000.0,
+        "99": 12000.0,
+        "100": 155658.0
+      },
+      "gaps_gt_10ms": 3805,
+      "gaps_gt_100ms": 1,
+      "gaps_gt_1s": 0,
+      "official_timestamp_index_mismatches_line_parser": 0,
+      "official_resampled_count_estimate": 149940,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data2/eat2.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 91923288,
+      "sha256": "9a1dd904a4f6c056b42ad6949f79a2a2ce54b19dfdbc05a638dca531cb1a5483",
+      "counts": {
+        "physical_rows": 189962,
+        "valid_csi_rows": 189930,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 32
+      },
+      "field_counts": {
+        "15": 189930,
+        "2": 1,
+        "3": 2,
+        "11": 1,
+        "8": 1,
+        "10": 1
+      },
+      "bad_examples": [
+        {
+          "line": 5836,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,31156133,1a:00:00:00:00:00,-52,11,-94,11,43,6,31156133,47,0,128,0,\"[0,0,0,0,0,0,0,0,-41,11,-41,7,-44,7,-46,5,-48,0,-52,-2,-50,-7,-5"
+        },
+        {
+          "line": 11531,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,61159262,1a:00:00:00:00:00,-54,11,-94,11,43,6,61159262,47,0,128,0,\"[0,0,0,0,0,0,0,0,-22,-26,-18,-27,-19,-29,-18,-31,-18,-34,-17,-38"
+        },
+        {
+          "line": 17205,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,91151982,1a:00:00:00:00:00,-52,11,-94,11,43,6,91151982,47,0,128,0,\"[0,0,0,0,0,0,0,0,13,-39,14,-36,17,-40,19,-39,21,-41,23,-43,26,-4"
+        },
+        {
+          "line": 22828,
+          "error": "field_count=2",
+          "prefix": "CSI_DATA,121158443E (121445) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:\n"
+        },
+        {
+          "line": 28479,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,151157095,1a:00:00:00:00:00,-54,11,-94,11,43,6,151157095,47,0,128,0,\"[0,0,0,0,0,0,0,0,-21,24,-23E (151445) task_wdt: Task watchdog "
+        }
+      ],
+      "csi_integer_range": [
+        -128,
+        127
+      ],
+      "first_1000_payloads_sha256": "217a746740d720df16f81559117a0a2d92c81fe552081f9304f3d7f732675cf8",
+      "start_timestamp_us": 513910,
+      "end_timestamp_us": 999977408,
+      "duration_seconds": 999.463498,
+      "observed_packet_rate_hz": 190.0319525225923,
+      "seq_equals_local_timestamp": true,
+      "dt_zero": 0,
+      "dt_negative": 0,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 143.0,
+        "50": 5529.0,
+        "95": 10000.0,
+        "99": 14187.720000000001,
+        "100": 64241.0
+      },
+      "gaps_gt_10ms": 7854,
+      "gaps_gt_100ms": 0,
+      "gaps_gt_1s": 0,
+      "official_timestamp_index_mismatches_line_parser": 0,
+      "official_resampled_count_estimate": 149920,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data2/empty2.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 91929690,
+      "sha256": "ebcf2038ece802c570f0e024d56485d9fa35feff6d78a21465c4fbad16e35d1f",
+      "counts": {
+        "physical_rows": 193675,
+        "valid_csi_rows": 193646,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 29
+      },
+      "field_counts": {
+        "15": 193646,
+        "4": 1,
+        "3": 1,
+        "2": 1,
+        "5": 1
+      },
+      "bad_examples": [
+        {
+          "line": 11128,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,57667492,1a:00:00:00:00:00,-49,11,-94,11,33,6,57667492,47,0,128,0,\"[0,0,0,0,0,0,0,0,20,-5,19,-4,21,-2,22,-1,23,2,25,2,23,6,23,6,23,"
+        },
+        {
+          "line": 16969,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,87664313,1a:00:00:00:00:00,-49,11,-94,11,33,6,87664313,47,0,128,0,\"[0,0,0,0,0,0,0,0,-10,-17,-9,-17,-8,-19,-8,-20,-7,-22,-6,-23,-5,-"
+        },
+        {
+          "line": 22785,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,117663842,1a:00:00:00:00:00,-49,11,-94,11,33,6,117663842,47,0,128,0,\"[0,0,0,0,0,0,0,0,20,3,18,4,22,5,23,4,21,7,22,8,22,8,21,8,21,10"
+        },
+        {
+          "line": 28596,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,147657771,1a:00:00:00:00:00,-49,11,-94,11,33,6,147657771,47,0,128,0,\"[0,0,0,0,0,0,0,0,-20,-2,-19,-4,-22,-4,-21,-5,-23,-6,-21,-6,-22"
+        },
+        {
+          "line": 34411,
+          "error": "field_count=4",
+          "prefix": "CSI_DATA,177660645,1a:00:00:00:00:00,-49E (177956) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchd"
+        }
+      ],
+      "csi_integer_range": [
+        -54,
+        57
+      ],
+      "first_1000_payloads_sha256": "8fca66e9fe0a652f5df5d06f3acbff0ad7f52876db085dc6154dafe36c493531",
+      "start_timestamp_us": 509923,
+      "end_timestamp_us": 999907286,
+      "duration_seconds": 999.397363,
+      "observed_packet_rate_hz": 193.76276861358897,
+      "seq_equals_local_timestamp": true,
+      "dt_zero": 0,
+      "dt_negative": 0,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 143.0,
+        "50": 5348.0,
+        "95": 9628.799999999988,
+        "99": 13769.559999999998,
+        "100": 54762.0
+      },
+      "gaps_gt_10ms": 6709,
+      "gaps_gt_100ms": 0,
+      "gaps_gt_1s": 0,
+      "official_timestamp_index_mismatches_line_parser": 0,
+      "official_resampled_count_estimate": 149910,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data2/sleep2.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 91062222,
+      "sha256": "85a0f3876c5b9fe37913a7a40abf4c16afc170fe5aa0e8163e37754e04df8cce",
+      "counts": {
+        "physical_rows": 191409,
+        "valid_csi_rows": 191233,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 176
+      },
+      "field_counts": {
+        "15": 191235,
+        "44": 1,
+        "28": 3,
+        "23": 6,
+        "135": 1,
+        "46": 1,
+        "71": 3,
+        "41": 1,
+        "61": 3,
+        "37": 1,
+        "103": 3,
+        "107": 1,
+        "49": 1,
+        "90": 2,
+        "17": 5,
+        "111": 1,
+        "70": 1,
+        "62": 1,
+        "83": 3,
+        "14": 2,
+        "39": 2,
+        "115": 1,
+        "59": 1,
+        "27": 2,
+        "26": 1,
+        "24": 4,
+        "50": 1,
+        "69": 2,
+        "51": 4,
+        "105": 1,
+        "126": 3,
+        "65": 4,
+        "110": 2,
+        "19": 2,
+        "121": 1,
+        "109": 1,
+        "64": 1,
+        "53": 1,
+        "34": 2,
+        "22": 7,
+        "98": 2,
+        "3": 1,
+        "132": 1,
+        "42": 1,
+        "84": 1,
+        "43": 1,
+        "58": 1,
+        "20": 5,
+        "124": 2,
+        "108": 2,
+        "106": 2,
+        "18": 1,
+        "127": 3,
+        "74": 1,
+        "45": 1,
+        "99": 1,
+        "125": 1,
+        "31": 1,
+        "112": 1,
+        "79": 1,
+        "114": 1,
+        "38": 1,
+        "77": 3,
+        "136": 1,
+        "129": 2,
+        "104": 2,
+        "87": 1,
+        "48": 2,
+        "137": 1,
+        "32": 1,
+        "35": 1,
+        "29": 1,
+        "10": 2,
+        "16": 2,
+        "100": 1,
+        "82": 1,
+        "93": 1,
+        "122": 1,
+        "76": 1,
+        "128": 1,
+        "102": 1,
+        "113": 1,
+        "40": 1,
+        "52": 1,
+        "123": 1,
+        "4": 1
+      },
+      "bad_examples": [
+        {
+          "line": 115,
+          "error": "field_count=44",
+          "prefix": "CSI_DATA,1045050,1a:00:00:00:00:00,-67,11,-94,5,54,6,1045050,47,3,-15,25,-15,25,-16,25,-17,25,-17,24,-19,23,-19,21,-21,21,-22,19,-23,17,-23,"
+        },
+        {
+          "line": 155,
+          "error": "field_count=28",
+          "prefix": "CSI_DATA,1324051,1a:00:00:00:00:00,-67,11,-94,5,54,6,1324051,47,25,-17,24,-18,22,-19,20,-19,18,-19,17,0,0,0,0,0,0]\"\r\n"
+        },
+        {
+          "line": 187,
+          "error": "field_count=23",
+          "prefix": "CSI_DATA,1548052,1a:00:00:00:00:00,-67,11,-94,5,54,6,1548052,47,-66,11,-94,5,54,6,1628053,47,0,128,0,\"[0,0,0,0,0,0,0,0,-21,-11,-22,-11,-22,-"
+        },
+        {
+          "line": 231,
+          "error": "field_count=135",
+          "prefix": "CSI_DATA,1866054,1a:00:00:00:00:00,-67,11,-94,5,54,6,1866054,47,0,0,0,0,2,-28,3,-29,5,-30,6,-32,8,-33,10,-33,13,-32,15,-32,17,-30,18,-29,19,"
+        },
+        {
+          "line": 266,
+          "error": "field_count=46",
+          "prefix": "CSI_DATA,2105435,1a:00:00:00:00:00,-67,11,-94,5,54,6,2105435,47,-19,-16,-19,-17,-19,-17,-19,-18,-19,-18,-18,-18,-18,-18,-19,-17,-19,-16,-20,"
+        }
+      ],
+      "csi_integer_range": [
+        -48,
+        47
+      ],
+      "first_1000_payloads_sha256": "73a3b8f73db42c25f1bf53ca06e59431523c07a79135e7cba21df16d44bb09dd",
+      "start_timestamp_us": 501246,
+      "end_timestamp_us": 999922795,
+      "duration_seconds": 999.421549,
+      "observed_packet_rate_hz": 191.34368294474305,
+      "seq_equals_local_timestamp": false,
+      "dt_zero": 0,
+      "dt_negative": 3,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 206.0,
+        "50": 5391.0,
+        "95": 10000.0,
+        "99": 12133.0,
+        "100": 3.71917807000066e+17
+      },
+      "gaps_gt_10ms": 6122,
+      "gaps_gt_100ms": 43,
+      "gaps_gt_1s": 3,
+      "official_timestamp_index_mismatches_line_parser": 133983,
+      "official_resampled_count_estimate": 149914,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data2/smoke2.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 91936700,
+      "sha256": "d1ae177b16640d1bc5e611f1bd1733fd163c30c738b0c27e1f1c6db8c57b9c84",
+      "counts": {
+        "physical_rows": 189038,
+        "valid_csi_rows": 189006,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 32
+      },
+      "field_counts": {
+        "15": 189006,
+        "10": 1,
+        "3": 1,
+        "13": 1
+      },
+      "bad_examples": [
+        {
+          "line": 8186,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,43185001,1a:00:00:00:00:00,-62,11,-94,11,46,6,43185001,47,0,128,0,\"[0,0,0,0,0,0,0,0,17,-7,19,-5,20,-6,23,-5,20,-3,23,-3,22,-1,22,1,"
+        },
+        {
+          "line": 13986,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,73177088,1a:00:00:00:00:00,-59,11,-94,11,46,6,73177088,47,0,128,0,\"[0,0,0,0,0,0,0,0,16,22,15,21,17,23,17,25,14,25,17,28,14,26,15,26"
+        },
+        {
+          "line": 19732,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,103177661,1a:00:00:00:00:00,-59,11,-94,11,46,6,103177661,47,0,128,0,\"[0,0,0,0,0,0,0,0,-19,20,-19,18,-23,17,-25,19,-26,17,-27,18,-27"
+        },
+        {
+          "line": 25393,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,133177259,1a:00:00:00:00:00,-60,11,-94,11,46,6,133177259,47,0,128,0,\"[0,0,0,0,0,0,0,0,-22,6,-23,3,-24,2,-25,1,-26,-3,-25,-5,-26,-6,"
+        },
+        {
+          "line": 31150,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,163179422,1a:00:00:00:00:00,-59,11,-94,11,46,6,163179422,47,0,128,0,\"[0,0,0,0,0,0,0,0,23,-19,21,-17,24,-17,26,-16,29,-14,29,-15,31,"
+        }
+      ],
+      "csi_integer_range": [
+        -128,
+        127
+      ],
+      "first_1000_payloads_sha256": "830cec4656884f4c2d30b102596a6ef222206f54952d29aee2c629ac8b718a4e",
+      "start_timestamp_us": 509167,
+      "end_timestamp_us": 1000023533,
+      "duration_seconds": 999.514366,
+      "observed_packet_rate_hz": 189.09783233670902,
+      "seq_equals_local_timestamp": true,
+      "dt_zero": 0,
+      "dt_negative": 0,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 1999.0,
+        "50": 6000.0,
+        "95": 7193.0,
+        "99": 12000.0,
+        "100": 56698.0
+      },
+      "gaps_gt_10ms": 2818,
+      "gaps_gt_100ms": 0,
+      "gaps_gt_1s": 0,
+      "official_timestamp_index_mismatches_line_parser": 0,
+      "official_resampled_count_estimate": 149928,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data2/watch2.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 91929327,
+      "sha256": "ad9a440159293305b128abadb2f0f8d5168a58abb5d802cb92035dccaf6d25bd",
+      "counts": {
+        "physical_rows": 194651,
+        "valid_csi_rows": 194621,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 30
+      },
+      "field_counts": {
+        "15": 194621,
+        "2": 1,
+        "3": 2,
+        "8": 1,
+        "4": 2,
+        "7": 1,
+        "10": 3,
+        "14": 1
+      },
+      "bad_examples": [
+        {
+          "line": 5854,
+          "error": "field_count=2",
+          "prefix": "CSI_DATA,304597E (30745) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:\n"
+        },
+        {
+          "line": 11699,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,60455539,1a:00:00:00:00:00,-52,11,-94,11,36,6,60455539,47,0,128,0,\"[0,0,0,0,0,0,0,0,17,12,14,12,14,13,15,15,15,16,16,18,13,18,10,20"
+        },
+        {
+          "line": 20493,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,105639388,1a:00:00:00:00:00,-52,11,-94,11,36,6,105639388,47,0,128,0,\"[0,0,0,0,0,0,0,0,1,-19,1,-19,3,-19,4,-19,5,-22,5,-23,7,-20,8,-"
+        },
+        {
+          "line": 26362,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,135637230,1a:00:00:00:00:00,-52,11,-94,11,36,6,135637230,47,0,128,0,\"[0,0,0,0,0,0,0,0,6,-18,6,-18,7,-18,8,-19,11,-19,10,-22,13,-20,"
+        },
+        {
+          "line": 32176,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,165636772,1a:00:00:00:00:00,-52,11,-94,11,36,6,165636772,47,0,128,0,\"[0,0,0,0,0,0,0,0,-18,0,-18,-2,-20,0,-20,-1,-20,-3,-22,-3,-22,-"
+        }
+      ],
+      "csi_integer_range": [
+        -74,
+        78
+      ],
+      "first_1000_payloads_sha256": "116405968f81890033ac90d3ea2b3090ee7bf5c089e16bed8657099239119131",
+      "start_timestamp_us": 505990,
+      "end_timestamp_us": 999977140,
+      "duration_seconds": 999.47115,
+      "observed_packet_rate_hz": 194.7239797767049,
+      "seq_equals_local_timestamp": true,
+      "dt_zero": 0,
+      "dt_negative": 0,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 143.0,
+        "50": 5132.0,
+        "95": 10000.0,
+        "99": 14497.619999999995,
+        "100": 60637.0
+      },
+      "gaps_gt_10ms": 8830,
+      "gaps_gt_100ms": 0,
+      "gaps_gt_1s": 0,
+      "official_timestamp_index_mismatches_line_parser": 0,
+      "official_resampled_count_estimate": 149921,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data2/work2.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 91933471,
+      "sha256": "bf8c161e1ee7e4747e7d601078ca944fa8bbb4524ab8a7f21076ebf55058e019",
+      "counts": {
+        "physical_rows": 190700,
+        "valid_csi_rows": 190667,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 33
+      },
+      "field_counts": {
+        "15": 190667,
+        "7": 2,
+        "10": 1,
+        "3": 2,
+        "2": 1
+      },
+      "bad_examples": [
+        {
+          "line": 6520,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,33769231,1a:00:00:00:00:00,-61,11,-95,11,46,6,33769231,47,0,128,0,\"[0,0,0,0,0,0,0,0,13,-16,13,-15,16,-16,16,-15,19,-16,19,-15,20,-1"
+        },
+        {
+          "line": 12350,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,63775338,1a:00:00:00:00:00,-63,11,-95,11,46,6,63775338,47,0,128,0,\"[0,0,0,0,0,0,0,0,-10,17,-12,16,-14,16,-16,16E (64065) task_wdt: "
+        },
+        {
+          "line": 18219,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,93773445,1a:00:00:00:00:00,-63,11,-95,11,46,6,93773445,47,0,128,0,\"[0,0,0,0,0,0,0,0,-18,-6,-18,-7,-20,-8,-18,-9,-19,-11,-20,-10,-20"
+        },
+        {
+          "line": 24059,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,123776724,1a:00:00:00:00:00,-62,11,-95,11,46,6,123776724,47,0,128,0,\"[0,0,0,0,0,0,0,0,18,10,18,11,19,12,19,13,18,14,19,15,17,17,17,"
+        },
+        {
+          "line": 29873,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,153767652,1a:00:00:00:00:00,-62,11,-95,11,46,6,153767652,47,0,128,0,\"[0,0,0,0,0,0,0,0,-10,17,-11,17,-14,15,-15,16,-16,17,-18,17,-20"
+        }
+      ],
+      "csi_integer_range": [
+        -99,
+        93
+      ],
+      "first_1000_payloads_sha256": "8fb8b60747e224ccd5d1ac2061ac8834225079549dc6e5e4d724604be4d3d42a",
+      "start_timestamp_us": 355179,
+      "end_timestamp_us": 999958369,
+      "duration_seconds": 999.60319,
+      "observed_packet_rate_hz": 190.74268860626586,
+      "seq_equals_local_timestamp": true,
+      "dt_zero": 0,
+      "dt_negative": 0,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 144.0,
+        "50": 5874.0,
+        "95": 9595.0,
+        "99": 13214.350000000006,
+        "100": 155909.0
+      },
+      "gaps_gt_10ms": 5868,
+      "gaps_gt_100ms": 1,
+      "gaps_gt_1s": 0,
+      "official_timestamp_index_mismatches_line_parser": 0,
+      "official_resampled_count_estimate": 149941,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data3/drink_1.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 92104752,
+      "sha256": "9976028a8c67fc9cd114ff806a25e87f064c1380a3e6bf29ffaef6835c8f44cd",
+      "counts": {
+        "physical_rows": 208385,
+        "valid_csi_rows": 208354,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 31
+      },
+      "field_counts": {
+        "15": 208354,
+        "11": 1,
+        "10": 2
+      },
+      "bad_examples": [
+        {
+          "line": 6072,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,30461133,1a:00:00:00:00:00,-60,11,-95,4,44,6,30461133,47,0,128,0,\"[0,0,0,0,0,0,0,0,15,-1,15,-1,16,1,17,3,16,3,17,5,16,6,15,7,16,8,1"
+        },
+        {
+          "line": 12130,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,60448362,1a:00:00:00:00:00,-60,11,-95,4,44,6,60448362,47,0,128,0,\"[0,0,0,0,0,0,0,0,-10,12,-9,9,-10,12,-12,10,-12,10,-14,11,-14,8,-1"
+        },
+        {
+          "line": 18122,
+          "error": "field_count=11",
+          "prefix": "CSI_DATA,90450506,1a:00:00:00:00:00,-61,11,-95,4,44,6,90450506,4E (90735) task_wdt: Task watchdog got triggered. The following tasks/users d"
+        },
+        {
+          "line": 24090,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,120452995,1a:00:00:00:00:00,-61,11,-95,4,44,6,120452995,47,0,128,0,\"[0,0,0,0,0,0,0,0,16,3,13,4,13,5,15,6,15,8,16,9,14,9,14,10,15,11"
+        },
+        {
+          "line": 30037,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,150454792,1a:00:00:00:00:00,-60,11,-95,4,44,6,150454792,47,0,128,0,\"[0,0,0,0,0,0,0,0,-7,-13,-6,-11,-7,-13,-8,-13,-6,-14,-8,-16,-7,-"
+        }
+      ],
+      "csi_integer_range": [
+        -27,
+        27
+      ],
+      "first_1000_payloads_sha256": "74e50c126d2c437434b7ee9ea97d5c46d629c7658c0b76e00417d38d9c7dc2d3",
+      "start_timestamp_us": 500471,
+      "end_timestamp_us": 999948617,
+      "duration_seconds": 999.448146,
+      "observed_packet_rate_hz": 208.4690444760703,
+      "seq_equals_local_timestamp": true,
+      "dt_zero": 0,
+      "dt_negative": 0,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 152.0,
+        "50": 4000.0,
+        "95": 7735.0,
+        "99": 12000.0,
+        "100": 56925.0
+      },
+      "gaps_gt_10ms": 3762,
+      "gaps_gt_100ms": 0,
+      "gaps_gt_1s": 0,
+      "official_timestamp_index_mismatches_line_parser": 0,
+      "official_resampled_count_estimate": 149918,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data3/drink_2.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 92068505,
+      "sha256": "21673515fe6934e51804d1769825fc398c8e7a8f4009f7495a20eb8adc854cee",
+      "counts": {
+        "physical_rows": 198631,
+        "valid_csi_rows": 198595,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 36
+      },
+      "field_counts": {
+        "15": 198595,
+        "6": 1,
+        "10": 2,
+        "8": 1,
+        "13": 1,
+        "26": 1,
+        "56": 1,
+        "86": 1,
+        "118": 1,
+        "107": 1,
+        "40": 1,
+        "90": 1
+      },
+      "bad_examples": [
+        {
+          "line": 17771,
+          "error": "field_count=6",
+          "prefix": "CSI_DATA,87856721,1a:00:00:00:00:00,-67,11,E (88141) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watc"
+        },
+        {
+          "line": 23907,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,117853347,1a:00:00:00:00:00,-69,11,-95,4,51,6,117853347,47,0,128,0,\"[0,0,0,0,0,0,0,0,7,13,6,13,6,13,6,14,5,14,6,15,5,15,6,15,5,14,5"
+        },
+        {
+          "line": 29882,
+          "error": "field_count=10",
+          "prefix": "CSI_DATA,147857478,1a:00:00:00:00:00,-68,11,-95,4,51,6,14785E (148141) task_wdt: Task watchdog got triggered. The following tasks/users did "
+        },
+        {
+          "line": 35954,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,177857609,1a:00:00:00:00:00,-70,11,-95,4,51,6,177857609,47,0,128,0,\"[0,0,0,0,0,0,0,0,3,-9,3,-9,4,-9,4,-10,4,-10,5,-11,5,-11,6,-11,6"
+        },
+        {
+          "line": 42056,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,207855739,1a:00:00:00:00:00,-69,11,-95,4,51,6,207855739,47,0,128,0,\"[0,0,0,0,0,0,0,0,-10,-1,-11,-1,-12,-2,-13,-2,-13,-2,-13,-3,-12,"
+        }
+      ],
+      "csi_integer_range": [
+        -36,
+        35
+      ],
+      "first_1000_payloads_sha256": "c67c8ab970f21d204d489d21aa2f9984e4f9e59e3e4255999a6eb698ef7b7f51",
+      "start_timestamp_us": 96521,
+      "end_timestamp_us": 999793178,
+      "duration_seconds": 999.696657,
+      "observed_packet_rate_hz": 198.6552606827413,
+      "seq_equals_local_timestamp": true,
+      "dt_zero": 0,
+      "dt_negative": 0,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 153.0,
+        "50": 4710.0,
+        "95": 7948.0,
+        "99": 12000.0,
+        "100": 288001.0
+      },
+      "gaps_gt_10ms": 4090,
+      "gaps_gt_100ms": 4,
+      "gaps_gt_1s": 0,
+      "official_timestamp_index_mismatches_line_parser": 0,
+      "official_resampled_count_estimate": 149955,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data3/eat_1.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 92124875,
+      "sha256": "a1f16734c5ab5373bbc1dc5873d49afd1121a34ae815f73f0731fec11883c585",
+      "counts": {
+        "physical_rows": 202065,
+        "valid_csi_rows": 202032,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 33
+      },
+      "field_counts": {
+        "15": 202033,
+        "3": 4,
+        "13": 1,
+        "7": 1
+      },
+      "bad_examples": [
+        {
+          "line": 6205,
+          "error": "field_count=3",
+          "prefix": "CSI_DATA,30456203,1E (30735) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:\r\n"
+        },
+        {
+          "line": 12388,
+          "error": "field_count=3",
+          "prefix": "CSI_DATA,60451901,1a:00:00:00:00:0E (60735) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in t"
+        },
+        {
+          "line": 18434,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,90450043,1a:00:00:00:00:00,-66,11,-95,4,50,6,90450043,47,0,128,0,\"[0,0,0,0,0,0,0,0,-12,9,-12,9,-13,9,-13,9,-13,9,-14,9,-15,8,-15,7,"
+        },
+        {
+          "line": 24414,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,120450185,1a:00:00:00:00:00,-66,11,-95,4,50,6,120450185,47,0,128,0,\"[0,0,0,0,0,0,0,0,8,-13,9,-12,10,-12,12,-12,13,-11,14,-11,15,-10"
+        },
+        {
+          "line": 30385,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,150444325,1a:00:00:00:00:00,-66,11,-95,4,50,6,150444325,47,0,128,0,\"[0,0,0,0,0,0,0,0,14,-10,14,-9,15,-9,16,-8,17,-8,18,-7,18,-5,18,"
+        }
+      ],
+      "csi_integer_range": [
+        -86,
+        30
+      ],
+      "first_1000_payloads_sha256": "f6a7b01b4f9852adc3fd6ea8fc25ede1991cfe870c952c6aff514f4135e31dc5",
+      "start_timestamp_us": 500238,
+      "end_timestamp_us": 999944066,
+      "duration_seconds": 999.443828,
+      "observed_packet_rate_hz": 202.14442707029252,
+      "seq_equals_local_timestamp": true,
+      "dt_zero": 0,
+      "dt_negative": 0,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 224.0,
+        "50": 4276.0,
+        "95": 8000.0,
+        "99": 10808.0,
+        "100": 50326.0
+      },
+      "gaps_gt_10ms": 2952,
+      "gaps_gt_100ms": 0,
+      "gaps_gt_1s": 0,
+      "official_timestamp_index_mismatches_line_parser": 98864,
+      "official_resampled_count_estimate": 149917,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data3/eat_2.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 92027236,
+      "sha256": "c41ac2231918c74b72f64faa2ae913d3b3417c48698f2e27f4e06262b06baf61",
+      "counts": {
+        "physical_rows": 206736,
+        "valid_csi_rows": 206693,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 43
+      },
+      "field_counts": {
+        "15": 206693,
+        "113": 1,
+        "109": 1,
+        "23": 1,
+        "20": 1,
+        "11": 1,
+        "90": 1,
+        "61": 1,
+        "116": 1,
+        "31": 1,
+        "14": 1,
+        "107": 1,
+        "110": 1,
+        "6": 1,
+        "2": 1
+      },
+      "bad_examples": [
+        {
+          "line": 10053,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,47552571,1a:00:00:00:00:00,-66,11,-95,4,47,6,47552571,47,0,128,0,\"[0,0,0,0,0,0,0,0,-2,12,-3,11,-3,11,-4,12,-5,12,-6,12,-7,12,-7,12,"
+        },
+        {
+          "line": 16357,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,77555251,1a:00:00:00:00:00,-68,11,-95,4,47,6,77555251,47,0,128,0,\"[0,0,0,0,0,0,0,0,-1,10,-1,10,-2,10,-3,10,-4,10,-4,10,-5,10,-5,10,"
+        },
+        {
+          "line": 22933,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,107556591,1a:00:00:00:00:00,-67,11,-95,4,47,6,107556591,47,0,128,0,\"[0,0,0,0,0,0,0,0,-5,8,-6,8,-6,8,-7,8,-8,7,-9,7,-9,7,-10,7,-10,7"
+        },
+        {
+          "line": 29253,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,137558952,1a:00:00:00:00:00,-66,11,-95,4,47,6,137558952,47,0,128,0,\"[0E (137840) task_wdt: Task watchdog got triggered. The followi"
+        },
+        {
+          "line": 35552,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,167567078,1a:00:00:00:00:00,-68,11,-95,4,47,6,167567078,47,0,128,0,\"[0,0,0,0,0,0,0,0,9,1,9,1,9,1,9,2,10,2,10,3,10,3,10,3,10,3,10,3,"
+        }
+      ],
+      "csi_integer_range": [
+        -26,
+        27
+      ],
+      "first_1000_payloads_sha256": "a61002b778f04272da2ef86de89de1555cf00935699b9d6bffb6fa590aba6078",
+      "start_timestamp_us": 94523,
+      "end_timestamp_us": 999792547,
+      "duration_seconds": 999.698024,
+      "observed_packet_rate_hz": 206.7554351792937,
+      "seq_equals_local_timestamp": false,
+      "dt_zero": 0,
+      "dt_negative": 1,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 197.0,
+        "50": 4001.0,
+        "95": 7697.5,
+        "99": 10914.400000000023,
+        "100": 373220518871.0
+      },
+      "gaps_gt_10ms": 3131,
+      "gaps_gt_100ms": 8,
+      "gaps_gt_1s": 1,
+      "official_timestamp_index_mismatches_line_parser": 0,
+      "official_resampled_count_estimate": 149955,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data3/empty_1.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 91920871,
+      "sha256": "22b9a972500399f25a1cafb21e0dd2570395721b1b036c2e93b2d19184eecd5e",
+      "counts": {
+        "physical_rows": 190776,
+        "valid_csi_rows": 190714,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 62
+      },
+      "field_counts": {
+        "15": 190715,
+        "10": 2,
+        "3": 1,
+        "124": 1,
+        "22": 3,
+        "11": 1,
+        "18": 1,
+        "75": 1,
+        "127": 1,
+        "73": 1,
+        "129": 1,
+        "130": 1,
+        "64": 1,
+        "101": 2,
+        "14": 1,
+        "24": 1,
+        "59": 1,
+        "107": 1,
+        "62": 1,
+        "63": 1,
+        "105": 1,
+        "69": 1,
+        "84": 1,
+        "51": 1,
+        "39": 1,
+        "103": 1,
+        "20": 1,
+        "47": 1,
+        "2": 1
+      },
+      "bad_examples": [
+        {
+          "line": 5771,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,30448238,1a:00:00:00:00:00,-55,11,-95,4,43,6,30448238,47,0,128,0,\"[0,0,0,0,0,0,0,0,-4,-29,-2,-28,0,-30,2,-31,5,-33,4,-35,7,-33,9,-3"
+        },
+        {
+          "line": 11523,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,60446391,1a:00:00:00:00:00,-55,11,-95,4,43,6,60446391,47,0,128,0,\"[0,0,0,0,0,0,0,0,19,24,16,24,16,25,15,27,15,30,16,31,15,31,14,30,"
+        },
+        {
+          "line": 17278,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,90447104,1a:00:00:00:00:00,-54,11,-95,4,43,6,90447104,47,0,128,0,\"[0,0,0,0,0,0,0,0,19,24,17,24,16,26,14,29,12,30,14,33,10,32,9,31,7"
+        },
+        {
+          "line": 23015,
+          "error": "field_count=10",
+          "prefix": "CSI_DATA,120447208,1a:00:00:00:00:00,-55,11,-95,4,43,6,120447208E (120735) task_wdt: Task watchdog got triggered. The following tasks/users "
+        },
+        {
+          "line": 28756,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,150444849,1a:00:00:00:00:00,-54,11,-95,4,43,6,150444849,47,0,128,0,\"[0,0,0,0,0,0,0,0,18,24,14,24,16,25,15,28,16,29,15,31,13,32,12,3"
+        }
+      ],
+      "csi_integer_range": [
+        -64,
+        107
+      ],
+      "first_1000_payloads_sha256": "255546d7ece1bc71a8b101d8c045a22130faeac478e527a851dea13809749dff",
+      "start_timestamp_us": 499233,
+      "end_timestamp_us": 999928966,
+      "duration_seconds": 999.429733,
+      "observed_packet_rate_hz": 190.82281995706845,
+      "seq_equals_local_timestamp": false,
+      "dt_zero": 0,
+      "dt_negative": 1,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 1096.4400000000005,
+        "50": 5999.0,
+        "95": 7722.0,
+        "99": 11794.77999999997,
+        "100": 9.12820559000066e+17
+      },
+      "gaps_gt_10ms": 3717,
+      "gaps_gt_100ms": 3,
+      "gaps_gt_1s": 1,
+      "official_timestamp_index_mismatches_line_parser": 9253,
+      "official_resampled_count_estimate": 149915,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data3/empty_2.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 83862185,
+      "sha256": "83e0550a22bc3c0005c48f6ddeb66b0db61c74b231b8da84d29ea53f50d12b79",
+      "counts": {
+        "physical_rows": 174656,
+        "valid_csi_rows": 173355,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 1301
+      },
+      "field_counts": {
+        "15": 173357,
+        "16": 17,
+        "12": 21,
+        "51": 9,
+        "47": 13,
+        "27": 14,
+        "128": 7,
+        "82": 11,
+        "117": 11,
+        "66": 5,
+        "29": 12,
+        "107": 13,
+        "50": 9,
+        "23": 41,
+        "105": 7,
+        "76": 7,
+        "102": 12,
+        "11": 10,
+        "129": 9,
+        "21": 19,
+        "14": 14,
+        "28": 11,
+        "53": 10,
+        "34": 6,
+        "98": 13,
+        "22": 46,
+        "87": 5,
+        "101": 16,
+        "96": 7,
+        "68": 9,
+        "99": 5,
+        "118": 11,
+        "90": 13,
+        "30": 11,
+        "18": 9,
+        "70": 5,
+        "106": 9,
+        "89": 10,
+        "92": 8,
+        "24": 33,
+        "88": 6,
+        "38": 4,
+        "119": 7,
+        "108": 8,
+        "39": 13,
+        "131": 7,
+        "121": 13,
+        "86": 11,
+        "97": 9,
+        "52": 9,
+        "71": 13,
+        "114": 11,
+        "116": 12,
+        "33": 7,
+        "137": 16,
+        "25": 9,
+        "55": 6,
+        "58": 7,
+        "64": 11,
+        "40": 9,
+        "36": 10,
+        "26": 8,
+        "138": 1,
+        "13": 12,
+        "100": 6,
+        "123": 9,
+        "83": 10,
+        "45": 9,
+        "81": 10,
+        "20": 14,
+        "63": 11,
+        "135": 3,
+        "46": 9,
+        "65": 6,
+        "113": 7,
+        "2": 1,
+        "84": 9,
+        "54": 14,
+        "134": 8,
+        "91": 14,
+        "80": 11,
+        "125": 12,
+        "56": 8,
+        "104": 10,
+        "112": 6,
+        "122": 10,
+        "60": 12,
+        "10": 19,
+        "85": 12,
+        "37": 9,
+        "133": 7,
+        "43": 11,
+        "94": 10,
+        "126": 12,
+        "120": 8,
+        "19": 26,
+        "62": 8,
+        "59": 12,
+        "109": 4,
+        "69": 6,
+        "42": 5,
+        "93": 5,
+        "127": 7,
+        "136": 7,
+        "48": 11,
+        "61": 4,
+        "75": 9,
+        "44": 7,
+        "17": 19,
+        "78": 3,
+        "31": 7,
+        "74": 4,
+        "57": 9,
+        "41": 7,
+        "35": 11,
+        "111": 11,
+        "110": 10,
+        "67": 4,
+        "32": 4,
+        "77": 12,
+        "124": 7,
+        "95": 8,
+        "115": 5,
+        "130": 6,
+        "49": 1,
+        "72": 4,
+        "79": 4,
+        "132": 5,
+        "103": 3,
+        "73": 2,
+        "8": 1,
+        "3": 1
+      },
+      "bad_examples": [
+        {
+          "line": 1246,
+          "error": "field_count=16",
+          "prefix": "CSI_DATA,6476994,1a:00:00:00:00:00,-55,11,-95,4,43,6,6476994,47,,0,0,0,0]\"\r\n"
+        },
+        {
+          "line": 1681,
+          "error": "field_count=12",
+          "prefix": "CSI_DATA,8780814,1a:00:00:00:00:00,-55,11,-95,4,43,6,8780814,47,]\"\r\n"
+        },
+        {
+          "line": 1824,
+          "error": "field_count=51",
+          "prefix": "CSI_DATA,9559009,1a:00:00:00:00:00,-55,11,-95,4,43,6,9559009,47,1,30,2,29,4,29,3,28,3,30,4,28,4,30,3,29,0,29,2,30,1,28,0,27,0,26,-3,26,-4,26"
+        },
+        {
+          "line": 2020,
+          "error": "field_count=47",
+          "prefix": "CSI_DATA,10619014,1a:00:00:00:00:00,-55,11,-95,4,43,6,10619014,48,-8,26,-9,29,-8,28,-9,28,-10,28,-11,27,-13,25,-14,26,-13,23,-15,23,-14,23,-"
+        },
+        {
+          "line": 2495,
+          "error": "field_count=27",
+          "prefix": "CSI_DATA,13149025,1a:00:00:00:00:00,-55,11,-95,4,43,6,13149025,4,19,-18,20,-17,22,-14,20,-12,20,-11,0,0,0,0,0,0]\"\r\n"
+        }
+      ],
+      "csi_integer_range": [
+        -113,
+        67
+      ],
+      "first_1000_payloads_sha256": "c7445711b89a6d78e287c85d7f90c9df6fdf4ea5463665e061f1330993af2ac5",
+      "start_timestamp_us": 92965,
+      "end_timestamp_us": 999791562,
+      "duration_seconds": 999.698597,
+      "observed_packet_rate_hz": 173.40726547003447,
+      "seq_equals_local_timestamp": false,
+      "dt_zero": 0,
+      "dt_negative": 20,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 1547.6599999999999,
+        "50": 6000.0,
+        "95": 8000.0,
+        "99": 13433.020000000077,
+        "100": 7.00286190000094e+17
+      },
+      "gaps_gt_10ms": 3969,
+      "gaps_gt_100ms": 185,
+      "gaps_gt_1s": 20,
+      "official_timestamp_index_mismatches_line_parser": 168058,
+      "official_resampled_count_estimate": 149955,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data3/sleep_1.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 88172183,
+      "sha256": "5cd8d928e4a75d4fe41c791eb4bb806bd27f95e34c262415ac60ecb49c5b53b3",
+      "counts": {
+        "physical_rows": 180943,
+        "valid_csi_rows": 180374,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 569
+      },
+      "field_counts": {
+        "15": 180376,
+        "93": 6,
+        "30": 3,
+        "18": 8,
+        "31": 3,
+        "81": 4,
+        "25": 1,
+        "125": 5,
+        "51": 7,
+        "119": 5,
+        "95": 7,
+        "65": 2,
+        "38": 4,
+        "22": 23,
+        "40": 4,
+        "23": 11,
+        "104": 3,
+        "103": 3,
+        "76": 11,
+        "17": 4,
+        "37": 2,
+        "50": 3,
+        "35": 6,
+        "108": 4,
+        "107": 5,
+        "99": 4,
+        "66": 6,
+        "64": 3,
+        "29": 4,
+        "58": 6,
+        "43": 3,
+        "44": 4,
+        "74": 6,
+        "72": 5,
+        "117": 6,
+        "101": 7,
+        "45": 2,
+        "137": 5,
+        "87": 4,
+        "71": 3,
+        "21": 8,
+        "62": 5,
+        "118": 8,
+        "16": 5,
+        "57": 3,
+        "19": 9,
+        "75": 3,
+        "136": 4,
+        "14": 6,
+        "113": 6,
+        "106": 7,
+        "28": 3,
+        "89": 4,
+        "77": 4,
+        "59": 4,
+        "54": 5,
+        "11": 8,
+        "68": 3,
+        "128": 5,
+        "70": 9,
+        "27": 3,
+        "83": 2,
+        "84": 5,
+        "127": 4,
+        "12": 11,
+        "105": 1,
+        "88": 5,
+        "53": 7,
+        "85": 5,
+        "129": 6,
+        "36": 9,
+        "20": 6,
+        "110": 6,
+        "24": 13,
+        "10": 4,
+        "60": 3,
+        "98": 7,
+        "91": 3,
+        "111": 4,
+        "49": 5,
+        "47": 8,
+        "42": 4,
+        "13": 5,
+        "80": 9,
+        "112": 7,
+        "32": 2,
+        "61": 2,
+        "134": 2,
+        "26": 2,
+        "124": 5,
+        "133": 3,
+        "86": 2,
+        "109": 1,
+        "90": 3,
+        "69": 3,
+        "34": 4,
+        "55": 3,
+        "52": 3,
+        "78": 2,
+        "46": 4,
+        "115": 2,
+        "94": 5,
+        "96": 2,
+        "39": 5,
+        "63": 2,
+        "130": 3,
+        "79": 3,
+        "100": 1,
+        "120": 4,
+        "121": 5,
+        "126": 2,
+        "67": 1,
+        "97": 2,
+        "131": 1,
+        "116": 2,
+        "33": 1,
+        "122": 3,
+        "102": 2,
+        "41": 1,
+        "73": 1,
+        "92": 1,
+        "48": 1,
+        "56": 1,
+        "132": 1,
+        "82": 1
+      },
+      "bad_examples": [
+        {
+          "line": 5867,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,30460566,1a:00:00:00:00:00,-66,11,-94,4,57,6,30460566,47,0,128,0,\"[0,0,0,0,0,0,0,0,15,27,14,27,13,28,13,30,13,31,13,33,12,33,12,32,"
+        },
+        {
+          "line": 12445,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,65088695,1a:00:00:00:00:00,-66,11,-95,4,57,6,65088695,47,0,128,0,\"[0,0,0,0,0,0,0,0,31,-5,32,-4,34,-3,35,-3,36,-2,38,-2,37,-1,36,-1,"
+        },
+        {
+          "line": 24383,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,128082924,1a:00:00:00:00:00,-66,11,-95,4,57,6,128082924,47,0,128,0,\"[0,0,0,0,0,0,0,0,10,29,8,29,6,32,4,33,2,34,1,35,-1,35,-2,34,-4,"
+        },
+        {
+          "line": 30056,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,158071032,1a:00:00:00:00:00,-66,11,-95,4,57,6,158071032,47,0,128,0,\"[0,0,0,0,0,0,0,0,19,26,18,26,18,26,17,28,16,29,16,32,15,33,15,3"
+        },
+        {
+          "line": 32154,
+          "error": "field_count=93",
+          "prefix": "CSI_DATA,169221111,1a:00:00:00:00:00,-66,11,-95,4,57,6,16922111124,28,25,28,27,28,28,28,30,27,33,26,35,26,38,26,39,26,40,26,0,0,45,25,44,24,"
+        }
+      ],
+      "csi_integer_range": [
+        -112,
+        118
+      ],
+      "first_1000_payloads_sha256": "0376bb9c8765e82e48745f5ec377c015f85f067fcf31cd414795429d172c3d21",
+      "start_timestamp_us": 500516,
+      "end_timestamp_us": 999939979,
+      "duration_seconds": 999.439463,
+      "observed_packet_rate_hz": 180.47516300644614,
+      "seq_equals_local_timestamp": false,
+      "dt_zero": 0,
+      "dt_negative": 10,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 143.0,
+        "50": 5279.0,
+        "95": 10938.0,
+        "99": 17042.380000000005,
+        "100": 7.718835100000831e+17
+      },
+      "gaps_gt_10ms": 11938,
+      "gaps_gt_100ms": 57,
+      "gaps_gt_1s": 10,
+      "official_timestamp_index_mismatches_line_parser": 123814,
+      "official_resampled_count_estimate": 149916,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data3/sleep_2.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 85471554,
+      "sha256": "9d2b6ef0420de3e00c32ee3a18571d5f3c9dec7cac3f949249f6a29bba7c2981",
+      "counts": {
+        "physical_rows": 192025,
+        "valid_csi_rows": 191061,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 964
+      },
+      "field_counts": {
+        "15": 191064,
+        "60": 9,
+        "23": 33,
+        "18": 6,
+        "66": 8,
+        "19": 16,
+        "13": 8,
+        "82": 9,
+        "38": 6,
+        "35": 6,
+        "136": 8,
+        "22": 42,
+        "30": 5,
+        "42": 11,
+        "99": 7,
+        "58": 13,
+        "26": 6,
+        "128": 10,
+        "62": 4,
+        "138": 2,
+        "65": 6,
+        "29": 10,
+        "111": 8,
+        "25": 7,
+        "54": 9,
+        "97": 5,
+        "109": 9,
+        "53": 7,
+        "24": 24,
+        "55": 7,
+        "100": 10,
+        "118": 5,
+        "134": 5,
+        "16": 11,
+        "92": 7,
+        "20": 19,
+        "90": 7,
+        "89": 4,
+        "48": 6,
+        "56": 8,
+        "135": 3,
+        "57": 7,
+        "87": 7,
+        "120": 4,
+        "121": 9,
+        "98": 3,
+        "116": 6,
+        "115": 4,
+        "12": 14,
+        "80": 8,
+        "34": 6,
+        "101": 9,
+        "107": 5,
+        "67": 7,
+        "14": 9,
+        "10": 18,
+        "43": 7,
+        "104": 3,
+        "106": 6,
+        "91": 4,
+        "94": 5,
+        "132": 5,
+        "70": 7,
+        "40": 4,
+        "105": 8,
+        "78": 2,
+        "27": 5,
+        "127": 4,
+        "46": 10,
+        "51": 4,
+        "75": 9,
+        "119": 10,
+        "88": 7,
+        "77": 10,
+        "83": 3,
+        "76": 7,
+        "32": 5,
+        "39": 10,
+        "108": 4,
+        "21": 15,
+        "52": 5,
+        "113": 8,
+        "41": 5,
+        "122": 11,
+        "117": 5,
+        "68": 5,
+        "28": 8,
+        "95": 4,
+        "17": 8,
+        "86": 8,
+        "137": 10,
+        "102": 8,
+        "110": 4,
+        "79": 7,
+        "103": 6,
+        "47": 6,
+        "123": 7,
+        "85": 4,
+        "129": 4,
+        "124": 2,
+        "73": 5,
+        "63": 5,
+        "44": 7,
+        "114": 4,
+        "50": 9,
+        "81": 9,
+        "133": 5,
+        "37": 4,
+        "93": 4,
+        "71": 8,
+        "11": 6,
+        "59": 8,
+        "72": 5,
+        "33": 7,
+        "112": 7,
+        "3": 2,
+        "130": 6,
+        "96": 6,
+        "69": 4,
+        "49": 7,
+        "74": 2,
+        "125": 5,
+        "131": 4,
+        "36": 6,
+        "126": 7,
+        "64": 2,
+        "45": 5,
+        "61": 4,
+        "84": 5,
+        "31": 2,
+        "2": 1
+      },
+      "bad_examples": [
+        {
+          "line": 6525,
+          "error": "field_count=60",
+          "prefix": "CSI_DATA,31046549,1a:00:00:00:00:00,-70,11,-95,4,51,6,31046549,414,1,14,1,14,1,14,0,14,0,14,0,14,-1,14,-1,14,-1,15,-1,15,-1,15,0,15,0,15,0,1"
+        },
+        {
+          "line": 6549,
+          "error": "field_count=23",
+          "prefix": "CSI_DATA,31236522,1a:00:00:00:00:00,-70,11,-95,4,51,6,31236522,49,11,-8,11,-8,10,-7,0,0,0,0,0,0]\"\r\n"
+        },
+        {
+          "line": 6574,
+          "error": "field_count=18",
+          "prefix": "CSI_DATA,31435529,1a:00:00:00:00:00,-70,11,-95,4,51,6,31435529,4,-4,0,0,0,0,0,0]\"\r\n"
+        },
+        {
+          "line": 6598,
+          "error": "field_count=66",
+          "prefix": "CSI_DATA,31618424,1a:00:00:00:00:00,-70,11,-95,4,51,6,31618424,4,4,-13,5,-12,5,-12,6,-13,7,-13,8,-13,8,-13,9,-12,9,-11,9,-10,10,-10,10,-10,1"
+        },
+        {
+          "line": 6621,
+          "error": "field_count=19",
+          "prefix": "CSI_DATA,31804451,1a:00:00:00:00:00,-70,11,-95,4,51,6,31804451,412,-7,11,0,0,0,0,0,0]\"\r\n"
+        }
+      ],
+      "csi_integer_range": [
+        -30,
+        31
+      ],
+      "first_1000_payloads_sha256": "eaf43e42dfa247ec2f88090718fbc26df0f4b5c54c6634171543ad8655c67077",
+      "start_timestamp_us": 96314,
+      "end_timestamp_us": 999791811,
+      "duration_seconds": 999.695497,
+      "observed_packet_rate_hz": 191.11919636865184,
+      "seq_equals_local_timestamp": false,
+      "dt_zero": 0,
+      "dt_negative": 25,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 144.0,
+        "50": 4478.0,
+        "95": 9165.899999999965,
+        "99": 15274.640000000014,
+        "100": 8.528872990000818e+17
+      },
+      "gaps_gt_10ms": 6185,
+      "gaps_gt_100ms": 147,
+      "gaps_gt_1s": 25,
+      "official_timestamp_index_mismatches_line_parser": 123852,
+      "official_resampled_count_estimate": 149955,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data3/smoke_1.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 92119050,
+      "sha256": "53cb214c6d3c0e90616b02d150365a613d506235c083ce35554e5de608dd838f",
+      "counts": {
+        "physical_rows": 198747,
+        "valid_csi_rows": 198713,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 34
+      },
+      "field_counts": {
+        "15": 198713,
+        "13": 1,
+        "10": 1,
+        "3": 1,
+        "108": 1,
+        "52": 1,
+        "11": 1,
+        "2": 1
+      },
+      "bad_examples": [
+        {
+          "line": 5937,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,30457967,1a:00:00:00:00:00,-61,11,-95,4,46,6,30457967,47,0,128,0,\"[0,0,0,0,0,0,0,0,-2,18,-3,18,-3,20,-6,19,-6,21,-6,21,-9,20,-9,19,"
+        },
+        {
+          "line": 11823,
+          "error": "field_count=13",
+          "prefix": "CSI_DATA,60460090,1a:00:00:00:00:00,-60,11,-95,4,46,6,60460090,47,0,12E (60745) task_wdt: Task watchdog got triggered. The following tasks/u"
+        },
+        {
+          "line": 17697,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,90456403,1a:00:00:00:00:00,-60,11,-95,4,46,6,90456403,47,0,128,0,\"[0,0,0,0,0,0,0,0,-6,-20,-6,-18,-7,-20,-6,-21,-4,-23,-5,-24,-4,-23"
+        },
+        {
+          "line": 23559,
+          "error": "field_count=10",
+          "prefix": "CSI_DATA,120466352,1a:00:00:00:00:00,-61,11,-95,4,46,6,E (120745) task_wdt: Task watchdog got triggered. The following tasks/users did not r"
+        },
+        {
+          "line": 29399,
+          "error": "field_count=3",
+          "prefix": "CSI_DATA,150456482,1a:00:00E (150745) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:\r\n"
+        }
+      ],
+      "csi_integer_range": [
+        -79,
+        76
+      ],
+      "first_1000_payloads_sha256": "0c54df84e0ae4186e632d876cf2ef7f294e01305d9d0a3a2270cf4a8cbb46258",
+      "start_timestamp_us": 350005,
+      "end_timestamp_us": 999944141,
+      "duration_seconds": 999.594136,
+      "observed_packet_rate_hz": 198.79368319943805,
+      "seq_equals_local_timestamp": true,
+      "dt_zero": 0,
+      "dt_negative": 0,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 152.0,
+        "50": 4709.0,
+        "95": 9888.449999999983,
+        "99": 12000.0,
+        "100": 151751.0
+      },
+      "gaps_gt_10ms": 5610,
+      "gaps_gt_100ms": 1,
+      "gaps_gt_1s": 0,
+      "official_timestamp_index_mismatches_line_parser": 0,
+      "official_resampled_count_estimate": 149940,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data3/smoke_2.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 92151834,
+      "sha256": "0143ca08f3eafcc3ec828b2679b56f2a6b66c059479e018f3c251f9f6b579f42",
+      "counts": {
+        "physical_rows": 202195,
+        "valid_csi_rows": 202163,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 32
+      },
+      "field_counts": {
+        "15": 202163
+      },
+      "bad_examples": [
+        {
+          "line": 6266,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,30047365,1a:00:00:00:00:00,-65,11,-95,4,46,6,30047365,47,0,128,0,\"[0,0,0,0,0,0,0,0,-4,11,-5,11,-6,11,-7,11,-8,11,-9,12,-9,11,-10,11"
+        },
+        {
+          "line": 12470,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,60047497,1a:00:00:00:00:00,-64,11,-95,4,46,6,60047497,47,0,128,0,\"[0,0,0,0,0,0,0,0,-13,6,-12,5,-13,5,-15,5,-14,6,-16,6,-16,5,-16,4,"
+        },
+        {
+          "line": 18537,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,90066324,1a:00:00:00:00:00,-63,11,-95,4,46,6,90066324,47,0,128,0,\"[0,0,0,0,0,0,0,0,-13,-5,-13,-5,-14,-6,-13,-6,-13,-8,-15,-8,-13,-9"
+        },
+        {
+          "line": 24575,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,120045783,1a:00:00:00:00:00,-62,11,-95,4,46,6,120045783,47,0,128,0,\"[0,0,0,0,0,0,0,0,17,-3,17,-2,18,-2,19,-2,20,-2,21,-1,20,0,20,2,"
+        },
+        {
+          "line": 30540,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,150050170,1a:00:00:00:00:00,-64,11,-95,4,46,6,150050170,47,0,128,0,\"[0,0,0,0,0,0,0,0,6,12,6,12,5,13,4,15,4,16,3,16,2,16,2,16,1,16,0"
+        }
+      ],
+      "csi_integer_range": [
+        -104,
+        102
+      ],
+      "first_1000_payloads_sha256": "cecb2855c246c073c5209b258bdea592fd3a785cb09a96d4e58e939a707abe86",
+      "start_timestamp_us": 95234,
+      "end_timestamp_us": 999793779,
+      "duration_seconds": 999.698545,
+      "observed_packet_rate_hz": 202.22396142429116,
+      "seq_equals_local_timestamp": true,
+      "dt_zero": 0,
+      "dt_negative": 0,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 153.0,
+        "50": 4362.0,
+        "95": 9465.0,
+        "99": 12000.0,
+        "100": 48001.0
+      },
+      "gaps_gt_10ms": 4748,
+      "gaps_gt_100ms": 0,
+      "gaps_gt_1s": 0,
+      "official_timestamp_index_mismatches_line_parser": 0,
+      "official_resampled_count_estimate": 149955,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data3/watch_1.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 92104848,
+      "sha256": "fb0a4c6564f09618317f29f949c6eb4dad4895b2e77f28912bb2fe4b86355594",
+      "counts": {
+        "physical_rows": 196098,
+        "valid_csi_rows": 196063,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 35
+      },
+      "field_counts": {
+        "15": 196063,
+        "4": 1,
+        "10": 3,
+        "12": 1,
+        "5": 1,
+        "67": 1,
+        "32": 1,
+        "97": 1,
+        "126": 1
+      },
+      "bad_examples": [
+        {
+          "line": 5903,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,30455986,1a:00:00:00:00:00,-57,11,-95,4,43,6,30455986,47,0,128,0,\"[0,0,0,0,0,0,0,0,1,-22,1,-20,3,-22,3,-24,6,-25,7,-25,8,-25,9,-23,"
+        },
+        {
+          "line": 17603,
+          "error": "field_count=4",
+          "prefix": "CSI_DATA,90448404,1a:00:00:00:00:00,-57E (90735) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog"
+        },
+        {
+          "line": 23417,
+          "error": "field_count=10",
+          "prefix": "CSI_DATA,120458262,1a:00:00:00:00:00,-57,11,-95,4,43,6,120458262E (120735) task_wdt: Task watchdog got triggered. The following tasks/users "
+        },
+        {
+          "line": 29247,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,150458414,1a:00:00:00:00:00,-57,11,-95,4,43,6,150458414,47,0,128,0,\"[0,0,0,0,0,0,0,0,-21,0,-22,-3,-24,-2,-24,-5,-23,-6,-25,-8,-24,-"
+        },
+        {
+          "line": 35064,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,180446564,1a:00:00:00:00:00,-57,11,-95,4,43,6,180446564,47,0,128,0,\"[0,0,0,0,0,0,0,0,0,-21,1,-20,3,-22,3,-23,4,-23,5,-28,6,-24,7,-2"
+        }
+      ],
+      "csi_integer_range": [
+        -75,
+        64
+      ],
+      "first_1000_payloads_sha256": "ee9883f86bcc3c31b56eb37fe29c2830ca8f871c5aed64b81a83dc6ecb605ebd",
+      "start_timestamp_us": 346530,
+      "end_timestamp_us": 999942549,
+      "duration_seconds": 999.596019,
+      "observed_packet_rate_hz": 196.14223773734338,
+      "seq_equals_local_timestamp": true,
+      "dt_zero": 0,
+      "dt_negative": 0,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 145.0,
+        "50": 5082.0,
+        "95": 9719.949999999983,
+        "99": 12000.0,
+        "100": 151520.0
+      },
+      "gaps_gt_10ms": 5790,
+      "gaps_gt_100ms": 1,
+      "gaps_gt_1s": 0,
+      "official_timestamp_index_mismatches_line_parser": 0,
+      "official_resampled_count_estimate": 149940,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data3/watch_2.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 92150110,
+      "sha256": "c9fbc538438af4ab83f54ef59c6df5e2374f543c975800ee7e4e050fa38f9d5f",
+      "counts": {
+        "physical_rows": 191417,
+        "valid_csi_rows": 191384,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 33
+      },
+      "field_counts": {
+        "15": 191384,
+        "4": 1,
+        "8": 1,
+        "11": 1,
+        "10": 1
+      },
+      "bad_examples": [
+        {
+          "line": 6080,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,31357932,1a:00:00:00:00:00,-59,11,-95,4,46,6,31357932,47,0,128,0,\"[0,0,0,0,0,0,0,0,24,-12,23,-9,26,-11,27,-8,28,-6,31,-6,30,-2,29,-"
+        },
+        {
+          "line": 11874,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,61356124,1a:00:00:00:00:00,-59,11,-95,4,46,6,61356124,47,0,128,0,\"[0,0,0,0,0,0,0,0,-25,-12,-22,-13,-22,-14,-22,-16,-22,-20,-22,-21,"
+        },
+        {
+          "line": 17669,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,91368219,1a:00:00:00:00:00,-59,11,-95,4,46,6,91368219,47,0,128,0,\"[0,0,0,0,0,0,0,0,-16,22,-16,19,-19,21,-21,20,-24,19,-25,18,-26,16"
+        },
+        {
+          "line": 23445,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,121360127,1a:00:00:00:00:00,-58,11,-95,4,46,6,121360127,47,0,128,0,\"[0,0,0,0,0,0,0,0,2,-28,4,-26,6,-27,8,-29,9,-30,11,-32,11,-30,12"
+        },
+        {
+          "line": 29187,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,151369132,1a:00:00:00:00:00,-58,11,-95,4,46,6,151369132,47,0,128,0,\"[0,0,0,0,0,0,0,0,28,-7,27,-4,30,-4,32,-5,30,-4,35,-3,32,-1,33,0"
+        }
+      ],
+      "csi_integer_range": [
+        -103,
+        106
+      ],
+      "first_1000_payloads_sha256": "5f5508b7d21dfc9dcd88ef2455cd3134a15220ff2d34e66f807bbed37cca08a0",
+      "start_timestamp_us": 92848,
+      "end_timestamp_us": 999788468,
+      "duration_seconds": 999.69562,
+      "observed_packet_rate_hz": 191.4422711985074,
+      "seq_equals_local_timestamp": true,
+      "dt_zero": 0,
+      "dt_negative": 0,
+      "positive_dt_us": {
+        "0": 139.0,
+        "1": 161.0,
+        "50": 5600.0,
+        "95": 9711.899999999994,
+        "99": 12000.0,
+        "100": 50091.0
+      },
+      "gaps_gt_10ms": 5616,
+      "gaps_gt_100ms": 0,
+      "gaps_gt_1s": 0,
+      "official_timestamp_index_mismatches_line_parser": 0,
+      "official_resampled_count_estimate": 149955,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data3/work_1.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 88558063,
+      "sha256": "eec60228d2a8dc2fc2dc9bec35fb6dccb55a3e098a1d66539cd8df86026f04e5",
+      "counts": {
+        "physical_rows": 190951,
+        "valid_csi_rows": 190499,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 452
+      },
+      "field_counts": {
+        "15": 190501,
+        "2": 1,
+        "102": 2,
+        "32": 8,
+        "23": 11,
+        "24": 9,
+        "41": 3,
+        "97": 1,
+        "79": 4,
+        "49": 2,
+        "25": 4,
+        "77": 7,
+        "12": 10,
+        "48": 7,
+        "127": 4,
+        "4": 1,
+        "34": 4,
+        "107": 3,
+        "69": 3,
+        "108": 1,
+        "22": 14,
+        "29": 3,
+        "20": 7,
+        "95": 2,
+        "118": 4,
+        "76": 2,
+        "91": 7,
+        "99": 3,
+        "56": 3,
+        "83": 3,
+        "19": 4,
+        "51": 3,
+        "50": 3,
+        "61": 8,
+        "78": 4,
+        "37": 4,
+        "16": 6,
+        "62": 6,
+        "11": 2,
+        "10": 5,
+        "106": 5,
+        "114": 3,
+        "68": 7,
+        "54": 3,
+        "117": 4,
+        "38": 2,
+        "33": 2,
+        "134": 2,
+        "109": 3,
+        "115": 1,
+        "71": 5,
+        "88": 7,
+        "30": 2,
+        "74": 3,
+        "43": 4,
+        "53": 4,
+        "116": 5,
+        "100": 5,
+        "86": 2,
+        "17": 5,
+        "124": 4,
+        "63": 3,
+        "47": 3,
+        "46": 4,
+        "84": 5,
+        "65": 2,
+        "44": 3,
+        "87": 2,
+        "58": 4,
+        "137": 6,
+        "112": 2,
+        "104": 1,
+        "101": 2,
+        "70": 3,
+        "57": 4,
+        "59": 5,
+        "103": 4,
+        "85": 2,
+        "136": 2,
+        "111": 3,
+        "96": 3,
+        "105": 2,
+        "80": 5,
+        "39": 2,
+        "81": 4,
+        "113": 3,
+        "35": 1,
+        "31": 5,
+        "128": 3,
+        "27": 2,
+        "64": 3,
+        "14": 4,
+        "125": 2,
+        "55": 4,
+        "135": 2,
+        "52": 2,
+        "67": 1,
+        "94": 2,
+        "13": 2,
+        "122": 2,
+        "130": 1,
+        "6": 1,
+        "18": 5,
+        "28": 2,
+        "45": 5,
+        "93": 1,
+        "66": 1,
+        "89": 2,
+        "21": 3,
+        "129": 2,
+        "36": 2,
+        "26": 1,
+        "120": 4,
+        "82": 1,
+        "119": 2,
+        "126": 2,
+        "123": 1,
+        "110": 1,
+        "98": 2,
+        "72": 2,
+        "132": 2,
+        "40": 2,
+        "92": 2,
+        "75": 2,
+        "42": 1,
+        "90": 1,
+        "73": 2,
+        "3": 1
+      },
+      "bad_examples": [
+        {
+          "line": 6096,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,30451466,1a:00:00:00:00:00,-71,11,-92,4,53,6,30451466,47,0,128,0,\"[0,0,0,0,0,0,0,0,3,-16,3,-16,4,-16,5,-16,6,-16,6,-17,7,-17,7,-17,"
+        },
+        {
+          "line": 18058,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,90471972,1a:00:00:00:00:00,-70,11,-92,4,53,6,90471972,47,0,128,0,\"[0,0,0,0,0,0,0,0,7,15,6,15,5,17,4,18,3,19,3,20,2,20,0,20,0,19,-1,"
+        },
+        {
+          "line": 24026,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,120455950,1a:00:00:00:00:00,-70,11,-92,4,53,6,120455950,47,0,128,0,\"[0,0,0,0,0,0,0,0,15,5,15,6,15,7,16,8,16,10,17,10,17,11,17,11,16"
+        },
+        {
+          "line": 29890,
+          "error": "field_count=2",
+          "prefix": "CSI_DATA,150E (150745) task_wdt: Task watchdog got triggered. The following tasks/users did not reset the watchdog in time:\r\n"
+        },
+        {
+          "line": 35853,
+          "error": "unexpected end of data",
+          "prefix": "CSI_DATA,180476308,1a:00:00:00:00:00,-71,11,-92,4,53,6,180476308,47,0,128,0,\"[0,0,0,0,0,0,0,0,13,6,13,6,13,7,13,8,13,9,14,10,13,11,12,11,11,"
+        }
+      ],
+      "csi_integer_range": [
+        -65,
+        66
+      ],
+      "first_1000_payloads_sha256": "22f7bdfec0d433e12c8af15b6699427f1bdf81b915048d4928c203ccbacd5abb",
+      "start_timestamp_us": 501116,
+      "end_timestamp_us": 999942390,
+      "duration_seconds": 999.441274,
+      "observed_packet_rate_hz": 190.60549624649582,
+      "seq_equals_local_timestamp": false,
+      "dt_zero": 0,
+      "dt_negative": 13,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 206.0,
+        "50": 4219.0,
+        "95": 10000.0,
+        "99": 14045.0,
+        "100": 7.48183170000148e+17
+      },
+      "gaps_gt_10ms": 7086,
+      "gaps_gt_100ms": 181,
+      "gaps_gt_1s": 13,
+      "official_timestamp_index_mismatches_line_parser": 67176,
+      "official_resampled_count_estimate": 149917,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    },
+    {
+      "file": "data3/work_2.csv",
+      "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+      "bytes": 74813501,
+      "sha256": "eaf37cdf607b4278c199f61997751df59e0edaf0c0421a1fdf4bfab4d1d5cc46",
+      "counts": {
+        "physical_rows": 180331,
+        "valid_csi_rows": 178432,
+        "all_zero_csi_rows": 0,
+        "first_word_flag_nonzero": 0,
+        "rx_state_nonzero": 0,
+        "invalid_rows": 1899
+      },
+      "field_counts": {
+        "15": 178445,
+        "59": 12,
+        "25": 13,
+        "43": 8,
+        "69": 22,
+        "89": 6,
+        "22": 91,
+        "68": 13,
+        "126": 11,
+        "29": 8,
+        "81": 6,
+        "71": 11,
+        "23": 54,
+        "12": 33,
+        "103": 13,
+        "61": 11,
+        "6": 1,
+        "111": 18,
+        "51": 16,
+        "14": 23,
+        "116": 20,
+        "19": 28,
+        "91": 12,
+        "18": 31,
+        "73": 12,
+        "122": 17,
+        "127": 14,
+        "44": 9,
+        "114": 13,
+        "107": 16,
+        "10": 30,
+        "67": 22,
+        "52": 9,
+        "137": 15,
+        "130": 15,
+        "56": 19,
+        "88": 8,
+        "121": 14,
+        "83": 8,
+        "31": 16,
+        "113": 11,
+        "102": 12,
+        "95": 14,
+        "105": 17,
+        "34": 15,
+        "24": 63,
+        "39": 15,
+        "108": 14,
+        "123": 13,
+        "79": 14,
+        "84": 11,
+        "78": 13,
+        "53": 13,
+        "46": 13,
+        "64": 14,
+        "32": 12,
+        "117": 15,
+        "38": 11,
+        "82": 10,
+        "106": 15,
+        "80": 19,
+        "76": 22,
+        "26": 22,
+        "17": 27,
+        "74": 17,
+        "20": 22,
+        "27": 15,
+        "115": 12,
+        "96": 18,
+        "77": 18,
+        "87": 6,
+        "49": 13,
+        "48": 10,
+        "131": 7,
+        "119": 11,
+        "132": 7,
+        "16": 15,
+        "36": 14,
+        "118": 10,
+        "40": 9,
+        "35": 10,
+        "85": 16,
+        "33": 15,
+        "136": 8,
+        "99": 6,
+        "109": 13,
+        "125": 16,
+        "110": 10,
+        "55": 14,
+        "128": 13,
+        "129": 11,
+        "57": 5,
+        "11": 15,
+        "13": 24,
+        "62": 12,
+        "21": 25,
+        "75": 14,
+        "60": 10,
+        "70": 8,
+        "63": 16,
+        "65": 6,
+        "92": 10,
+        "93": 9,
+        "45": 15,
+        "54": 11,
+        "98": 16,
+        "101": 13,
+        "94": 7,
+        "66": 15,
+        "41": 12,
+        "50": 9,
+        "104": 10,
+        "30": 16,
+        "90": 6,
+        "47": 9,
+        "28": 11,
+        "120": 9,
+        "134": 8,
+        "133": 6,
+        "124": 11,
+        "58": 9,
+        "42": 14,
+        "100": 12,
+        "97": 12,
+        "72": 9,
+        "112": 6,
+        "37": 8,
+        "135": 7,
+        "86": 7,
+        "4": 1,
+        "3": 1,
+        "8": 1
+      },
+      "bad_examples": [
+        {
+          "line": 2989,
+          "error": "field_count=59",
+          "prefix": "CSI_DATA,13729277,1a:00:00:00:00:00,-74,11,-93,4,51,6,13729277,46,9,-6,9,-6,9,-7,8,-7,7,-7,7,-8,6,-8,6,-7,7,-7,6,-7,6,-7,7,-7,7,-7,7,-7,7,-6"
+        },
+        {
+          "line": 3006,
+          "error": "field_count=25",
+          "prefix": "CSI_DATA,13913530,1a:00:00:00:00:00,-72,11,-93,4,51,6,13913530,4SI_DATA,13977279,1a:00:00:00:00:00,-72,11,-93,4,51,6,13977279,47,0,128,0,\"[0"
+        },
+        {
+          "line": 3025,
+          "error": "field_count=43",
+          "prefix": "CSI_DATA,14069279,1a:00:00:00:00:00,-71,11,-93,4,51,6,14069279,45,8,6,8,6,8,6,8,6,8,7,8,7,7,7,7,8,6,8,5,7,4,7,4,7,4,7,0,0,0,0,0,0]\"\r\n"
+        },
+        {
+          "line": 3088,
+          "error": "field_count=69",
+          "prefix": "CSI_DATA,14414849,1a:00:00:00:00:00,-71,11,-93,4,51,6,14414849,4-12,5,-12,5,-12,5,-12,4,-11,4,-10,3,-10,3,-11,3,-11,2,-11,2,-11,1,-11,1,-11,"
+        },
+        {
+          "line": 3108,
+          "error": "field_count=89",
+          "prefix": "CSI_DATA,14652428,1a:00:00:00:00:00,-71,11,-93,4,51,6,14652428,4,8,-7,8,-7,9,-8,9,-8,10,-8,10,-8,9,-8,0,0,10,-10,10,-9,10,-8,10,-8,10,-7,9,-"
+        }
+      ],
+      "csi_integer_range": [
+        -30,
+        33
+      ],
+      "first_1000_payloads_sha256": "85c22018b799eb41dabbfded08bbb2f64dfe54bf483ddc5d507d9df3673b296a",
+      "start_timestamp_us": 95819,
+      "end_timestamp_us": 999792288,
+      "duration_seconds": 999.696469,
+      "observed_packet_rate_hz": 178.48617608751402,
+      "seq_equals_local_timestamp": false,
+      "dt_zero": 0,
+      "dt_negative": 39,
+      "positive_dt_us": {
+        "0": 140.0,
+        "1": 162.0,
+        "50": 4000.0,
+        "95": 8485.0,
+        "99": 58001.0,
+        "100": 9.09763807000064e+17
+      },
+      "gaps_gt_10ms": 4503,
+      "gaps_gt_100ms": 1056,
+      "gaps_gt_1s": 39,
+      "official_timestamp_index_mismatches_line_parser": 106273,
+      "official_resampled_count_estimate": 149955,
+      "official_nonoverlap_windows_estimate": {
+        "500": 299,
+        "1000": 149,
+        "2000": 74
+      },
+      "lfs_sha256_matches": true
+    }
+  ],
+  "errors": [],
+  "metadata_paths_missing": [
+    "data2/sleep_1.csv"
+  ],
+  "note": "Strict physical-line CSV audit, not an exact emulation of pandas skip logic. Time unit from author documentation. No training performed."
+}

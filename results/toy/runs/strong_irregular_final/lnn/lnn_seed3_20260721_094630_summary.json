@@ -1,0 +1,29 @@
+{
+  "run_id": "lnn_seed3_20260721_094630",
+  "model_name": "lnn",
+  "dataset_path": "data/generated/toy_dataset_strong_irregular.npz",
+  "dataset_variant": "irregular",
+  "device": "cpu",
+  "seed": 3,
+  "batch_size": 32,
+  "epochs": 20,
+  "learning_rate": 0.0007,
+  "hidden_size": 32,
+  "num_layers": 2,
+  "activation": "relu",
+  "wiring_sparsity_level": null,
+  "n_samples": 600,
+  "split_sizes": {
+    "train": 420,
+    "val": 90,
+    "test": 90
+  },
+  "best_epoch": 19,
+  "best_val_loss": 0.2274943338500129,
+  "best_val_accuracy": 0.8666666666666667,
+  "best_val_f1_macro": 0.860576923076923,
+  "test_loss": 0.23873499896791245,
+  "test_accuracy": 0.8888888888888888,
+  "test_f1_macro": 0.8923611111111112,
+  "checkpoint_path": "results\\runs\\strong_irregular_final\\lnn\\lnn_seed3_20260721_094630_best_model.pt"
+}

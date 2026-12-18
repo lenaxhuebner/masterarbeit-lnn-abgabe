@@ -1,0 +1,47 @@
+{
+  "sample": "act_1_1",
+  "frames": 2835,
+  "csi_shape": [
+    3,
+    3,
+    30
+  ],
+  "timestamp_field": "timestamp_low",
+  "packet_counter_field": "bfee_count",
+  "timestamp_first": 134444252,
+  "timestamp_last": 137442402,
+  "timestamp_diff_min_median_max_raw_units": [
+    151,
+    999.0,
+    5607
+  ],
+  "nonpositive_timestamp_differences": 0,
+  "duration_seconds_assuming_intel_microseconds": 2.99815,
+  "counter_diff_min_median_max": [
+    1,
+    1.0,
+    1
+  ],
+  "raw_sha256": "6208dc802868fcf79a953d13a4b01b4b6eb26c475d09e423fde4b266a127f102",
+  "amplitude_export_matches_abs_csi_float32_exactly": true,
+  "annotation": {
+    "#": "1",
+    "label": "act_1_1",
+    "environment": "classroom",
+    "wifi_band": "2.4",
+    "number_of_users": "1",
+    "user_1_location": "a",
+    "user_2_location": "",
+    "user_3_location": "",
+    "user_4_location": "",
+    "user_5_location": "",
+    "user_6_location": "",
+    "user_1_activity": "nothing",
+    "user_2_activity": "",
+    "user_3_activity": "",
+    "user_4_activity": "",
+    "user_5_activity": "",
+    "user_6_activity": ""
+  },
+  "scope": "One raw sample and its paired amplitude export, not a dataset-wide audit."
+}

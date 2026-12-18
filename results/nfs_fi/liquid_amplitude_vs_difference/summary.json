@@ -1,0 +1,1764 @@
+{
+  "completed": 12,
+  "planned": 12,
+  "results": [
+    {
+      "seed": 10,
+      "mode": "ncp_amplitude",
+      "factor": 1.0,
+      "result": {
+        "test_accuracy": 0.9422894985808893,
+        "test_macro_f1": 0.941097865323197,
+        "test_loss": 0.211860417956689,
+        "test_samples": 1057,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "best_pt_epoch": 41,
+        "best_ft_epoch": 173,
+        "confusion_counts": [
+          [
+            69,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            77,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            5
+          ],
+          [
+            0,
+            6,
+            76,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            0,
+            92,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            2,
+            110,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            6,
+            1,
+            0,
+            0,
+            130,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            111,
+            8,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            130,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            6,
+            89,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            112
+          ]
+        ],
+        "selection_file": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/selection.json",
+        "test_after_selection": true
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/search/seed_10/ncp_amplitude_lr1p0"
+    },
+    {
+      "seed": 10,
+      "mode": "ncp_difference",
+      "factor": 3.0,
+      "result": {
+        "test_accuracy": 0.8741721854304636,
+        "test_macro_f1": 0.8638713818651513,
+        "test_loss": 0.389562923154576,
+        "test_samples": 1057,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "best_pt_epoch": 45,
+        "best_ft_epoch": 122,
+        "confusion_counts": [
+          [
+            62,
+            7,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            16,
+            60,
+            2,
+            2,
+            1,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            5,
+            68,
+            6,
+            1,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            11,
+            80,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            111,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            4,
+            3,
+            0,
+            123,
+            1,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            0,
+            1,
+            6,
+            0,
+            2,
+            96,
+            7,
+            5,
+            6
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            130,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            2,
+            12,
+            87,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            3,
+            0,
+            1,
+            107
+          ]
+        ],
+        "selection_file": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/selection.json",
+        "test_after_selection": true
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/search/seed_10/ncp_difference_lr3p0"
+    },
+    {
+      "seed": 10,
+      "mode": "ltc_amplitude",
+      "factor": 3.0,
+      "result": {
+        "test_accuracy": 0.9186376537369915,
+        "test_macro_f1": 0.9208335732642485,
+        "test_loss": 0.2594726980736967,
+        "test_samples": 1057,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "best_pt_epoch": 48,
+        "best_ft_epoch": 104,
+        "confusion_counts": [
+          [
+            69,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            79,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            1,
+            1,
+            83,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            93,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            2,
+            0,
+            109,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            1,
+            0,
+            131,
+            2,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            94,
+            3,
+            22,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            114,
+            5,
+            13
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            6,
+            5,
+            87,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            112
+          ]
+        ],
+        "selection_file": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/selection.json",
+        "test_after_selection": true
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/search/seed_10/ltc_amplitude_lr3p0"
+    },
+    {
+      "seed": 10,
+      "mode": "ltc_difference",
+      "factor": 1.0,
+      "result": {
+        "test_accuracy": 0.8817407757805109,
+        "test_macro_f1": 0.8698776343633978,
+        "test_loss": 0.4266189405573012,
+        "test_samples": 1057,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "best_pt_epoch": 49,
+        "best_ft_epoch": 193,
+        "confusion_counts": [
+          [
+            58,
+            6,
+            0,
+            0,
+            4,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            14,
+            60,
+            2,
+            5,
+            2,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            2,
+            4,
+            60,
+            11,
+            1,
+            4,
+            1,
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            2,
+            0,
+            84,
+            0,
+            6,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            2,
+            1,
+            0,
+            0,
+            110,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            2,
+            2,
+            1,
+            130,
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            103,
+            10,
+            3,
+            7
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            133,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            1,
+            14,
+            86,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            1,
+            0,
+            108
+          ]
+        ],
+        "selection_file": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/selection.json",
+        "test_after_selection": true
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/search/seed_10/ltc_difference_lr1p0"
+    },
+    {
+      "seed": 11,
+      "mode": "ncp_amplitude",
+      "factor": 1.0,
+      "result": {
+        "test_accuracy": 0.9508041627246925,
+        "test_macro_f1": 0.9495734535976847,
+        "test_loss": 0.2125099136801604,
+        "test_samples": 1057,
+        "best_pt_epoch": 50,
+        "best_ft_epoch": 179,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            67,
+            0,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            76,
+            0,
+            0,
+            0,
+            4,
+            1,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            74,
+            6,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            93,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            113,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            2,
+            127,
+            10,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            120,
+            0,
+            2,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            131,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            6,
+            92,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            112
+          ]
+        ],
+        "seconds": 950.7089015350211
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/final/seed_11/ncp_amplitude"
+    },
+    {
+      "seed": 11,
+      "mode": "ncp_difference",
+      "factor": 3.0,
+      "result": {
+        "test_accuracy": 0.8505203405865658,
+        "test_macro_f1": 0.8451487802504639,
+        "test_loss": 0.5367477327063609,
+        "test_samples": 1057,
+        "best_pt_epoch": 50,
+        "best_ft_epoch": 171,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            62,
+            1,
+            3,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            8,
+            60,
+            1,
+            6,
+            3,
+            7,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            68,
+            14,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            9,
+            86,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            3,
+            0,
+            106,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            5,
+            3,
+            11,
+            0,
+            115,
+            3,
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            4,
+            80,
+            4,
+            10,
+            23
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            129,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            14,
+            86,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            2,
+            1,
+            107
+          ]
+        ],
+        "seconds": 953.8134321820689
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/final/seed_11/ncp_difference"
+    },
+    {
+      "seed": 11,
+      "mode": "ltc_amplitude",
+      "factor": 3.0,
+      "result": {
+        "test_accuracy": 0.27436140018921473,
+        "test_macro_f1": 0.1724402242577104,
+        "test_loss": 1.8566309948969022,
+        "test_samples": 1057,
+        "best_pt_epoch": 47,
+        "best_ft_epoch": 34,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            0,
+            0,
+            1,
+            0,
+            66,
+            1,
+            0,
+            2,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            84,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            52,
+            0,
+            31,
+            1,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            94,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            113,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            102,
+            27,
+            0,
+            9,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            77,
+            15,
+            0,
+            5,
+            0,
+            25
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            3,
+            13,
+            0,
+            21,
+            0,
+            96
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            73,
+            13,
+            0,
+            8,
+            0,
+            8
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            6,
+            21,
+            0,
+            8,
+            0,
+            77
+          ]
+        ],
+        "seconds": 2774.208483093069
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/final/seed_11/ltc_amplitude"
+    },
+    {
+      "seed": 11,
+      "mode": "ltc_difference",
+      "factor": 1.0,
+      "result": {
+        "test_accuracy": 0.8467360454115421,
+        "test_macro_f1": 0.832034770020508,
+        "test_loss": 0.49039754322258616,
+        "test_samples": 1057,
+        "best_pt_epoch": 50,
+        "best_ft_epoch": 198,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            60,
+            2,
+            0,
+            1,
+            3,
+            0,
+            1,
+            3,
+            0,
+            0
+          ],
+          [
+            24,
+            47,
+            1,
+            1,
+            1,
+            8,
+            0,
+            2,
+            1,
+            0
+          ],
+          [
+            3,
+            3,
+            60,
+            17,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            8,
+            81,
+            0,
+            1,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            111,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            2,
+            1,
+            6,
+            0,
+            121,
+            2,
+            0,
+            1,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            107,
+            6,
+            7,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            130,
+            3,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            3,
+            15,
+            83,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            9,
+            4,
+            3,
+            95
+          ]
+        ],
+        "seconds": 2729.9400300330017
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/final/seed_11/ltc_difference"
+    },
+    {
+      "seed": 12,
+      "mode": "ncp_amplitude",
+      "factor": 1.0,
+      "result": {
+        "test_accuracy": 0.9309366130558183,
+        "test_macro_f1": 0.9295133905406363,
+        "test_loss": 0.2107368334427356,
+        "test_samples": 1057,
+        "best_pt_epoch": 48,
+        "best_ft_epoch": 133,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            66,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            3,
+            80,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            75,
+            8,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            93,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            3,
+            110,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            3,
+            0,
+            126,
+            0,
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            0,
+            1,
+            109,
+            3,
+            7,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            128,
+            1,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            5,
+            85,
+            9
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            112
+          ]
+        ],
+        "seconds": 935.8543534500059
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/final/seed_12/ncp_amplitude"
+    },
+    {
+      "seed": 12,
+      "mode": "ncp_difference",
+      "factor": 3.0,
+      "result": {
+        "test_accuracy": 0.8722800378429517,
+        "test_macro_f1": 0.8629466015372819,
+        "test_loss": 0.3785186839081143,
+        "test_samples": 1057,
+        "best_pt_epoch": 47,
+        "best_ft_epoch": 199,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            61,
+            7,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0
+          ],
+          [
+            11,
+            62,
+            4,
+            6,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            3,
+            65,
+            15,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            5,
+            88,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            0,
+            111,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            5,
+            1,
+            131,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            83,
+            8,
+            15,
+            14
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            130,
+            1,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            12,
+            86,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            4,
+            1,
+            0,
+            105
+          ]
+        ],
+        "seconds": 938.7533807459986
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/final/seed_12/ncp_difference"
+    },
+    {
+      "seed": 12,
+      "mode": "ltc_amplitude",
+      "factor": 3.0,
+      "result": {
+        "test_accuracy": 0.9224219489120151,
+        "test_macro_f1": 0.922494606655291,
+        "test_loss": 0.24174928138373541,
+        "test_samples": 1057,
+        "best_pt_epoch": 50,
+        "best_ft_epoch": 166,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            64,
+            3,
+            2,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            2,
+            78,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            76,
+            7,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0,
+            90,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            2,
+            1,
+            110,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            0,
+            2,
+            2,
+            121,
+            12,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            118,
+            0,
+            1,
+            4
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            4,
+            122,
+            0,
+            7
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            7,
+            7,
+            84,
+            3
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            112
+          ]
+        ],
+        "seconds": 2720.2543041080935
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/final/seed_12/ltc_amplitude"
+    },
+    {
+      "seed": 12,
+      "mode": "ltc_difference",
+      "factor": 1.0,
+      "result": {
+        "test_accuracy": 0.859035004730369,
+        "test_macro_f1": 0.843075926926527,
+        "test_loss": 0.4776726616449591,
+        "test_samples": 1057,
+        "best_pt_epoch": 47,
+        "best_ft_epoch": 163,
+        "completed_pt_epochs": 50,
+        "completed_ft_epochs": 200,
+        "confusion_counts": [
+          [
+            62,
+            2,
+            5,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            26,
+            45,
+            2,
+            8,
+            0,
+            4,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            63,
+            16,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            5,
+            84,
+            0,
+            4,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1,
+            0,
+            109,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            1,
+            2,
+            9,
+            1,
+            121,
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            105,
+            5,
+            3,
+            10
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            2,
+            131,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            5,
+            16,
+            79,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            3,
+            0,
+            0,
+            109
+          ]
+        ],
+        "seconds": 2710.120886216988
+      },
+      "folder": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/final/seed_12/ltc_difference"
+    }
+  ],
+  "per_condition": {
+    "ncp_amplitude": {
+      "n": 3,
+      "test_accuracy": {
+        "mean": 0.9413434247871333,
+        "sample_std": 0.009967505915660108
+      },
+      "test_macro_f1": {
+        "mean": 0.940061569820506,
+        "sample_std": 0.010070102469183866
+      }
+    },
+    "ncp_difference": {
+      "n": 3,
+      "test_accuracy": {
+        "mean": 0.8656575212866603,
+        "sample_std": 0.01314327718964029
+      },
+      "test_macro_f1": {
+        "mean": 0.8573222545509657,
+        "sample_std": 0.010552673219257607
+      }
+    },
+    "ltc_amplitude": {
+      "n": 3,
+      "test_accuracy": {
+        "mean": 0.705140334279407,
+        "sample_std": 0.3730702986896768
+      },
+      "test_macro_f1": {
+        "mean": 0.6719228013924167,
+        "sample_std": 0.43256539783462494
+      }
+    },
+    "ltc_difference": {
+      "n": 3,
+      "test_accuracy": {
+        "mean": 0.8625039419741407,
+        "sample_std": 0.01775832005714423
+      },
+      "test_macro_f1": {
+        "mean": 0.8483294437701443,
+        "sample_std": 0.019460734180349385
+      }
+    }
+  },
+  "paired_difference_minus_amplitude": [
+    {
+      "seed": 10,
+      "model": "ncp",
+      "test_accuracy": -0.06811731315042568,
+      "test_macro_f1": -0.07722648345804561
+    },
+    {
+      "seed": 10,
+      "model": "ltc",
+      "test_accuracy": -0.036896877956480556,
+      "test_macro_f1": -0.050955938900850706
+    },
+    {
+      "seed": 11,
+      "model": "ncp",
+      "test_accuracy": -0.1002838221381267,
+      "test_macro_f1": -0.10442467334722083
+    },
+    {
+      "seed": 11,
+      "model": "ltc",
+      "test_accuracy": 0.5723746452223274,
+      "test_macro_f1": 0.6595945457627975
+    },
+    {
+      "seed": 12,
+      "model": "ncp",
+      "test_accuracy": -0.0586565752128666,
+      "test_macro_f1": -0.06656678900335444
+    },
+    {
+      "seed": 12,
+      "model": "ltc",
+      "test_accuracy": -0.06338694418164614,
+      "test_macro_f1": -0.07941867972876404
+    }
+  ],
+  "selection": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/selection.json",
+  "note": "Seed10 used for validation search; seeds11/12 fixed repeats. Three seeds, one target; exploratory known test."
+}

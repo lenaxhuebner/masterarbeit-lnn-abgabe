@@ -1,0 +1,30 @@
+{
+  "zero_mean_unit_std": true,
+  "constant_and_single_packet_channels_zero": true,
+  "padding_excluded": true,
+  "labels_unused": true,
+  "other_features_excluded": true,
+  "positive_affine_invariance": true,
+  "native_time_preserved": true,
+  "finite_forward_backward": true,
+  "shared_initial_hash": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+  "parameter_counts": {
+    "gru": 51786,
+    "cfc": 76362
+  },
+  "audit": {
+    "mode": "amplitude_sequence_zscore",
+    "input_size": 117,
+    "source_columns": [
+      19,
+      136
+    ],
+    "epsilon": 1e-08,
+    "constant_channels_zeroed": 119,
+    "max_abs_normalized_mean": 3.476937611897787e-08,
+    "max_abs_normalized_std_minus_one": 4.0642983756278284e-08,
+    "statistics": "Own valid sequence packets per subcarrier, population std; no labels or other samples",
+    "exclusions": "No RSSI, phase, time embedding. Padding -1 excluded from normalization.",
+    "causality": "Offline full-window classification; statistics unavailable before window completion"
+  }
+}

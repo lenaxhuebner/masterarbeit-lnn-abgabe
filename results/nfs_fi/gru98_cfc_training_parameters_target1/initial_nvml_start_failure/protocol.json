@@ -1,0 +1,45 @@
+{
+  "target": 1,
+  "seeds": [
+    10,
+    11,
+    12
+  ],
+  "model": "GRU98",
+  "parameters": 76258,
+  "training_runs": 3,
+  "inputs": "117 adjacent amplitude differences plus zero channel; first vector zero; no division by dt; no extra zscore, time embedding or loss augmentation",
+  "changed": {
+    "pt_lr": {
+      "old": 0.001,
+      "new": 0.0001
+    },
+    "pt_weight_decay": {
+      "old": 0.01,
+      "new": 0.001
+    }
+  },
+  "unchanged": {
+    "pt_epochs": 50,
+    "ft_epochs": 200,
+    "ft_mlp_lr": 0.003,
+    "ft_temporal_lr": 0.0009,
+    "ft_weight_decay": 0.001,
+    "readout": "mean",
+    "batch_size": 64,
+    "replay_batch_size": 128
+  },
+  "selection": "Fixed CfC training parameters; no new LR search. Source-validation PT checkpoint, target-validation FT checkpoint. Test once after selection.",
+  "comparison": "Paired against earlier GRU98 fixed-factor1 runs on identical splits and seeds; verify identical initial weights and input/time metadata.",
+  "limitations": "Known exploratory target1 test; both PT LR and weight decay change together; cannot separate their individual effects. Same test across seeds.",
+  "gpu_memory_fraction": 0.28,
+  "min_free_gpu_mib": 2048,
+  "sha256": {
+    "scripts/queue_nfsfi_gru_cfc_training_parameters.py": "bcea23652a158bf7f7c03b69980ee048fad7e619b11965a7bdf5c85b6f3d6748",
+    "scripts/run_nfsfi_validation_comparison.py": "3e86537bd93c749725efd1a72b33c44e8eb152c96447c4ec64730c5d6af27615",
+    "results/nfs_fi/overnight_mean_time/target_01/splits.json": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+    "results/nfs_fi/parameter_matched_gru_differences/target_01/seed_10/gru98/config.json": "14a76030a03c20cf44626723bbdfb343fed8159ec4c99cebb67f9cfe64ea5d36",
+    "results/nfs_fi/parameter_matched_gru_differences/target_01/seed_11/gru98/config.json": "29f7f84406de55e8754cb929f193ef226b3d88c5f300a8de64bc3b836479cd84",
+    "results/nfs_fi/parameter_matched_gru_differences/target_01/seed_12/gru98/config.json": "94c952da06ea2c8840428e80015ff3e630bdba29f201db505c14d376bdcdd7bd"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "dataset_path": "data\\generated\\toy_dataset_strong_irregular_3s_variable_noise0p3.npz",
+  "seed": 1,
+  "epochs": 80,
+  "batch_size": 32,
+  "learning_rate": 0.0007,
+  "model": {
+    "hidden_size": 27,
+    "num_layers": 2,
+    "backbone_units": 64,
+    "backbone_layers": 1
+  },
+  "variants": {
+    "ohne_clipping": {
+      "batch_diagnostics": "results\\diagnostics\\cfc_spikes\\strong_irregular_seed1\\ohne_clipping_batch_diagnostics.csv",
+      "epoch_diagnostics": "results\\diagnostics\\cfc_spikes\\strong_irregular_seed1\\ohne_clipping_epoch_diagnostics.csv",
+      "clip_norm": null
+    },
+    "clipping_1": {
+      "batch_diagnostics": "results\\diagnostics\\cfc_spikes\\strong_irregular_seed1\\clipping_1_batch_diagnostics.csv",
+      "epoch_diagnostics": "results\\diagnostics\\cfc_spikes\\strong_irregular_seed1\\clipping_1_epoch_diagnostics.csv",
+      "clip_norm": 1.0
+    }
+  },
+  "figure_path": "figures\\diagnostics\\cfc_spikes\\cfc_strong_irregular_seed1_gradient_diagnostics.pdf"
+}

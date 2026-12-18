@@ -1,0 +1,1899 @@
+{
+  "figure": "figures\\nfs_fi\\nfsfi_model_comparison.pdf",
+  "width_cm": 15,
+  "format": "vector PDF only",
+  "font": "STIXGeneral",
+  "font_size_tex_pt": 12,
+  "metric": "test_macro_f1",
+  "aggregation": "Arithmetic mean across seeds 10, 11, and 12 within each target person; equal-weight mean and sample standard deviation (ddof=1) across target persons 01 to 05.",
+  "table_reference": "tab:nfsfi_results_overview",
+  "table_means_check": "passed after rounding to two decimals",
+  "results": {
+    "amplitude": {
+      "gru64": {
+        "mean_percent": 90.61176143757777,
+        "sample_std_percent": 7.7560694671154025,
+        "target_means_percent": [
+          94.5620913173414,
+          92.49619258687062,
+          98.1636506260305,
+          77.8013277364463,
+          90.03554492120006
+        ],
+        "targets": {
+          "target_01": {
+            "seed_values": [
+              0.9361665035672798,
+              0.9283158222128651,
+              0.972380413740097
+            ],
+            "mean": 0.945620913173414
+          },
+          "target_02": {
+            "seed_values": [
+              0.9154028184912931,
+              0.9337238232674577,
+              0.9257591358473674
+            ],
+            "mean": 0.9249619258687062
+          },
+          "target_03": {
+            "seed_values": [
+              0.9837836094573881,
+              0.9821762544624617,
+              0.9789496548610657
+            ],
+            "mean": 0.9816365062603051
+          },
+          "target_04": {
+            "seed_values": [
+              0.7498084315963697,
+              0.7920175162772237,
+              0.7922138842197957
+            ],
+            "mean": 0.778013277364463
+          },
+          "target_05": {
+            "seed_values": [
+              0.9028606147354559,
+              0.9148246019045049,
+              0.883381130996041
+            ],
+            "mean": 0.9003554492120006
+          }
+        }
+      },
+      "cfc_real": {
+        "mean_percent": 89.85978640319458,
+        "sample_std_percent": 7.4521931276977735,
+        "target_means_percent": [
+          92.79682531599013,
+          91.1854696959835,
+          97.21847785985184,
+          77.33796460609307,
+          90.76019453805425
+        ],
+        "targets": {
+          "target_01": {
+            "seed_values": [
+              0.93646568520871,
+              0.9440519706011757,
+              0.9033871036698182
+            ],
+            "mean": 0.9279682531599013
+          },
+          "target_02": {
+            "seed_values": [
+              0.9116449411496769,
+              0.9008137615086362,
+              0.9231053882211919
+            ],
+            "mean": 0.911854696959835
+          },
+          "target_03": {
+            "seed_values": [
+              0.9785933782642047,
+              0.9767293838635498,
+              0.9612315736678008
+            ],
+            "mean": 0.9721847785985185
+          },
+          "target_04": {
+            "seed_values": [
+              0.7580906996922148,
+              0.7684813365501015,
+              0.7935669019404756
+            ],
+            "mean": 0.7733796460609307
+          },
+          "target_05": {
+            "seed_values": [
+              0.9124102235861589,
+              0.8887137839219061,
+              0.9216818286335625
+            ],
+            "mean": 0.9076019453805425
+          }
+        }
+      },
+      "cfc_constant": {
+        "mean_percent": 90.21658828905133,
+        "sample_std_percent": 7.211794855125533,
+        "target_means_percent": [
+          93.41781593754374,
+          91.87466677934131,
+          97.53987764174505,
+          78.32854688870505,
+          89.92203419792149
+        ],
+        "targets": {
+          "target_01": {
+            "seed_values": [
+              0.9420257271904987,
+              0.9217957959815243,
+              0.9387129549542891
+            ],
+            "mean": 0.9341781593754374
+          },
+          "target_02": {
+            "seed_values": [
+              0.9035635804791748,
+              0.9299946955139669,
+              0.9226817273870974
+            ],
+            "mean": 0.9187466677934131
+          },
+          "target_03": {
+            "seed_values": [
+              0.9812091059531387,
+              0.9760788598034781,
+              0.9689083634957347
+            ],
+            "mean": 0.9753987764174505
+          },
+          "target_04": {
+            "seed_values": [
+              0.7515250471542607,
+              0.8379724972983045,
+              0.7603588622085863
+            ],
+            "mean": 0.7832854688870504
+          },
+          "target_05": {
+            "seed_values": [
+              0.9001435362293051,
+              0.8929501455011852,
+              0.9045673442071547
+            ],
+            "mean": 0.899220341979215
+          }
+        }
+      },
+      "cfc_autoncp": {
+        "mean_percent": 89.43375560429791,
+        "sample_std_percent": 9.077808009238446,
+        "target_means_percent": [
+          94.0061569820506,
+          92.11737189755486,
+          98.07885370043682,
+          74.39950942190391,
+          88.56688601954333
+        ],
+        "targets": {
+          "target_01": {
+            "seed_values": [
+              0.941097865323197,
+              0.9495734535976847,
+              0.9295133905406363
+            ],
+            "mean": 0.940061569820506
+          },
+          "target_02": {
+            "seed_values": [
+              0.9124215559001634,
+              0.916434715231594,
+              0.934664885794888
+            ],
+            "mean": 0.9211737189755486
+          },
+          "target_03": {
+            "seed_values": [
+              0.9778080617659806,
+              0.983763671329046,
+              0.980793877918078
+            ],
+            "mean": 0.9807885370043682
+          },
+          "target_04": {
+            "seed_values": [
+              0.7386736368586341,
+              0.7486653406018885,
+              0.7446463051965946
+            ],
+            "mean": 0.7439950942190391
+          },
+          "target_05": {
+            "seed_values": [
+              0.9080455658400772,
+              0.8598009725773581,
+              0.8891600421688647
+            ],
+            "mean": 0.8856688601954333
+          }
+        }
+      },
+      "ltc": {
+        "mean_percent": 89.87000656049432,
+        "sample_std_percent": 8.463458404734343,
+        "target_means_percent": [
+          94.86597044153545,
+          91.88344450091593,
+          97.68364738558051,
+          75.8784911019672,
+          89.03847937247247
+        ],
+        "targets": {
+          "target_01": {
+            "seed_values": [
+              0.9373420000518973,
+              0.9494415221394593,
+              0.9591955910547068
+            ],
+            "mean": 0.9486597044153545
+          },
+          "target_02": {
+            "seed_values": [
+              0.9237092318880904,
+              0.9133656508893797,
+              0.9194284522500075
+            ],
+            "mean": 0.9188344450091592
+          },
+          "target_03": {
+            "seed_values": [
+              0.97496647909759,
+              0.981910410946446,
+              0.9736325315233796
+            ],
+            "mean": 0.9768364738558052
+          },
+          "target_04": {
+            "seed_values": [
+              0.7496995985978414,
+              0.7754634635657286,
+              0.7511916708954458
+            ],
+            "mean": 0.7587849110196719
+          },
+          "target_05": {
+            "seed_values": [
+              0.921941186498475,
+              0.8792579692080039,
+              0.8699552254676952
+            ],
+            "mean": 0.8903847937247247
+          }
+        }
+      }
+    },
+    "amplitude_difference": {
+      "gru64": {
+        "mean_percent": 84.1462033000344,
+        "sample_std_percent": 11.172046141281278,
+        "target_means_percent": [
+          91.57354833835039,
+          85.60175305203322,
+          93.95557455750301,
+          65.55209181959553,
+          84.04804873268984
+        ],
+        "targets": {
+          "target_01": {
+            "seed_values": [
+              0.9193718231013671,
+              0.89631384646027,
+              0.9315207805888747
+            ],
+            "mean": 0.915735483383504
+          },
+          "target_02": {
+            "seed_values": [
+              0.877384805109567,
+              0.8405082652624639,
+              0.8501595211889657
+            ],
+            "mean": 0.8560175305203321
+          },
+          "target_03": {
+            "seed_values": [
+              0.9404257323610402,
+              0.9374357519552634,
+              0.9408057524087866
+            ],
+            "mean": 0.9395557455750301
+          },
+          "target_04": {
+            "seed_values": [
+              0.6659722429710369,
+              0.6466322637208328,
+              0.6539582478959962
+            ],
+            "mean": 0.6555209181959553
+          },
+          "target_05": {
+            "seed_values": [
+              0.8692865951668649,
+              0.8189092595028065,
+              0.833245607311024
+            ],
+            "mean": 0.8404804873268984
+          }
+        }
+      },
+      "cfc_real": {
+        "mean_percent": 86.4739436085566,
+        "sample_std_percent": 9.272394722973742,
+        "target_means_percent": [
+          92.98200818948985,
+          85.13516696720907,
+          95.21178792943446,
+          71.56085799287223,
+          87.47989696377735
+        ],
+        "targets": {
+          "target_01": {
+            "seed_values": [
+              0.9284281157373524,
+              0.9399421351373503,
+              0.9210899948099927
+            ],
+            "mean": 0.9298200818948984
+          },
+          "target_02": {
+            "seed_values": [
+              0.8420585322616656,
+              0.8718686060131269,
+              0.8401278707414799
+            ],
+            "mean": 0.8513516696720907
+          },
+          "target_03": {
+            "seed_values": [
+              0.963303826419834,
+              0.962183689720628,
+              0.9308661217425719
+            ],
+            "mean": 0.9521178792943447
+          },
+          "target_04": {
+            "seed_values": [
+              0.7572792605390585,
+              0.6987265917787393,
+              0.690819887468369
+            ],
+            "mean": 0.7156085799287223
+          },
+          "target_05": {
+            "seed_values": [
+              0.8826810345650177,
+              0.86465058214802,
+              0.877065292200283
+            ],
+            "mean": 0.8747989696377735
+          }
+        }
+      },
+      "cfc_constant": {
+        "mean_percent": 85.95840866629342,
+        "sample_std_percent": 9.525931280990404,
+        "target_means_percent": [
+          92.0017894126388,
+          84.61472187275835,
+          95.56936960851374,
+          70.74462199753205,
+          86.86154044002411
+        ],
+        "targets": {
+          "target_01": {
+            "seed_values": [
+              0.9094287363190675,
+              0.9340063527428123,
+              0.9166185933172841
+            ],
+            "mean": 0.920017894126388
+          },
+          "target_02": {
+            "seed_values": [
+              0.8067432635781937,
+              0.8776015847220741,
+              0.8540968078824827
+            ],
+            "mean": 0.8461472187275835
+          },
+          "target_03": {
+            "seed_values": [
+              0.9582743205457117,
+              0.9572791446081194,
+              0.9515276231015811
+            ],
+            "mean": 0.9556936960851373
+          },
+          "target_04": {
+            "seed_values": [
+              0.6733803895577055,
+              0.7198096989577778,
+              0.7291485714104782
+            ],
+            "mean": 0.7074462199753205
+          },
+          "target_05": {
+            "seed_values": [
+              0.8595468537013369,
+              0.8922184887632166,
+              0.85408087073617
+            ],
+            "mean": 0.8686154044002411
+          }
+        }
+      },
+      "cfc_autoncp": {
+        "mean_percent": 80.96664043503947,
+        "sample_std_percent": 9.671171009157199,
+        "target_means_percent": [
+          85.40549161306407,
+          79.18009642549899,
+          91.00903517199953,
+          65.40507125210902,
+          83.83350771252576
+        ],
+        "targets": {
+          "target_01": {
+            "seed_values": [
+              0.8304494134873263,
+              0.8653283130628002,
+              0.8663870218417958
+            ],
+            "mean": 0.8540549161306408
+          },
+          "target_02": {
+            "seed_values": [
+              0.7717934550259615,
+              0.7516007798334717,
+              0.8520086579055361
+            ],
+            "mean": 0.7918009642549899
+          },
+          "target_03": {
+            "seed_values": [
+              0.8913421075890288,
+              0.910054484047165,
+              0.9288744635237924
+            ],
+            "mean": 0.9100903517199953
+          },
+          "target_04": {
+            "seed_values": [
+              0.6667312356908753,
+              0.6245249316618422,
+              0.670895970210553
+            ],
+            "mean": 0.6540507125210903
+          },
+          "target_05": {
+            "seed_values": [
+              0.832324795478768,
+              0.8360210996087016,
+              0.8466593362883031
+            ],
+            "mean": 0.8383350771252576
+          }
+        }
+      },
+      "ltc": {
+        "mean_percent": 80.93179806597324,
+        "sample_std_percent": 11.224951261044747,
+        "target_means_percent": [
+          84.83294437701443,
+          81.93871384318298,
+          92.49945927338986,
+          62.24812897061528,
+          83.13974386566363
+        ],
+        "targets": {
+          "target_01": {
+            "seed_values": [
+              0.8698776343633978,
+              0.832034770020508,
+              0.843075926926527
+            ],
+            "mean": 0.8483294437701443
+          },
+          "target_02": {
+            "seed_values": [
+              0.8059494769424405,
+              0.8181446730358338,
+              0.8340672653172154
+            ],
+            "mean": 0.8193871384318299
+          },
+          "target_03": {
+            "seed_values": [
+              0.9326204077870675,
+              0.9085393960084864,
+              0.9338239744061418
+            ],
+            "mean": 0.9249945927338986
+          },
+          "target_04": {
+            "seed_values": [
+              0.6060341810664582,
+              0.6297658656645007,
+              0.6316438223874995
+            ],
+            "mean": 0.6224812897061528
+          },
+          "target_05": {
+            "seed_values": [
+              0.8546641019510787,
+              0.7859891706981167,
+              0.8535390433207135
+            ],
+            "mean": 0.8313974386566363
+          }
+        }
+      }
+    }
+  },
+  "sources": [
+    {
+      "representation": "amplitude",
+      "model": "gru64",
+      "target": "target_01",
+      "seed": 10,
+      "test_macro_f1": 0.9361665035672798,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_01\\seed_10\\gru64\\results.json",
+      "sha256": "50c0ee94e89459d1ed02ad84fd9024cc9aa93f5d54a1ac74efdbf625e9f621cc"
+    },
+    {
+      "representation": "amplitude",
+      "model": "gru64",
+      "target": "target_01",
+      "seed": 11,
+      "test_macro_f1": 0.9283158222128651,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_01\\seed_11\\gru64\\results.json",
+      "sha256": "4b6dfbae78a4c854424ff74036cd04c512cd03ec3b63054bc98e5a6582bb271f"
+    },
+    {
+      "representation": "amplitude",
+      "model": "gru64",
+      "target": "target_01",
+      "seed": 12,
+      "test_macro_f1": 0.972380413740097,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_01\\seed_12\\gru64\\results.json",
+      "sha256": "97439757a91eac78bd3ebcbe3b7cad4b3d07b32f4aa0b729d41f591908f1f0d6"
+    },
+    {
+      "representation": "amplitude",
+      "model": "gru64",
+      "target": "target_02",
+      "seed": 10,
+      "test_macro_f1": 0.9154028184912931,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_02\\seed_10\\gru64\\results.json",
+      "sha256": "48f612a77543572d47b1c28abb57961ebebba801bc8cb58f1b57f163c68f471f"
+    },
+    {
+      "representation": "amplitude",
+      "model": "gru64",
+      "target": "target_02",
+      "seed": 11,
+      "test_macro_f1": 0.9337238232674577,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_02\\seed_11\\gru64\\results.json",
+      "sha256": "a1d1163f8dd4853bcc9111bda8ce23140e96eab0bbc3e9800aee9faa63c32897"
+    },
+    {
+      "representation": "amplitude",
+      "model": "gru64",
+      "target": "target_02",
+      "seed": 12,
+      "test_macro_f1": 0.9257591358473674,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_02\\seed_12\\gru64\\results.json",
+      "sha256": "3e35a21972bcc77520e9868f102f89098819c8bf8422248a6b21f26aa869d7d0"
+    },
+    {
+      "representation": "amplitude",
+      "model": "gru64",
+      "target": "target_03",
+      "seed": 10,
+      "test_macro_f1": 0.9837836094573881,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_03\\seed_10\\gru64\\results.json",
+      "sha256": "375904436bc21e0436f6251d56241adc902cad7e066c0b673918405a7e7509b6"
+    },
+    {
+      "representation": "amplitude",
+      "model": "gru64",
+      "target": "target_03",
+      "seed": 11,
+      "test_macro_f1": 0.9821762544624617,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_03\\seed_11\\gru64\\results.json",
+      "sha256": "b6512dbebac61af5677cfec02b968e662beec9d1b74a9dd7e8582db94b5be4eb"
+    },
+    {
+      "representation": "amplitude",
+      "model": "gru64",
+      "target": "target_03",
+      "seed": 12,
+      "test_macro_f1": 0.9789496548610657,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_03\\seed_12\\gru64\\results.json",
+      "sha256": "60163730138649c037ae4e819b665cecf79ac21c1abdbb6bdb084a8a70ffed25"
+    },
+    {
+      "representation": "amplitude",
+      "model": "gru64",
+      "target": "target_04",
+      "seed": 10,
+      "test_macro_f1": 0.7498084315963697,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_04\\seed_10\\gru64\\results.json",
+      "sha256": "0af5b04e743ae131de9fe3a75f12833138e1f8b5d5d460ab355f3c0414ebc93e"
+    },
+    {
+      "representation": "amplitude",
+      "model": "gru64",
+      "target": "target_04",
+      "seed": 11,
+      "test_macro_f1": 0.7920175162772237,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_04\\seed_11\\gru64\\results.json",
+      "sha256": "d19e523f5a3158b6dbf3a8aa716a918ecb92f249f666bd532438b27e3decf265"
+    },
+    {
+      "representation": "amplitude",
+      "model": "gru64",
+      "target": "target_04",
+      "seed": 12,
+      "test_macro_f1": 0.7922138842197957,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_04\\seed_12\\gru64\\results.json",
+      "sha256": "48475ca967d28db72f77ce4968d56a679870a577e507668b5a159e4d2140d33d"
+    },
+    {
+      "representation": "amplitude",
+      "model": "gru64",
+      "target": "target_05",
+      "seed": 10,
+      "test_macro_f1": 0.9028606147354559,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_05\\seed_10\\gru64\\results.json",
+      "sha256": "b3efdb34b9ce38c060a9bc7a53acdff6477c832c2739cc092fbd314452c2b224"
+    },
+    {
+      "representation": "amplitude",
+      "model": "gru64",
+      "target": "target_05",
+      "seed": 11,
+      "test_macro_f1": 0.9148246019045049,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_05\\seed_11\\gru64\\results.json",
+      "sha256": "5fdbc34f1429a6d65240b7bae8afc95c25de05f79c3a7c520bea80cec7bb648b"
+    },
+    {
+      "representation": "amplitude",
+      "model": "gru64",
+      "target": "target_05",
+      "seed": 12,
+      "test_macro_f1": 0.883381130996041,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_05\\seed_12\\gru64\\results.json",
+      "sha256": "a19f8dff7ad1ae09e7d1ffb1a32f6b60f29563671f7b32caf80d469eea1d911b"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_real",
+      "target": "target_01",
+      "seed": 10,
+      "test_macro_f1": 0.93646568520871,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_01\\seed_10\\cfc_real\\results.json",
+      "sha256": "10e67ba28d4939dfb3c954c34b1d02b11b2b68364666cfa6a2847ed53fc4e067"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_real",
+      "target": "target_01",
+      "seed": 11,
+      "test_macro_f1": 0.9440519706011757,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_01\\seed_11\\cfc_real\\results.json",
+      "sha256": "4308276fd7693c1bd181b80f71cf7051da3b36b107223766ab630b9cfd58600c"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_real",
+      "target": "target_01",
+      "seed": 12,
+      "test_macro_f1": 0.9033871036698182,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_01\\seed_12\\cfc_real\\results.json",
+      "sha256": "8e2f95edb6e0124560712843f4faaff76df3a87dd9874f14439af686ff7227bf"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_real",
+      "target": "target_02",
+      "seed": 10,
+      "test_macro_f1": 0.9116449411496769,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_02\\seed_10\\cfc_real\\results.json",
+      "sha256": "780f406fa8f127e409167c0b960bde220cad224ecec7a7ddbcb994b5062dd542"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_real",
+      "target": "target_02",
+      "seed": 11,
+      "test_macro_f1": 0.9008137615086362,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_02\\seed_11\\cfc_real\\results.json",
+      "sha256": "3be10b806aa56dbc6e5c6e0b86acbb4dd4b521003e526efdf5d07a5e4feaf292"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_real",
+      "target": "target_02",
+      "seed": 12,
+      "test_macro_f1": 0.9231053882211919,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_02\\seed_12\\cfc_real\\results.json",
+      "sha256": "13441c4d69ec4911b8323ffcbf1b4ff9e5746f36561d5f538e171690cbd8da35"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_real",
+      "target": "target_03",
+      "seed": 10,
+      "test_macro_f1": 0.9785933782642047,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_03\\seed_10\\cfc_real\\results.json",
+      "sha256": "78b593d6e6a0bebc0bf8124aadfbc8899de3cda675e5efe8cf708032e62a5bb8"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_real",
+      "target": "target_03",
+      "seed": 11,
+      "test_macro_f1": 0.9767293838635498,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_03\\seed_11\\cfc_real\\results.json",
+      "sha256": "feea0669ba6b89884a12bfa82f7092f17f29e8bfe152706669248422fcf34821"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_real",
+      "target": "target_03",
+      "seed": 12,
+      "test_macro_f1": 0.9612315736678008,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_03\\seed_12\\cfc_real\\results.json",
+      "sha256": "3109a29135a42441e5bb204e285e9cb6bc5a122527b1d503293a840cd3e64126"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_real",
+      "target": "target_04",
+      "seed": 10,
+      "test_macro_f1": 0.7580906996922148,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_04\\seed_10\\cfc_real\\results.json",
+      "sha256": "871a863fe06d62281809a001f3b4eda800072132a8f80daf72655df92ed701cf"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_real",
+      "target": "target_04",
+      "seed": 11,
+      "test_macro_f1": 0.7684813365501015,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_04\\seed_11\\cfc_real\\results.json",
+      "sha256": "3b7a393fb6d0ca7c9ea5d1a1679851d2dc43322ebf73c8d803a589f5a80d2050"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_real",
+      "target": "target_04",
+      "seed": 12,
+      "test_macro_f1": 0.7935669019404756,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_04\\seed_12\\cfc_real\\results.json",
+      "sha256": "635e3ddb9d03c22511eff7d740b69d66fbb9ee19b54ac443b8684cdfc478eac6"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_real",
+      "target": "target_05",
+      "seed": 10,
+      "test_macro_f1": 0.9124102235861589,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_05\\seed_10\\cfc_real\\results.json",
+      "sha256": "0fd743cfe63f79700c4764412ab649e1d9feb4dea87bb7a550b6173e770e1913"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_real",
+      "target": "target_05",
+      "seed": 11,
+      "test_macro_f1": 0.8887137839219061,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_05\\seed_11\\cfc_real\\results.json",
+      "sha256": "e6d119901ca18228e8ea5cb570525d62a2c2314223fd09fc25e23d747ab6073e"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_real",
+      "target": "target_05",
+      "seed": 12,
+      "test_macro_f1": 0.9216818286335625,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_05\\seed_12\\cfc_real\\results.json",
+      "sha256": "cdbab11e263c6f9d63299a850c9d603cea7a0890b9d5ebf15e4580da2b28ed42"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_constant",
+      "target": "target_01",
+      "seed": 10,
+      "test_macro_f1": 0.9420257271904987,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_01\\seed_10\\cfc_constant\\results.json",
+      "sha256": "52cb8b8198e0ef4f2cec61a81a9e9556b0d5e057fd068cab72a92cff0be3af00"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_constant",
+      "target": "target_01",
+      "seed": 11,
+      "test_macro_f1": 0.9217957959815243,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_01\\seed_11\\cfc_constant\\results.json",
+      "sha256": "0b98018ed3993f77093730c04174b4818c7820db85708c91e8e78ec7488f7564"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_constant",
+      "target": "target_01",
+      "seed": 12,
+      "test_macro_f1": 0.9387129549542891,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_01\\seed_12\\cfc_constant\\results.json",
+      "sha256": "975147ea83745e7782a2dddde8c39c4645b70982eaa5871eaf092321978c16a0"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_constant",
+      "target": "target_02",
+      "seed": 10,
+      "test_macro_f1": 0.9035635804791748,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_02\\seed_10\\cfc_constant\\results.json",
+      "sha256": "6ed7552bdf27cc4e51bcc2fc55f9758bdefba8af98e168553559f83d576e16ce"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_constant",
+      "target": "target_02",
+      "seed": 11,
+      "test_macro_f1": 0.9299946955139669,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_02\\seed_11\\cfc_constant\\results.json",
+      "sha256": "9d519f416d1890096b54d7bf731b756a40cc1d3eca9f9a954b49837ceb32e84f"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_constant",
+      "target": "target_02",
+      "seed": 12,
+      "test_macro_f1": 0.9226817273870974,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_02\\seed_12\\cfc_constant\\results.json",
+      "sha256": "eed3c59c20b44791da64012c8d1e175134723dcb99f7a855cace166203c4444e"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_constant",
+      "target": "target_03",
+      "seed": 10,
+      "test_macro_f1": 0.9812091059531387,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_03\\seed_10\\cfc_constant\\results.json",
+      "sha256": "4230729ebfb270a7fa695219cb6e2ad78594105ba260b8d8ec5f7663f212df4b"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_constant",
+      "target": "target_03",
+      "seed": 11,
+      "test_macro_f1": 0.9760788598034781,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_03\\seed_11\\cfc_constant\\results.json",
+      "sha256": "8e286113d7a22859d1253bbebecb55e157deb5e1e7940505e0ec20f69e9535ca"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_constant",
+      "target": "target_03",
+      "seed": 12,
+      "test_macro_f1": 0.9689083634957347,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_03\\seed_12\\cfc_constant\\results.json",
+      "sha256": "76d9821f652d4f35f138f77d43cb345653d2fb05f4dd176edc1cff9288d03bd1"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_constant",
+      "target": "target_04",
+      "seed": 10,
+      "test_macro_f1": 0.7515250471542607,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_04\\seed_10\\cfc_constant\\results.json",
+      "sha256": "c95afedfe7fba673dc599297fb99a96fbef7ef9bb78840e472c81af1430e8e33"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_constant",
+      "target": "target_04",
+      "seed": 11,
+      "test_macro_f1": 0.8379724972983045,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_04\\seed_11\\cfc_constant\\results.json",
+      "sha256": "707e75c7f65cad4d317e8e05ff6194a3c38ca296f2bf26825e977a218c6dbdf7"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_constant",
+      "target": "target_04",
+      "seed": 12,
+      "test_macro_f1": 0.7603588622085863,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_04\\seed_12\\cfc_constant\\results.json",
+      "sha256": "f9ef413165d4948015bc6dab8441c174b9f070c4fb92ca4f24a8b8dbf22f1546"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_constant",
+      "target": "target_05",
+      "seed": 10,
+      "test_macro_f1": 0.9001435362293051,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_05\\seed_10\\cfc_constant\\results.json",
+      "sha256": "642f158202da2c10461eae04078aea8f97d341d2af56c8bef060398808a7391d"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_constant",
+      "target": "target_05",
+      "seed": 11,
+      "test_macro_f1": 0.8929501455011852,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_05\\seed_11\\cfc_constant\\results.json",
+      "sha256": "9d1d6ce4c2642d8e88100000ce199728595e1b4c2eabb5605327743af4249cf9"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_constant",
+      "target": "target_05",
+      "seed": 12,
+      "test_macro_f1": 0.9045673442071547,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_05\\seed_12\\cfc_constant\\results.json",
+      "sha256": "688bdfd5880351d494f24610e26a55344a8dc449d89cc2764c5408d5378e86fe"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_autoncp",
+      "target": "target_01",
+      "seed": 10,
+      "test_macro_f1": 0.941097865323197,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_01\\seed_10\\cfc_autoncp\\results.json",
+      "sha256": "b540796602672a8b5f172f58378a3c63dffd10201f77c881bad8733ef94482b3"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_autoncp",
+      "target": "target_01",
+      "seed": 11,
+      "test_macro_f1": 0.9495734535976847,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_01\\seed_11\\cfc_autoncp\\results.json",
+      "sha256": "97c9894799ea0ccbd34c3193d2fb5bda845c1d549599c89c9e5a99e3935fbbb3"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_autoncp",
+      "target": "target_01",
+      "seed": 12,
+      "test_macro_f1": 0.9295133905406363,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_01\\seed_12\\cfc_autoncp\\results.json",
+      "sha256": "c139d9dd06c0cd928025468473a4bb4cb920c1c0bad6c9a32e2a024634922674"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_autoncp",
+      "target": "target_02",
+      "seed": 10,
+      "test_macro_f1": 0.9124215559001634,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_02\\seed_10\\cfc_autoncp\\results.json",
+      "sha256": "0250a1f3966320cc7988a7ff357591af2935faf77507654e84ed5a00decdd9be"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_autoncp",
+      "target": "target_02",
+      "seed": 11,
+      "test_macro_f1": 0.916434715231594,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_02\\seed_11\\cfc_autoncp\\results.json",
+      "sha256": "0603e2fa8556d9f3c86f308a19988954b79a41ccb2e70c57fd3dce2995261d4f"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_autoncp",
+      "target": "target_02",
+      "seed": 12,
+      "test_macro_f1": 0.934664885794888,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_02\\seed_12\\cfc_autoncp\\results.json",
+      "sha256": "ddfc3eef44fbc7a895e0fb017bfadbd77e8b163f528162892e2bfd91434d86fc"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_autoncp",
+      "target": "target_03",
+      "seed": 10,
+      "test_macro_f1": 0.9778080617659806,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_03\\seed_10\\cfc_autoncp\\results.json",
+      "sha256": "ed28b448f6ea6490a0173ff8dbba333f545615add5126e3cf19bb1d6f568be2d"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_autoncp",
+      "target": "target_03",
+      "seed": 11,
+      "test_macro_f1": 0.983763671329046,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_03\\seed_11\\cfc_autoncp\\results.json",
+      "sha256": "6931fe93943f93865496cd23eeb225f31880f50c6338985eb52260af48a1aa7d"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_autoncp",
+      "target": "target_03",
+      "seed": 12,
+      "test_macro_f1": 0.980793877918078,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_03\\seed_12\\cfc_autoncp\\results.json",
+      "sha256": "8853b0d66947f7ff0175cc1716563cbd750f9c828e1287bdf69a3f19c33ad8b8"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_autoncp",
+      "target": "target_04",
+      "seed": 10,
+      "test_macro_f1": 0.7386736368586341,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_04\\seed_10\\cfc_autoncp\\results.json",
+      "sha256": "232bfc135c912726b24adec8f4675db8058c134a486dcecb1ff207ea9ff4030d"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_autoncp",
+      "target": "target_04",
+      "seed": 11,
+      "test_macro_f1": 0.7486653406018885,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_04\\seed_11\\cfc_autoncp\\results.json",
+      "sha256": "c7fe3f8883c55ac91c9504de2913ba6c248da9c3664272c4124c1c509d6fa8a8"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_autoncp",
+      "target": "target_04",
+      "seed": 12,
+      "test_macro_f1": 0.7446463051965946,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_04\\seed_12\\cfc_autoncp\\results.json",
+      "sha256": "5586f527c58d3279c5d25b447037bd8ffd360e01330c01aa1ac28963ec0b633f"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_autoncp",
+      "target": "target_05",
+      "seed": 10,
+      "test_macro_f1": 0.9080455658400772,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_05\\seed_10\\cfc_autoncp\\results.json",
+      "sha256": "98156af2ef679f7de7e09ece736de84fb4613e8086fd427d767af6c0e528632f"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_autoncp",
+      "target": "target_05",
+      "seed": 11,
+      "test_macro_f1": 0.8598009725773581,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_05\\seed_11\\cfc_autoncp\\results.json",
+      "sha256": "52591049a79b580a8b14731c6e8a6d58aecb77e3e552fdb1eec70238cc426f5d"
+    },
+    {
+      "representation": "amplitude",
+      "model": "cfc_autoncp",
+      "target": "target_05",
+      "seed": 12,
+      "test_macro_f1": 0.8891600421688647,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_05\\seed_12\\cfc_autoncp\\results.json",
+      "sha256": "9f0ec5a071b1d3cfa69fb96574f3f0f9aa5babfbc6ef64d5c6e30b9158a7fe05"
+    },
+    {
+      "representation": "amplitude",
+      "model": "ltc",
+      "target": "target_01",
+      "seed": 10,
+      "test_macro_f1": 0.9373420000518973,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_01\\seed_10\\ltc\\results.json",
+      "sha256": "a017352d9353fd62795c3cbcfa65eda9bf33bf0d711ea1349b7200182f971db3"
+    },
+    {
+      "representation": "amplitude",
+      "model": "ltc",
+      "target": "target_01",
+      "seed": 11,
+      "test_macro_f1": 0.9494415221394593,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_01\\seed_11\\ltc\\results.json",
+      "sha256": "943eca1b27e126832867302902d4281965e70fa51da2108c3b3d9b6f4db84e58"
+    },
+    {
+      "representation": "amplitude",
+      "model": "ltc",
+      "target": "target_01",
+      "seed": 12,
+      "test_macro_f1": 0.9591955910547068,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_01\\seed_12\\ltc\\results.json",
+      "sha256": "74a8c247e4ab6049739473c3c8d7430d22cdb66ba08baed2077c5913dd3cbcb0"
+    },
+    {
+      "representation": "amplitude",
+      "model": "ltc",
+      "target": "target_02",
+      "seed": 10,
+      "test_macro_f1": 0.9237092318880904,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_02\\seed_10\\ltc\\results.json",
+      "sha256": "1e151cddfc4617e7d94284870041b8424cb5fe82c24f7d12105f104b878b0d28"
+    },
+    {
+      "representation": "amplitude",
+      "model": "ltc",
+      "target": "target_02",
+      "seed": 11,
+      "test_macro_f1": 0.9133656508893797,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_02\\seed_11\\ltc\\results.json",
+      "sha256": "3a2e4a47695ed3b6fec9edff57e1365d5a8b65a9191f907951ca643a13696664"
+    },
+    {
+      "representation": "amplitude",
+      "model": "ltc",
+      "target": "target_02",
+      "seed": 12,
+      "test_macro_f1": 0.9194284522500075,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_02\\seed_12\\ltc\\results.json",
+      "sha256": "d194ca3149faaeb52d6afd93ba03dfcd2bb191470f400a1df230a927b908c7c0"
+    },
+    {
+      "representation": "amplitude",
+      "model": "ltc",
+      "target": "target_03",
+      "seed": 10,
+      "test_macro_f1": 0.97496647909759,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_03\\seed_10\\ltc\\results.json",
+      "sha256": "78cdcbc8c1dfc48d491bb6743dc79461c1dbe6d9c1c9d7e4ad21ddf8c1c47b83"
+    },
+    {
+      "representation": "amplitude",
+      "model": "ltc",
+      "target": "target_03",
+      "seed": 11,
+      "test_macro_f1": 0.981910410946446,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_03\\seed_11\\ltc\\results.json",
+      "sha256": "408331c708a0924c37efb3291c0651b0dddecac978fadb4efa132346c7d028d8"
+    },
+    {
+      "representation": "amplitude",
+      "model": "ltc",
+      "target": "target_03",
+      "seed": 12,
+      "test_macro_f1": 0.9736325315233796,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_03\\seed_12\\ltc\\results.json",
+      "sha256": "c38f5d156070136b19622f5a67a9dc371ec7b85039e4284a6d7d3d4875d0b59b"
+    },
+    {
+      "representation": "amplitude",
+      "model": "ltc",
+      "target": "target_04",
+      "seed": 10,
+      "test_macro_f1": 0.7496995985978414,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_04\\seed_10\\ltc\\results.json",
+      "sha256": "a61f32d1c54badf08ed15e2db8b26eb3673b75b3bf72eba128a49cb7cd036900"
+    },
+    {
+      "representation": "amplitude",
+      "model": "ltc",
+      "target": "target_04",
+      "seed": 11,
+      "test_macro_f1": 0.7754634635657286,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_04\\seed_11\\ltc\\results.json",
+      "sha256": "ac8a1798fe12e13dcb5d95c0f767c5786692725b4eec94951aa8f8bb52ca6670"
+    },
+    {
+      "representation": "amplitude",
+      "model": "ltc",
+      "target": "target_04",
+      "seed": 12,
+      "test_macro_f1": 0.7511916708954458,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_04\\seed_12\\ltc\\results.json",
+      "sha256": "3fb4cbfe64e4f3c1426aff7e1c756f470f3f347edc1a8b2c23bfeddd18d877ab"
+    },
+    {
+      "representation": "amplitude",
+      "model": "ltc",
+      "target": "target_05",
+      "seed": 10,
+      "test_macro_f1": 0.921941186498475,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_05\\seed_10\\ltc\\results.json",
+      "sha256": "564707476341e9fc055f679e46b0eca98571d261ce7b476d1742dccabacbf643"
+    },
+    {
+      "representation": "amplitude",
+      "model": "ltc",
+      "target": "target_05",
+      "seed": 11,
+      "test_macro_f1": 0.8792579692080039,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_05\\seed_11\\ltc\\results.json",
+      "sha256": "f9d9cccab6ddffa6d2e60a045ef7e34a3a941992e453c5d6994953ab46e1d8f5"
+    },
+    {
+      "representation": "amplitude",
+      "model": "ltc",
+      "target": "target_05",
+      "seed": 12,
+      "test_macro_f1": 0.8699552254676952,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude\\target_05\\seed_12\\ltc\\results.json",
+      "sha256": "ef39880c214b6fb6517f9703c6f5eba97896b58a227e778fa90ecf85f1f39871"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "gru64",
+      "target": "target_01",
+      "seed": 10,
+      "test_macro_f1": 0.9193718231013671,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_01\\seed_10\\gru64\\results.json",
+      "sha256": "d1f4e31941f6c8182ec51ae20dc1b13e7dea6aeed53c8e7b4f2084180313e1d2"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "gru64",
+      "target": "target_01",
+      "seed": 11,
+      "test_macro_f1": 0.89631384646027,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_01\\seed_11\\gru64\\results.json",
+      "sha256": "f507ecb230862717c20f055bad88f8a8ac0ee64425c91744b2f3242d4437ade0"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "gru64",
+      "target": "target_01",
+      "seed": 12,
+      "test_macro_f1": 0.9315207805888747,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_01\\seed_12\\gru64\\results.json",
+      "sha256": "4087899c811507df5a3df1a193d9b9bd7f15d5c37a56a2bf883d458315709bb5"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "gru64",
+      "target": "target_02",
+      "seed": 10,
+      "test_macro_f1": 0.877384805109567,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_02\\seed_10\\gru64\\results.json",
+      "sha256": "171fb25bc1cfc99ce3f0d8ab05591c2eb19c9d7fb3fe6de56a2438a68e43170c"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "gru64",
+      "target": "target_02",
+      "seed": 11,
+      "test_macro_f1": 0.8405082652624639,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_02\\seed_11\\gru64\\results.json",
+      "sha256": "a7c477bef85cd7c14fdbd4c305b481e6bd214f4852c7202b736e62ffd98a3ea2"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "gru64",
+      "target": "target_02",
+      "seed": 12,
+      "test_macro_f1": 0.8501595211889657,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_02\\seed_12\\gru64\\results.json",
+      "sha256": "49b2354861e5ac00ac353d910c775823cc3cf501e370252f09dae4d8ce159b25"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "gru64",
+      "target": "target_03",
+      "seed": 10,
+      "test_macro_f1": 0.9404257323610402,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_03\\seed_10\\gru64\\results.json",
+      "sha256": "334944f6232bbd49f92aec3718b38b5086f5b7909f3eb6451a6b48c90f8d6b18"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "gru64",
+      "target": "target_03",
+      "seed": 11,
+      "test_macro_f1": 0.9374357519552634,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_03\\seed_11\\gru64\\results.json",
+      "sha256": "7c7661854a9f5df13d93d78b70fcf2ad1d6ef9a178a75e3f33b5f030689069c9"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "gru64",
+      "target": "target_03",
+      "seed": 12,
+      "test_macro_f1": 0.9408057524087866,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_03\\seed_12\\gru64\\results.json",
+      "sha256": "49ccec0ceabeb302b28855e0e936872c92626f9766a04894404ddf701f21e3be"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "gru64",
+      "target": "target_04",
+      "seed": 10,
+      "test_macro_f1": 0.6659722429710369,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_04\\seed_10\\gru64\\results.json",
+      "sha256": "a60bb7c3a1fe76fd50d5b519bee47ecaa4d915b9e5322d5fb88ce3bfcccdb903"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "gru64",
+      "target": "target_04",
+      "seed": 11,
+      "test_macro_f1": 0.6466322637208328,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_04\\seed_11\\gru64\\results.json",
+      "sha256": "f05ff9e193a976899b617533145ec1589fb0276c45ad3444bffefbfefbf1357a"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "gru64",
+      "target": "target_04",
+      "seed": 12,
+      "test_macro_f1": 0.6539582478959962,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_04\\seed_12\\gru64\\results.json",
+      "sha256": "3d00b08de351bb8ec65dd427c3cbfbfcd40f7aedb45a7040be8e431827f68c0f"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "gru64",
+      "target": "target_05",
+      "seed": 10,
+      "test_macro_f1": 0.8692865951668649,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_05\\seed_10\\gru64\\results.json",
+      "sha256": "1e1c82e8052e9213a1ab7b621c736fdc78af8dc6b52ae99a4b9dc9f13d4557a3"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "gru64",
+      "target": "target_05",
+      "seed": 11,
+      "test_macro_f1": 0.8189092595028065,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_05\\seed_11\\gru64\\results.json",
+      "sha256": "6d66331dda82a6d1ee4264455a16a05919a81568934f068e08d9c66408691bff"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "gru64",
+      "target": "target_05",
+      "seed": 12,
+      "test_macro_f1": 0.833245607311024,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_05\\seed_12\\gru64\\results.json",
+      "sha256": "3520d033da9cc7b16e03231281d757bef2ad822b00c6dcaaba3a8cb3fdd1558d"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_real",
+      "target": "target_01",
+      "seed": 10,
+      "test_macro_f1": 0.9284281157373524,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_01\\seed_10\\cfc_real\\results.json",
+      "sha256": "8da366a7fe8ade385814f9d8a06fd493be3176fc5b7974141f880058cf45a35f"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_real",
+      "target": "target_01",
+      "seed": 11,
+      "test_macro_f1": 0.9399421351373503,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_01\\seed_11\\cfc_real\\results.json",
+      "sha256": "0437680dd6fb09b53765f80ddf2f64d384f2047c3d9403347f71e8a9a8947e05"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_real",
+      "target": "target_01",
+      "seed": 12,
+      "test_macro_f1": 0.9210899948099927,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_01\\seed_12\\cfc_real\\results.json",
+      "sha256": "ce84b3d8014f9c8f0a9fafbc90a54a914c5e2ebdc9188493725198d1e774caef"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_real",
+      "target": "target_02",
+      "seed": 10,
+      "test_macro_f1": 0.8420585322616656,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_02\\seed_10\\cfc_real\\results.json",
+      "sha256": "3ddcfc1c0d704ba02080ae49eba86910053132f430ca239d5c9b1210eead4518"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_real",
+      "target": "target_02",
+      "seed": 11,
+      "test_macro_f1": 0.8718686060131269,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_02\\seed_11\\cfc_real\\results.json",
+      "sha256": "7cc453cd7a5e43ccb83d67652074872d375baf3336b082664109fd116a7afdf1"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_real",
+      "target": "target_02",
+      "seed": 12,
+      "test_macro_f1": 0.8401278707414799,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_02\\seed_12\\cfc_real\\results.json",
+      "sha256": "bc063dc1c90d5bb334c4105a1cdb3de8f6ee36267729b4e0376d809b30f82a52"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_real",
+      "target": "target_03",
+      "seed": 10,
+      "test_macro_f1": 0.963303826419834,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_03\\seed_10\\cfc_real\\results.json",
+      "sha256": "dd53238a0a66b01f07794929887441dd60be796f29d9d5c3970d2510c8a8236d"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_real",
+      "target": "target_03",
+      "seed": 11,
+      "test_macro_f1": 0.962183689720628,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_03\\seed_11\\cfc_real\\results.json",
+      "sha256": "6365c468e9e220ffac2234a1875c6944eec83ee631b1e6db3eebe09cbbd5bf87"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_real",
+      "target": "target_03",
+      "seed": 12,
+      "test_macro_f1": 0.9308661217425719,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_03\\seed_12\\cfc_real\\results.json",
+      "sha256": "0bb9619ccb1f4a8e23c86af07681f9f1dee76e418be56b591c8be91411cc94b9"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_real",
+      "target": "target_04",
+      "seed": 10,
+      "test_macro_f1": 0.7572792605390585,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_04\\seed_10\\cfc_real\\results.json",
+      "sha256": "17c14d1f58efe4fd516ac4332546aed061cc35790cf6c0d5ad30d391f9a4425d"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_real",
+      "target": "target_04",
+      "seed": 11,
+      "test_macro_f1": 0.6987265917787393,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_04\\seed_11\\cfc_real\\results.json",
+      "sha256": "96ff78f2605657d017e36870042f99ca5c0ff010522da623a821c26bc769770a"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_real",
+      "target": "target_04",
+      "seed": 12,
+      "test_macro_f1": 0.690819887468369,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_04\\seed_12\\cfc_real\\results.json",
+      "sha256": "4f6edbdef49cafc04fd21bfe59891b98efca82f79d06634e55f00438205c2d54"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_real",
+      "target": "target_05",
+      "seed": 10,
+      "test_macro_f1": 0.8826810345650177,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_05\\seed_10\\cfc_real\\results.json",
+      "sha256": "e2f22fa56ded0a873c3394731df0227d343c3d8f7edbb22d50600ec0332fd08d"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_real",
+      "target": "target_05",
+      "seed": 11,
+      "test_macro_f1": 0.86465058214802,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_05\\seed_11\\cfc_real\\results.json",
+      "sha256": "09ff00a0136dd9da80037a03bff500fc3a61df3cd2153330844c8134d06fc743"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_real",
+      "target": "target_05",
+      "seed": 12,
+      "test_macro_f1": 0.877065292200283,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_05\\seed_12\\cfc_real\\results.json",
+      "sha256": "9a8d4650427b38209ac1193440bd3952f6c155fdd9bc2ad1489779556af7a149"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_constant",
+      "target": "target_01",
+      "seed": 10,
+      "test_macro_f1": 0.9094287363190675,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_01\\seed_10\\cfc_constant\\results.json",
+      "sha256": "0d90216f812b0d13909d0454e6f183ac7683833a0c414383233b4bf5d626cc8b"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_constant",
+      "target": "target_01",
+      "seed": 11,
+      "test_macro_f1": 0.9340063527428123,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_01\\seed_11\\cfc_constant\\results.json",
+      "sha256": "39ffa555eb1b50eba623fa53e5bd61f3b3219ec49823c8d38925c0dd596e4e0b"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_constant",
+      "target": "target_01",
+      "seed": 12,
+      "test_macro_f1": 0.9166185933172841,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_01\\seed_12\\cfc_constant\\results.json",
+      "sha256": "7478630853960e7762c9068eb45841e562b03d49469eb2ebf4cf3c158cc6200e"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_constant",
+      "target": "target_02",
+      "seed": 10,
+      "test_macro_f1": 0.8067432635781937,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_02\\seed_10\\cfc_constant\\results.json",
+      "sha256": "c068e1ddf5aec112eae0e06d1eb9cb9a6fe075875e0dbff9d4c6f1ba45ba2799"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_constant",
+      "target": "target_02",
+      "seed": 11,
+      "test_macro_f1": 0.8776015847220741,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_02\\seed_11\\cfc_constant\\results.json",
+      "sha256": "fa561cdacc2f449c6c8e449ef5736cb735c9fb89599ab66ba40d6dc9faf328e9"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_constant",
+      "target": "target_02",
+      "seed": 12,
+      "test_macro_f1": 0.8540968078824827,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_02\\seed_12\\cfc_constant\\results.json",
+      "sha256": "32155d59094d70d6e199763e1426634fac65a61e0cadcdd1246a95a3519128a2"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_constant",
+      "target": "target_03",
+      "seed": 10,
+      "test_macro_f1": 0.9582743205457117,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_03\\seed_10\\cfc_constant\\results.json",
+      "sha256": "423c1be7a327095a74666e7c2bd162e1126aae16e5e14d4bddfa5822e475451e"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_constant",
+      "target": "target_03",
+      "seed": 11,
+      "test_macro_f1": 0.9572791446081194,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_03\\seed_11\\cfc_constant\\results.json",
+      "sha256": "e29c638fd1c4f50d247793f4e4e8053742f536cf2a458078e9edfe1f947f99a1"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_constant",
+      "target": "target_03",
+      "seed": 12,
+      "test_macro_f1": 0.9515276231015811,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_03\\seed_12\\cfc_constant\\results.json",
+      "sha256": "a99eae4076f4c083f54af13d62802e44b19f87fd3d119aeecfa42500f9409476"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_constant",
+      "target": "target_04",
+      "seed": 10,
+      "test_macro_f1": 0.6733803895577055,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_04\\seed_10\\cfc_constant\\results.json",
+      "sha256": "91619caba25f129bed935e2ed4ed17771c81c121a916ac4f00b0a9ed70061b57"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_constant",
+      "target": "target_04",
+      "seed": 11,
+      "test_macro_f1": 0.7198096989577778,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_04\\seed_11\\cfc_constant\\results.json",
+      "sha256": "4490f320b271c36d38c9ad3d9c5dd4ffaf141a6316059f57bb33f8911bb7845c"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_constant",
+      "target": "target_04",
+      "seed": 12,
+      "test_macro_f1": 0.7291485714104782,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_04\\seed_12\\cfc_constant\\results.json",
+      "sha256": "8ac6a847ef979a8c8d0264b05608b1752bd2bd655185b4c9f04154452b39ff4c"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_constant",
+      "target": "target_05",
+      "seed": 10,
+      "test_macro_f1": 0.8595468537013369,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_05\\seed_10\\cfc_constant\\results.json",
+      "sha256": "962cd6e387539b63ee82393b02f1b0dac6af412e8910fdf0ec5be0dc563beaad"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_constant",
+      "target": "target_05",
+      "seed": 11,
+      "test_macro_f1": 0.8922184887632166,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_05\\seed_11\\cfc_constant\\results.json",
+      "sha256": "fd02f6fec60b8a929186e7c5926cb0ecdbfb6b00c6ff88e25396c384d5a8e249"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_constant",
+      "target": "target_05",
+      "seed": 12,
+      "test_macro_f1": 0.85408087073617,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_05\\seed_12\\cfc_constant\\results.json",
+      "sha256": "f3c75b240f7ab2c4aafcf04d88c1b47a1f4783d9c709d1c77b566bc0d036294f"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_autoncp",
+      "target": "target_01",
+      "seed": 10,
+      "test_macro_f1": 0.8304494134873263,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_01\\seed_10\\cfc_autoncp\\results.json",
+      "sha256": "771fd8930f223800461789d5f328642824226031206f27152c414baead3466d5"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_autoncp",
+      "target": "target_01",
+      "seed": 11,
+      "test_macro_f1": 0.8653283130628002,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_01\\seed_11\\cfc_autoncp\\results.json",
+      "sha256": "ff4e0c605c47c266de9a3c6c85fd91047f61313765d474e9cdeb5b95730e1be5"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_autoncp",
+      "target": "target_01",
+      "seed": 12,
+      "test_macro_f1": 0.8663870218417958,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_01\\seed_12\\cfc_autoncp\\results.json",
+      "sha256": "98cd45fc09e8b8941895808fabb766b82932941fedc816a0e081277f7da02c3e"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_autoncp",
+      "target": "target_02",
+      "seed": 10,
+      "test_macro_f1": 0.7717934550259615,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_02\\seed_10\\cfc_autoncp\\results.json",
+      "sha256": "be18b5f8948182855b0c317866017ce144eb434dd380e82baa174055d3693c83"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_autoncp",
+      "target": "target_02",
+      "seed": 11,
+      "test_macro_f1": 0.7516007798334717,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_02\\seed_11\\cfc_autoncp\\results.json",
+      "sha256": "56ba55e9a5d4acf557c44ea06a10c942a66de1e47e15e9019af4257da67d5039"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_autoncp",
+      "target": "target_02",
+      "seed": 12,
+      "test_macro_f1": 0.8520086579055361,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_02\\seed_12\\cfc_autoncp\\results.json",
+      "sha256": "513c3c9473be18cea5d70b9ef2beea662aef06b31a7a1bdac5bf51d591c57e49"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_autoncp",
+      "target": "target_03",
+      "seed": 10,
+      "test_macro_f1": 0.8913421075890288,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_03\\seed_10\\cfc_autoncp\\results.json",
+      "sha256": "27a99baaf69f9395da43f1ff4896f0aae4a7145759972f034692ba944129af98"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_autoncp",
+      "target": "target_03",
+      "seed": 11,
+      "test_macro_f1": 0.910054484047165,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_03\\seed_11\\cfc_autoncp\\results.json",
+      "sha256": "94b8f9eb3ef6a6f2b098802cf797c29c0fc1fdab5b9a37f3d930232a719c7561"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_autoncp",
+      "target": "target_03",
+      "seed": 12,
+      "test_macro_f1": 0.9288744635237924,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_03\\seed_12\\cfc_autoncp\\results.json",
+      "sha256": "e4378a9e83a6ca62cf8c440d3f7c16065c4862242a1a7dcfcf7cf7356026a267"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_autoncp",
+      "target": "target_04",
+      "seed": 10,
+      "test_macro_f1": 0.6667312356908753,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_04\\seed_10\\cfc_autoncp\\results.json",
+      "sha256": "ae7c816296b9986b629038c47ce5509e654a50fcc2d9631017bbd71e3a3da489"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_autoncp",
+      "target": "target_04",
+      "seed": 11,
+      "test_macro_f1": 0.6245249316618422,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_04\\seed_11\\cfc_autoncp\\results.json",
+      "sha256": "7147d607847f608dde542725a7354970bd86d2de4e056af37b759dce83723b08"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_autoncp",
+      "target": "target_04",
+      "seed": 12,
+      "test_macro_f1": 0.670895970210553,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_04\\seed_12\\cfc_autoncp\\results.json",
+      "sha256": "c415d5eaaddcda6775c1d5eb49dacfe6b1f9de93d1f7de7ca910b22b63fb7b7e"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_autoncp",
+      "target": "target_05",
+      "seed": 10,
+      "test_macro_f1": 0.832324795478768,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_05\\seed_10\\cfc_autoncp\\results.json",
+      "sha256": "9aae09ade10ff16ffeb79d5a63e0efe6faa2a549d7bde443123ef01d75903ef5"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_autoncp",
+      "target": "target_05",
+      "seed": 11,
+      "test_macro_f1": 0.8360210996087016,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_05\\seed_11\\cfc_autoncp\\results.json",
+      "sha256": "f3a2edc6aa03df6af5881c56e65076f567c93ce9e1416c7ee48ffb8f94d9796b"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "cfc_autoncp",
+      "target": "target_05",
+      "seed": 12,
+      "test_macro_f1": 0.8466593362883031,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_05\\seed_12\\cfc_autoncp\\results.json",
+      "sha256": "8b426608e7f83a2e767be0f0810edc42e97285143956c9b90f7a49c2bb62ccf3"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "ltc",
+      "target": "target_01",
+      "seed": 10,
+      "test_macro_f1": 0.8698776343633978,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_01\\seed_10\\ltc\\results.json",
+      "sha256": "9feccc1a37662e9d1cf95b51eb7bc7b70ac19a1ed6535c673b7324cc7dd0dc2c"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "ltc",
+      "target": "target_01",
+      "seed": 11,
+      "test_macro_f1": 0.832034770020508,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_01\\seed_11\\ltc\\results.json",
+      "sha256": "668680129428f4e35888a92624775e5a33d0dc2f8520e636d48aca6fa9b9fb2b"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "ltc",
+      "target": "target_01",
+      "seed": 12,
+      "test_macro_f1": 0.843075926926527,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_01\\seed_12\\ltc\\results.json",
+      "sha256": "70e9b0c54554564959636170d4380622d211b24e1e44c2dc0a03ae4f67c34e36"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "ltc",
+      "target": "target_02",
+      "seed": 10,
+      "test_macro_f1": 0.8059494769424405,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_02\\seed_10\\ltc\\results.json",
+      "sha256": "9cc8053296121a185527552c96f81d3672231958b2f40303253d32acda3b4c0d"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "ltc",
+      "target": "target_02",
+      "seed": 11,
+      "test_macro_f1": 0.8181446730358338,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_02\\seed_11\\ltc\\results.json",
+      "sha256": "a6271886499ba4b5628c6aa2736ff43013b76f52ad46ea8108b7005117f63bb7"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "ltc",
+      "target": "target_02",
+      "seed": 12,
+      "test_macro_f1": 0.8340672653172154,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_02\\seed_12\\ltc\\results.json",
+      "sha256": "c1840ca19a2100bc10f4309cc3be18336b3e8fe6ec72d8994df290940aabfb76"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "ltc",
+      "target": "target_03",
+      "seed": 10,
+      "test_macro_f1": 0.9326204077870675,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_03\\seed_10\\ltc\\results.json",
+      "sha256": "ac69f819fe394e25703f8efc12389f15830309308de7377d6f74b248fa3ae413"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "ltc",
+      "target": "target_03",
+      "seed": 11,
+      "test_macro_f1": 0.9085393960084864,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_03\\seed_11\\ltc\\results.json",
+      "sha256": "b67e3e244429ee23410c17272f9a2e4e4dabc3b29515005350e33fa055af3cdf"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "ltc",
+      "target": "target_03",
+      "seed": 12,
+      "test_macro_f1": 0.9338239744061418,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_03\\seed_12\\ltc\\results.json",
+      "sha256": "3463667a9fa44e02a69b825dbaf213cf1c9bddedec16be6c9fb26b48230c73aa"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "ltc",
+      "target": "target_04",
+      "seed": 10,
+      "test_macro_f1": 0.6060341810664582,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_04\\seed_10\\ltc\\results.json",
+      "sha256": "a878b5de6f1738d76042f1fa4e10a15d911eb17114dd77e6bd132df0b097ad65"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "ltc",
+      "target": "target_04",
+      "seed": 11,
+      "test_macro_f1": 0.6297658656645007,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_04\\seed_11\\ltc\\results.json",
+      "sha256": "28cbeaabcdfaa94641a076141fc8ce0a67ddd79dcccf33dc5c9f171160e70d37"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "ltc",
+      "target": "target_04",
+      "seed": 12,
+      "test_macro_f1": 0.6316438223874995,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_04\\seed_12\\ltc\\results.json",
+      "sha256": "9f08394c8549d09ffdc174bd45074d88b8d19ddacf84be9756b9343c4dbcc6d7"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "ltc",
+      "target": "target_05",
+      "seed": 10,
+      "test_macro_f1": 0.8546641019510787,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_05\\seed_10\\ltc\\results.json",
+      "sha256": "d12d539399602e622fc0b5eb29c08d8852cea792182e8d49ae45bb67dc6eda97"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "ltc",
+      "target": "target_05",
+      "seed": 11,
+      "test_macro_f1": 0.7859891706981167,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_05\\seed_11\\ltc\\results.json",
+      "sha256": "2df75383e32d4dfc41093b0f32f2efb125e620ff1377e5667223d1015146b5e0"
+    },
+    {
+      "representation": "amplitude_difference",
+      "model": "ltc",
+      "target": "target_05",
+      "seed": 12,
+      "test_macro_f1": 0.8535390433207135,
+      "path": "results\\nfs_fi\\fixed_parameters_complete_table\\amplitude_difference\\target_05\\seed_12\\ltc\\results.json",
+      "sha256": "9f20755ad77c585574da8fa242b1e62f6521c38c2f6bcf4ffa40f975992b9cc8"
+    }
+  ]
+}

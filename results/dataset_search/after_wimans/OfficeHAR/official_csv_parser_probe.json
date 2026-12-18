@@ -1,0 +1,34 @@
+{
+  "pandas_version": "3.0.3",
+  "file": "data1/drink.csv",
+  "rows_after_pd_read_csv": 210037,
+  "csi_data_rows": 210037,
+  "valid_csi_rows": 210032,
+  "invalid_csi_rows": 5,
+  "error_examples": [
+    {
+      "row": 51494,
+      "error": "'float' object is not subscriptable"
+    },
+    {
+      "row": 77411,
+      "error": "'float' object is not subscriptable"
+    },
+    {
+      "row": 171275,
+      "error": "'float' object is not subscriptable"
+    },
+    {
+      "row": 195939,
+      "error": "'float' object is not subscriptable"
+    },
+    {
+      "row": 202181,
+      "error": "'float' object is not subscriptable"
+    }
+  ],
+  "timestamp_mismatches": 158538,
+  "last_timestamp_official": 999897228,
+  "last_timestamp_correct": 999923228,
+  "maximum_timestamp_shift_us": 960485078
+}

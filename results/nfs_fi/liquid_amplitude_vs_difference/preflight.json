@@ -1,0 +1,20 @@
+{
+  "both_input_dimensions_tested": [
+    117,
+    118
+  ],
+  "finite_forward_and_gradients": true,
+  "padding_invariance": true,
+  "ltc_checkpoint_matches_full_forward_and_gradients": true,
+  "shared_initializer_matches_gru_references": true,
+  "default_cfc_initialization_unchanged": true,
+  "all_twelve_search_routes_verified": true,
+  "validation_only_selection_verified": true,
+  "gpu_probe": {
+    "batch": 64,
+    "packets": 80,
+    "checkpointed_ltc_peak_mib": 55.31,
+    "ncp_peak_mib": 52.7,
+    "note": "Single cold forward/backward probe; not a reliable full-run runtime prediction. Both used less than allocated reserve."
+  }
+}

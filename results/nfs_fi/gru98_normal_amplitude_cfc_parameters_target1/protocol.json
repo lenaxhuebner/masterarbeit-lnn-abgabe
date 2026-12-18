@@ -1,0 +1,47 @@
+{
+  "target": 1,
+  "seeds": [
+    10,
+    11,
+    12
+  ],
+  "model": "GRU98",
+  "parameters": 76130,
+  "training_runs": 3,
+  "feature_mode": "amplitude",
+  "inputs": "117 published domain-scaled amplitudes; no extra zscore, differences, dummy channel, time embedding or loss augmentation",
+  "changed": {
+    "pt_lr": {
+      "old": 0.001,
+      "new": 0.0001
+    },
+    "pt_weight_decay": {
+      "old": 0.01,
+      "new": 0.001
+    }
+  },
+  "unchanged": {
+    "pt_epochs": 50,
+    "ft_epochs": 200,
+    "ft_mlp_lr": 0.003,
+    "ft_temporal_lr": 0.0009,
+    "ft_weight_decay": 0.001,
+    "readout": "mean",
+    "batch_size": 64,
+    "replay_batch_size": 128
+  },
+  "selection": "Fixed CfC training parameters; no new LR search. Source-validation PT checkpoint, target-validation FT checkpoint. Test once after selection.",
+  "comparison": "Paired against reference GRU98 runs on identical splits and seeds; verify identical initial weights and input/time metadata.",
+  "limitations": "Known exploratory target1 test; both PT LR and weight decay change together; cannot separate their individual effects. Same test across seeds.",
+  "gpu_memory_fraction": 0.28,
+  "min_free_gpu_mib": 2048,
+  "sha256": {
+    "scripts/queue_nfsfi_gru_cfc_training_parameters.py": "9911f4cdec7b6a02f48f1e238bc996876878642f8cb95ed6e9ca319885fcb741",
+    "scripts/run_nfsfi_validation_comparison.py": "3e86537bd93c749725efd1a72b33c44e8eb152c96447c4ec64730c5d6af27615",
+    "results/nfs_fi/overnight_mean_time/target_01/splits.json": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+    "scripts/queue_nfsfi_gru_normal_amplitude_cfc_parameters.py": "b6108582d010d00faf700ab7a0abf17946248a8db562394e19cbb2fd47a82915",
+    "results/nfs_fi/normal_amplitude_five_targets/target_01/search/gru98_lr1_wd0.01/config.json": "511d0bd058a5cdc0fbcbab6b81b449941d09cdd170748f0d55d346d7509a8c03",
+    "results/nfs_fi/normal_amplitude_five_targets/target_01/final/seed_11/gru98/config.json": "56781e3eca2571c453c2bb31d0ee42943cfd16d27f9dabef840deaa2f6ba4aac",
+    "results/nfs_fi/normal_amplitude_five_targets/target_01/final/seed_12/gru98/config.json": "c04dad1a679742809986beabe1baa725a21094790d51156d0199b14b9116c65a"
+  }
+}

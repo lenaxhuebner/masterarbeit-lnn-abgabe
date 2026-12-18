@@ -1,0 +1,3197 @@
+{
+  "targets": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "seeds": [
+    10,
+    11,
+    12
+  ],
+  "features": [
+    "amplitude",
+    "amplitude_difference"
+  ],
+  "models": {
+    "gru64": [
+      "gru",
+      "no_embedding"
+    ],
+    "cfc_real": [
+      "cfc",
+      "no_embedding"
+    ],
+    "cfc_constant": [
+      "cfc",
+      "no_embedding_constant"
+    ],
+    "cfc_autoncp": [
+      "cfc_autoncp",
+      "no_embedding"
+    ],
+    "ltc": [
+      "ltc",
+      "no_embedding"
+    ]
+  },
+  "learning": {
+    "pt_lr": 0.0001,
+    "pt_weight_decay": 0.001,
+    "ft_mlp_lr": 0.003,
+    "ft_temporal_lr": 0.0009,
+    "ft_weight_decay": 0.001
+  },
+  "epochs": {
+    "pt": 50,
+    "ft": 200
+  },
+  "readout": "mean",
+  "jobs": [
+    {
+      "model": "gru64",
+      "feature": "amplitude",
+      "target": 1,
+      "seed": 10,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/gru64_normal_amplitude_cfc_parameters_target1/seed_10/gru64",
+      "source_config_sha256": "ed683d59907704a11313170b689662964e7771646a6e4fc06bfbf6f0107d0ac1",
+      "source_checkpoint_sha256": "5c3a443284a541ee23857fcfacf5d5183ce55e4c84097334317551672abbf6b9",
+      "initial": {
+        "full": "cefb97a2e12f2a11fdcaa075e7da3536fec5a1c62203887404ce4872525f03bf",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 51786,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude",
+      "target": 1,
+      "seed": 11,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/gru64_normal_amplitude_cfc_parameters_target1/seed_11/gru64",
+      "source_config_sha256": "d61e97af163516c1647cd0b298c693d5212c33c01ca196aefc21f094a46f6284",
+      "source_checkpoint_sha256": "eddeedfbfcccfe36d0fd80ee6e97f98290019ea396bba3fc897d9e9f8207ca9d",
+      "initial": {
+        "full": "08d3bf5a14232eb3ff85cdf28ef6fe3592efd6bcbe49845495cd018d4634b1ab",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 51786,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude",
+      "target": 1,
+      "seed": 12,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/gru64_normal_amplitude_cfc_parameters_target1/seed_12/gru64",
+      "source_config_sha256": "d0b731b228cdf567276d53d398634df993e4431c163f80554bd1175cc2419304",
+      "source_checkpoint_sha256": "c0ed27dacc4f6bf3249c1106511158fc988b888d89367070ce26105bc6f241c9",
+      "initial": {
+        "full": "ea0b6fd0fc02cc30c500267c93d59d1eb2f0201b4bb9bbd47e525a6eafe4c33d",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 51786,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude",
+      "target": 2,
+      "seed": 10,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "cefb97a2e12f2a11fdcaa075e7da3536fec5a1c62203887404ce4872525f03bf",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 51786,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude",
+      "target": 2,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "08d3bf5a14232eb3ff85cdf28ef6fe3592efd6bcbe49845495cd018d4634b1ab",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 51786,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude",
+      "target": 2,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "ea0b6fd0fc02cc30c500267c93d59d1eb2f0201b4bb9bbd47e525a6eafe4c33d",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 51786,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude",
+      "target": 3,
+      "seed": 10,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "cefb97a2e12f2a11fdcaa075e7da3536fec5a1c62203887404ce4872525f03bf",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 51786,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude",
+      "target": 3,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "08d3bf5a14232eb3ff85cdf28ef6fe3592efd6bcbe49845495cd018d4634b1ab",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 51786,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude",
+      "target": 3,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "ea0b6fd0fc02cc30c500267c93d59d1eb2f0201b4bb9bbd47e525a6eafe4c33d",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 51786,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude",
+      "target": 4,
+      "seed": 10,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "cefb97a2e12f2a11fdcaa075e7da3536fec5a1c62203887404ce4872525f03bf",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 51786,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude",
+      "target": 4,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "08d3bf5a14232eb3ff85cdf28ef6fe3592efd6bcbe49845495cd018d4634b1ab",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 51786,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude",
+      "target": 4,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "ea0b6fd0fc02cc30c500267c93d59d1eb2f0201b4bb9bbd47e525a6eafe4c33d",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 51786,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude",
+      "target": 5,
+      "seed": 10,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "cefb97a2e12f2a11fdcaa075e7da3536fec5a1c62203887404ce4872525f03bf",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 51786,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude",
+      "target": 5,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "08d3bf5a14232eb3ff85cdf28ef6fe3592efd6bcbe49845495cd018d4634b1ab",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 51786,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude",
+      "target": 5,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "ea0b6fd0fc02cc30c500267c93d59d1eb2f0201b4bb9bbd47e525a6eafe4c33d",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 51786,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude_difference",
+      "target": 1,
+      "seed": 10,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/gru64_difference_cfc_parameters_target1/seed_10/gru64",
+      "source_config_sha256": "85de3968e3c46cd1d2bbbea5e81431925254e44ca94800831d7483cdba5fe46a",
+      "source_checkpoint_sha256": "fcdbd8af276bc9ce08df8a4e511fc6a21961847b75d3d3df156bcd93a0d7a45d",
+      "initial": {
+        "full": "424f030ab492665612a7b4718b1a6139d6953c2a06e3bff361c7ce671fb33a05",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 51914,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude_difference",
+      "target": 1,
+      "seed": 11,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/gru64_difference_cfc_parameters_target1/seed_11/gru64",
+      "source_config_sha256": "1e15d073960951086f76f5a5373f35b1224e65f9e9507ca5fdbc46b300f87c83",
+      "source_checkpoint_sha256": "dc51e3549db5ee4d829077a1f4a50df73668cd00142e65b67ceb0f9073aff0c3",
+      "initial": {
+        "full": "7914605e0c1856628218a463df7c31f77b43ff19587ae874a27d28fe20b745c2",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 51914,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude_difference",
+      "target": 1,
+      "seed": 12,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/gru64_difference_cfc_parameters_target1/seed_12/gru64",
+      "source_config_sha256": "0f22778d4f4e8df6143854f0ff7e1028f3e1c976e027b3d4a9a22b400e7d814b",
+      "source_checkpoint_sha256": "fde34e38b4f9f339fc0e17ce790c31e5982bed123d6750d64c7e4db2f6302313",
+      "initial": {
+        "full": "9261bc226c225295ddf1e24f78ec5c8116a5da7818070a61ff2a5043b813e6de",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 51914,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude_difference",
+      "target": 2,
+      "seed": 10,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "424f030ab492665612a7b4718b1a6139d6953c2a06e3bff361c7ce671fb33a05",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 51914,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude_difference",
+      "target": 2,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "7914605e0c1856628218a463df7c31f77b43ff19587ae874a27d28fe20b745c2",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 51914,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude_difference",
+      "target": 2,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "9261bc226c225295ddf1e24f78ec5c8116a5da7818070a61ff2a5043b813e6de",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 51914,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude_difference",
+      "target": 3,
+      "seed": 10,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "424f030ab492665612a7b4718b1a6139d6953c2a06e3bff361c7ce671fb33a05",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 51914,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude_difference",
+      "target": 3,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "7914605e0c1856628218a463df7c31f77b43ff19587ae874a27d28fe20b745c2",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 51914,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude_difference",
+      "target": 3,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "9261bc226c225295ddf1e24f78ec5c8116a5da7818070a61ff2a5043b813e6de",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 51914,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude_difference",
+      "target": 4,
+      "seed": 10,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "424f030ab492665612a7b4718b1a6139d6953c2a06e3bff361c7ce671fb33a05",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 51914,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude_difference",
+      "target": 4,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "7914605e0c1856628218a463df7c31f77b43ff19587ae874a27d28fe20b745c2",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 51914,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude_difference",
+      "target": 4,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "9261bc226c225295ddf1e24f78ec5c8116a5da7818070a61ff2a5043b813e6de",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 51914,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude_difference",
+      "target": 5,
+      "seed": 10,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "424f030ab492665612a7b4718b1a6139d6953c2a06e3bff361c7ce671fb33a05",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 51914,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude_difference",
+      "target": 5,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "7914605e0c1856628218a463df7c31f77b43ff19587ae874a27d28fe20b745c2",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 51914,
+        "liquid": null
+      }
+    },
+    {
+      "model": "gru64",
+      "feature": "amplitude_difference",
+      "target": 5,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "9261bc226c225295ddf1e24f78ec5c8116a5da7818070a61ff2a5043b813e6de",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 51914,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude",
+      "target": 1,
+      "seed": 10,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_10/cfc_real",
+      "source_config_sha256": "6bf7114e2dfd45da1bebffe50873d6c0659dd8568fcc081a280a1b45ed7494c9",
+      "source_checkpoint_sha256": "c2013da41b53aff19251f44a4df05182c5a50f85e1d6706bd141ed0af4234786",
+      "initial": {
+        "full": "fab5f6f81f899f12e90463de47758ee258b2d29a54390ccea6c05e1be86f2216",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude",
+      "target": 1,
+      "seed": 11,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_11/cfc_real",
+      "source_config_sha256": "cd86b4905b540293a6111cdbfbb3425c4e29fa5856eb5de09a0ad03e73d3a925",
+      "source_checkpoint_sha256": "44cba8d958deb2e07b5ae18823b0c385732fb1e75d678602a166912d9c8e44cc",
+      "initial": {
+        "full": "efe9cbcc377265e6c7cbf5c3738e243f8b48b93f27d7228edf17aa1f47f7bec8",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude",
+      "target": 1,
+      "seed": 12,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_12/cfc_real",
+      "source_config_sha256": "21415d82f07999f9b29b4c4a88f1ee830f54b7ddba454091a39cf9b20e1d44b5",
+      "source_checkpoint_sha256": "14ca894adce1b7ea447346d96e8307ae07bb8a5d5ec235da2b755786925501a2",
+      "initial": {
+        "full": "140dd25203ed85b35105945c5693f5a8b2af2fe416e73c5909f735d943fe0f97",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude",
+      "target": 2,
+      "seed": 10,
+      "action": "evaluate_checkpoint",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_five_targets/target_02/search/cfc_real_lr1_wd0.001",
+      "source_config_sha256": "8c70971f6834818d6296d4144990efbe183d339cc9067c148f1d90caa0544db8",
+      "source_checkpoint_sha256": "f94fe76a574066c1a948ef744cf07a01f387c6be4721647e90e41312aabd6a26",
+      "initial": {
+        "full": "fab5f6f81f899f12e90463de47758ee258b2d29a54390ccea6c05e1be86f2216",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude",
+      "target": 2,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "efe9cbcc377265e6c7cbf5c3738e243f8b48b93f27d7228edf17aa1f47f7bec8",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude",
+      "target": 2,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "140dd25203ed85b35105945c5693f5a8b2af2fe416e73c5909f735d943fe0f97",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude",
+      "target": 3,
+      "seed": 10,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_five_targets/target_03/search/cfc_real_lr1_wd0.001",
+      "source_config_sha256": "0972fe750a5befaa38f7f4769a6178deeebf5d849e8b4a9914a67405158f5dc7",
+      "source_checkpoint_sha256": "165dea11dffca62af902445a171ff8957f7d50280466be0431fa60297bf79a01",
+      "initial": {
+        "full": "fab5f6f81f899f12e90463de47758ee258b2d29a54390ccea6c05e1be86f2216",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude",
+      "target": 3,
+      "seed": 11,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_five_targets/target_03/final/seed_11/cfc_real",
+      "source_config_sha256": "8dd3c23ebd5ed86df3c9f4a96514b86bdecbea4469dfeff297990dd93c683148",
+      "source_checkpoint_sha256": "d61b25c6b56bfe67ec64fedef6980ae2d4142fe04c4bb21a59c2fa4813525ed3",
+      "initial": {
+        "full": "efe9cbcc377265e6c7cbf5c3738e243f8b48b93f27d7228edf17aa1f47f7bec8",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude",
+      "target": 3,
+      "seed": 12,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_five_targets/target_03/final/seed_12/cfc_real",
+      "source_config_sha256": "4e9ee6dc8813175f376dc4fb4364a8e8950a7ca1cc641076617b2e752e93d91f",
+      "source_checkpoint_sha256": "0e75e421384cba7e9065c91fd93b514e7f4167ba269b4efcea95fab955614cb5",
+      "initial": {
+        "full": "140dd25203ed85b35105945c5693f5a8b2af2fe416e73c5909f735d943fe0f97",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude",
+      "target": 4,
+      "seed": 10,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_five_targets/target_04/search/cfc_real_lr1_wd0.001",
+      "source_config_sha256": "c70ad7c44f4808076c135ccbc66d5353e218ef97cd3cd18f6ab2c8c383f5f5fd",
+      "source_checkpoint_sha256": "cdda5b885749d51c0baa50e0f686730b3905f318561a19da9997856701831ae1",
+      "initial": {
+        "full": "fab5f6f81f899f12e90463de47758ee258b2d29a54390ccea6c05e1be86f2216",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude",
+      "target": 4,
+      "seed": 11,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_five_targets/target_04/final/seed_11/cfc_real",
+      "source_config_sha256": "423df534c34ecd408ec10ac1ebb11cf42e3298b685fc2f764a0ad0c97ec94528",
+      "source_checkpoint_sha256": "3204a8f702e29d59f3a8cb0e72be2aaddeae49f64ea7a1737f2a36c0ab1a39ed",
+      "initial": {
+        "full": "efe9cbcc377265e6c7cbf5c3738e243f8b48b93f27d7228edf17aa1f47f7bec8",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude",
+      "target": 4,
+      "seed": 12,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_five_targets/target_04/final/seed_12/cfc_real",
+      "source_config_sha256": "25fd32a1af02197b648aee7c92b47b0a31f6155660cc3d5661a16a8c8134f471",
+      "source_checkpoint_sha256": "eb42a75bcb87e53aafcddf892efbcfd2d2d0e6df886fb882be26af73c16376a4",
+      "initial": {
+        "full": "140dd25203ed85b35105945c5693f5a8b2af2fe416e73c5909f735d943fe0f97",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude",
+      "target": 5,
+      "seed": 10,
+      "action": "evaluate_checkpoint",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_five_targets/target_05/search/cfc_real_lr1_wd0.001",
+      "source_config_sha256": "f4906762d82e4ec9af3e0877ad9bbccdd39397a4db1ab6791f2151c24208a6f5",
+      "source_checkpoint_sha256": "457267dd9c9429f12a996810eb01ea9cb4ba24f2681a980a6fbd68279d643966",
+      "initial": {
+        "full": "fab5f6f81f899f12e90463de47758ee258b2d29a54390ccea6c05e1be86f2216",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude",
+      "target": 5,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "efe9cbcc377265e6c7cbf5c3738e243f8b48b93f27d7228edf17aa1f47f7bec8",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude",
+      "target": 5,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "140dd25203ed85b35105945c5693f5a8b2af2fe416e73c5909f735d943fe0f97",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude_difference",
+      "target": 1,
+      "seed": 10,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/cfc_gate_ablation_differences/search/seed_10/cfc_full_lr1p0",
+      "source_config_sha256": "ef950420d7ac99ce4545c7237b0c28fc658383cfe68e4b13c261059eab5ccd64",
+      "source_checkpoint_sha256": "e1614c11af2418e5669586bbc0eefef60696b6a821b63572032fcff9752c2dd6",
+      "initial": {
+        "full": "aac80d28d3bc44ffca9ee4137225f74ac9a895a5613cd14d7fc61de7fd573f05",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude_difference",
+      "target": 1,
+      "seed": 11,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_difference_confirmation_target1/seed_11/cfc_real",
+      "source_config_sha256": "260e071dfeb0a572f000d40131abc44df0f133c3e1b7feefcf6ac6c357a536c4",
+      "source_checkpoint_sha256": "95a3ab92d26562dcfaddb0fec1f5047f1ad982996c73d7958f5cfcac48b8acd0",
+      "initial": {
+        "full": "52d24af50b0b80a9944098096ce0bffcc9cf99b2b366a19c4908a59d1707bbe4",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude_difference",
+      "target": 1,
+      "seed": 12,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_difference_confirmation_target1/seed_12/cfc_real",
+      "source_config_sha256": "0f0f0f58d34fdca5b5e76eb00bbaf557cce204e2d76362ceab3e192a87a62bff",
+      "source_checkpoint_sha256": "9712e8675078fbbb477be970ef43fdd98800a168d4d27451cab0c0237bfabe47",
+      "initial": {
+        "full": "2129d5cd3c81a36541558fc3b8e65fedef46e9a105439004d96a942858f82237",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude_difference",
+      "target": 2,
+      "seed": 10,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_02/seed_10/cfc_real",
+      "source_config_sha256": "240266bef986410d24c8033a44a022a62b02fdfa2933d3cde51e0f7ec87ec494",
+      "source_checkpoint_sha256": "d58e6bac3e43fe6f24d8ada6f61de1459ae9912250e7b37d8366a1dc7cc80b8b",
+      "initial": {
+        "full": "aac80d28d3bc44ffca9ee4137225f74ac9a895a5613cd14d7fc61de7fd573f05",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude_difference",
+      "target": 2,
+      "seed": 11,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_02/seed_11/cfc_real",
+      "source_config_sha256": "9e844b7eb18083b4fef59acb2be675729e546e3d80116123e821a9bd1afef2ee",
+      "source_checkpoint_sha256": "fd1b50ece7f6ef8cf8be98cbc266c6c6892b0406fc42582ae314735f8e80a2f5",
+      "initial": {
+        "full": "52d24af50b0b80a9944098096ce0bffcc9cf99b2b366a19c4908a59d1707bbe4",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude_difference",
+      "target": 2,
+      "seed": 12,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_02/seed_12/cfc_real",
+      "source_config_sha256": "fe43241dfe1ee88bf47ccf5ba167abc4a021806da9201a09e6b3ab324c07fb34",
+      "source_checkpoint_sha256": "c46c8b432726e42484818ea78571be3df1cc8d02e43ab1295d0826dbfc92971d",
+      "initial": {
+        "full": "2129d5cd3c81a36541558fc3b8e65fedef46e9a105439004d96a942858f82237",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude_difference",
+      "target": 3,
+      "seed": 10,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_03/seed_10/cfc_real",
+      "source_config_sha256": "11b0e3dc89160b4bb6c6eb20ef73f47942ba6fb56c66aaa9084e836ade410d87",
+      "source_checkpoint_sha256": "4dafa92e712bcb845b406cebd571840cae88885df191cf7981f6ad2f99b528d4",
+      "initial": {
+        "full": "aac80d28d3bc44ffca9ee4137225f74ac9a895a5613cd14d7fc61de7fd573f05",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude_difference",
+      "target": 3,
+      "seed": 11,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_03/seed_11/cfc_real",
+      "source_config_sha256": "59b3b58731bd61bfdd3f7d4c82423cd26d33c6c5738a32239db342a697bc5119",
+      "source_checkpoint_sha256": "ad0489faae40543ca8277d8a6916c72f0ddaf008a016a9b7d560597ad58a9e03",
+      "initial": {
+        "full": "52d24af50b0b80a9944098096ce0bffcc9cf99b2b366a19c4908a59d1707bbe4",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude_difference",
+      "target": 3,
+      "seed": 12,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_03/seed_12/cfc_real",
+      "source_config_sha256": "7aef83ea475b0c66b479f68a01a0e6f433646d6cd0d45f64694ec78a6893dab3",
+      "source_checkpoint_sha256": "012539f9fb1c526898f705d095ef1cbbdc962bad522649023c437a74f4a437d0",
+      "initial": {
+        "full": "2129d5cd3c81a36541558fc3b8e65fedef46e9a105439004d96a942858f82237",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude_difference",
+      "target": 4,
+      "seed": 10,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_04/seed_10/cfc_real",
+      "source_config_sha256": "b8ee597f1d0d6fe92fb79f2b66f4f820ae6c4fd64f0fe27cbac5dac0afc0e72d",
+      "source_checkpoint_sha256": "6a8535d93f79f6021fa16278ac81aa4fd22a11b96c811920df65834139b912dd",
+      "initial": {
+        "full": "aac80d28d3bc44ffca9ee4137225f74ac9a895a5613cd14d7fc61de7fd573f05",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude_difference",
+      "target": 4,
+      "seed": 11,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_04/seed_11/cfc_real",
+      "source_config_sha256": "3f41ac711e8c3e5c7d81d12840903cb58a6c57f0b0bdcc014dee3c4b45f5cc87",
+      "source_checkpoint_sha256": "dbc46032cee6c313942401d7f064f747d0c326b1581c00f07943d2f96331ca6e",
+      "initial": {
+        "full": "52d24af50b0b80a9944098096ce0bffcc9cf99b2b366a19c4908a59d1707bbe4",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude_difference",
+      "target": 4,
+      "seed": 12,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_04/seed_12/cfc_real",
+      "source_config_sha256": "8de53d9ccf4dc00df6a9a3580c1d20a9669bab433a8d568354ba6d3b36641112",
+      "source_checkpoint_sha256": "de2ed1db573065488d0db3e61498feeb63aef4bf734ab4cde029c86a23b13fab",
+      "initial": {
+        "full": "2129d5cd3c81a36541558fc3b8e65fedef46e9a105439004d96a942858f82237",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude_difference",
+      "target": 5,
+      "seed": 10,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_05/seed_10/cfc_real",
+      "source_config_sha256": "4c239cbd5ac102cfbea9b3295ee95f499d02e665f8573128243db4089c598dc6",
+      "source_checkpoint_sha256": "c8f2c1a11a8533b754997020a2767501871abb710bd4e60dfc9b720e1919b795",
+      "initial": {
+        "full": "aac80d28d3bc44ffca9ee4137225f74ac9a895a5613cd14d7fc61de7fd573f05",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude_difference",
+      "target": 5,
+      "seed": 11,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_05/seed_11/cfc_real",
+      "source_config_sha256": "c8fe1e15894fa570bac40ce7cadda16303572548410d02845d26a28e8ef079f6",
+      "source_checkpoint_sha256": "3e05bd8f0cc44d40082e681fc1f7ef07cb6241c1a54ac7bc935e8b8e6bc7b710",
+      "initial": {
+        "full": "52d24af50b0b80a9944098096ce0bffcc9cf99b2b366a19c4908a59d1707bbe4",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_real",
+      "feature": "amplitude_difference",
+      "target": 5,
+      "seed": 12,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_05/seed_12/cfc_real",
+      "source_config_sha256": "6345f23dbb3b78a85c286077a1c85a034dc4d857aa2399abaf64e9d1599f1807",
+      "source_checkpoint_sha256": "b84f10828ce529ddda7b1d0c6386e9486f5f43b0091a2d612e89da600f2648e3",
+      "initial": {
+        "full": "2129d5cd3c81a36541558fc3b8e65fedef46e9a105439004d96a942858f82237",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude",
+      "target": 1,
+      "seed": 10,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_10/cfc_constant",
+      "source_config_sha256": "00edc4fecce185e6c88a47e32570844334fcc42d5a4bd66160e84f143f54f75c",
+      "source_checkpoint_sha256": "7a793d074f90bfba1727659ca683fd3ef904b0ccc6452ce917af286c37a4d062",
+      "initial": {
+        "full": "fab5f6f81f899f12e90463de47758ee258b2d29a54390ccea6c05e1be86f2216",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude",
+      "target": 1,
+      "seed": 11,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_11/cfc_constant",
+      "source_config_sha256": "72ac3b4e9c197fd48ede429c039822580586ffe166b6024ff24c0022758b9da5",
+      "source_checkpoint_sha256": "7341f67af8e8d3ab6ec8aa9c40d219846a53bfdd71ff45bababc58ecb0d6cb15",
+      "initial": {
+        "full": "efe9cbcc377265e6c7cbf5c3738e243f8b48b93f27d7228edf17aa1f47f7bec8",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude",
+      "target": 1,
+      "seed": 12,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/raw_amplitude_control/target_01/seed_12/cfc_constant",
+      "source_config_sha256": "a961d51cca50fe15663937776c76478597ab84a18f4b1c787e5ed4308fbe7b19",
+      "source_checkpoint_sha256": "e248b5713646d923459b7a2d01523df0928484c2cc51cec64e8bc838829b6745",
+      "initial": {
+        "full": "140dd25203ed85b35105945c5693f5a8b2af2fe416e73c5909f735d943fe0f97",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude",
+      "target": 2,
+      "seed": 10,
+      "action": "evaluate_checkpoint",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_five_targets/target_02/search/cfc_constant_lr1_wd0.001",
+      "source_config_sha256": "a66ae6e51d8974e2f5d0635a6ce10d93d5148e1c00c8112ca79cdb51ff89fa6b",
+      "source_checkpoint_sha256": "f9ac338b8781efd182a154e4716abf342b7baa0a7c7c5674b16c36667a3f4c44",
+      "initial": {
+        "full": "fab5f6f81f899f12e90463de47758ee258b2d29a54390ccea6c05e1be86f2216",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude",
+      "target": 2,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "efe9cbcc377265e6c7cbf5c3738e243f8b48b93f27d7228edf17aa1f47f7bec8",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude",
+      "target": 2,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "140dd25203ed85b35105945c5693f5a8b2af2fe416e73c5909f735d943fe0f97",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude",
+      "target": 3,
+      "seed": 10,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_five_targets/target_03/search/cfc_constant_lr1_wd0.001",
+      "source_config_sha256": "5ecb91ae35c77608d2f9ada4c2bc108e8358c6fa65fe1c556e2e8aec91ba9aba",
+      "source_checkpoint_sha256": "bcbc21773efbe126cc99f6086030904210d2f0b00ffba6bf3e0f50af843912fc",
+      "initial": {
+        "full": "fab5f6f81f899f12e90463de47758ee258b2d29a54390ccea6c05e1be86f2216",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude",
+      "target": 3,
+      "seed": 11,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_five_targets/target_03/final/seed_11/cfc_constant",
+      "source_config_sha256": "7559d088769df265d20e29ccc66279b47d51e2529953c80bf19802c28277c4e1",
+      "source_checkpoint_sha256": "49eef1158c469ad791ed28d23538271729980c3643170a3261df578783f0a48d",
+      "initial": {
+        "full": "efe9cbcc377265e6c7cbf5c3738e243f8b48b93f27d7228edf17aa1f47f7bec8",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude",
+      "target": 3,
+      "seed": 12,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_five_targets/target_03/final/seed_12/cfc_constant",
+      "source_config_sha256": "d555b4b4efe9ef0eb4ced60d26a5ef24e4c41e39be6aa8799216e7a2348df219",
+      "source_checkpoint_sha256": "3d5ebd2b54b1f6ca05d45f248c84b1281a2899c6d18a6e44c9fac20968d17cd0",
+      "initial": {
+        "full": "140dd25203ed85b35105945c5693f5a8b2af2fe416e73c5909f735d943fe0f97",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude",
+      "target": 4,
+      "seed": 10,
+      "action": "evaluate_checkpoint",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_five_targets/target_04/search/cfc_constant_lr1_wd0.001",
+      "source_config_sha256": "566a1943e6c5dcd88254627196800464a714eb4e3b46ac29233406e9aba327b5",
+      "source_checkpoint_sha256": "50b99c18b3103fcf23e79cf89f71af6c96b9681a3cf615b26ae5b65780a4b799",
+      "initial": {
+        "full": "fab5f6f81f899f12e90463de47758ee258b2d29a54390ccea6c05e1be86f2216",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude",
+      "target": 4,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "efe9cbcc377265e6c7cbf5c3738e243f8b48b93f27d7228edf17aa1f47f7bec8",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude",
+      "target": 4,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "140dd25203ed85b35105945c5693f5a8b2af2fe416e73c5909f735d943fe0f97",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude",
+      "target": 5,
+      "seed": 10,
+      "action": "evaluate_checkpoint",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_five_targets/target_05/search/cfc_constant_lr1_wd0.001",
+      "source_config_sha256": "71ee8e6d489562b133f0b494754b6399f73a25308d248a98aad193321c74609d",
+      "source_checkpoint_sha256": "764e9914365a939fd238bb08c7ac623c2ba701bd6fcec5c6ad914362d712e3ea",
+      "initial": {
+        "full": "fab5f6f81f899f12e90463de47758ee258b2d29a54390ccea6c05e1be86f2216",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude",
+      "target": 5,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "efe9cbcc377265e6c7cbf5c3738e243f8b48b93f27d7228edf17aa1f47f7bec8",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude",
+      "target": 5,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "140dd25203ed85b35105945c5693f5a8b2af2fe416e73c5909f735d943fe0f97",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 76362,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude_difference",
+      "target": 1,
+      "seed": 10,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "aac80d28d3bc44ffca9ee4137225f74ac9a895a5613cd14d7fc61de7fd573f05",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude_difference",
+      "target": 1,
+      "seed": 11,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_difference_confirmation_target1/seed_11/cfc_constant",
+      "source_config_sha256": "a98a6526c345a3f616d0c97e55d970c262f478fecba3dbde0abe2158c33a28d7",
+      "source_checkpoint_sha256": "45ee4457b087cef989b2ec46f203072c840971cca59917a5ae3e55d5dcca9e0c",
+      "initial": {
+        "full": "52d24af50b0b80a9944098096ce0bffcc9cf99b2b366a19c4908a59d1707bbe4",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude_difference",
+      "target": 1,
+      "seed": 12,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_difference_confirmation_target1/seed_12/cfc_constant",
+      "source_config_sha256": "1ed9f2e5faa56a7b74f607e60c62ce2d19905e124f46e782557cda5b1b245404",
+      "source_checkpoint_sha256": "0aa2b129a328ee2d1b2b773f55e5af66b0657584a5821235125b8d8a2a51f059",
+      "initial": {
+        "full": "2129d5cd3c81a36541558fc3b8e65fedef46e9a105439004d96a942858f82237",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude_difference",
+      "target": 2,
+      "seed": 10,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_02/seed_10/cfc_constant",
+      "source_config_sha256": "0189af8e5b5b1829680e288d3fae655e95ff5997e4b74a01b6afca976013fbea",
+      "source_checkpoint_sha256": "4b0cb053e6e06d606709f1f3d7308e22adc5f9943c6f57d56363059d8ac4f3a2",
+      "initial": {
+        "full": "aac80d28d3bc44ffca9ee4137225f74ac9a895a5613cd14d7fc61de7fd573f05",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude_difference",
+      "target": 2,
+      "seed": 11,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_02/seed_11/cfc_constant",
+      "source_config_sha256": "43018b705374678e1b6d8e33684f8e9ba155b7b1fa8529c52a5e3ea0e3fa0f37",
+      "source_checkpoint_sha256": "5fee5225bc4ed2f0a875248fba2d971cb803a8ce4ad5f70d50686ab0189e24ce",
+      "initial": {
+        "full": "52d24af50b0b80a9944098096ce0bffcc9cf99b2b366a19c4908a59d1707bbe4",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude_difference",
+      "target": 2,
+      "seed": 12,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_02/seed_12/cfc_constant",
+      "source_config_sha256": "9e2cee1e9ffe4111d3fa331b763a5e9ba98b9ec3341c4186a086ac51feb6e848",
+      "source_checkpoint_sha256": "b5e8cfae530b3c78baae8a985393f729e4ce2fc094583cb1048888351a7c8f07",
+      "initial": {
+        "full": "2129d5cd3c81a36541558fc3b8e65fedef46e9a105439004d96a942858f82237",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude_difference",
+      "target": 3,
+      "seed": 10,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_03/seed_10/cfc_constant",
+      "source_config_sha256": "d10b0428884a65e9355e109e92ca04a518281ffc0a6d6fe50c97eefaa07f4a09",
+      "source_checkpoint_sha256": "a4f4e322695885d979acf3a908962d01001be3ed2c5854dc47fd885dfd2fd1ff",
+      "initial": {
+        "full": "aac80d28d3bc44ffca9ee4137225f74ac9a895a5613cd14d7fc61de7fd573f05",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude_difference",
+      "target": 3,
+      "seed": 11,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_03/seed_11/cfc_constant",
+      "source_config_sha256": "f2f26f03ec876b4b729ecbbe6178a0ef193d495f1a2164c75366b135603858cf",
+      "source_checkpoint_sha256": "5ae452f96158055639553c82fdcdefc20066731f6408881c53bc9cb04095c901",
+      "initial": {
+        "full": "52d24af50b0b80a9944098096ce0bffcc9cf99b2b366a19c4908a59d1707bbe4",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude_difference",
+      "target": 3,
+      "seed": 12,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_03/seed_12/cfc_constant",
+      "source_config_sha256": "8f276a7246b3156e9b6d3b5bfe354b72170e62e849a943dfbad726851283dee6",
+      "source_checkpoint_sha256": "d7868dfb23c548457a8e62a3c3ae15ee4ff2f09f5aa1433a169dab06a17ca6b4",
+      "initial": {
+        "full": "2129d5cd3c81a36541558fc3b8e65fedef46e9a105439004d96a942858f82237",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude_difference",
+      "target": 4,
+      "seed": 10,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_04/seed_10/cfc_constant",
+      "source_config_sha256": "7d0491163ed1f8e569497ae5be05823c6d50c0aa8e3406303a4fa9237fde75ac",
+      "source_checkpoint_sha256": "61a1287df5271c63be63f85c03e87b883f88c0f97a0f9105c9a6edfcbb389e29",
+      "initial": {
+        "full": "aac80d28d3bc44ffca9ee4137225f74ac9a895a5613cd14d7fc61de7fd573f05",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude_difference",
+      "target": 4,
+      "seed": 11,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_04/seed_11/cfc_constant",
+      "source_config_sha256": "196fb96984528ec9e20960448eec31061d3a820d983cd9f4392c9c97b18be68b",
+      "source_checkpoint_sha256": "e81548b22c814f12b74220c13159f0c4ee549f82aa79bc72953b71d843cd886b",
+      "initial": {
+        "full": "52d24af50b0b80a9944098096ce0bffcc9cf99b2b366a19c4908a59d1707bbe4",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude_difference",
+      "target": 4,
+      "seed": 12,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_04/seed_12/cfc_constant",
+      "source_config_sha256": "0d36035a3a5406de46df7c00db107ed58f767a3d6cedea1fa7669bd2cd932087",
+      "source_checkpoint_sha256": "8b97176d80068223e97dae018a4047d4c4e0caaad9a86efc00342553395e5901",
+      "initial": {
+        "full": "2129d5cd3c81a36541558fc3b8e65fedef46e9a105439004d96a942858f82237",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude_difference",
+      "target": 5,
+      "seed": 10,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_05/seed_10/cfc_constant",
+      "source_config_sha256": "2dd1a1389f378a6d46dc0661353e7570849be886fb91659eac48c40125c43f5d",
+      "source_checkpoint_sha256": "4339b9f697e93a7970015c3ed7a9389a934047f10cbd07a08db705b760312881",
+      "initial": {
+        "full": "aac80d28d3bc44ffca9ee4137225f74ac9a895a5613cd14d7fc61de7fd573f05",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude_difference",
+      "target": 5,
+      "seed": 11,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_05/seed_11/cfc_constant",
+      "source_config_sha256": "2a62091148ba9f384001cb040be4e35d5b8850c5eb3bec1b71a6975c1845bca6",
+      "source_checkpoint_sha256": "d9bdd6f2571671d3fbf6050d2670a02974ffa9a9065a95ab54c1abdfbb628397",
+      "initial": {
+        "full": "52d24af50b0b80a9944098096ce0bffcc9cf99b2b366a19c4908a59d1707bbe4",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_constant",
+      "feature": "amplitude_difference",
+      "target": 5,
+      "seed": 12,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/amplitude_overnight/differences/target_05/seed_12/cfc_constant",
+      "source_config_sha256": "8f35d42b8660686ccd37b4f65169823a903e52c43e1ac24e1378c0396bfdf59b",
+      "source_checkpoint_sha256": "cdbd561f913a3af3d1bcd151e41de0a26c7d23eea0033bc997f75c9978da2e95",
+      "initial": {
+        "full": "2129d5cd3c81a36541558fc3b8e65fedef46e9a105439004d96a942858f82237",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 76490,
+        "liquid": null
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude",
+      "target": 1,
+      "seed": 10,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/search/seed_10/ncp_amplitude_lr1p0",
+      "source_config_sha256": "38e092609edf94959e9ee219d6d81a04dddda7dae919aca887f944f7e414c73e",
+      "source_checkpoint_sha256": "5d1ec7a796e0dd2d0584e02081f8f5d6522c0c8022ad9ee4df8ed211427a810d",
+      "initial": {
+        "full": "01d72990b96e7c092e66a110e0a5cf12201865d2a3fb928ba14540dd27412d40",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 83903,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude",
+      "target": 1,
+      "seed": 11,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/final/seed_11/ncp_amplitude",
+      "source_config_sha256": "1edf6b84f23b6040d31e3ddd6c2673c57b56a02f89e0916ea3f862380c58e838",
+      "source_checkpoint_sha256": "e3bb3ce1650b0df4990b7200ea586de4370d160b4b39c6ce90f9f78e83d465a2",
+      "initial": {
+        "full": "94707d50c18b71b5944a47fb8d0b9962d5b4ecd51781d5c26cc27c11f9af6624",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 83903,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude",
+      "target": 1,
+      "seed": 12,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/final/seed_12/ncp_amplitude",
+      "source_config_sha256": "c8e1159ec09ac36f15fd6ca7894a9251fae353e8910517480ee033232e9640b9",
+      "source_checkpoint_sha256": "bd9ccfd97f61b857e967ab55bfd2dd059add9905dad9072df37b3e5ec45e319e",
+      "initial": {
+        "full": "e7acbe5448b9e362d3604b4683e9e551069cf091f8bea54edb052c8ee4c67ce7",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 83903,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude",
+      "target": 2,
+      "seed": 10,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_liquid_five_targets/target_02/search/cfc_autoncp_lr1_wd0.001",
+      "source_config_sha256": "dc9796fbc42fde5b5a5a3318c3929e504ae2aca87e9f0ffc148605ee148ea814",
+      "source_checkpoint_sha256": "e60adc287e0d1161c9a89c9a9797e96227d3bdc9cfb66a98d103f705bf594cca",
+      "initial": {
+        "full": "01d72990b96e7c092e66a110e0a5cf12201865d2a3fb928ba14540dd27412d40",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 83903,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude",
+      "target": 2,
+      "seed": 11,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_liquid_five_targets/target_02/final/seed_11/cfc_autoncp",
+      "source_config_sha256": "98d58adb08eee4fa1f9e9d18bb1f7de86a65e97d49c6ba3b6fcef462c276cd6f",
+      "source_checkpoint_sha256": "78fe2fa2c9c86a8c8fe108bf56ca4983356c16044c3023c8dd48e92ed2e2c5c2",
+      "initial": {
+        "full": "94707d50c18b71b5944a47fb8d0b9962d5b4ecd51781d5c26cc27c11f9af6624",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 83903,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude",
+      "target": 2,
+      "seed": 12,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_liquid_five_targets/target_02/final/seed_12/cfc_autoncp",
+      "source_config_sha256": "766d98de9aae973b66415af580a38a418c1c54de976de32d4ad14bc463dbefa3",
+      "source_checkpoint_sha256": "4f91fe74c3706e8c14e2f2c1de1d7edd5dd52f7235de123be2d8fb9ee23edd69",
+      "initial": {
+        "full": "e7acbe5448b9e362d3604b4683e9e551069cf091f8bea54edb052c8ee4c67ce7",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 83903,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude",
+      "target": 3,
+      "seed": 10,
+      "action": "evaluate_checkpoint",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_liquid_five_targets/target_03/search/cfc_autoncp_lr1_wd0.001",
+      "source_config_sha256": "da3f651260ee6be07eff49b21d32957bb75d24e110353627d458b54d27850104",
+      "source_checkpoint_sha256": "c6206fee68352fbf5afd5743d0700f3260e757d347fa51a879d3adb641e990d7",
+      "initial": {
+        "full": "01d72990b96e7c092e66a110e0a5cf12201865d2a3fb928ba14540dd27412d40",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 83903,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude",
+      "target": 3,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "94707d50c18b71b5944a47fb8d0b9962d5b4ecd51781d5c26cc27c11f9af6624",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 83903,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude",
+      "target": 3,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "e7acbe5448b9e362d3604b4683e9e551069cf091f8bea54edb052c8ee4c67ce7",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 83903,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude",
+      "target": 4,
+      "seed": 10,
+      "action": "evaluate_checkpoint",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_liquid_five_targets/target_04/search/cfc_autoncp_lr1_wd0.001",
+      "source_config_sha256": "9c245df4565ca87a9d37167434766f31fa70c81b31ec5d44863ce4736e01fe4a",
+      "source_checkpoint_sha256": "117ab4c0261682ff4b27f9143224e226ef3ce77e5a57762efd72cc4dd13f01da",
+      "initial": {
+        "full": "01d72990b96e7c092e66a110e0a5cf12201865d2a3fb928ba14540dd27412d40",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 83903,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude",
+      "target": 4,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "94707d50c18b71b5944a47fb8d0b9962d5b4ecd51781d5c26cc27c11f9af6624",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 83903,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude",
+      "target": 4,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "e7acbe5448b9e362d3604b4683e9e551069cf091f8bea54edb052c8ee4c67ce7",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 83903,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude",
+      "target": 5,
+      "seed": 10,
+      "action": "evaluate_checkpoint",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_liquid_five_targets/target_05/search/cfc_autoncp_lr1_wd0.001",
+      "source_config_sha256": "e32be340eb8a8e4c65cb2d9b843847e60f9b480d0cbfcd25d80ca0ef51df512a",
+      "source_checkpoint_sha256": "579284a13c87887ac92cf4e9d49d323e36e3f738378cdd8a2c880b90e6c68df9",
+      "initial": {
+        "full": "01d72990b96e7c092e66a110e0a5cf12201865d2a3fb928ba14540dd27412d40",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 83903,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude",
+      "target": 5,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "94707d50c18b71b5944a47fb8d0b9962d5b4ecd51781d5c26cc27c11f9af6624",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 83903,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude",
+      "target": 5,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "e7acbe5448b9e362d3604b4683e9e551069cf091f8bea54edb052c8ee4c67ce7",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 83903,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude_difference",
+      "target": 1,
+      "seed": 10,
+      "action": "evaluate_checkpoint",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/search/seed_10/ncp_difference_lr1p0",
+      "source_config_sha256": "7c622678107ad713e6fe4b4be35c1159cf3dfc3d1a4ccba2967c577458d34960",
+      "source_checkpoint_sha256": "706d52f5a376541478a8f63c41041168cb99aac6ecd5c842e6cf6a70b2a1b59b",
+      "initial": {
+        "full": "364825a09db7f34e0db9868225b7f239bfaea8e3179ca68256756db1a7b4e000",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 84031,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude_difference",
+      "target": 1,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "e093c5d29e56c1bbdfd9deaa6fe998ddcfbe5d1d1bffc287be688fdf7aa02ade",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 84031,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude_difference",
+      "target": 1,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "b6c11fe10e481cddbe0461a4f504f772e4aacafafa34c0a98114c5c15c7fe065",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 84031,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude_difference",
+      "target": 2,
+      "seed": 10,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "364825a09db7f34e0db9868225b7f239bfaea8e3179ca68256756db1a7b4e000",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 84031,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude_difference",
+      "target": 2,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "e093c5d29e56c1bbdfd9deaa6fe998ddcfbe5d1d1bffc287be688fdf7aa02ade",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 84031,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude_difference",
+      "target": 2,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "b6c11fe10e481cddbe0461a4f504f772e4aacafafa34c0a98114c5c15c7fe065",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 84031,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude_difference",
+      "target": 3,
+      "seed": 10,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "364825a09db7f34e0db9868225b7f239bfaea8e3179ca68256756db1a7b4e000",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 84031,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude_difference",
+      "target": 3,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "e093c5d29e56c1bbdfd9deaa6fe998ddcfbe5d1d1bffc287be688fdf7aa02ade",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 84031,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude_difference",
+      "target": 3,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "b6c11fe10e481cddbe0461a4f504f772e4aacafafa34c0a98114c5c15c7fe065",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 84031,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude_difference",
+      "target": 4,
+      "seed": 10,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "364825a09db7f34e0db9868225b7f239bfaea8e3179ca68256756db1a7b4e000",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 84031,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude_difference",
+      "target": 4,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "e093c5d29e56c1bbdfd9deaa6fe998ddcfbe5d1d1bffc287be688fdf7aa02ade",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 84031,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude_difference",
+      "target": 4,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "b6c11fe10e481cddbe0461a4f504f772e4aacafafa34c0a98114c5c15c7fe065",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 84031,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude_difference",
+      "target": 5,
+      "seed": 10,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "364825a09db7f34e0db9868225b7f239bfaea8e3179ca68256756db1a7b4e000",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 84031,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude_difference",
+      "target": 5,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "e093c5d29e56c1bbdfd9deaa6fe998ddcfbe5d1d1bffc287be688fdf7aa02ade",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 84031,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "cfc_autoncp",
+      "feature": "amplitude_difference",
+      "target": 5,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "b6c11fe10e481cddbe0461a4f504f772e4aacafafa34c0a98114c5c15c7fe065",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 84031,
+        "liquid": {
+          "cell": "ncps.torch.WiredCfCCell",
+          "state_size": 128,
+          "output_size": 64,
+          "wiring": "AutoNCP",
+          "wiring_seed": 22222,
+          "sparsity_level": 0.2,
+          "layer_sizes": [
+            39,
+            25,
+            64
+          ],
+          "time_unit": "native seconds",
+          "first_delta": 0,
+          "outputs": "64 motor features, masked mean, existing64->32->32->10 head",
+          "masks": "Official masks apply to ff1/ff2; time gate projections remain dense as in ncps"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude",
+      "target": 1,
+      "seed": 10,
+      "action": "evaluate_checkpoint",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/search/seed_10/ltc_amplitude_lr1p0",
+      "source_config_sha256": "00e55ad144d7fd30e06cce9ac0584d29466afdcd14c60c23d8ef2cc72a736e58",
+      "source_checkpoint_sha256": "d9449f344f630cd35078462e9f7203ad040ec192f8dd2b73e08e5acab2eb9515",
+      "initial": {
+        "full": "d9ead66314addf794fedf1e20c74a9dfce6127d0ae7ecf8e29257ff2335c00f6",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 68106,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude",
+      "target": 1,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "bb574d1f575f95117236bdc4dc56bd62ee388ded42af8366bffb9a3d35df12d9",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 68106,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude",
+      "target": 1,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "deb01a5cee96fc5b80f1c659db7405188bfd7c45ade0a60ec26351a515fb1f2f",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 68106,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude",
+      "target": 2,
+      "seed": 10,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_liquid_five_targets/target_02/search/ltc_lr1_wd0.001",
+      "source_config_sha256": "12d69856ed96add9936e0d6566a389bef480c2d595b79f4e96575fabc231eddc",
+      "source_checkpoint_sha256": "429de9326954f960c6bf6be79602404591cf8a1c12c0c8c310176517ea58b6c9",
+      "initial": {
+        "full": "d9ead66314addf794fedf1e20c74a9dfce6127d0ae7ecf8e29257ff2335c00f6",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 68106,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude",
+      "target": 2,
+      "seed": 11,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_liquid_five_targets/target_02/final/seed_11/ltc",
+      "source_config_sha256": "4f5a2a16b84ccd5bb27a458cfb1aff7820bb612d3744abf4446fd35f072f69da",
+      "source_checkpoint_sha256": "973b13d74d3a36332dbfb1528f33557c55baea164310d9ad3f00d4d9e0a8a9c6",
+      "initial": {
+        "full": "bb574d1f575f95117236bdc4dc56bd62ee388ded42af8366bffb9a3d35df12d9",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 68106,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude",
+      "target": 2,
+      "seed": 12,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_liquid_five_targets/target_02/final/seed_12/ltc",
+      "source_config_sha256": "e3e0474daebb1d58e018429f0caa15a8c5de8bcd7e50833d176243770fc9c3aa",
+      "source_checkpoint_sha256": "a3ceb04b672723b0297daf5c751743d4921c691a62be8f5fdaf27bb1d01e03ad",
+      "initial": {
+        "full": "deb01a5cee96fc5b80f1c659db7405188bfd7c45ade0a60ec26351a515fb1f2f",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 68106,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude",
+      "target": 3,
+      "seed": 10,
+      "action": "evaluate_checkpoint",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_liquid_five_targets/target_03/search/ltc_lr1_wd0.001",
+      "source_config_sha256": "251b7833439e7a3660f239f2193df07417b50921a6f237cf167e7aa13db8ccb0",
+      "source_checkpoint_sha256": "81e2f2af3baa21622e9f7e81f2706195d52cba1f5f77b5193aacbaa2b259facf",
+      "initial": {
+        "full": "d9ead66314addf794fedf1e20c74a9dfce6127d0ae7ecf8e29257ff2335c00f6",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 68106,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude",
+      "target": 3,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "bb574d1f575f95117236bdc4dc56bd62ee388ded42af8366bffb9a3d35df12d9",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 68106,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude",
+      "target": 3,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "deb01a5cee96fc5b80f1c659db7405188bfd7c45ade0a60ec26351a515fb1f2f",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 68106,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude",
+      "target": 4,
+      "seed": 10,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_liquid_five_targets/target_04/search/ltc_lr1_wd0.001",
+      "source_config_sha256": "109942963a38f23d88f8bf757742c4590e1d879e65be0ae53bc1255eb3ef9c70",
+      "source_checkpoint_sha256": "ff7ef66ce4ee99bec03651cdb704adadc671f7110d0a46363f40ec5fe26aed55",
+      "initial": {
+        "full": "d9ead66314addf794fedf1e20c74a9dfce6127d0ae7ecf8e29257ff2335c00f6",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 68106,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude",
+      "target": 4,
+      "seed": 11,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_liquid_five_targets/target_04/final/seed_11/ltc",
+      "source_config_sha256": "c05761e5dbf30f5c83496f6db43a41cf957106318eb301b698fc975d00ce9889",
+      "source_checkpoint_sha256": "e0802c179b8b1f675067987408d0173cf1a9924eca1b5e3e3e12b33188568984",
+      "initial": {
+        "full": "bb574d1f575f95117236bdc4dc56bd62ee388ded42af8366bffb9a3d35df12d9",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 68106,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude",
+      "target": 4,
+      "seed": 12,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_liquid_five_targets/target_04/final/seed_12/ltc",
+      "source_config_sha256": "1bbdd97a8e7df2ae68673b57c0bb546701c2a280e0a90eb7dd0aa2de2268cb5e",
+      "source_checkpoint_sha256": "0495e630a0f13ddc9296fd4167c7c956584a4431981b117b18954cb20d9258dc",
+      "initial": {
+        "full": "deb01a5cee96fc5b80f1c659db7405188bfd7c45ade0a60ec26351a515fb1f2f",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 68106,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude",
+      "target": 5,
+      "seed": 10,
+      "action": "evaluate_checkpoint",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/normal_amplitude_liquid_five_targets/target_05/search/ltc_lr1_wd0.001",
+      "source_config_sha256": "7e3c155e60663a086267b8151c068a8430e75fd19732fad77dc6c971f8a53216",
+      "source_checkpoint_sha256": "a739b7dbccd2fb35dbf4fbf4108566a97ca8d1db5c178625ccaf44fbff50d951",
+      "initial": {
+        "full": "d9ead66314addf794fedf1e20c74a9dfce6127d0ae7ecf8e29257ff2335c00f6",
+        "common": "a0c364008bfb252a8706c1d0d26be70f23b7e5b9ed713876ed45b3e69744ee2b",
+        "parameters": 68106,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude",
+      "target": 5,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "bb574d1f575f95117236bdc4dc56bd62ee388ded42af8366bffb9a3d35df12d9",
+        "common": "99210f81c31a9050a1068416ab039a235c3dbb965773625927713871feef4812",
+        "parameters": 68106,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude",
+      "target": 5,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "deb01a5cee96fc5b80f1c659db7405188bfd7c45ade0a60ec26351a515fb1f2f",
+        "common": "011c0defe912d3e0d82d95fe7167ec2b9a52e0b935c05858d265d310bfccf0ae",
+        "parameters": 68106,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude_difference",
+      "target": 1,
+      "seed": 10,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/search/seed_10/ltc_difference_lr1p0",
+      "source_config_sha256": "50eb10a528114b0f261acdb4cbabe9f26beb9e3bad16525e7fadac09ac3634e0",
+      "source_checkpoint_sha256": "6403b698c922db1b7a3a98dc2a386d5eeacb29e73d58fcecfd42b4dc3179c87a",
+      "initial": {
+        "full": "ac1fbeb7403cff116a1fa1e41ecd81dd17567a5d6cf918e5b3693de64ac402e8",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 68234,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude_difference",
+      "target": 1,
+      "seed": 11,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/final/seed_11/ltc_difference",
+      "source_config_sha256": "04609cf5de204e4124eaa2db08ef95a843695a6f0be541bd51a829f3acd3736a",
+      "source_checkpoint_sha256": "1cc4a2e89867ab78e622d8d6180701dfea96ed3955c10bddfe7c4f2a0932f197",
+      "initial": {
+        "full": "c0a6966f84c2120abddf01fcd7e41da7df7bac34d5799f45baec85ce665224cc",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 68234,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude_difference",
+      "target": 1,
+      "seed": 12,
+      "action": "reuse_complete",
+      "source": "/home/lena/Projects/lnn_har/results/nfs_fi/liquid_amplitude_vs_difference/final/seed_12/ltc_difference",
+      "source_config_sha256": "f3c97c0fd26929b7782040a0f691bdacf74fa491af5571babee11aa79587e93a",
+      "source_checkpoint_sha256": "d1f5c19aa910f4f3483848daec31764fcfd8cff080a7d51a84d88d3a95ff8763",
+      "initial": {
+        "full": "2d0ca90af29d2faf2d2feaf9803be7c05c75b2bdeaac55957ee224cbf03890be",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 68234,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude_difference",
+      "target": 2,
+      "seed": 10,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "ac1fbeb7403cff116a1fa1e41ecd81dd17567a5d6cf918e5b3693de64ac402e8",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 68234,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude_difference",
+      "target": 2,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "c0a6966f84c2120abddf01fcd7e41da7df7bac34d5799f45baec85ce665224cc",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 68234,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude_difference",
+      "target": 2,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "2d0ca90af29d2faf2d2feaf9803be7c05c75b2bdeaac55957ee224cbf03890be",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 68234,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude_difference",
+      "target": 3,
+      "seed": 10,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "ac1fbeb7403cff116a1fa1e41ecd81dd17567a5d6cf918e5b3693de64ac402e8",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 68234,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude_difference",
+      "target": 3,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "c0a6966f84c2120abddf01fcd7e41da7df7bac34d5799f45baec85ce665224cc",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 68234,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude_difference",
+      "target": 3,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "2d0ca90af29d2faf2d2feaf9803be7c05c75b2bdeaac55957ee224cbf03890be",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 68234,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude_difference",
+      "target": 4,
+      "seed": 10,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "ac1fbeb7403cff116a1fa1e41ecd81dd17567a5d6cf918e5b3693de64ac402e8",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 68234,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude_difference",
+      "target": 4,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "c0a6966f84c2120abddf01fcd7e41da7df7bac34d5799f45baec85ce665224cc",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 68234,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude_difference",
+      "target": 4,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "2d0ca90af29d2faf2d2feaf9803be7c05c75b2bdeaac55957ee224cbf03890be",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 68234,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude_difference",
+      "target": 5,
+      "seed": 10,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "ac1fbeb7403cff116a1fa1e41ecd81dd17567a5d6cf918e5b3693de64ac402e8",
+        "common": "1972dd4bdaea65adddd25debb005024b0ef1b40c913bdd51631a1a6423b160f4",
+        "parameters": 68234,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude_difference",
+      "target": 5,
+      "seed": 11,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "c0a6966f84c2120abddf01fcd7e41da7df7bac34d5799f45baec85ce665224cc",
+        "common": "67b7dccd66cc68e415e7c10c5133c07e4e91baa82321678b4ffabcf4c391ec81",
+        "parameters": 68234,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    },
+    {
+      "model": "ltc",
+      "feature": "amplitude_difference",
+      "target": 5,
+      "seed": 12,
+      "action": "train",
+      "source": null,
+      "initial": {
+        "full": "2d0ca90af29d2faf2d2feaf9803be7c05c75b2bdeaac55957ee224cbf03890be",
+        "common": "0418d8ce90df9970e4602825831b85b3466f381284b5148ce792b44ec729da46",
+        "parameters": 68234,
+        "liquid": {
+          "cell": "ncps.torch.LTCCell",
+          "state_size": 64,
+          "output_size": 64,
+          "wiring": "FullyConnected",
+          "ode_unfolds": 6,
+          "implicit_param_constraints": true,
+          "input_mapping": "affine",
+          "output_mapping": null,
+          "time_unit": "native seconds",
+          "first_delta": "Stored0; internally clamp_min1e-6 to avoid division by zero",
+          "outputs": "Raw64-dimensional state, masked mean, existing64->32->32->10 head",
+          "activation_checkpointing": "Each valid timestep during gradient-enabled training; full gradient retained, no truncation"
+        }
+      }
+    }
+  ],
+  "counts": {
+    "train": 73,
+    "reuse_complete": 65,
+    "evaluate_checkpoint": 12
+  },
+  "policy": "Fixed common absolute learning rates and weight decays for every target/model. No HPO. PT source-val checkpoint; FT target-val checkpoint. Locked reuse plan before any new tests.",
+  "reuse": "Exact full/common initial hashes, split, representation, time mode, size, architecture and optimizer settings. Missing legacy full hashes are not accepted. No choice based on test metrics.",
+  "limitations": "Previously inspected exploratory tests, three seeds share test recordings, overlapping source folds, published amplitude scaling predates splits. NCP wiring fixed. Models not size matched.",
+  "sha256": {
+    "scripts/queue_nfsfi_fixed_parameters_complete_table.py": "d8435ddf494db470f793de5e2d1e8efb82c9342fc5f537fda3fcddf24875b6b2",
+    "scripts/run_nfsfi_validation_comparison.py": "3e86537bd93c749725efd1a72b33c44e8eb152c96447c4ec64730c5d6af27615",
+    "scripts/nfsfi_liquid_models.py": "f35867a0085a0b2f64d6a1a1ed62aad536a9d74c5c39577a6d4813e23d417d25",
+    "scripts/queue_nfsfi_gru_cfc_training_parameters.py": "bb3d8b28603b7ce216b97dffd7cc120b36966c3bdce7f5123faec000a6cf1093",
+    "results/nfs_fi/overnight_mean_time/target_01/splits.json": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+    "results/nfs_fi/overnight_mean_time/target_02/splits.json": "8127c97ef6ad4214c62be0d18d99be2b8281be941d2e379b106e3dac76e8aa6d",
+    "results/nfs_fi/overnight_mean_time/target_03/splits.json": "9032ef548fe6ccc6ac0beca784db98841fd471cef0e577c45cc53d10f4521644",
+    "results/nfs_fi/overnight_mean_time/target_04/splits.json": "bb9e00f6a39516fad48d3d8042f7890f39b3c97d35d6b03e189052978376782f",
+    "results/nfs_fi/overnight_mean_time/target_05/splits.json": "f06d57da9086ec3ecc7378101f2a7ecc56b6f0271a93f7237076768fc293bec4"
+  }
+}

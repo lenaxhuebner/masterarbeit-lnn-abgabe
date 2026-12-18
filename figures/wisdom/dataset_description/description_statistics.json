@@ -1,0 +1,67 @@
+{
+  "scope": "18 used recordings; original 50x50 preparation; descriptive only, no model evaluation",
+  "windows": 15167,
+  "windows_by_class_and_location": [
+    [
+      833,
+      840,
+      866
+    ],
+    [
+      879,
+      825,
+      851
+    ],
+    [
+      810,
+      807,
+      872
+    ],
+    [
+      846,
+      821,
+      849
+    ],
+    [
+      855,
+      843,
+      850
+    ],
+    [
+      815,
+      867,
+      838
+    ]
+  ],
+  "location_order": [
+    "lab",
+    "parking",
+    "corridor"
+  ],
+  "dt_ms": {
+    "median": 2.394,
+    "mean": 6.83195505010206,
+    "p95": 18.921,
+    "maximum": 355.294
+  },
+  "duration_seconds": {
+    "median": 0.318279,
+    "p05": 0.2940985,
+    "p95": 0.4198074999999998
+  },
+  "example_training_window_id": 15099,
+  "example_duration_seconds": 0.319292,
+  "delta_t_figure": {
+    "width_cm": 15,
+    "height_cm": 5,
+    "font": "Computer Modern Roman",
+    "font_size_tex_pt": 12,
+    "font_size_pdf_pt": 11.955168119551681
+  },
+  "pdf_files": [
+    "wisdom_dataset_overview.pdf",
+    "wisdom_delta_t_example.pdf",
+    "wisdom_input_window_example.pdf",
+    "wisdom_sampling_and_window_duration.pdf"
+  ]
+}

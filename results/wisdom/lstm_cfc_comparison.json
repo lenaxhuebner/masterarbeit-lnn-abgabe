@@ -1,0 +1,17 @@
+{
+  "lstm": {
+    "parameters": 48568,
+    "accuracy": 0.9511873350923483,
+    "macro_f1": 0.9523921722000174
+  },
+  "cfc": {
+    "parameters": 42108,
+    "accuracy": 0.7110817941952506,
+    "macro_f1": 0.6997087444358119
+  },
+  "same_prepared_manifest_sha256": true,
+  "same_test_labels_and_order": true,
+  "test_windows": 758,
+  "accuracy_difference_percentage_points": -24.010554089709768,
+  "scope": "Single seed, same windows and training settings; different temporal model, initialization, parameter count, additional elapsed-time input"
+}

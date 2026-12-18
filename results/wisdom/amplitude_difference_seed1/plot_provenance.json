@@ -1,0 +1,31 @@
+{
+  "split": "validation",
+  "window_ids": [
+    2218,
+    4062,
+    5816,
+    8426,
+    11055,
+    12930
+  ],
+  "class_order": [
+    "Leerer Raum",
+    "Stehen",
+    "Sitzen",
+    "Aufstehen/Hinsetzen",
+    "Springen",
+    "Gehen"
+  ],
+  "channels_zero_based": [
+    35,
+    48,
+    39
+  ],
+  "width_cm": 15,
+  "font": "Computer Modern Roman",
+  "font_size_tex_pt": 12,
+  "png_created": false,
+  "model_training": false,
+  "representation": "Adjacent differences of original amplitude, not standardized input",
+  "source_selection_sha256": "b9a904d0d6ef83b64486629db6c2f97eae1585c16cbeafbe72655d4403b4749d"
+}

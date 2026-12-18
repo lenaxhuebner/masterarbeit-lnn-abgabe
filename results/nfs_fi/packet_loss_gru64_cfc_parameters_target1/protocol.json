@@ -1,0 +1,79 @@
+{
+  "target": 1,
+  "training_seeds": [
+    10,
+    11,
+    12
+  ],
+  "mask_seeds": [
+    101,
+    102,
+    103
+  ],
+  "features": [
+    "amplitude",
+    "amplitude_difference"
+  ],
+  "variants": [
+    "gru_no_time"
+  ],
+  "rates": [
+    0,
+    0.3,
+    0.5,
+    0.7
+  ],
+  "pattern": "Single contiguous block; round(rate*N) removed, first and last retained; nested masks",
+  "mask_pairing": "Identical sample-specific masks for both feature representations, all models and all training seeds",
+  "differences": "Recomputed AFTER deletion between retained original amplitude packets; never gather already differenced packets",
+  "timing": "Real elapsed gaps accumulated across deletion; constant model uses source-training mean for every retained step",
+  "additional_training": false,
+  "selection": "Existing minimum target-validation-loss fine-tuning checkpoints, no reselection",
+  "normalization": "Published amplitude scaling retained; no extra sequence zscore; no RSSI/phase/time embedding",
+  "planned_metrics": 60,
+  "sources": [
+    {
+      "feature": "amplitude",
+      "seed": 10,
+      "case": "gru_no_time",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/gru64_normal_amplitude_cfc_parameters_target1/seed_10/gru64",
+      "checkpoint_sha256": "5c3a443284a541ee23857fcfacf5d5183ce55e4c84097334317551672abbf6b9"
+    },
+    {
+      "feature": "amplitude",
+      "seed": 11,
+      "case": "gru_no_time",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/gru64_normal_amplitude_cfc_parameters_target1/seed_11/gru64",
+      "checkpoint_sha256": "eddeedfbfcccfe36d0fd80ee6e97f98290019ea396bba3fc897d9e9f8207ca9d"
+    },
+    {
+      "feature": "amplitude",
+      "seed": 12,
+      "case": "gru_no_time",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/gru64_normal_amplitude_cfc_parameters_target1/seed_12/gru64",
+      "checkpoint_sha256": "c0ed27dacc4f6bf3249c1106511158fc988b888d89367070ce26105bc6f241c9"
+    },
+    {
+      "feature": "amplitude_difference",
+      "seed": 10,
+      "case": "gru_no_time",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/gru64_difference_cfc_parameters_target1/seed_10/gru64",
+      "checkpoint_sha256": "fcdbd8af276bc9ce08df8a4e511fc6a21961847b75d3d3df156bcd93a0d7a45d"
+    },
+    {
+      "feature": "amplitude_difference",
+      "seed": 11,
+      "case": "gru_no_time",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/gru64_difference_cfc_parameters_target1/seed_11/gru64",
+      "checkpoint_sha256": "dc51e3549db5ee4d829077a1f4a50df73668cd00142e65b67ceb0f9073aff0c3"
+    },
+    {
+      "feature": "amplitude_difference",
+      "seed": 12,
+      "case": "gru_no_time",
+      "path": "/home/lena/Projects/lnn_har/results/nfs_fi/gru64_difference_cfc_parameters_target1/seed_12/gru64",
+      "checkpoint_sha256": "fde34e38b4f9f339fc0e17ce790c31e5982bed123d6750d64c7e4db2f6302313"
+    }
+  ],
+  "limitations": "Exploratory known test, target1 only; synthetic loss, not a measured native loss rate. Both endpoints retained."
+}

@@ -1,0 +1,122 @@
+[2026-09-17T11:39:36+02:00] Starting CfC torch.compile benchmark
+/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_inductor/compile_fx.py:320: UserWarning: TensorFloat32 tensor cores for float32 matrix multiplication available but not enabled. Consider setting `torch.set_float32_matmul_precision('high')` for better performance.
+  warnings.warn(
+W0917 11:50:56.341000 1361121 .venv/lib/python3.14/site-packages/torch/_inductor/utils.py:1717] [0/0_1] Not enough SMs to use max_autotune_gemm mode
+E0917 11:56:00.548000 1361121 .venv/lib/python3.14/site-packages/torch/_inductor/memory.py:984] [0/0_1] Failed to reorder for topological_sort_dfs
+E0917 11:56:00.548000 1361121 .venv/lib/python3.14/site-packages/torch/_inductor/memory.py:984] [0/0_1] Traceback (most recent call last):
+E0917 11:56:00.548000 1361121 .venv/lib/python3.14/site-packages/torch/_inductor/memory.py:984] [0/0_1]   File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_inductor/memory.py", line 974, in reorder_for_peak_memory
+E0917 11:56:00.548000 1361121 .venv/lib/python3.14/site-packages/torch/_inductor/memory.py:984] [0/0_1]     order = method(nodes)
+E0917 11:56:00.548000 1361121 .venv/lib/python3.14/site-packages/torch/_inductor/memory.py:984] [0/0_1]   File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_inductor/memory.py", line 792, in topological_sort_dfs
+E0917 11:56:00.548000 1361121 .venv/lib/python3.14/site-packages/torch/_inductor/memory.py:984] [0/0_1]     visit(node)
+E0917 11:56:00.548000 1361121 .venv/lib/python3.14/site-packages/torch/_inductor/memory.py:984] [0/0_1]     ~~~~~^^^^^^
+E0917 11:56:00.548000 1361121 .venv/lib/python3.14/site-packages/torch/_inductor/memory.py:984] [0/0_1]   File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_inductor/memory.py", line 780, in visit
+E0917 11:56:00.548000 1361121 .venv/lib/python3.14/site-packages/torch/_inductor/memory.py:984] [0/0_1]     visit(node)
+E0917 11:56:00.548000 1361121 .venv/lib/python3.14/site-packages/torch/_inductor/memory.py:984] [0/0_1]     ~~~~~^^^^^^
+E0917 11:56:00.548000 1361121 .venv/lib/python3.14/site-packages/torch/_inductor/memory.py:984] [0/0_1]   File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_inductor/memory.py", line 780, in visit
+E0917 11:56:00.548000 1361121 .venv/lib/python3.14/site-packages/torch/_inductor/memory.py:984] [0/0_1]     visit(node)
+E0917 11:56:00.548000 1361121 .venv/lib/python3.14/site-packages/torch/_inductor/memory.py:984] [0/0_1]     ~~~~~^^^^^^
+E0917 11:56:00.548000 1361121 .venv/lib/python3.14/site-packages/torch/_inductor/memory.py:984] [0/0_1]   File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_inductor/memory.py", line 780, in visit
+E0917 11:56:00.548000 1361121 .venv/lib/python3.14/site-packages/torch/_inductor/memory.py:984] [0/0_1]     visit(node)
+E0917 11:56:00.548000 1361121 .venv/lib/python3.14/site-packages/torch/_inductor/memory.py:984] [0/0_1]     ~~~~~^^^^^^
+E0917 11:56:00.548000 1361121 .venv/lib/python3.14/site-packages/torch/_inductor/memory.py:984] [0/0_1]   [Previous line repeated 1936 more times]
+E0917 11:56:00.548000 1361121 .venv/lib/python3.14/site-packages/torch/_inductor/memory.py:984] [0/0_1]   File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_inductor/memory.py", line 770, in visit
+E0917 11:56:00.548000 1361121 .venv/lib/python3.14/site-packages/torch/_inductor/memory.py:984] [0/0_1]     if n not in seen:
+E0917 11:56:00.548000 1361121 .venv/lib/python3.14/site-packages/torch/_inductor/memory.py:984] [0/0_1]        ^^^^^^^^^^^^^
+E0917 11:56:00.548000 1361121 .venv/lib/python3.14/site-packages/torch/_inductor/memory.py:984] [0/0_1] RecursionError: maximum recursion depth exceeded
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/lena/Projects/lnn_har/src/analysis/benchmark_ehunam_cfc_compile.py", line 368, in <module>
+    main()
+    ~~~~^^
+  File "/home/lena/Projects/lnn_har/src/analysis/benchmark_ehunam_cfc_compile.py", line 344, in main
+    result = run_benchmark(
+        args.manifest,
+    ...<9 lines>...
+        dynamic=args.dynamic,
+    )
+  File "/home/lena/Projects/lnn_har/src/analysis/benchmark_ehunam_cfc_compile.py", line 226, in run_benchmark
+    compiled_warmup, compiled_logits, compiled_gradients = _training_pass(
+                                                           ~~~~~~~~~~~~~~^
+        compiled_model,
+        ^^^^^^^^^^^^^^^
+    ...<4 lines>...
+        gradient_model=compiled_base_model,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/lena/Projects/lnn_har/src/analysis/benchmark_ehunam_cfc_compile.py", line 135, in _training_pass
+    logits = model(signals, delta_times, lengths)
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_dynamo/eval_frame.py", line 473, in __call__
+    return super().__call__(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_dynamo/eval_frame.py", line 1062, in compile_wrapper
+    raise e.remove_dynamo_frames() from None  # see TORCHDYNAMO_VERBOSE=1
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_inductor/compile_fx.py", line 1069, in _compile_fx_inner
+    raise InductorError(e, currentframe()).with_traceback(
+        e.__traceback__
+    ) from None
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_inductor/compile_fx.py", line 1049, in _compile_fx_inner
+    mb_compiled_graph = fx_codegen_and_compile(
+        gm,
+    ...<3 lines>...
+        **graph_kwargs,
+    )
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_inductor/compile_fx.py", line 1836, in fx_codegen_and_compile
+    return scheme.codegen_and_compile(gm, example_inputs, inputs_to_check, graph_kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_inductor/compile_fx.py", line 1597, in codegen_and_compile
+    compiled_module = graph.compile_to_module()
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_inductor/graph.py", line 2613, in compile_to_module
+    return self._compile_to_module()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_inductor/graph.py", line 2619, in _compile_to_module
+    self.codegen_with_cpp_wrapper() if self.cpp_wrapper else self.codegen()
+                                                             ~~~~~~~~~~~~^^
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_inductor/graph.py", line 2551, in codegen
+    self._update_scheduler()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_inductor/graph.py", line 2545, in _update_scheduler
+    self.scheduler = Scheduler(self.operations)
+                     ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_inductor/scheduler.py", line 3078, in __init__
+    self._init(nodes)
+    ~~~~~~~~~~^^^^^^^
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_inductor/scheduler.py", line 3218, in _init
+    self.nodes = reorder_for_peak_memory(
+                 ~~~~~~~~~~~~~~~~~~~~~~~^
+        self.nodes,
+        ^^^^^^^^^^^
+    ...<3 lines>...
+        OrderedSet(V.graph.get_output_names()),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_inductor/memory.py", line 974, in reorder_for_peak_memory
+    order = method(nodes)
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_inductor/memory.py", line 792, in topological_sort_dfs
+    visit(node)
+    ~~~~~^^^^^^
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_inductor/memory.py", line 780, in visit
+    visit(node)
+    ~~~~~^^^^^^
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_inductor/memory.py", line 780, in visit
+    visit(node)
+    ~~~~~^^^^^^
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_inductor/memory.py", line 780, in visit
+    visit(node)
+    ~~~~~^^^^^^
+  [Previous line repeated 1936 more times]
+  File "/home/lena/Projects/lnn_har/.venv/lib/python3.14/site-packages/torch/_inductor/memory.py", line 770, in visit
+    if n not in seen:
+       ^^^^^^^^^^^^^
+torch._inductor.exc.InductorError: RecursionError: maximum recursion depth exceeded
+
+Set TORCHDYNAMO_VERBOSE=1 for the internal stack trace (please do this especially if you're reporting a bug to PyTorch). For even more developer context, set TORCH_LOGS="+dynamo"
+

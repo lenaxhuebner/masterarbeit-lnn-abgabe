@@ -1,0 +1,76 @@
+{
+  "model": "gru",
+  "seed": 12,
+  "split_seed": 20261027,
+  "source_train": 4710,
+  "source_val": 543,
+  "replay": 600,
+  "target_train": 240,
+  "target_val": 60,
+  "target_test": 1057,
+  "batch_size": 64,
+  "pt_epochs": 50,
+  "ft_epochs": 200,
+  "pt_lr": 0.0003,
+  "ft_mlp_lr": 0.0009,
+  "ft_temporal_lr": 0.00027,
+  "pt_weight_decay": 0.01,
+  "ft_weight_decay": 0.001,
+  "readout": "mean",
+  "readout_features": 64,
+  "finetuning_attention": "Trainable at recurrent lr .0009 if present",
+  "timing_control": {
+    "mode": "no_embedding",
+    "constant_seconds": 0.02302272116005007,
+    "estimated_from": "Positive intervals of source_train only",
+    "first_delta": 0,
+    "padding_delta": 0,
+    "embedding": "All16 channels zero at valid packets; padding -1"
+  },
+  "feature_control": {
+    "mode": "amplitude_difference",
+    "input_size": 118,
+    "source_columns": [
+      19,
+      136
+    ],
+    "amplitude_features": 117,
+    "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+    "extra_channel": "Zero dummy channel",
+    "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+    "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+    "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+    "causality": "Only current and previous packet amplitude needed"
+  },
+  "packet_loss_augmentation": {
+    "enabled": false,
+    "rates": [
+      0,
+      0.2,
+      0.5,
+      0.7
+    ],
+    "patterns": [
+      "iid",
+      "block"
+    ],
+    "scope": "source_train,target_train,replay only",
+    "masks": "Deterministic per phase/epoch/sample, paired across architectures",
+    "validation": "Uncorrupted",
+    "time": "Real intervals accumulated after deletion",
+    "retain_endpoints": true
+  },
+  "pretraining_selection": "Minimum source validation loss over fixed50 epochs",
+  "finetuning_selection": "Minimum target validation loss over fixed200 epochs",
+  "test": "Only after selection; previously inspected target split, exploratory comparison",
+  "time_input": "Embedding: All16 channels zero at valid packets; padding -1; CfC additionally gets deltas controlled by no_embedding; GRU ignores separate deltas",
+  "architecture": "Packet MLP 118->128->64, GRU input64 hidden98, mean/last readout, projection 98->32->32, classifier32->10; padding excluded",
+  "parameter_count": 76258,
+  "common_initial_sha256": "88425f366eb8cf29db8b4ab812cabd5fc5aaec06ce0bbc9c933b655364d22b61",
+  "full_initial_sha256": "3c158ab6bdc4ff2e8c71b9a9795e1335b8922251b7ac13c1bb4ce78392428e89",
+  "splits_sha256": "1e7056db001ebc60cbee916900f5e4d3f6c1be6ebfb4e60eb39550f4b360bcaa",
+  "torch": "2.0.1+cu117",
+  "gpu": "NVIDIA GeForce RTX 3070 Ti",
+  "gpu_memory_fraction": 0.4,
+  "gru_hidden_size": 98
+}

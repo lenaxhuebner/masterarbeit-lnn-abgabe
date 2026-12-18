@@ -1,0 +1,34 @@
+{
+  "target": 1,
+  "seed": 10,
+  "cases": [
+    [
+      "gru",
+      "gru",
+      "no_embedding"
+    ],
+    [
+      "cfc_real",
+      "cfc",
+      "no_embedding"
+    ],
+    [
+      "cfc_constant",
+      "cfc",
+      "no_embedding_constant"
+    ]
+  ],
+  "pt_epochs": 50,
+  "ft_epochs": 200,
+  "features": "Only official amplitude-product channels19:136,117 subcarriers",
+  "normalization": "Per valid sequence/subcarrier: subtract own mean, divide by population std; std<=1e-8 -> zero",
+  "padding": "Excluded from statistics; output -1",
+  "labels_used": false,
+  "other_inputs": "RSSI/phase/16-time-embedding removed; no packet-loss augmentation",
+  "architecture": "117->128->64 packet MLP, GRU/CfC hidden64, mean pooling, original projection/classifier",
+  "timing": "CfC real versus fixed source-training mean; first/padding delta0; GRU ignores direct deltas",
+  "split": "/home/lena/Projects/lnn_har/results/nfs_fi/overnight_mean_time/target_01/splits.json",
+  "checkpoint_selection": "Minimum uncorrupted respective validation loss",
+  "hyperparameters": "Unchanged model-specific PT lr/WD and shared FT settings",
+  "limitations": "One target/seed, known test, official normalization before split retained; offline full-window normalization; no unnormalized amplitude-only reference in this pilot"
+}

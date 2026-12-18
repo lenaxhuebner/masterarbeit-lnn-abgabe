@@ -1,0 +1,396 @@
+2026-10-19 14:25:39.629800: E external/local_xla/xla/stream_executor/cuda/cuda_dnn.cc:9261] Unable to register cuDNN factory: Attempting to register factory for plugin cuDNN when one has already been registered
+2026-10-19 14:25:39.629839: E external/local_xla/xla/stream_executor/cuda/cuda_fft.cc:607] Unable to register cuFFT factory: Attempting to register factory for plugin cuFFT when one has already been registered
+2026-10-19 14:25:39.630299: E external/local_xla/xla/stream_executor/cuda/cuda_blas.cc:1515] Unable to register cuBLAS factory: Attempting to register factory for plugin cuBLAS when one has already been registered
+LOADED A Train 4823 Test 1647
+LOADED B Train 4552 Test 1554
+LOADED C Train 4262 Test 1455
+LOADED D Train 4628 Test 1581
+LOADED E Train 4442 Test 1517
+LOADED F Train 4545 Test 1552
+LOADED G Train 4102 Test 1400
+LOADED H Train 3051 Test 1040
+LOADED I Train 1967 Test 668
+LOADED J Train 1968 Test 669
+LOADED K Train 1957 Test 665
+LOADED L Train 1957 Test 665
+LOADED M Train 1961 Test 666
+LOADED N Train 1969 Test 669
+LOADED O Train 1980 Test 673
+LOADED P Train 1971 Test 670
+LOADED Q Train 1961 Test 666
+LOADED R Train 1978 Test 672
+LOADED S Train 1971 Test 669
+LOADED T Train 1917 Test 651
+{
+  "source_commit": "b15c2548c22c7bbdf8fc78c60397c4d75aa9a237",
+  "task": "fine_grained, Classroom m1 -> Classroom m1",
+  "classes": 20,
+  "input_shape": [
+    50,
+    242,
+    2
+  ],
+  "components": [
+    "real",
+    "imaginary"
+  ],
+  "epochs": 15,
+  "batch_size": 64,
+  "adam_learning_rate": 0.01,
+  "checkpoint": "minimum val_loss",
+  "early_stopping": {
+    "min_delta": 0.05,
+    "patience": 10
+  },
+  "reduce_lr": {
+    "patience": 15,
+    "factor": 0.5,
+    "min_lr": 0.0001
+  },
+  "seed": 42,
+  "split_note": "Original recording intervals; fixed Bernoulli80/20 Train/Val. Authors did not fix RNG or os.walk order.",
+  "boundary_note": "Original length(csi)/814 interval formula; positive fractional indices rounded explicitly.",
+  "data_cache": "float32 real/imag equals original Keras float32 input; checked original MAT loader on120 real windows",
+  "samples": {
+    "train": 46431,
+    "val": 11531,
+    "test": 19749
+  },
+  "evaluated_full_batches": {
+    "train": 46400,
+    "val": 11520,
+    "test": 19712
+  },
+  "tensorflow": "2.15.1",
+  "paper_reference": "Figure12 Classroom monitor M1; no claimed exact per-monitor numeric target",
+  "source_files": [
+    {
+      "file": "data/processed/simwisense/Classroom/m1/A_Train.npz",
+      "sha256": "f8c5005361b4e6f18c4c01fed0b80f33e626a5604cba8611bcbe8d2a357386c3",
+      "windows": 4823,
+      "first_time": 1525506589.753092,
+      "last_time": 1525506762.618965
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/A_Test.npz",
+      "sha256": "09d50fca0381e7cf7462d8e2c1addae4a50b056bed28f437bd7a3ee1fcc2e127",
+      "windows": 1647,
+      "first_time": 1525506762.978734,
+      "last_time": 1525506822.250111
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/B_Train.npz",
+      "sha256": "4d3a412da997e029185ec042ac4734aa777157f5c085a9e1ba6b98e6206817c0",
+      "windows": 4552,
+      "first_time": 1525507838.36106,
+      "last_time": 1525508029.858938
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/B_Test.npz",
+      "sha256": "f9f424ebd36db924035925fdf29f19d0388e70ad775b7d59a671665eea1a1d6e",
+      "windows": 1554,
+      "first_time": 1525508030.241849,
+      "last_time": 1525508090.279803
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/C_Train.npz",
+      "sha256": "6ca9092a9387a470e36d37b877e8f89e4f9031bf98cc13fa0e439c2829516038",
+      "windows": 4262,
+      "first_time": 1525510969.450462,
+      "last_time": 1525511145.772083
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/C_Test.npz",
+      "sha256": "03b890a27ba8920bab6d15b4b57f4ee85d5f962638e677e25536264f374479ed",
+      "windows": 1455,
+      "first_time": 1525511146.16172,
+      "last_time": 1525511207.387168
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/D_Train.npz",
+      "sha256": "55046099c2d67ca227030abd433fd324ea7e6269a315a049a8279bba0291ec31",
+      "windows": 4628,
+      "first_time": 1525512288.185053,
+      "last_time": 1525512454.05784
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/D_Test.npz",
+      "sha256": "b82874baa2bf976072b5830c9513cbbe57eda2b3c69bbfe87e5b8e2f7b3cbf2b",
+      "windows": 1581,
+      "first_time": 1525512454.399918,
+      "last_time": 1525512519.56232
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/E_Train.npz",
+      "sha256": "08c83fefa7be8d52a44d2bea9429810f87d44fe7e31973e243bf2e3f15876d78",
+      "windows": 4442,
+      "first_time": 1525513952.092561,
+      "last_time": 1525514133.708827
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/E_Test.npz",
+      "sha256": "6df32b1f6d856681ddcdc9086e99b1c5c592c0fbe2a5473590575510667c6694",
+      "windows": 1517,
+      "first_time": 1525514134.302125,
+      "last_time": 1525514193.561452
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/F_Train.npz",
+      "sha256": "0b8e1aed90442687276e89b280a4d03b75db35e98b6c6ab36b5a5eab508f7e98",
+      "windows": 4545,
+      "first_time": 1525516389.85633,
+      "last_time": 1525516551.860593
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/F_Test.npz",
+      "sha256": "b36aceaaf30fee0756ece8591da899ef4fc23368d94432f55023647134e8e388",
+      "windows": 1552,
+      "first_time": 1525516552.197034,
+      "last_time": 1525516607.820127
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/G_Train.npz",
+      "sha256": "b7f96acf698c7a7c9fed800a7f829041ec4d44e32ddbcebe0db1e4b4c3cb081c",
+      "windows": 4102,
+      "first_time": 1525518332.317444,
+      "last_time": 1525518503.968968
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/G_Test.npz",
+      "sha256": "e152a76e8b778e69487757e071f4f063d69f2894d0b5ea7e47b3fd268dbf8a46",
+      "windows": 1400,
+      "first_time": 1525518504.355483,
+      "last_time": 1525518560.928428
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/H_Train.npz",
+      "sha256": "21dfd6ff13e54bb6b487ebb8d44b0f88745feb38fbd8846daf9cf3396af0d81d",
+      "windows": 3051,
+      "first_time": 1525519236.78289,
+      "last_time": 1525519360.949342
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/H_Test.npz",
+      "sha256": "ef06aa54d191418fd66352081ae4c169d65c546822091a52543beb2c8fa726bb",
+      "windows": 1040,
+      "first_time": 1525519361.336044,
+      "last_time": 1525519404.642607
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/I_Train.npz",
+      "sha256": "f8a09f19d49caf6daf0420111e26462ad5265392970965b2ec18b8561d7f0909",
+      "windows": 1967,
+      "first_time": 1525521211.093634,
+      "last_time": 1525521384.469188
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/I_Test.npz",
+      "sha256": "bb9f1e181262e7adae56440c390e399c9784ff4cd4c0f935913ff24ec49ab321",
+      "windows": 668,
+      "first_time": 1525521385.332579,
+      "last_time": 1525521443.903575
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/J_Train.npz",
+      "sha256": "7d21bad964da3006608d3909e93328c8d3b97872a072873129242c04b49a7b72",
+      "windows": 1968,
+      "first_time": 1525522176.156735,
+      "last_time": 1525522350.883109
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/J_Test.npz",
+      "sha256": "91df42b3555b522b72e89a0301a6c19ddeb6bca39b7cc99c98406718c44953a1",
+      "windows": 669,
+      "first_time": 1525522351.755974,
+      "last_time": 1525522411.381564
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/K_Train.npz",
+      "sha256": "1b3583a9302be1b5067df7646dadb670334264d039a9b89eb57539370c4a1271",
+      "windows": 1957,
+      "first_time": 1525525903.537805,
+      "last_time": 1525526076.750968
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/K_Test.npz",
+      "sha256": "6f79e52c145a7f81f32ce28f246684f9baca96471081cf23fbf3ac70060a6553",
+      "windows": 665,
+      "first_time": 1525526077.572912,
+      "last_time": 1525526136.808461
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/L_Train.npz",
+      "sha256": "6f6c807bee7e2073e560550fb38a998818f188e67e54e8c2f11fe355c2621472",
+      "windows": 1957,
+      "first_time": 1525528115.138904,
+      "last_time": 1525528288.234197
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/L_Test.npz",
+      "sha256": "8c22d90b6af273d844df3d9b27256923d6a3ef4186faacf27b34812ab76d9e44",
+      "windows": 665,
+      "first_time": 1525528289.12495,
+      "last_time": 1525528348.339469
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/M_Train.npz",
+      "sha256": "3cacfa3417598bad5698d3fce35bb96ca2927639802bd118d7e9c65d0a804e81",
+      "windows": 1961,
+      "first_time": 1525529177.204517,
+      "last_time": 1525529353.379032
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/M_Test.npz",
+      "sha256": "44eaa578074043145368bd81950e12b88cbc7833b5691cf67e5e8450699128a0",
+      "windows": 666,
+      "first_time": 1525529354.287712,
+      "last_time": 1525529414.156473
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/N_Train.npz",
+      "sha256": "29ffc7fc89868f5af62843313328746729759e10d01e7708286fe331797bc9a5",
+      "windows": 1969,
+      "first_time": 1525530110.323533,
+      "last_time": 1525530283.829675
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/N_Test.npz",
+      "sha256": "5f9e0c268f83db93c9e3489b5591e0af32e6956646bae8edc546bfd74e3d9c9d",
+      "windows": 669,
+      "first_time": 1525530284.67435,
+      "last_time": 1525530344.039877
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/O_Train.npz",
+      "sha256": "179a5b9bab6d2105e865ca460a958e2316e51e49a7d55328f13f5d87ba43dba7",
+      "windows": 1980,
+      "first_time": 1525531026.080871,
+      "last_time": 1525531200.214547
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/O_Test.npz",
+      "sha256": "9f0d3a948287d9402117e0a15658fe0496997606e698decc80252c242290bd1f",
+      "windows": 673,
+      "first_time": 1525531201.038533,
+      "last_time": 1525531259.932765
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/P_Train.npz",
+      "sha256": "d8cf5b44b2c17dcdf5e5ed8d3549bed35b861c6f290dc8155cf4d4905a62eb4f",
+      "windows": 1971,
+      "first_time": 1525532076.881188,
+      "last_time": 1525532251.503018
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/P_Test.npz",
+      "sha256": "24d043461c5da51fa23706fdbb47806a1da41927b76f2cabb398eb45ea8561a0",
+      "windows": 670,
+      "first_time": 1525532252.318954,
+      "last_time": 1525532311.112242
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/Q_Train.npz",
+      "sha256": "a77253ea76a8f107ca2c035fe8bd39b73e48bb273b66fb027bbdbd441d91892f",
+      "windows": 1961,
+      "first_time": 1525533110.462897,
+      "last_time": 1525533285.096824
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/Q_Test.npz",
+      "sha256": "b92d48975653a03ab387dd92aa7c4cf7acf4227d13d448889d572adcbab8331e",
+      "windows": 666,
+      "first_time": 1525533285.951389,
+      "last_time": 1525533345.082068
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/R_Train.npz",
+      "sha256": "3390bb2935aa48f203c9200b786d0b75345c6274417c07a72fe1ea26ead35643",
+      "windows": 1978,
+      "first_time": 1525535025.202828,
+      "last_time": 1525535199.581266
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/R_Test.npz",
+      "sha256": "94064c8a39029a82223f61168d020319c15efefaacc7837493e76ced0b9c0f42",
+      "windows": 672,
+      "first_time": 1525535200.436498,
+      "last_time": 1525535259.938131
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/S_Train.npz",
+      "sha256": "597d36d09670aca3035cd5fe078140dd4eb31debb967997468198ddc8f7a5006",
+      "windows": 1971,
+      "first_time": 1525536749.870038,
+      "last_time": 1525536925.190258
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/S_Test.npz",
+      "sha256": "4cc9ae4597a5b85b3e9594373b81b074e3365938ce2d7cddcd4b845518a4a631",
+      "windows": 669,
+      "first_time": 1525536925.979393,
+      "last_time": 1525536984.973968
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/T_Train.npz",
+      "sha256": "f289b3547db696cdfc508ec30ed8937b6155a72dbaa349456a8524675d671240",
+      "windows": 1917,
+      "first_time": 1525537209.773345,
+      "last_time": 1525537385.552508
+    },
+    {
+      "file": "data/processed/simwisense/Classroom/m1/T_Test.npz",
+      "sha256": "2aee026399921f5973c74960a2a6a3e4a36d8cc25015af51af235f4b133b7914",
+      "windows": 651,
+      "first_time": 1525537386.462868,
+      "last_time": 1525537444.928461
+    }
+  ]
+}
+Model: "sequential"
+_________________________________________________________________
+ Layer (type)                Output Shape              Param #   
+=================================================================
+ conv2d (Conv2D)             (None, 25, 121, 64)       1216      
+                                                                 
+ batch_normalization (Batch  (None, 25, 121, 64)       256       
+ Normalization)                                                  
+                                                                 
+ re_lu (ReLU)                (None, 25, 121, 64)       0         
+                                                                 
+ conv2d_1 (Conv2D)           (None, 25, 121, 64)       36928     
+                                                                 
+ batch_normalization_1 (Bat  (None, 25, 121, 64)       256       
+ chNormalization)                                                
+                                                                 
+ re_lu_1 (ReLU)              (None, 25, 121, 64)       0         
+                                                                 
+ activation (Activation)     (None, 25, 121, 64)       0         
+                                                                 
+ conv2d_2 (Conv2D)           (None, 25, 121, 64)       36928     
+                                                                 
+ batch_normalization_2 (Bat  (None, 25, 121, 64)       256       
+ chNormalization)                                                
+                                                                 
+ re_lu_2 (ReLU)              (None, 25, 121, 64)       0         
+                                                                 
+ conv2d_3 (Conv2D)           (None, 25, 121, 64)       36928     
+                                                                 
+ batch_normalization_3 (Bat  (None, 25, 121, 64)       256       
+ chNormalization)                                                
+                                                                 
+ re_lu_3 (ReLU)              (None, 25, 121, 64)       0         
+                                                                 
+ max_pooling2d (MaxPooling2  (None, 12, 121, 64)       0         
+ D)                                                              
+                                                                 
+ flatten (Flatten)           (None, 92928)             0         
+                                                                 
+ dense (Dense)               (None, 20)                1858580   
+                                                                 
+=================================================================
+Total params: 1971604 (7.52 MB)
+Trainable params: 1971092 (7.52 MB)
+Non-trainable params: 512 (2.00 KB)
+_________________________________________________________________
+Epoch 1/15
+2026-10-19 14:26:06.788027: F external/local_xla/xla/service/gpu/llvm_gpu_backend/utils.cc:32] /home/lena/Projects/lnn_har/results/deepseg/setup/venv/lib/python3.11/site-packages/tensorflow/python/platform/../../libtensorflow_framework.so.2!Û/../../nvidia/cuda_nvcc/nvvm/libdevice/libdevice.10.bc:-1:-1: Could not open input file: No such file or directory

@@ -1,0 +1,33 @@
+{
+  "seed": 10,
+  "pt_epochs": 50,
+  "ft_epochs": 200,
+  "cases": [
+    {
+      "name": "gru_mean",
+      "model": "gru",
+      "readout": "mean",
+      "pt_lr": 0.001,
+      "pt_weight_decay": 0.01
+    },
+    {
+      "name": "cfc_last",
+      "model": "cfc",
+      "readout": "last",
+      "pt_lr": 0.0001,
+      "pt_weight_decay": 0.001
+    },
+    {
+      "name": "cfc_mean",
+      "model": "cfc",
+      "readout": "mean",
+      "pt_lr": 0.0001,
+      "pt_weight_decay": 0.001
+    }
+  ],
+  "gru_last_reference": "/home/lena/Projects/lnn_har/results/nfs_fi/validation_gru_cfc_seed10/gru/results.json",
+  "selection": "Minimum source-validation loss for PT, minimum target-validation loss for FT",
+  "finetuning": "Unchanged MLP lr .003, recurrent lr .0009, weight decay .001, replay600; projection/classifier frozen",
+  "pooling": "Arithmetic mean of valid recurrent states; padding excluded; no new trainable parameters",
+  "limitations": "One seed; previously inspected target test; official domain normalization before split retained; model-specific PT tuning budgets differ"
+}

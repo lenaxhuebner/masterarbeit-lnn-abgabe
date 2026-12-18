@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/lena/Projects/lnn_har/scripts/queue_nfsfi_normalization_confirmation.py", line 134, in <module>
+    try:main(args.seed,args.case)
+  File "/home/lena/Projects/lnn_har/scripts/queue_nfsfi_normalization_confirmation.py", line 101, in main
+    prepare();aggregate();started=time.monotonic()
+  File "/home/lena/Projects/lnn_har/scripts/queue_nfsfi_normalization_confirmation.py", line 52, in prepare
+    if path.exists():assert json.loads(path.read_text())==protocol
+AssertionError

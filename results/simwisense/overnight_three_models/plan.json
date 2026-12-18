@@ -1,0 +1,45 @@
+{
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "jobs": [
+    [
+      "cfc",
+      42
+    ],
+    [
+      "autoncp",
+      42
+    ],
+    [
+      "cfc",
+      43
+    ],
+    [
+      "autoncp",
+      43
+    ],
+    [
+      "cfc",
+      44
+    ],
+    [
+      "autoncp",
+      44
+    ]
+  ],
+  "reused_lstm_seeds": [
+    42,
+    43,
+    44
+  ],
+  "learning_rate": 0.001,
+  "max_epochs": 100,
+  "patience": 20,
+  "min_delta": 0.001,
+  "time_unit": "seconds, first delta zero",
+  "wiring_seed": 22222,
+  "note": "Same MLP and split. AutoNCP uses last motor logits, unlike attention readout of dense CfC and LSTM."
+}

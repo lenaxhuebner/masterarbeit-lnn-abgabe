@@ -1,0 +1,54 @@
+{
+  "figure": "figures\\ehunam\\training_behavior\\ehunam_training_curves.pdf",
+  "width_cm": 15,
+  "font": "STIXGeneral",
+  "font_size_tex_pt": 12,
+  "smoothing": false,
+  "interpolation": false,
+  "runs": [
+    {
+      "model": "LSTM",
+      "run_id": "lstm_seed1_20260926_102531",
+      "loso_test_subject": "a",
+      "seed": 1,
+      "epochs_recorded": 26,
+      "checkpoint_epoch": 11,
+      "checkpoint_selection": "minimum validation loss",
+      "history": "results\\ehunam\\runs\\weekend_lstm_aggregation_search\\final_loso_seeds123\\fold_test_a\\lstm_seed1_20260926_102531_history.csv",
+      "summary": "results\\ehunam\\runs\\weekend_lstm_aggregation_search\\final_loso_seeds123\\fold_test_a\\lstm_seed1_20260926_102531_summary.json"
+    },
+    {
+      "model": "CfC",
+      "run_id": "cfc_seed1_20261001_084701",
+      "loso_test_subject": "a",
+      "seed": 1,
+      "epochs_recorded": 17,
+      "checkpoint_epoch": 2,
+      "checkpoint_selection": "minimum validation loss",
+      "history": "results\\ehunam\\runs\\final_mlp_cfc_fixed_lr_loso_seeds123\\fold_test_a\\cfc_seed1_20261001_084701_history.csv",
+      "summary": "results\\ehunam\\runs\\final_mlp_cfc_fixed_lr_loso_seeds123\\fold_test_a\\cfc_seed1_20261001_084701_summary.json"
+    },
+    {
+      "model": "CfC-AutoNCP",
+      "run_id": "cfc_autoncp_seed1_20261023_170249",
+      "loso_test_subject": "a",
+      "seed": 1,
+      "epochs_recorded": 25,
+      "checkpoint_epoch": 10,
+      "checkpoint_selection": "minimum validation loss",
+      "history": "results\\ehunam\\runs\\final_mlp_cfc_autoncp_fixed_lr_loso_seed_major\\seed_1\\fold_test_a\\cfc_autoncp_seed1_20261023_170249_history.csv",
+      "summary": "results\\ehunam\\runs\\final_mlp_cfc_autoncp_fixed_lr_loso_seed_major\\seed_1\\fold_test_a\\cfc_autoncp_seed1_20261023_170249_summary.json"
+    },
+    {
+      "model": "LTC",
+      "run_id": "ltc_seed1_20261101_092353",
+      "loso_test_subject": "a",
+      "seed": 1,
+      "epochs_recorded": 34,
+      "checkpoint_epoch": 19,
+      "checkpoint_selection": "minimum validation loss",
+      "history": "results\\ehunam\\runs\\final_mlp_ltc_fixed_lr_loso_seed_major\\seed_1\\fold_test_a\\ltc_seed1_20261101_092353_history.csv",
+      "summary": "results\\ehunam\\runs\\final_mlp_ltc_fixed_lr_loso_seed_major\\seed_1\\fold_test_a\\ltc_seed1_20261101_092353_summary.json"
+    }
+  ]
+}

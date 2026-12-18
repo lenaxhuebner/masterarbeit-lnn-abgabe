@@ -1,0 +1,4 @@
+run_id,seed,best_epoch,best_val_accuracy,best_val_loss,test_accuracy,test_loss,checkpoint_path
+gru_seed1_20260716_121700,1,15,1.0,0.06347047239542007,1.0,0.043632634811931185,results\tuning\gru_extended_256_rest\hidden256_lr0p0007\gru_seed1_20260716_121700_best_model.pt
+gru_seed2_20260716_121740,2,11,0.9888888888888889,0.09944292505582174,0.9888888888888889,0.13060660858949025,results\tuning\gru_extended_256_rest\hidden256_lr0p0007\gru_seed2_20260716_121740_best_model.pt
+gru_seed3_20260716_121817,3,19,1.0,0.017240346471468607,0.9888888888888889,0.038522269224954976,results\tuning\gru_extended_256_rest\hidden256_lr0p0007\gru_seed3_20260716_121817_best_model.pt

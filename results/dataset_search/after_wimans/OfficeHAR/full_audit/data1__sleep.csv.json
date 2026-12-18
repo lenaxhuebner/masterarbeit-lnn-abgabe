@@ -1,0 +1,78 @@
+{
+  "file": "data1/sleep.csv",
+  "revision": "a3de82d9ba251c7113c8c48d308c043d399ecaf6",
+  "bytes": 84151109,
+  "sha256": "b879625d0a351fe7c05902d091e7bf6facfd9f13c672ebadbdf19c5a916eddc0",
+  "counts": {
+    "physical_rows": 200034,
+    "valid_csi_rows": 200009,
+    "all_zero_csi_rows": 0,
+    "first_word_flag_nonzero": 0,
+    "rx_state_nonzero": 0,
+    "invalid_rows": 25
+  },
+  "field_counts": {
+    "15": 200009,
+    "9": 1,
+    "10": 2,
+    "4": 1,
+    "3": 1
+  },
+  "bad_examples": [
+    {
+      "line": 6431,
+      "error": "unexpected end of data",
+      "prefix": "CSI_DATA,30465644,1a:00:00:00:00:00,-74,11,-93,4,55,6,30465644,47,0,128,0,\"[0,0,E (30746) task_wdt: Task watchdog got triggered. The followi"
+    },
+    {
+      "line": 14369,
+      "error": "field_count=9",
+      "prefix": "CSI_DATA,68799728,1a:00:00:00:00:00,-76,11,-93,4,55,E (69086) task_wdt: Task watchdog got triggered. The following tasks/users did not reset"
+    },
+    {
+      "line": 21032,
+      "error": "unexpected end of data",
+      "prefix": "CSI_DATA,98797791,1a:00:00:00:00:00,-76,11,-93,4,55,6,98797791,47,0,128,0,\"[0,0,0,0,0,0,0,0,10,3,10,3,11,3,11,4,11,4,11,5,11,4,10,5,9,5,10,6"
+    },
+    {
+      "line": 27679,
+      "error": "',' expected after '\"'",
+      "prefix": "CSI_DATA,128795853,1a:00:00:00:00:00,-76,11,-93,4,55,6,128795853,47,0,128,0,\"[0,0,0,0,0,0,0,0,-4,8,-5,9,-6,9,-7,9,-8,8,-8,8,-8,7,-8,6,-8,5,-"
+    },
+    {
+      "line": 34284,
+      "error": "unexpected end of data",
+      "prefix": "CSI_DATA,158793915,1a:00:00:00:00:00,-76,11,-93,4,55,6,158793915,47,0,128,0,\"[0,0,0,0,0,0,0,0,-5,-8,-5,-9,-4,-10,-3,-11,-3,-11,-3,-11,-2,-10"
+    }
+  ],
+  "csi_integer_range": [
+    -59,
+    60
+  ],
+  "first_1000_payloads_sha256": "da0319034912f20d7fe9d325b26f9ebbc505b959f2dd4dd379215f58df20e324",
+  "start_timestamp_us": 512193,
+  "end_timestamp_us": 915955751,
+  "duration_seconds": 915.443558,
+  "observed_packet_rate_hz": 218.4831585215,
+  "seq_equals_local_timestamp": true,
+  "dt_zero": 0,
+  "dt_negative": 0,
+  "positive_dt_us": {
+    "0": 140.0,
+    "1": 2000.0,
+    "50": 4000.0,
+    "95": 6102.0,
+    "99": 10000.0,
+    "100": 56000.0
+  },
+  "gaps_gt_10ms": 1090,
+  "gaps_gt_100ms": 0,
+  "gaps_gt_1s": 0,
+  "official_timestamp_index_mismatches_line_parser": 0,
+  "official_resampled_count_estimate": 137317,
+  "official_nonoverlap_windows_estimate": {
+    "500": 274,
+    "1000": 137,
+    "2000": 68
+  }
+}

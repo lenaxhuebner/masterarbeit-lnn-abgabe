@@ -1,0 +1,1035 @@
+{
+  "utc": "2026-10-21T08:06:42.236253+00:00",
+  "reason": "Explicit user request to stop SiMWiSense and delete its dataset",
+  "deleted_roots": [
+    "data/raw/simwisense",
+    "data/processed/simwisense"
+  ],
+  "deleted_files": [
+    {
+      "path": "data/raw/simwisense/A.pcap",
+      "bytes": 1236305424
+    },
+    {
+      "path": "data/raw/simwisense/mixed_temporary/Office_m2_D.pcap.part",
+      "bytes": 404162094
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_G.json",
+      "bytes": 89866
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_P.npz",
+      "bytes": 9643190
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_A.npz",
+      "bytes": 9740271
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_L.json",
+      "bytes": 90144
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_R.json",
+      "bytes": 90067
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_M.json",
+      "bytes": 88299
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_C.npz",
+      "bytes": 9722094
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_Q.npz",
+      "bytes": 8610853
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_Q.json",
+      "bytes": 90044
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_I.npz",
+      "bytes": 9710113
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_F.npz",
+      "bytes": 9768902
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m2_C.json",
+      "bytes": 88159
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_T.npz",
+      "bytes": 8366518
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_D.npz",
+      "bytes": 9846980
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_G.json",
+      "bytes": 89970
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_P.json",
+      "bytes": 88310
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_O.npz",
+      "bytes": 8404102
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_H.json",
+      "bytes": 88135
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_Q.npz",
+      "bytes": 9617912
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_S.npz",
+      "bytes": 8593058
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_O.json",
+      "bytes": 90047
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_F.json",
+      "bytes": 88102
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_S.npz",
+      "bytes": 9728630
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_L.json",
+      "bytes": 88305
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_R.npz",
+      "bytes": 8444353
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_L.json",
+      "bytes": 90028
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_H.npz",
+      "bytes": 9968921
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_E.npz",
+      "bytes": 9982929
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_P.json",
+      "bytes": 90165
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m2_B.npz",
+      "bytes": 9810397
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_L.npz",
+      "bytes": 9777299
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_F.npz",
+      "bytes": 9639778
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_M.npz",
+      "bytes": 8494855
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_F.npz",
+      "bytes": 9656010
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_M.npz",
+      "bytes": 8577494
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_B.npz",
+      "bytes": 9656873
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_J.json",
+      "bytes": 89959
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_T.npz",
+      "bytes": 8579359
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m2_C.npz",
+      "bytes": 9667562
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_I.json",
+      "bytes": 89865
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_I.json",
+      "bytes": 88101
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_R.json",
+      "bytes": 90037
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_T.json",
+      "bytes": 88322
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_R.json",
+      "bytes": 88313
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_D.json",
+      "bytes": 89951
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_O.npz",
+      "bytes": 8390904
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_T.json",
+      "bytes": 90012
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_J.json",
+      "bytes": 89831
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_M.npz",
+      "bytes": 9579236
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_T.json",
+      "bytes": 90149
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_N.json",
+      "bytes": 90028
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_G.npz",
+      "bytes": 8726788
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_S.json",
+      "bytes": 90029
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_B.npz",
+      "bytes": 10003266
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_D.json",
+      "bytes": 89932
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_P.npz",
+      "bytes": 8510667
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_A.npz",
+      "bytes": 9893308
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_K.npz",
+      "bytes": 8577574
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_K.json",
+      "bytes": 90024
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_P.npz",
+      "bytes": 8382328
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_L.json",
+      "bytes": 90068
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_N.json",
+      "bytes": 88302
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_N.json",
+      "bytes": 90063
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_E.json",
+      "bytes": 89856
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_A.npz",
+      "bytes": 9682798
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_S.npz",
+      "bytes": 8382294
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m2_B.json",
+      "bytes": 88121
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_C.json",
+      "bytes": 88119
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_K.npz",
+      "bytes": 8488473
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_O.npz",
+      "bytes": 8462473
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_O.json",
+      "bytes": 90165
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_C.json",
+      "bytes": 89958
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_R.npz",
+      "bytes": 9617556
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_L.npz",
+      "bytes": 8415431
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_T.npz",
+      "bytes": 8588782
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_C.npz",
+      "bytes": 9699197
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_G.npz",
+      "bytes": 8410700
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_B.json",
+      "bytes": 88119
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_D.npz",
+      "bytes": 9722200
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_E.npz",
+      "bytes": 9642036
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_N.npz",
+      "bytes": 8695757
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_H.npz",
+      "bytes": 9695048
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_K.npz",
+      "bytes": 8401031
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_B.json",
+      "bytes": 89956
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_G.npz",
+      "bytes": 9704703
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_A.json",
+      "bytes": 88106
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_K.npz",
+      "bytes": 9738855
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_Q.npz",
+      "bytes": 8381464
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_C.json",
+      "bytes": 89877
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_I.npz",
+      "bytes": 9624590
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_I.json",
+      "bytes": 89943
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_R.npz",
+      "bytes": 8438034
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_E.json",
+      "bytes": 89933
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_B.npz",
+      "bytes": 9982956
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_I.npz",
+      "bytes": 8628171
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_I.npz",
+      "bytes": 8455446
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_Q.npz",
+      "bytes": 8495581
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_N.json",
+      "bytes": 90156
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_J.json",
+      "bytes": 89864
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_S.json",
+      "bytes": 90167
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_J.json",
+      "bytes": 88099
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_D.json",
+      "bytes": 89854
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_P.json",
+      "bytes": 90031
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_T.json",
+      "bytes": 90049
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_D.npz",
+      "bytes": 9621273
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_O.npz",
+      "bytes": 9644555
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_E.json",
+      "bytes": 88113
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_H.json",
+      "bytes": 89889
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_H.npz",
+      "bytes": 9859843
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_S.json",
+      "bytes": 88302
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_C.json",
+      "bytes": 89914
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_M.json",
+      "bytes": 90084
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_Q.json",
+      "bytes": 88308
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_G.json",
+      "bytes": 89916
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_B.json",
+      "bytes": 89931
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_E.npz",
+      "bytes": 9728579
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_G.json",
+      "bytes": 88133
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_R.json",
+      "bytes": 90159
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_K.json",
+      "bytes": 90067
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_R.npz",
+      "bytes": 8458002
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_E.json",
+      "bytes": 89960
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_B.npz",
+      "bytes": 9682345
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_E.npz",
+      "bytes": 9693040
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_S.json",
+      "bytes": 90073
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_P.json",
+      "bytes": 90059
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_L.npz",
+      "bytes": 8658301
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_B.json",
+      "bytes": 89851
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_A.json",
+      "bytes": 89850
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_D.json",
+      "bytes": 88103
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_F.json",
+      "bytes": 89957
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_Q.json",
+      "bytes": 90152
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m2_A.json",
+      "bytes": 88125
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_K.json",
+      "bytes": 88289
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_Q.json",
+      "bytes": 90070
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_C.npz",
+      "bytes": 9882056
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_N.npz",
+      "bytes": 8404651
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_N.npz",
+      "bytes": 8430154
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_A.json",
+      "bytes": 89941
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_F.json",
+      "bytes": 89861
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_S.npz",
+      "bytes": 8559739
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_C.npz",
+      "bytes": 9959409
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_J.npz",
+      "bytes": 8509274
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_H.json",
+      "bytes": 89942
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_J.npz",
+      "bytes": 8463781
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_H.json",
+      "bytes": 89869
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_L.npz",
+      "bytes": 8534385
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_D.npz",
+      "bytes": 9800105
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_N.npz",
+      "bytes": 9599997
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_H.npz",
+      "bytes": 10121786
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_M.json",
+      "bytes": 90152
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_F.npz",
+      "bytes": 9893446
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_P.npz",
+      "bytes": 8469881
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_A.npz",
+      "bytes": 9867342
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_G.npz",
+      "bytes": 9636881
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_O.json",
+      "bytes": 88312
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_F.json",
+      "bytes": 89928
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_J.npz",
+      "bytes": 9803589
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_J.npz",
+      "bytes": 8462287
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_M.npz",
+      "bytes": 8588504
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m3_O.json",
+      "bytes": 90051
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_A.json",
+      "bytes": 89940
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_M.json",
+      "bytes": 90033
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m1_T.npz",
+      "bytes": 9805819
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m1_I.json",
+      "bytes": 89836
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Classroom_m2_K.json",
+      "bytes": 90144
+    },
+    {
+      "path": "data/processed/simwisense/mixed_blocks/Office_m2_A.npz",
+      "bytes": 9782394
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/L_Train.npz",
+      "bytes": 84710795
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/O_Test.npz",
+      "bytes": 28424338
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/D_report.json",
+      "bytes": 1218
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/H_Test.npz",
+      "bytes": 51275334
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/M_report.json",
+      "bytes": 1216
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/B_Test.npz",
+      "bytes": 75016393
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/K_report.json",
+      "bytes": 1216
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/B_Train.npz",
+      "bytes": 219595946
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/F_Train.npz",
+      "bytes": 219114959
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/H_Train.npz",
+      "bytes": 150323983
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/C_Test.npz",
+      "bytes": 70439764
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/S_Train.npz",
+      "bytes": 84703149
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/E_Test.npz",
+      "bytes": 73184995
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/H_report.json",
+      "bytes": 1219
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/T_Train.npz",
+      "bytes": 82251805
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/L_Test.npz",
+      "bytes": 28793045
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/C_report.json",
+      "bytes": 1218
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/L_report.json",
+      "bytes": 1213
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/S_report.json",
+      "bytes": 1216
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/F_report.json",
+      "bytes": 1222
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/E_Train.npz",
+      "bytes": 214007681
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/C_Train.npz",
+      "bytes": 206681508
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/Q_report.json",
+      "bytes": 1216
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/D_Train.npz",
+      "bytes": 222642526
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/K_Test.npz",
+      "bytes": 28530866
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/I_Test.npz",
+      "bytes": 28786135
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/manifest.json",
+      "bytes": 26295
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/R_Test.npz",
+      "bytes": 28248176
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/B_report.json",
+      "bytes": 1220
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/N_report.json",
+      "bytes": 1214
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/K_Train.npz",
+      "bytes": 83937830
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/I_report.json",
+      "bytes": 1216
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/R_report.json",
+      "bytes": 1217
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/Q_Train.npz",
+      "bytes": 84162793
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/A_Test.npz",
+      "bytes": 79604743
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/I_Train.npz",
+      "bytes": 84847831
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/M_Train.npz",
+      "bytes": 84174123
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/Q_Test.npz",
+      "bytes": 28671937
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/R_Train.npz",
+      "bytes": 83758703
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/J_report.json",
+      "bytes": 1214
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/D_Test.npz",
+      "bytes": 76002144
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/P_report.json",
+      "bytes": 1214
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/J_Train.npz",
+      "bytes": 83710093
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/N_Test.npz",
+      "bytes": 29055787
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/J_Test.npz",
+      "bytes": 28420275
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/T_report.json",
+      "bytes": 1214
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/O_report.json",
+      "bytes": 1212
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/P_Train.npz",
+      "bytes": 82615353
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/N_Train.npz",
+      "bytes": 85609322
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/A_report.json",
+      "bytes": 1216
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/T_Test.npz",
+      "bytes": 27845898
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/O_Train.npz",
+      "bytes": 83850829
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/G_Test.npz",
+      "bytes": 67895362
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/A_Train.npz",
+      "bytes": 233285287
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/P_Test.npz",
+      "bytes": 28019736
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/S_Test.npz",
+      "bytes": 28759192
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/G_Train.npz",
+      "bytes": 198988020
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/E_report.json",
+      "bytes": 1222
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/M_Test.npz",
+      "bytes": 28616688
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/F_Test.npz",
+      "bytes": 75067144
+    },
+    {
+      "path": "data/processed/simwisense/Classroom/m1/G_report.json",
+      "bytes": 1220
+    }
+  ],
+  "total_file_bytes": 5994924466,
+  "disk_free_increase_bytes": 5987766272,
+  "preserved_metadata": [
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m3_G.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m2_L.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m3_R.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Office_m1_M.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m1_Q.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Office_m2_C.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m2_G.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Office_m1_P.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Office_m1_H.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m1_O.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Office_m1_F.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Office_m1_L.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m1_L.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m2_P.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m2_J.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m3_I.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Office_m1_I.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m1_R.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Office_m1_T.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Office_m1_R.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m2_D.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m1_T.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m1_J.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m2_T.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m1_N.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m1_S.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m1_D.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m1_K.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m3_L.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Office_m1_N.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m3_N.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m3_E.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Office_m2_B.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Office_m1_C.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m2_O.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m2_C.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Office_m1_B.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m2_B.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Office_m1_A.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m3_C.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m2_I.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m1_E.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m2_N.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m3_J.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m2_S.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Office_m1_J.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m3_D.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m1_P.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m3_T.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Office_m1_E.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m1_H.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Office_m1_S.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m1_C.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m3_M.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Office_m1_Q.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m1_G.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m1_B.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Office_m1_G.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m2_R.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m3_K.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m2_E.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m3_S.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m3_P.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m3_B.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m3_A.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Office_m1_D.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m2_F.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m2_Q.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Office_m2_A.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Office_m1_K.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m3_Q.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m1_A.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m3_F.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m2_H.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m3_H.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m2_M.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Office_m1_O.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m1_F.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m3_O.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m2_A.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m1_M.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m1_I.json",
+    "results/simwisense/data_provenance/processed/simwisense/mixed_blocks/Classroom_m2_K.json",
+    "results/simwisense/data_provenance/processed/simwisense/Classroom/m1/D_report.json",
+    "results/simwisense/data_provenance/processed/simwisense/Classroom/m1/M_report.json",
+    "results/simwisense/data_provenance/processed/simwisense/Classroom/m1/K_report.json",
+    "results/simwisense/data_provenance/processed/simwisense/Classroom/m1/H_report.json",
+    "results/simwisense/data_provenance/processed/simwisense/Classroom/m1/C_report.json",
+    "results/simwisense/data_provenance/processed/simwisense/Classroom/m1/L_report.json",
+    "results/simwisense/data_provenance/processed/simwisense/Classroom/m1/S_report.json",
+    "results/simwisense/data_provenance/processed/simwisense/Classroom/m1/F_report.json",
+    "results/simwisense/data_provenance/processed/simwisense/Classroom/m1/Q_report.json",
+    "results/simwisense/data_provenance/processed/simwisense/Classroom/m1/manifest.json",
+    "results/simwisense/data_provenance/processed/simwisense/Classroom/m1/B_report.json",
+    "results/simwisense/data_provenance/processed/simwisense/Classroom/m1/N_report.json",
+    "results/simwisense/data_provenance/processed/simwisense/Classroom/m1/I_report.json",
+    "results/simwisense/data_provenance/processed/simwisense/Classroom/m1/R_report.json",
+    "results/simwisense/data_provenance/processed/simwisense/Classroom/m1/J_report.json",
+    "results/simwisense/data_provenance/processed/simwisense/Classroom/m1/P_report.json",
+    "results/simwisense/data_provenance/processed/simwisense/Classroom/m1/T_report.json",
+    "results/simwisense/data_provenance/processed/simwisense/Classroom/m1/O_report.json",
+    "results/simwisense/data_provenance/processed/simwisense/Classroom/m1/A_report.json",
+    "results/simwisense/data_provenance/processed/simwisense/Classroom/m1/E_report.json",
+    "results/simwisense/data_provenance/processed/simwisense/Classroom/m1/G_report.json"
+  ],
+  "preserved": "Source code, experiment logs, metrics, model checkpoints, split CSVs and dataset provenance in results/simwisense"
+}

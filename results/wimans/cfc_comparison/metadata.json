@@ -1,0 +1,267 @@
+{
+  "started_utc": "2026-10-16T12:05:08.590448+00:00",
+  "upstream_commit": "c36f94f20a5834fed22c6c208bb893ae4ae3f4e4",
+  "python": "3.9.12",
+  "torch": "2.0.1+cu117",
+  "numpy": "1.21.5",
+  "pandas": "1.4.2",
+  "scipy": "1.7.3",
+  "sklearn": "1.0.2",
+  "cuda": "11.7",
+  "cudnn": 8500,
+  "seeds": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+  ],
+  "gpu": "NVIDIA GeForce RTX 3070 Ti",
+  "preset": {
+    "model": "CfC",
+    "task": "activity",
+    "repeat": 10,
+    "path": {
+      "data_x": "/home/lena/Projects/lnn_har/data/raw/wimans/amp",
+      "data_y": "/home/lena/Projects/lnn_har/data/raw/wimans/upstream/dataset/annotation.csv",
+      "save": "/home/lena/Projects/lnn_har/results/wimans/cfc_comparison/result.json"
+    },
+    "data": {
+      "num_users": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "wifi_band": [
+        "5"
+      ],
+      "environment": [
+        "classroom"
+      ],
+      "length": 3000
+    },
+    "nn": {
+      "lr": 0.001,
+      "epoch": 200,
+      "batch_size": 128,
+      "threshold": 0.5
+    },
+    "encoding": {
+      "activity": {
+        "nan": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "nothing": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "walk": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "rotation": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "jump": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "wave": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "lie_down": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "pick_up": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "sit_down": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "stand_up": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "location": {
+        "nan": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "a": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "b": [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "c": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "d": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "e": [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    }
+  },
+  "repeat": 10,
+  "selection": "Best test accuracy over 200 epochs, as in upstream (test used for selection)",
+  "changes": [
+    "Only paths and WiFi band overridden in memory",
+    "Progress logging and saving returned best weights added externally",
+    "Replace only LSTM by CfCCell; constant normalized dt=1"
+  ],
+  "software_limit": "Core versions match; pip CUDA wheel and transitive packages differ from full Anaconda export",
+  "source_sha256": {
+    "benchmark/video/load_data.py": "41111b8fcbd808a14603563a6bacae15d7b48641d901c05e13ad71ba36849bda",
+    "benchmark/video/model/__init__.py": "cae4640a0a8f82aac7efe86df665fbd7df95428d402bc3b9841bd3b4f7f4da86",
+    "benchmark/video/model/mvit_v1.py": "7306568d54783829b26f7ccac9dc5a3419501cf56334f9960be820b44516e975",
+    "benchmark/video/model/mvit_v2.py": "32c233725c0d9dc2114b9205bcf9a1771eaf9e7561682b1720fdc8696855d83f",
+    "benchmark/video/model/resnet.py": "575a52d027515c3254bda1a272de3b9981cb018a1e6dc9f09e93acee0beabc6e",
+    "benchmark/video/model/s3d.py": "f8daa7c94581562b9f2a4d7de1b0d4cb5036885905adb962bf6cbd0049735f0d",
+    "benchmark/video/model/swin_s.py": "762dcd74b92d86b73704fd5bc8e30b2f627089032fb47a831ec307b2a666b07c",
+    "benchmark/video/model/swin_t.py": "5733558465041830f21dbe27c7bb5159a1112928f01d45c7be1c2a1e8bbd177d",
+    "benchmark/video/preprocess.py": "d2389071c26cc0149c48ca8b6756d57bb7f6a8e568c10ed54999f12f4b56f658",
+    "benchmark/video/preset.py": "5f7b904f53c3e5cd036d6dc527b00638a2ea1c6c0f20ced9bda4c79aab2d318f",
+    "benchmark/video/run.py": "4fd8a3d819629bffa49472b0ec109e40fe5076e7637f991171b16a770b1392ee",
+    "benchmark/video/train.py": "d3aa65eb1cdf9fd748f60ee10f16c13fce886582b4f5ce16c5ad9fb611efc309",
+    "benchmark/wifi_csi/load_data.py": "c16204415ca16e8a7f4feedebe57a76252a4a76e38ad3afe143131b010c49729",
+    "benchmark/wifi_csi/model/__init__.py": "e186187e7a71b50a47a8f6b21193ef1d00cea35ca885579ab9e40a595725a0cc",
+    "benchmark/wifi_csi/model/ablstm.py": "22944a2b5c0023920f2ac0cacf702bec4b0932f61f29ee53ac3d176a0c58b86f",
+    "benchmark/wifi_csi/model/cnn_1d.py": "f47214fb7581605876a0ad9be1d09fcf233d805d4120f5a67899207a6656a127",
+    "benchmark/wifi_csi/model/cnn_2d.py": "f60691be04c69c13880a142d882d1089b0e11374ce1ad9b70bf3bc8742e390b3",
+    "benchmark/wifi_csi/model/cnn_lstm.py": "430c0b4c0c0e001450a8c1e69423bef6d35091de6c0a678a8adb5ca610c38d17",
+    "benchmark/wifi_csi/model/lstm.py": "86e738f74c97689fce6e3001d2812990db1341603923f9ae78d3d88929eb4c23",
+    "benchmark/wifi_csi/model/mlp.py": "18591167793cde552d0d53e291b0b921ce911ecef38f7f0731f96000682f9618",
+    "benchmark/wifi_csi/model/strf.py": "0cf26e4a0b559155fcab563ecf375214b5af237cd5f9c218b6ad173d5c37aca5",
+    "benchmark/wifi_csi/model/that.py": "901a3f2bca58d55856ef3acf3de052d811ea4396519e4792e449f2bbd96ac0da",
+    "benchmark/wifi_csi/preprocess.py": "20d036839898aed442a840794cad601c8244b90db8983b30857dfdb7616ef449",
+    "benchmark/wifi_csi/preset.py": "acb1796479b1013a6da2e646d4fbf6fe0a75ba0f1ea8674646bb3e7f96610c8c",
+    "benchmark/wifi_csi/run.py": "0817c05034b78e31ce99c63a57e3ca4bb47823d1ec50ef862f977ecd5eb99bc3",
+    "benchmark/wifi_csi/train.py": "de8e2dca10f4da3bfcea0dc01f17d986ba827e5b8676a9b678b76837ec9ca6d1",
+    "environment.yaml": "96f56a378137178c42b97a01420709eb13b81c917ef985813adfb2bc722a4ce4"
+  },
+  "ncps": "1.0.1",
+  "model": {
+    "class": "WiMANSCfC",
+    "hidden_size": 512,
+    "mode": "default",
+    "backbone_units": 128,
+    "backbone_layers": 1,
+    "activation": "lecun_tanh",
+    "delta_t": 1.0,
+    "time_unit": "pooled index step (not measured seconds)",
+    "compile": "CfCCell only; eager temporal loop",
+    "sha256": "2d7463d07c0b6562360b9d16ce768e1da23b6822b798797cd161705543b1788d"
+  },
+  "parameters": 392658
+}

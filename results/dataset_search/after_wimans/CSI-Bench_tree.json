@@ -1,0 +1,630 @@
+{
+  "sha": "b1beac7b0fa46e01748901195ecfbe309dfc0180",
+  "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/trees/b1beac7b0fa46e01748901195ecfbe309dfc0180",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78b97bbd4171a401341d4f0f5d8fcdfecdcce257",
+      "size": 297,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/78b97bbd4171a401341d4f0f5d8fcdfecdcce257"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0346fc50288f0dff4aa8fe00837ba70cd1e7e454",
+      "size": 1064,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/0346fc50288f0dff4aa8fe00837ba70cd1e7e454"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b4cfd8abecd245e69ebe3299fcc978eb84dedaf1",
+      "size": 17304,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/b4cfd8abecd245e69ebe3299fcc978eb84dedaf1"
+    },
+    {
+      "path": "RESULTS.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9ef0a66631277ae18449eccc33062236b7a35f2",
+      "size": 15391,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/e9ef0a66631277ae18449eccc33062236b7a35f2"
+    },
+    {
+      "path": "configs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e9f7e7910f89437995a22ffbb6a169d8d61c9f0e",
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/trees/e9f7e7910f89437995a22ffbb6a169d8d61c9f0e"
+    },
+    {
+      "path": "configs/csi_bench_local_config.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfee0c1b0c4313646f66178bbc13612db0124c1e",
+      "size": 774,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/bfee0c1b0c4313646f66178bbc13612db0124c1e"
+    },
+    {
+      "path": "configs/csi_bench_multitask_baselines_config.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "addc07f1ecd6eeeb4248d862fae457be6d28690d",
+      "size": 645,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/addc07f1ecd6eeeb4248d862fae457be6d28690d"
+    },
+    {
+      "path": "configs/csi_bench_multitask_config.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38bf4815ba7e8d34bb16f4d050dd836b4843ba87",
+      "size": 877,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/38bf4815ba7e8d34bb16f4d050dd836b4843ba87"
+    },
+    {
+      "path": "configs/csi_bench_sagemaker_config.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "58c43758ad3120ef831871106902b26144218825",
+      "size": 932,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/58c43758ad3120ef831871106902b26144218825"
+    },
+    {
+      "path": "configs/local_default_config.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76fa17509968316919426086ffcf5f9720f99c69",
+      "size": 323,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/76fa17509968316919426086ffcf5f9720f99c69"
+    },
+    {
+      "path": "configs/multitask_config.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a810b125343ef78247589d07beb486a479f0817",
+      "size": 604,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/9a810b125343ef78247589d07beb486a479f0817"
+    },
+    {
+      "path": "configs/sagemaker_default_config.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6e855a6afada62022f349a206686581985e58dab",
+      "size": 908,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/6e855a6afada62022f349a206686581985e58dab"
+    },
+    {
+      "path": "configs/transformer_config.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e0bc2fd56a624249af0b316ebb6bfb5bb72aa142",
+      "size": 120,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/e0bc2fd56a624249af0b316ebb6bfb5bb72aa142"
+    },
+    {
+      "path": "data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9b5b88b5b508a7fa321ccf8d5f526f9465a91e5a",
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/trees/9b5b88b5b508a7fa321ccf8d5f526f9465a91e5a"
+    },
+    {
+      "path": "data/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a2850243de67a34a134de45385157697fc20724",
+      "size": 205,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/4a2850243de67a34a134de45385157697fc20724"
+    },
+    {
+      "path": "data/datasets",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "36b340720dda700586b17bae4ee31d58d64d30c1",
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/trees/36b340720dda700586b17bae4ee31d58d64d30c1"
+    },
+    {
+      "path": "data/datasets/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c5f780b46ad8d8fb0667fa55adba1812b6c3436a",
+      "size": 52,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/c5f780b46ad8d8fb0667fa55adba1812b6c3436a"
+    },
+    {
+      "path": "data/datasets/base_dataset.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "35c28b59422723e964969ea0474bb00ac9f1f830",
+      "size": 3492,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/35c28b59422723e964969ea0474bb00ac9f1f830"
+    },
+    {
+      "path": "data/datasets/csi",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "aa66e102e30273d2aec74c41b22f15a600f3fd3e",
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/trees/aa66e102e30273d2aec74c41b22f15a600f3fd3e"
+    },
+    {
+      "path": "data/datasets/csi/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f0a9fad7f3e30d0ebab0b9b96bfa35e16293947b",
+      "size": 55,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/f0a9fad7f3e30d0ebab0b9b96bfa35e16293947b"
+    },
+    {
+      "path": "data/datasets/csi/supervised.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e5f6c74a97e71f088a753e8290400ba7ebd220be",
+      "size": 11959,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/e5f6c74a97e71f088a753e8290400ba7ebd220be"
+    },
+    {
+      "path": "data/preprocessing",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a0d8ce54736b9e727560d7f94610bdbb0dba6a30",
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/trees/a0d8ce54736b9e727560d7f94610bdbb0dba6a30"
+    },
+    {
+      "path": "data/preprocessing/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c907cb3ba2d6d1efa45aacc75e32b6705a69cb47",
+      "size": 99,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/c907cb3ba2d6d1efa45aacc75e32b6705a69cb47"
+    },
+    {
+      "path": "data/preprocessing/csi_preprocessing.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16db22d3b0c89d5e00f66b367904a1c35a9977b3",
+      "size": 1376,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/16db22d3b0c89d5e00f66b367904a1c35a9977b3"
+    },
+    {
+      "path": "engine",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8fd76c742fcc83d74283eefb56ff5e8eeafa03ae",
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/trees/8fd76c742fcc83d74283eefb56ff5e8eeafa03ae"
+    },
+    {
+      "path": "engine/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4a60583a0449a75e22a7bfd31b11d2eb0284df93",
+      "size": 650,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/4a60583a0449a75e22a7bfd31b11d2eb0284df93"
+    },
+    {
+      "path": "engine/base_trainer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "14bd27667ecbbb3679742378fba267b8b68d6cd7",
+      "size": 4536,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/14bd27667ecbbb3679742378fba267b8b68d6cd7"
+    },
+    {
+      "path": "engine/few_shot",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4ce2824ba23a8aa44adc45552a9e466a23787928",
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/trees/4ce2824ba23a8aa44adc45552a9e466a23787928"
+    },
+    {
+      "path": "engine/few_shot/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b828dbf57df97f99e0337e82e8ee928afed7de56",
+      "size": 36,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/b828dbf57df97f99e0337e82e8ee928afed7de56"
+    },
+    {
+      "path": "engine/few_shot/adapter.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "33b3a8eab85e228244167d2347065db444123766",
+      "size": 12745,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/33b3a8eab85e228244167d2347065db444123766"
+    },
+    {
+      "path": "engine/supervised",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "697982ca195bf0c85ccaa0510103d9ffe55a0cf0",
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/trees/697982ca195bf0c85ccaa0510103d9ffe55a0cf0"
+    },
+    {
+      "path": "engine/supervised/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aae1b15c7f6ea44444dfa0e1c635d02dfd7b41a7",
+      "size": 55,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/aae1b15c7f6ea44444dfa0e1c635d02dfd7b41a7"
+    },
+    {
+      "path": "engine/supervised/task_trainer.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "73591e6eaedbed12bc47b96c9fd3eded9fa8c23a",
+      "size": 33570,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/73591e6eaedbed12bc47b96c9fd3eded9fa8c23a"
+    },
+    {
+      "path": "load",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e8cc06fcd63341a0a0e8e91648569b6987de19c6",
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/trees/e8cc06fcd63341a0a0e8e91648569b6987de19c6"
+    },
+    {
+      "path": "load/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1cd3d39f1b5e2dcd6a375e26f0a8f7e1b81b927f",
+      "size": 346,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/1cd3d39f1b5e2dcd6a375e26f0a8f7e1b81b927f"
+    },
+    {
+      "path": "load/supervised",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "84b384c447f7b828999d0da83d724aeedd5bcd00",
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/trees/84b384c447f7b828999d0da83d724aeedd5bcd00"
+    },
+    {
+      "path": "load/supervised/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "08db51925e15969e4f65cebcc0824bce4ca3df37",
+      "size": 363,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/08db51925e15969e4f65cebcc0824bce4ca3df37"
+    },
+    {
+      "path": "load/supervised/benchmark_dataset.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7b11d0a25d40f6c1bbef9ed6eb3d1d458a541d1",
+      "size": 21399,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/a7b11d0a25d40f6c1bbef9ed6eb3d1d458a541d1"
+    },
+    {
+      "path": "load/supervised/benchmark_loader.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dc692ef70bce8e4759ab6435f60f9696c99e2bdc",
+      "size": 18440,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/dc692ef70bce8e4759ab6435f60f9696c99e2bdc"
+    },
+    {
+      "path": "load/supervised/label_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "395c16266e45e0a6384849c5bad902c5f7ceec81",
+      "size": 5128,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/395c16266e45e0a6384849c5bad902c5f7ceec81"
+    },
+    {
+      "path": "model",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ff9a46d160bf668f614c8bc65bc233c9c681e5bb",
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/trees/ff9a46d160bf668f614c8bc65bc233c9c681e5bb"
+    },
+    {
+      "path": "model/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c6bfdebdf30cb4149134ab3d36d460309cdf368",
+      "size": 78,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/8c6bfdebdf30cb4149134ab3d36d460309cdf368"
+    },
+    {
+      "path": "model/multitask",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "78b76e960ed31fc858c05b9df470fef5c48febd8",
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/trees/78b76e960ed31fc858c05b9df470fef5c48febd8"
+    },
+    {
+      "path": "model/multitask/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b4583f3471e9057e06f444fd39d3f33832fa8e4",
+      "size": 89,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/8b4583f3471e9057e06f444fd39d3f33832fa8e4"
+    },
+    {
+      "path": "model/multitask/models.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "55fcd090acd03f7eee9b01a6228d52a81b1342c5",
+      "size": 19203,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/55fcd090acd03f7eee9b01a6228d52a81b1342c5"
+    },
+    {
+      "path": "model/supervised",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9818ead9fecb72c324d4d58bccf87a6361476958",
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/trees/9818ead9fecb72c324d4d58bccf87a6361476958"
+    },
+    {
+      "path": "model/supervised/__init__.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "960b6b747daf7dbad9661fec7dc8f44f60225392",
+      "size": 241,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/960b6b747daf7dbad9661fec7dc8f44f60225392"
+    },
+    {
+      "path": "model/supervised/classifier.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b3b1f38541ca2541eee5f7183030840694a502e3",
+      "size": 3964,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/b3b1f38541ca2541eee5f7183030840694a502e3"
+    },
+    {
+      "path": "model/supervised/models.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b5c5e87ea62d17d6886010d37cd52418d4a7b33a",
+      "size": 23641,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/b5c5e87ea62d17d6886010d37cd52418d4a7b33a"
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "52edc68b4ee257ac997f570c52759ea635202266",
+      "size": 369,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/52edc68b4ee257ac997f570c52759ea635202266"
+    },
+    {
+      "path": "result_analysis",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3a33be4106fade32814d32b01223fbc17601b3ae",
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/trees/3a33be4106fade32814d32b01223fbc17601b3ae"
+    },
+    {
+      "path": "result_analysis/.ipynb_checkpoints",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3c89a6dc088d264d03e9b1e699fb2f9200683cb0",
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/trees/3c89a6dc088d264d03e9b1e699fb2f9200683cb0"
+    },
+    {
+      "path": "result_analysis/.ipynb_checkpoints/all_result_analysis-checkpoint.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09df4117fa0e8702de2479d4bc19a58301f5805e",
+      "size": 71330,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/09df4117fa0e8702de2479d4bc19a58301f5805e"
+    },
+    {
+      "path": "result_analysis/.ipynb_checkpoints/all_result_summary-checkpoint.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7798109b2946a39685f2a15c2b64284cfad8ce42",
+      "size": 5503,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/7798109b2946a39685f2a15c2b64284cfad8ce42"
+    },
+    {
+      "path": "result_analysis/3_multitask_acc_f1_result_with_error_bar.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a659ea754bd8ea8d1306989be08fda9cc2874669",
+      "size": 1356,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/a659ea754bd8ea8d1306989be08fda9cc2874669"
+    },
+    {
+      "path": "result_analysis/3_mutitask_cross_result_with_error_bar.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9c5ac39d664e45cb9c992736e6775db6d360ace5",
+      "size": 2404,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/9c5ac39d664e45cb9c992736e6775db6d360ace5"
+    },
+    {
+      "path": "result_analysis/4_task_acc_f1_result_with_error_bar.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c217d314a686b2926860cf6ef0e3edec8ecbf97b",
+      "size": 1770,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/c217d314a686b2926860cf6ef0e3edec8ecbf97b"
+    },
+    {
+      "path": "result_analysis/4_task_easymediumhard_result_with_error_bar.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4beddb3feb5ef231d3cbbd43fd51a0c893feadc",
+      "size": 3540,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/c4beddb3feb5ef231d3cbbd43fd51a0c893feadc"
+    },
+    {
+      "path": "result_analysis/all_result_analysis.ipynb",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a3b4114aaf88802d72e8a7236f7771774a8f519c",
+      "size": 72737,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/a3b4114aaf88802d72e8a7236f7771774a8f519c"
+    },
+    {
+      "path": "result_analysis/all_result_summary.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8b76d41897c6cf920c68496c314d17139086739f",
+      "size": 15821,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/8b76d41897c6cf920c68496c314d17139086739f"
+    },
+    {
+      "path": "result_analysis/all_results_summary.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "216590cdb572e3fffda12b3acf7d6d065e0f8c32",
+      "size": 57015,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/216590cdb572e3fffda12b3acf7d6d065e0f8c32"
+    },
+    {
+      "path": "result_analysis/multitask_pipeline_3_mutitask_acc_f1_result_with_error_bar.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f899ab478fe5041ea00863f6a9bac6f4b075276",
+      "size": 238,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/0f899ab478fe5041ea00863f6a9bac6f4b075276"
+    },
+    {
+      "path": "result_analysis/multitask_pipeline_3_mutitask_cross_result_with_error_bar.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b2aef1d33f642271aff16fd1ec7ba5ea6d9c5d50",
+      "size": 542,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/b2aef1d33f642271aff16fd1ec7ba5ea6d9c5d50"
+    },
+    {
+      "path": "result_analysis/multitask_pipeline_3_task_acc_f1_result_with_error_bar.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7c2f0cd196e84460589e6561bf9465e32e5e37e",
+      "size": 238,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/d7c2f0cd196e84460589e6561bf9465e32e5e37e"
+    },
+    {
+      "path": "result_analysis/multitask_pipeline_3_task_cross_result_with_error_bar.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c7fd85ef3e48e8f71e8ecaed0c3de5b9815190cd",
+      "size": 542,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/c7fd85ef3e48e8f71e8ecaed0c3de5b9815190cd"
+    },
+    {
+      "path": "result_analysis/result_with_error_bar.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e87e14601cb9fa779ba462977cec9d2174e4759",
+      "size": 1251,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/0e87e14601cb9fa779ba462977cec9d2174e4759"
+    },
+    {
+      "path": "scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9e00fdccd57439fd70cf2c402b99cf6336f0c88f",
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/trees/9e00fdccd57439fd70cf2c402b99cf6336f0c88f"
+    },
+    {
+      "path": "scripts/entry_script.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3e8c9b42dc91fbf7f8e7e2a1b78edd904f870039",
+      "size": 18616,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/3e8c9b42dc91fbf7f8e7e2a1b78edd904f870039"
+    },
+    {
+      "path": "scripts/keepalive.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "4ecf63c797637ad8f5003b5918bb01c05c2cb114",
+      "size": 2444,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/4ecf63c797637ad8f5003b5918bb01c05c2cb114"
+    },
+    {
+      "path": "scripts/local_runner.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1affc9006d14f1fd684e072b01fbf7527e35ea1c",
+      "size": 45386,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/1affc9006d14f1fd684e072b01fbf7527e35ea1c"
+    },
+    {
+      "path": "scripts/run_seed_sweep.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "294c0a2f86c81e435deb3c76ddfe4bc6d5e06030",
+      "size": 7820,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/294c0a2f86c81e435deb3c76ddfe4bc6d5e06030"
+    },
+    {
+      "path": "scripts/sagemaker_runner.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "794fa758b5ea9121e26eb979a267ce22adbbcca1",
+      "size": 37405,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/794fa758b5ea9121e26eb979a267ce22adbbcca1"
+    },
+    {
+      "path": "scripts/train_multi_model.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "350847a502eb01b74aa32be6deca2d0ee626e8b7",
+      "size": 56986,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/350847a502eb01b74aa32be6deca2d0ee626e8b7"
+    },
+    {
+      "path": "scripts/train_multitask_adapter.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4cfac51185fedd9e98ffeee682c0480f0fbc0956",
+      "size": 44190,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/4cfac51185fedd9e98ffeee682c0480f0fbc0956"
+    },
+    {
+      "path": "scripts/train_supervised.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d7c66bb4b3c0d6bbe4be40b3cc564de6378572c",
+      "size": 34299,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/5d7c66bb4b3c0d6bbe4be40b3cc564de6378572c"
+    },
+    {
+      "path": "util",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "52931a8b9284c65ec4882b3755919cb3cf5de807",
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/trees/52931a8b9284c65ec4882b3755919cb3cf5de807"
+    },
+    {
+      "path": "util/audit_missing_files.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ee48096756a7af3f115bd1aeb87fd99b5dce6922",
+      "size": 6585,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/ee48096756a7af3f115bd1aeb87fd99b5dce6922"
+    },
+    {
+      "path": "util/build_localization_new_metadata.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "396397487c45b07cb32bb11c81282e9cd04445b8",
+      "size": 12724,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/396397487c45b07cb32bb11c81282e9cd04445b8"
+    },
+    {
+      "path": "util/build_msr_label_mapping.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3627ee6ec8539fbe46e569d557c4d85a5ca647b3",
+      "size": 4720,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/3627ee6ec8539fbe46e569d557c4d85a5ca647b3"
+    },
+    {
+      "path": "util/convert_h5_to_correct_format.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e965925ce6932c1ba8557d2befb8d0d725a4a87b",
+      "size": 10616,
+      "url": "https://api.github.com/repos/guozhen-jenn-zhu/CSI-Bench-Real-WiFi-Sensing-Benchmark/git/blobs/e965925ce6932c1ba8557d2befb8d0d725a4a87b"
+    }
+  ],
+  "truncated": false
+}

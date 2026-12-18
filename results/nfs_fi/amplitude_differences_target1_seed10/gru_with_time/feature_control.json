@@ -1,0 +1,15 @@
+{
+  "mode": "amplitude_difference_dt",
+  "input_size": 118,
+  "source_columns": [
+    19,
+    136
+  ],
+  "amplitude_features": 117,
+  "transformation": "Adjacent amplitude differences; first valid packet zero; no division by time",
+  "extra_channel": "True delta seconds",
+  "statistics": "No fitted statistics, no per-sequence zscore, no label access",
+  "exclusions": "No RSSI, phase, or16-time-embedding; padding -1 remains excluded",
+  "timing": "Original timestamps and packet count unchanged; native deltas separate for CfC",
+  "causality": "Only current and previous packet amplitude needed"
+}

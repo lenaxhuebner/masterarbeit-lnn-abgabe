@@ -1,0 +1,134 @@
+{
+  "seeds": [
+    {
+      "seed": 39,
+      "person_positions": 2262,
+      "present_positions": 982,
+      "absent_positions": 1280,
+      "overall_accuracy": 0.5822281167108754,
+      "present_activity_accuracy": 0.07331975560081466,
+      "absent_accuracy": 0.97265625,
+      "presence_recall": 0.7270875763747454,
+      "multiple_activity_predictions_percent": 10.786914235190096,
+      "always_absent_accuracy": 0.5658709106984969,
+      "checkpoint_sha256": "bbd9ffe22d402d3289c505611e8bdfb733cf220a356e1a6733c2eb9230d73bd1"
+    }
+  ],
+  "mean": {
+    "person_positions": 2262.0,
+    "present_positions": 982.0,
+    "absent_positions": 1280.0,
+    "overall_accuracy": 0.5822281167108754,
+    "present_activity_accuracy": 0.07331975560081466,
+    "absent_accuracy": 0.97265625,
+    "presence_recall": 0.7270875763747454,
+    "multiple_activity_predictions_percent": 10.786914235190096,
+    "always_absent_accuracy": 0.5658709106984969
+  },
+  "rows": [
+    "Abwesend",
+    "Ruhe",
+    "Gehen",
+    "Drehen",
+    "Springen",
+    "Winken",
+    "Hinlegen",
+    "Aufheben",
+    "Hinsetzen",
+    "Aufstehen"
+  ],
+  "columns": [
+    "Abwesend",
+    "Ruhe",
+    "Gehen",
+    "Drehen",
+    "Springen",
+    "Winken",
+    "Hinlegen",
+    "Aufheben",
+    "Hinsetzen",
+    "Aufstehen",
+    "Mehrere Aktivit\u00e4ten"
+  ],
+  "activity_report_present_only": {
+    "Ruhe": {
+      "precision": 0.12605042016806722,
+      "recall": 0.14705882352941177,
+      "f1-score": 0.13574660633484162,
+      "support": 102
+    },
+    "Gehen": {
+      "precision": 0.25,
+      "recall": 0.15037593984962405,
+      "f1-score": 0.18779342723004694,
+      "support": 133
+    },
+    "Drehen": {
+      "precision": 0.09876543209876543,
+      "recall": 0.06896551724137931,
+      "f1-score": 0.08121827411167512,
+      "support": 116
+    },
+    "Springen": {
+      "precision": 0.13333333333333333,
+      "recall": 0.14893617021276595,
+      "f1-score": 0.1407035175879397,
+      "support": 94
+    },
+    "Winken": {
+      "precision": 0.09649122807017543,
+      "recall": 0.102803738317757,
+      "f1-score": 0.0995475113122172,
+      "support": 107
+    },
+    "Hinlegen": {
+      "precision": 0.17985611510791366,
+      "recall": 0.22727272727272727,
+      "f1-score": 0.2008032128514056,
+      "support": 110
+    },
+    "Aufheben": {
+      "precision": 0.06451612903225806,
+      "recall": 0.08080808080808081,
+      "f1-score": 0.0717488789237668,
+      "support": 99
+    },
+    "Hinsetzen": {
+      "precision": 0.19166666666666668,
+      "recall": 0.20909090909090908,
+      "f1-score": 0.2,
+      "support": 110
+    },
+    "Aufstehen": {
+      "precision": 0.1834862385321101,
+      "recall": 0.18018018018018017,
+      "f1-score": 0.18181818181818182,
+      "support": 111
+    },
+    "micro avg": {
+      "precision": 0.14530776992936428,
+      "recall": 0.14663951120162932,
+      "f1-score": 0.14597060314242272,
+      "support": 982
+    },
+    "macro avg": {
+      "precision": 0.14712950700103222,
+      "recall": 0.14616578738920394,
+      "f1-score": 0.1443755122411194,
+      "support": 982
+    },
+    "weighted avg": {
+      "precision": 0.15075702949480993,
+      "recall": 0.14663951120162932,
+      "f1-score": 0.14612527946772272,
+      "support": 982
+    },
+    "samples avg": {
+      "precision": 0.10726408689748812,
+      "recall": 0.14663951120162932,
+      "f1-score": 0.11945010183299387,
+      "support": 982
+    }
+  },
+  "note": "Same 377 test windows repeated across seeds; counts are not independent extra samples. CfC is one incomplete seed, best epoch 35."
+}

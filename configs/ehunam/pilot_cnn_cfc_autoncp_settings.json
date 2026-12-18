@@ -1,0 +1,21 @@
+{
+  "model_name": "cfc_autoncp",
+  "dataset_path": "data/manifests/ehunam/loso/fold_test_f.csv",
+  "results_dir": "results/ehunam/runs/pilot_cnn_cfc_autoncp_hidden82",
+  "training_data_fraction": 1.0,
+  "batch_size": 8,
+  "epochs": 30,
+  "early_stopping_patience": 8,
+  "evaluate_test": false,
+  "seeds": [
+    1
+  ],
+  "encoder_name": "cnn",
+  "encoder_output_size": 32,
+  "encoder_dropout": 0.0,
+  "learning_rate": 0.0007,
+  "hidden_size": 82,
+  "num_layers": 1,
+  "activation": "autoncp_wiring",
+  "wiring_sparsity_level": 0.2
+}

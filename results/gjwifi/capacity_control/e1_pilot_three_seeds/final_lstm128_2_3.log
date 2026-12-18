@@ -1,0 +1,63 @@
+
+Running lstm with seed 2
+Epoch 01 | training loss 1.5055, training acc 0.447, training f1 0.186 | validation loss 1.2307, validation acc 0.535, validation f1 0.265 | lr 0.0015 | time 3.3 s
+Epoch 02 | training loss 1.1491, training acc 0.557, training f1 0.360 | validation loss 1.0187, validation acc 0.600, validation f1 0.352 | lr 0.0015 | time 2.7 s
+Epoch 03 | training loss 1.0139, training acc 0.616, training f1 0.454 | validation loss 0.9281, validation acc 0.643, validation f1 0.467 | lr 0.0015 | time 2.7 s
+Epoch 04 | training loss 0.9277, training acc 0.648, training f1 0.503 | validation loss 0.8728, validation acc 0.669, validation f1 0.526 | lr 0.0015 | time 2.7 s
+Epoch 05 | training loss 0.8352, training acc 0.690, training f1 0.567 | validation loss 0.7803, validation acc 0.715, validation f1 0.553 | lr 0.0015 | time 2.7 s
+Epoch 06 | training loss 0.7540, training acc 0.721, training f1 0.606 | validation loss 0.7099, validation acc 0.734, validation f1 0.617 | lr 0.0015 | time 2.6 s
+Epoch 07 | training loss 0.6948, training acc 0.742, training f1 0.633 | validation loss 0.6714, validation acc 0.755, validation f1 0.627 | lr 0.0015 | time 2.6 s
+Epoch 08 | training loss 0.6513, training acc 0.757, training f1 0.654 | validation loss 0.6717, validation acc 0.764, validation f1 0.656 | lr 0.0015 | time 2.6 s
+Epoch 09 | training loss 0.7013, training acc 0.737, training f1 0.628 | validation loss 0.5918, validation acc 0.789, validation f1 0.682 | lr 0.0015 | time 2.6 s
+Epoch 10 | training loss 0.5873, training acc 0.777, training f1 0.681 | validation loss 0.5669, validation acc 0.794, validation f1 0.716 | lr 0.0015 | time 2.6 s
+Epoch 11 | training loss 0.5427, training acc 0.798, training f1 0.710 | validation loss 0.5240, validation acc 0.811, validation f1 0.729 | lr 0.0015 | time 2.7 s
+Epoch 12 | training loss 0.4996, training acc 0.813, training f1 0.728 | validation loss 0.5069, validation acc 0.828, validation f1 0.749 | lr 0.0015 | time 2.7 s
+Epoch 13 | training loss 0.4701, training acc 0.824, training f1 0.750 | validation loss 0.4971, validation acc 0.820, validation f1 0.731 | lr 0.0015 | time 2.6 s
+Epoch 14 | training loss 0.4366, training acc 0.840, training f1 0.768 | validation loss 0.5101, validation acc 0.823, validation f1 0.731 | lr 0.0015 | time 2.6 s
+Epoch 15 | training loss 0.4172, training acc 0.850, training f1 0.784 | validation loss 0.5018, validation acc 0.825, validation f1 0.732 | lr 0.0015 | time 2.6 s
+Epoch 16 | training loss 0.3942, training acc 0.858, training f1 0.796 | validation loss 0.4661, validation acc 0.843, validation f1 0.774 | lr 0.0015 | time 2.6 s
+Epoch 17 | training loss 0.3649, training acc 0.866, training f1 0.806 | validation loss 0.5069, validation acc 0.827, validation f1 0.759 | lr 0.0015 | time 2.6 s
+Epoch 18 | training loss 0.3530, training acc 0.875, training f1 0.820 | validation loss 0.4534, validation acc 0.841, validation f1 0.762 | lr 0.0015 | time 2.6 s
+Epoch 19 | training loss 0.3471, training acc 0.880, training f1 0.830 | validation loss 0.4809, validation acc 0.842, validation f1 0.760 | lr 0.0015 | time 2.6 s
+Epoch 20 | training loss 0.3287, training acc 0.883, training f1 0.830 | validation loss 0.4507, validation acc 0.846, validation f1 0.775 | lr 0.0015 | time 2.6 s
+Epoch 21 | training loss 0.3075, training acc 0.892, training f1 0.848 | validation loss 0.4621, validation acc 0.847, validation f1 0.783 | lr 0.0015 | time 2.6 s
+Epoch 22 | training loss 0.3036, training acc 0.892, training f1 0.846 | validation loss 0.4285, validation acc 0.860, validation f1 0.790 | lr 0.0015 | time 2.6 s
+Epoch 23 | training loss 0.2860, training acc 0.900, training f1 0.857 | validation loss 0.4222, validation acc 0.866, validation f1 0.811 | lr 0.0015 | time 2.6 s
+Epoch 24 | training loss 0.2819, training acc 0.899, training f1 0.854 | validation loss 0.4968, validation acc 0.845, validation f1 0.772 | lr 0.0015 | time 2.7 s
+Epoch 25 | training loss 0.2604, training acc 0.910, training f1 0.873 | validation loss 0.4243, validation acc 0.857, validation f1 0.800 | lr 0.0015 | time 2.6 s
+Epoch 26 | training loss 0.2414, training acc 0.919, training f1 0.883 | validation loss 0.3930, validation acc 0.872, validation f1 0.816 | lr 0.0015 | time 2.6 s
+Epoch 27 | training loss 0.2377, training acc 0.915, training f1 0.880 | validation loss 0.3986, validation acc 0.867, validation f1 0.810 | lr 0.0015 | time 2.6 s
+Epoch 28 | training loss 0.2112, training acc 0.928, training f1 0.896 | validation loss 0.4217, validation acc 0.863, validation f1 0.805 | lr 0.0015 | time 2.6 s
+Epoch 29 | training loss 0.2244, training acc 0.923, training f1 0.890 | validation loss 0.4564, validation acc 0.860, validation f1 0.787 | lr 0.0015 | time 2.6 s
+Epoch 30 | training loss 0.2693, training acc 0.904, training f1 0.863 | validation loss 0.4183, validation acc 0.868, validation f1 0.814 | lr 0.0015 | time 2.6 s
+Epoch 31 | training loss 0.2151, training acc 0.925, training f1 0.894 | validation loss 0.3825, validation acc 0.882, validation f1 0.834 | lr 0.0015 | time 2.6 s
+Epoch 32 | training loss 0.1757, training acc 0.941, training f1 0.915 | validation loss 0.3842, validation acc 0.876, validation f1 0.824 | lr 0.0015 | time 2.6 s
+Epoch 33 | training loss 0.1534, training acc 0.951, training f1 0.929 | validation loss 0.3792, validation acc 0.886, validation f1 0.836 | lr 0.0015 | time 2.6 s
+Epoch 34 | training loss 0.1685, training acc 0.945, training f1 0.922 | validation loss 0.4272, validation acc 0.871, validation f1 0.812 | lr 0.0015 | time 2.6 s
+Epoch 35 | training loss 0.1604, training acc 0.947, training f1 0.924 | validation loss 0.4315, validation acc 0.868, validation f1 0.814 | lr 0.0015 | time 2.6 s
+Epoch 36 | training loss 0.1717, training acc 0.942, training f1 0.918 | validation loss 0.4622, validation acc 0.861, validation f1 0.802 | lr 0.0015 | time 2.6 s
+Epoch 37 | training loss 0.1442, training acc 0.951, training f1 0.931 | validation loss 0.4270, validation acc 0.871, validation f1 0.816 | lr 0.0015 | time 2.6 s
+Epoch 38 | training loss 0.1264, training acc 0.960, training f1 0.942 | validation loss 0.4478, validation acc 0.870, validation f1 0.801 | lr 0.0015 | time 2.6 s
+Epoch 39 | training loss 0.1193, training acc 0.961, training f1 0.945 | validation loss 0.4002, validation acc 0.882, validation f1 0.829 | lr 0.0015 | time 2.6 s
+Epoch 40 | training loss 0.1066, training acc 0.966, training f1 0.952 | validation loss 0.4642, validation acc 0.868, validation f1 0.808 | lr 0.0015 | time 2.6 s
+Epoch 41 | training loss 0.1143, training acc 0.962, training f1 0.947 | validation loss 0.4392, validation acc 0.871, validation f1 0.818 | lr 0.0015 | time 2.6 s
+Epoch 42 | training loss 0.1159, training acc 0.960, training f1 0.945 | validation loss 0.4679, validation acc 0.869, validation f1 0.812 | lr 0.0015 | time 2.6 s
+Epoch 43 | training loss 0.1216, training acc 0.960, training f1 0.944 | validation loss 0.4389, validation acc 0.871, validation f1 0.821 | lr 0.0015 | time 2.6 s
+Epoch 44 | training loss 0.0901, training acc 0.973, training f1 0.963 | validation loss 0.4247, validation acc 0.878, validation f1 0.828 | lr 0.0015 | time 2.6 s
+Epoch 45 | training loss 0.0837, training acc 0.976, training f1 0.966 | validation loss 0.4724, validation acc 0.878, validation f1 0.822 | lr 0.0015 | time 2.6 s
+Epoch 46 | training loss 0.0820, training acc 0.976, training f1 0.966 | validation loss 0.4429, validation acc 0.889, validation f1 0.845 | lr 0.0015 | time 2.6 s
+Epoch 47 | training loss 0.0848, training acc 0.973, training f1 0.963 | validation loss 0.4467, validation acc 0.873, validation f1 0.819 | lr 0.0015 | time 2.6 s
+Epoch 48 | training loss 0.0840, training acc 0.974, training f1 0.964 | validation loss 0.4719, validation acc 0.881, validation f1 0.835 | lr 0.0015 | time 2.6 s
+Early stopping after epoch 48: validation loss did not improve for 15 epochs.
+Selected checkpoint at epoch 33 | training acc 0.951, training f1 0.929 | validation loss 0.3792, validation acc 0.886, validation f1 0.836
+Selected checkpoint train | loss 0.1314, accuracy 0.960, macro f1 0.945
+Best macro-F1 epoch 46 | train acc 0.982, train f1 0.977 | validation loss 0.4429, validation acc 0.889, validation f1 0.845
+Test evaluation skipped for this model-selection run.
+History saved to: /home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/final/lstm128/seed_2/subject_03/lstm_seed2_20261106_204305_history.csv
+Summary saved to: /home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/final/lstm128/seed_2/subject_03/lstm_seed2_20261106_204305_summary.json
+Best model saved to: /home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/final/lstm128/seed_2/subject_03/lstm_seed2_20261106_204305_best_model.pt
+Best macro-F1 model saved to: /home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/final/lstm128/seed_2/subject_03/lstm_seed2_20261106_204305_best_f1_model.pt
+
+lstm over seeds [2] | test evaluation skipped
+Seed summary saved to: /home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/final/lstm128/seed_2/subject_03/lstm_seeds_20261106_204305_summary.json
+Seed runs saved to: /home/lena/Projects/lnn_har/results/gjwifi/capacity_control/e1_pilot_three_seeds/final/lstm128/seed_2/subject_03/lstm_seeds_20261106_204305_runs.csv
